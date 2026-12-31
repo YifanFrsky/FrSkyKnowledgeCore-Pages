@@ -1,0 +1,398 @@
+{
+  "title": "FWTM Wireless Trainer Module. FrSky EthOS Instructional Series.",
+  "video": "https://www.youtube.com/watch?v=xSuzrsA6YAM",
+  "guide_sections": [
+    [
+      0,
+      "Overview",
+      3
+    ],
+    [
+      19,
+      "Comparison",
+      10
+    ],
+    [
+      98,
+      "Radio roles",
+      1
+    ],
+    [
+      112,
+      "Hardware excluded",
+      12
+    ],
+    [
+      203,
+      "Student profile",
+      9
+    ],
+    [
+      281,
+      "Menu labels",
+      6
+    ],
+    [
+      334,
+      "Pairing excluded",
+      18
+    ],
+    [
+      466,
+      "Displays",
+      16
+    ],
+    [
+      587,
+      "Trim terminology",
+      9
+    ],
+    [
+      664,
+      "Sources",
+      3
+    ]
+  ],
+  "frames": {
+    "272": "Radio controls only, profile name inconclusive",
+    "292": "Trainer role menu, Master highlighted and Slave listed",
+    "296": "Link mode picker, no connection inferred",
+    "545": "Output and Mixes rows visible",
+    "549": "Colored bar visible, no proof of control handover"
+  },
+  "video_chapter_starts": [
+    0,
+    19,
+    98,
+    112,
+    203,
+    281,
+    334,
+    466,
+    587,
+    664
+  ],
+  "chapter_dispositions": [
+    "overview",
+    "comparison",
+    "roles",
+    "hardware steps excluded",
+    "profile overview",
+    "labels only",
+    "RF steps excluded",
+    "display interpretation",
+    "terminology only",
+    "closing"
+  ],
+  "product_manuals": [
+    {
+      "file": "F0309_FWTM Manual.pdf",
+      "page": 1,
+      "sha256": "0005c93972f6f0179104ec826d33756e2763d295124bb7123a1ead4b43118316",
+      "url": "https://www.frsky-rc.com/wp-content/uploads/Downloads/Amanual/FWTM%20Manual.pdf#page=1"
+    },
+    {
+      "file": "F0311_FWTM Lite Manual.pdf",
+      "page": 1,
+      "sha256": "bdd7393218d5f5f04264f62469365f81b621b772157a2b8388fb882742e45344",
+      "url": "https://www.frsky-rc.com/wp-content/uploads/Downloads/Amanual/FWTM%20Lite%20Manual.pdf#page=1"
+    }
+  ],
+  "limits": "Initial seeks missed the trainer indicators. A later sample showed the Trainer heading at 08:17. No audio, link, control transfer or hardware verification.",
+  "manuals": {
+    "https://ethos-doc.frsky-rc.com/model-setup/trainer/": {
+      "modified": "Tue, 29 Dec 2026 10:17:33 GMT",
+      "sha256": "2e8766ce1ad2a9ef0ddd4f2f524f60640d426988da579df46371dafafca8f581"
+    },
+    "https://ethos-doc.frsky-rc.com/model-setup/mixes/": {
+      "modified": "Tue, 29 Dec 2026 10:17:29 GMT",
+      "sha256": "1b7c8fdee61776122c94a401bd3f380247c09da4b17dfdba40ff24974f570745"
+    },
+    "https://ethos-doc.frsky-rc.com/system-setup/info/": {
+      "modified": "Tue, 29 Dec 2026 10:17:29 GMT",
+      "sha256": "12162cef2c5723565553d6aa37fb33aa64490f6048967d5b93ae2034d145fca0"
+    },
+    "https://ethos-doc.frsky-rc.com/model-setup/channels/": {
+      "modified": "Tue, 29 Dec 2026 10:17:29 GMT",
+      "sha256": "9bf59314ac510b9582dbb3ab0798c058e5ddb2a31dd40dd12771d94f5a942f5d"
+    },
+    "https://ethos-doc.frsky-rc.com/model-setup/trims/": {
+      "modified": "Tue, 29 Dec 2026 10:17:33 GMT",
+      "sha256": "cd0a497626a9ba0d651bbf5fb095c2c863c1206bc52eebe379a42a4cf556b339"
+    }
+  },
+  "simulator": "X20RS EU 26.2.2, isolated in-memory practice model. No physical verification.",
+  "pages": [
+    {
+      "page": 1,
+      "chapter": "Overview",
+      "chapter_start": 0,
+      "topic": "FWTM Wireless Trainer Module",
+      "start": 0,
+      "end_exclusive": 98,
+      "internal_chapters": [
+        19
+      ],
+      "video": "https://www.youtube.com/watch?v=xSuzrsA6YAM&t=0s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/trainer/#trainer",
+        "https://ethos-doc.frsky-rc.com/model-setup/trainer/#trainer-channels"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-01A.png",
+          "sha256": "e92b7d3331f776c9ead9a3f2d2eb54be8f4522ec1e8e6e2ba4ece7c607fcbf24",
+          "observation": "The home screen identifies a practice profile. It gives no evidence of a connected trainer."
+        },
+        {
+          "file": "assets/x20rs-01B.png",
+          "sha256": "c75d25b42cffc35e91355fd37534a02613a83b817781697eea6ee88823867f2f",
+          "observation": "The gear icon leads to System, where the radio’s general settings live."
+        }
+      ],
+      "scope": "Unverified — The comparison does not establish universal Bluetooth limits, range, interference performance or compatibility with a particular radio.",
+      "lesson": [
+        "Which version does the lesson show? FrSky RC’s September 2025 title uses FWTM, while its description explicitly identifies the FWTM Lite. Keep that distinction in a support request.",
+        "Identify the product first",
+        "The accessory receives student input for the instructor radio. FrSky’s FWTM Lite manual, page 1, lists a Lite type bay, 62.4 × 30 × 14.5 mm and 18.5 g. The standard FWTM has a separate manual.",
+        "At 00:55 the presenter contrasts 16 channels with eight in his Bluetooth example. ETHOS documents up to 16 trainer controls. The number of controls a lesson uses can be smaller."
+      ]
+    },
+    {
+      "page": 2,
+      "chapter": "Radio roles",
+      "chapter_start": 98,
+      "topic": "Which radio is which?",
+      "start": 98,
+      "end_exclusive": 281,
+      "internal_chapters": [
+        112,
+        203
+      ],
+      "video": "https://www.youtube.com/watch?v=xSuzrsA6YAM&t=98s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/trainer/#trainer",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#mixes"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-02A.png",
+          "sha256": "482ffb99814267f3081486410fa12c96134d51266818cfb20d3fd3b01dcd20a5",
+          "observation": "Model select marks the current practice profile with a check. Several entries have similar names."
+        },
+        {
+          "file": "assets/x20rs-02B.png",
+          "sha256": "d3ffea8bbd846abdc10628fa8e18d2ea6f1defcd72499fb0228e1f4946aa4e69",
+          "observation": "Model select and Mixes are on the first Model page. The two dots identify additional navigation."
+        }
+      ],
+      "scope": "Unverified — The 01:52 hardware installation procedure is excluded. The 04:32 frame showed controls without a readable profile name.",
+      "lesson": [
+        "At 01:42 the presenter identifies the X20 Pro as the instructor radio and the X14S as the student radio. All figures here come from a separate X20RS simulator.",
+        "Distinguish a radio from its model file",
+        "At 02:59 the instructor’s Create model screen lists Aileron1 and Aileron2 separately. Those headings preview profile assignments. They cannot count incoming student inputs. At 03:23 the presenter describes a four-control student profile alongside several instructor profiles.",
+        "A profile name such as Student tells you its intended purpose. It cannot identify the physical radio, installed module or current connection. Record the radio model and profile separately."
+      ]
+    },
+    {
+      "page": 3,
+      "chapter": "Menu labels",
+      "chapter_start": 281,
+      "topic": "Find Trainer in the Model menu",
+      "start": 281,
+      "end_exclusive": 466,
+      "internal_chapters": [
+        334
+      ],
+      "video": "https://www.youtube.com/watch?v=xSuzrsA6YAM&t=281s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/trainer/#trainer",
+        "https://ethos-doc.frsky-rc.com/system-setup/info/#firmware-version"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-03A.png",
+          "sha256": "9e34da8514bef26198a21599ab26508b55b72afbc004fd4c683966e53057db64",
+          "observation": "The Trainer tile has a gamepad icon below Logic switches. This is the Model menu."
+        },
+        {
+          "file": "assets/x20rs-03B.png",
+          "sha256": "b3d68d0993b2252e4623ea2f0ec9cee5244b6837a5dd65d12668fbb56efe034d",
+          "observation": "The second System page here contains Info. This is where to look for software version information."
+        }
+      ],
+      "scope": "Unverified — The simulator review stopped at the Trainer tile. No trainer settings, registration, binding or RF operations were attempted.",
+      "lesson": [
+        "On this X20RS build the Trainer tile is on the second Model page. The manual uses Master for the instructor role and Slave for the student role.",
+        "Separate menu location from link status",
+        "At 04:52 the video shows the two role names. At 04:56 a different list is labeled Link mode. A highlighted item identifies the selected field or option. It cannot confirm that another radio is connected.",
+        "The chapter at 05:34 concerns registration and binding. Those terms describe separate concepts in the video. For a support report, preserve the exact wording of any message and which screen displayed it."
+      ]
+    },
+    {
+      "page": 4,
+      "chapter": "Displays",
+      "chapter_start": 466,
+      "topic": "Read the screen before the bars",
+      "start": 466,
+      "end_exclusive": 587,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=xSuzrsA6YAM&t=466s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/trainer/#trainer-channels",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#channels",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#channel-preview"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-04A.png",
+          "sha256": "0978b78d95b562b6f19fe69543c381be9d1b52f742516b7773ac237e745c4b0c",
+          "observation": "The practice Ailerons row lists two channel numbers under one source."
+        },
+        {
+          "file": "assets/x20rs-04B.png",
+          "sha256": "01db8d7d40cec8e3281b76d897f978b6c637f51915cc65e6317353d40f788eb3",
+          "observation": "The Channels page separates Output from Mixes. The values belong to an offline profile."
+        }
+      ],
+      "scope": "Unverified — The initial seeks missed this view. The later Trainer sample cannot identify who had control. No link, transfer or physical movement was tested.",
+      "lesson": [
+        "The presenter distinguishes an indication of incoming student input from the instructor radio’s calculated output. A green bar by itself leaves the source of the value unclear.",
+        "Why the counts can differ",
+        "At 08:17 a green bar appears under Trainer. At 08:32 the presenter mentions outputs while the screen still shows the Model menu and Trainer tile. At 09:05 Output and Mixes appear together. Include the page heading when reporting a bar.",
+        "The presenter uses one student aileron input and two instructor outputs to illustrate why the counts can differ. The simulator illustrates the labels only. Its bars contain no evidence from a second radio."
+      ]
+    },
+    {
+      "page": 5,
+      "chapter": "Trim terminology",
+      "chapter_start": 587,
+      "topic": "Describe trim questions precisely",
+      "start": 587,
+      "end_exclusive": 664,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=xSuzrsA6YAM&t=587s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/trims/#trims",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#mixes",
+        "https://ethos-doc.frsky-rc.com/system-setup/info/#firmware-version"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-05A.png",
+          "sha256": "abb1c58543ecbb34c49917721fa33fd0ae061a476625f8a20fc3e933df4ffed0",
+          "observation": "Trims groups entries by control and shows labels such as Range, Step and Mode."
+        },
+        {
+          "file": "assets/x20rs-05B.png",
+          "sha256": "27e675a4517712e8e6bc3b3dd432f42286eb86770f706eac82784da6988aaad5",
+          "observation": "The highlighted Mixes row shows a source, channel numbers and a graph. This is a different view."
+        }
+      ],
+      "scope": "Unverified — The 09:47 chapter is covered as terminology only. No adjustments or changes to student or instructor profiles were made.",
+      "lesson": [
+        "The video discusses keeping model-specific adjustments on the instructor side. When reporting a trim issue, identify the radio, model file and screen first.",
+        "What to include in a support request",
+        "The presenter mentions trim, rates, expo and direction together. These are distinct properties. A screenshot of the Trims page alone cannot show the state of every mix or identify a trainer connection.",
+        "Record both radio names, their software versions, the exact accessory label and the page where the symptom appears. If control ownership is uncertain, pause the lesson and seek qualified assistance."
+      ]
+    },
+    {
+      "page": 6,
+      "chapter": "Sources",
+      "chapter_start": 664,
+      "topic": "Video index and evidence",
+      "start": 664,
+      "end_exclusive": 680,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=xSuzrsA6YAM&t=664s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/trainer/#trainer",
+        "https://ethos-doc.frsky-rc.com/system-setup/info/#info"
+      ],
+      "displays": [],
+      "scope": "Unverified — No continuous viewing, independent speech review, installation, pairing, RF configuration, link testing or flight verification.",
+      "lesson": [
+        "These six reading sections group ten published chapters. Footers link to the original chapter times, including portions excluded from this overview.",
+        "What the sources establish",
+        "The review mapped 87 English cue starts across 11:20. Five original samples and four later checks are listed separately. Ten illustrations show generic screens in an isolated X20RS simulator.",
+        "Product references are FrSky’s FWTM and FWTM Lite instruction manuals, page 1, Introduction and the Lite specifications. The evidence file records both document names and hashes. The coverage table lists the exclusions."
+      ]
+    }
+  ],
+  "caption_review": {
+    "source": "https://www.youtube.com/watch?v=xSuzrsA6YAM",
+    "caption_rows": 87,
+    "distinct_start_times": 87,
+    "scope": "English captions and selected playback observations. Seek times are approximate. The original simulator images are unchanged. No independent audio or hardware verification.",
+    "playback_rechecks": [
+      {
+        "seconds": 179,
+        "url": "https://www.youtube.com/watch?v=xSuzrsA6YAM&t=179s",
+        "observation": "Create model with separate aileron labels."
+      },
+      {
+        "seconds": 263,
+        "url": "https://www.youtube.com/watch?v=xSuzrsA6YAM&t=263s",
+        "observation": "Radio controls. Profile name unclear."
+      },
+      {
+        "seconds": 497,
+        "url": "https://www.youtube.com/watch?v=xSuzrsA6YAM&t=497s",
+        "observation": "Green bar in the Trainer grid."
+      },
+      {
+        "seconds": 512,
+        "url": "https://www.youtube.com/watch?v=xSuzrsA6YAM&t=512s",
+        "observation": "Model menu with Trainer tile."
+      }
+    ],
+    "manual_sources": {
+      "https://ethos-doc.frsky-rc.com/model-setup/trainer/": {
+        "modified": "Tue, 29 Dec 2026 10:17:33 GMT",
+        "sha256": "2e8766ce1ad2a9ef0ddd4f2f524f60640d426988da579df46371dafafca8f581"
+      },
+      "https://ethos-doc.frsky-rc.com/model-setup/mixes/": {
+        "modified": "Tue, 29 Dec 2026 10:17:29 GMT",
+        "sha256": "1b7c8fdee61776122c94a401bd3f380247c09da4b17dfdba40ff24974f570745"
+      },
+      "https://ethos-doc.frsky-rc.com/system-setup/info/": {
+        "modified": "Tue, 29 Dec 2026 10:17:29 GMT",
+        "sha256": "12162cef2c5723565553d6aa37fb33aa64490f6048967d5b93ae2034d145fca0"
+      },
+      "https://ethos-doc.frsky-rc.com/model-setup/channels/": {
+        "modified": "Tue, 29 Dec 2026 10:17:29 GMT",
+        "sha256": "9bf59314ac510b9582dbb3ab0798c058e5ddb2a31dd40dd12771d94f5a942f5d"
+      },
+      "https://ethos-doc.frsky-rc.com/model-setup/trims/": {
+        "modified": "Tue, 29 Dec 2026 10:17:33 GMT",
+        "sha256": "cd0a497626a9ba0d651bbf5fb095c2c863c1206bc52eebe379a42a4cf556b339"
+      }
+    },
+    "reader_pages": {
+      "2": {
+        "page_id": "p2",
+        "review_links": [
+          "https://www.youtube.com/watch?v=xSuzrsA6YAM&t=179s"
+        ]
+      },
+      "4": {
+        "page_id": "p4",
+        "review_links": [
+          "https://www.youtube.com/watch?v=xSuzrsA6YAM&t=497s",
+          "https://www.youtube.com/watch?v=xSuzrsA6YAM&t=512s",
+          "https://www.youtube.com/watch?v=xSuzrsA6YAM&t=545s"
+        ]
+      },
+      "6": {
+        "page_id": "sources",
+        "review_links": [
+          "https://www.youtube.com/watch?v=xSuzrsA6YAM&t=179s",
+          "https://www.youtube.com/watch?v=xSuzrsA6YAM&t=263s",
+          "https://www.youtube.com/watch?v=xSuzrsA6YAM&t=497s",
+          "https://www.youtube.com/watch?v=xSuzrsA6YAM&t=512s"
+        ]
+      }
+    }
+  }
+}

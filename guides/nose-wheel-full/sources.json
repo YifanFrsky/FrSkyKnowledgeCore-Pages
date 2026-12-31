@@ -1,0 +1,607 @@
+{
+  "title": "Setting up Nose Wheel Steering - FrSky EthOS Instructional Series",
+  "video": "https://www.youtube.com/watch?v=pAF24etcZWs",
+  "chapters": [
+    [
+      0,
+      "Introduction",
+      9
+    ],
+    [
+      64,
+      "Set up the Retract mix",
+      19
+    ],
+    [
+      207,
+      "Set up the Steering mix",
+      20
+    ],
+    [
+      365,
+      "No Steering when Gear is up",
+      21
+    ],
+    [
+      528,
+      "Add Trim for Steering",
+      41
+    ],
+    [
+      838,
+      "Thanks and Goodbye",
+      2
+    ]
+  ],
+  "frames": {
+    "3": "FrSky logo",
+    "40": "X20 Pro NOSEWHL STEER, three timers",
+    "171": "Weight 100%, Reverse off CH6 GEAR",
+    "256": "Rudder source, blank output highlighted",
+    "342": "Expo 30%, optional SA middle row",
+    "428": "New action Weight 100%, Always on",
+    "513": "Weight 50%, Expo 30%, conditional GEAR UP curve, CH7 STEER",
+    "599": "NOSE TRIM range -100 to 100, Values 0.0%",
+    "724": "Vars member NOSE TRIM",
+    "790": "CH4 Rudders CH6 GEAR CH7 STEER, decimals unclear",
+    "850": "Home and contact overlay"
+  },
+  "player_end": "14:16",
+  "manuals": {
+    "https://ethos-doc.frsky-rc.com/model-setup/mixes/": {
+      "modified": "Tue, 29 Dec 2026 10:17:29 GMT",
+      "sha256": "1b7c8fdee61776122c94a401bd3f380247c09da4b17dfdba40ff24974f570745"
+    },
+    "https://ethos-doc.frsky-rc.com/model-setup/channels/": {
+      "modified": "Tue, 29 Dec 2026 10:17:29 GMT",
+      "sha256": "9bf59314ac510b9582dbb3ab0798c058e5ddb2a31dd40dd12771d94f5a942f5d"
+    },
+    "https://ethos-doc.frsky-rc.com/model-setup/curves/": {
+      "modified": "Tue, 29 Dec 2026 10:17:33 GMT",
+      "sha256": "30ff5ca278be01a3c2644d7fe9ba43e04c489f4a1078d0e0dc4140afc9f99d9a"
+    },
+    "https://ethos-doc.frsky-rc.com/model-setup/variables-vars/": {
+      "modified": "Tue, 29 Dec 2026 10:17:29 GMT",
+      "sha256": "a7296f8d0b50a230c8f01cc5e4b9267019628d6e9dd4af4d7d6061ce9e882cfe"
+    }
+  },
+  "simulator": "X20RS EU 26.2.2, isolated in-memory practice model. No physical verification.",
+  "pages": [
+    {
+      "page": 1,
+      "chapter": "Introduction",
+      "chapter_start": 0,
+      "topic": "Nose wheel steering in ETHOS",
+      "start": 0,
+      "end_exclusive": 64,
+      "additional_video_points": [
+        3,
+        26,
+        40
+      ],
+      "video": "https://www.youtube.com/watch?v=pAF24etcZWs&t=0s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#free-mix",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#channels"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-01A.png",
+          "sha256": "e72cb0f5a4918e62a6dedb073c5b22c35e76a38b2d04e76eec98c0bd0402073c",
+          "observation": "Model contains Mixes and Channels."
+        },
+        {
+          "file": "assets/x20rs-01B.png",
+          "sha256": "0978b78d95b562b6f19fe69543c381be9d1b52f742516b7773ac237e745c4b0c",
+          "observation": "Read each name alongside its source and destination."
+        }
+      ],
+      "scope": "Trace labels in your own model. CH6 and CH7 in this video are examples and are already in use here.",
+      "lesson": [
+        "One rudder stick can serve two jobs on a civil model. The presenter wants separate steering sensitivity and trim, with no stick response at the wheel when the gear is raised.",
+        "Read the model before following the video",
+        "At 00:26 the presenter separates the rudder surface from the wheel. Separate rows let a change to steering leave the rudder settings alone. At 00:43 he describes the change he expects when the gear is up.",
+        "The video opens on an X20 Pro. These screens come from a disposable X20RS EU model with flaps. Its existing channel assignments differ from the four basic mixes described at 01:08."
+      ]
+    },
+    {
+      "page": 2,
+      "chapter": "Set up the Retract mix",
+      "chapter_start": 64,
+      "topic": "Find the Free mix template",
+      "start": 64,
+      "end_exclusive": 115,
+      "additional_video_points": [
+        68,
+        96
+      ],
+      "video": "https://www.youtube.com/watch?v=pAF24etcZWs&t=64s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#free-mix",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#source"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-02A.png",
+          "sha256": "bd83c49d89fc4341712e06b8a02b2e85447853b4a998c9ed5c9f8e7e6aab5f14",
+          "observation": "Free mix is the top left tile in the Mixes library."
+        },
+        {
+          "file": "assets/x20rs-02B.png",
+          "sha256": "53a8fb19c66f429b5f849c8b66d033a307e296b9a6479069353638edbdcf666b",
+          "observation": "Add after lists positions and existing mixes."
+        }
+      ],
+      "scope": "Last position does not allocate the last output channel. The destination is a separate field.",
+      "lesson": [
+        "The video builds two independent entries. The first describes the retract switch. The second will describe the steering input.",
+        "What does Last position mean?",
+        "From Model, open Mixes. In the video the presenter uses Enter and Add, chooses Free mix and places it last. This determines where the row appears in the list.",
+        "At 01:36 he edits the default name to GEAR. If the cursor opens inside the existing text, check both sides of it before accepting. A row name helps you find the entry later."
+      ]
+    },
+    {
+      "page": 3,
+      "chapter": "Set up the Retract mix",
+      "chapter_start": 64,
+      "topic": "Read the GEAR source",
+      "start": 115,
+      "end_exclusive": 207,
+      "additional_video_points": [
+        131,
+        154,
+        171,
+        193
+      ],
+      "video": "https://www.youtube.com/watch?v=pAF24etcZWs&t=115s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#source-categories",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#direction"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-03A.png",
+          "sha256": "58028773347d7f1d6ea58e62591acd197fc551d6ae794d2a6657f69430630baa",
+          "observation": "A new Free mix starts with an empty source."
+        },
+        {
+          "file": "assets/x20rs-03B.png",
+          "sha256": "2595c540d9e9da39db94341033f660f1a4ce8424180184aa957c78bb2c63de4d",
+          "observation": "The Switches category offers individual controls."
+        }
+      ],
+      "scope": "Unverified - The presenter's preference for source inversion is model specific. Wiring, physical travel and direction checks are excluded.",
+      "lesson": [
+        "The switch supplies a value to the mix. A switch position used as a condition answers a different question about when an action applies.",
+        "Three places to look for direction",
+        "At 01:55 the presenter identifies SF. The empty destination still needs a separate choice in his example. At 02:51 the screen shows Weight 100%, Reverse off and CH6 GEAR.",
+        "The discussion from 02:34 distinguishes channel direction, mix reversal and the Negative option on the source. Each operates at a different level. A change at the channel can affect contributions from several rows."
+      ]
+    },
+    {
+      "page": 4,
+      "chapter": "Set up the Steering mix",
+      "chapter_start": 207,
+      "topic": "Give STEER its own input",
+      "start": 207,
+      "end_exclusive": 255,
+      "additional_video_points": [
+        226
+      ],
+      "video": "https://www.youtube.com/watch?v=pAF24etcZWs&t=207s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#source",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#adding-a-trim-to-a-free-mix"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-04A.png",
+          "sha256": "6ac044cfddd0d39136e6f5281bff5dd8299cc0f9b9db880958fd8966e6946d96",
+          "observation": "Analogs, Trims and Channels appear as separate source categories."
+        },
+        {
+          "file": "assets/x20rs-04B.png",
+          "sha256": "58a06a8998723036fe4dbb0f6e14dbf20a2995de93e0df2ae8516033140237b2",
+          "observation": "Rudder is a member of Analogs."
+        }
+      ],
+      "scope": "At 04:16 the video shows Rudder with the output still blank. A source selection alone does not assign a destination.",
+      "lesson": [
+        "At 03:27 the presenter returns to the library for another Free mix at the end. The screen resolves the caption's reference to a “frame” mix.",
+        "Which Rudder does the presenter mean?",
+        "The second row is called STEER. At 03:46 the presenter wants the raw stick position without passing the existing rudder channel's trim through to the wheel.",
+        "The Analogs category identifies the control itself. Selecting a channel instead could carry processing already applied there. A trim contribution can be added separately when needed."
+      ]
+    },
+    {
+      "page": 5,
+      "chapter": "Set up the Steering mix",
+      "chapter_start": 207,
+      "topic": "Read the response graph",
+      "start": 255,
+      "end_exclusive": 297,
+      "additional_video_points": [
+        256,
+        272
+      ],
+      "video": "https://www.youtube.com/watch?v=pAF24etcZWs&t=255s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#weight-action",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#free-mix"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-05A.png",
+          "sha256": "cbcd5b208e086981da7bfe6c23639b7116e8bcc4b5fcdf92e86244d89a6882e1",
+          "observation": "The straight line represents the current Rudder response."
+        },
+        {
+          "file": "assets/x20rs-05B.png",
+          "sha256": "6811f1d802359038dc1155b560499c2b87b7f1915b1f1e6eb6ff3c911a12d612",
+          "observation": "The practice Weight editor shows Always on and 100%."
+        }
+      ],
+      "scope": "Unverified - Neither the video percentage nor the graph specifies actual wheel travel. No hardware was connected.",
+      "lesson": [
+        "The presenter names CH7 STEER in his example. His first change to the response is in the Weight action.",
+        "Why the slope matters",
+        "At 04:32 he edits Weight and chooses 50% for this illustration. A smaller weight reduces the size of this contribution across the input range. The horizontal axis follows the input and the vertical axis shows the calculated response.",
+        "Compare the endpoints with the center. Weight affects how far the line rises for a given input. The next action changes its shape around the middle."
+      ]
+    },
+    {
+      "page": 6,
+      "chapter": "Set up the Steering mix",
+      "chapter_start": 207,
+      "topic": "Distinguish Expo from a second rate",
+      "start": 297,
+      "end_exclusive": 365,
+      "additional_video_points": [
+        342
+      ],
+      "video": "https://www.youtube.com/watch?v=pAF24etcZWs&t=297s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#curve_2",
+        "https://ethos-doc.frsky-rc.com/model-setup/curves/#expo"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-06A.png",
+          "sha256": "3c6bea77c28083cf2e4ff75c0a7d2b6ddf7d41dbb55807b6f32620b906d95098",
+          "observation": "Curve and Weight are separate action types."
+        },
+        {
+          "file": "assets/x20rs-06B.png",
+          "sha256": "ed13140c965a29ee23d2350f9901eac7e1fc4ec11008a616161fbfd8bffae06f",
+          "observation": "The practice Curve field awaits a selection."
+        }
+      ],
+      "scope": "Read the remaining rows after a demonstration. The optional SA entry is absent from the final example.",
+      "lesson": [
+        "At 04:57 the presenter adds a Curve action. Expo changes the shape of the response within the range established by the mix.",
+        "Follow the temporary example",
+        "The presenter uses 30% Expo. At 05:42 the screen also shows an optional row for the middle position of SA. This illustrates how another choice can appear under a switch condition.",
+        "He removes the extra example before continuing. The later screen at 08:33 still shows one 50% Weight and 30% Expo alongside a separate GEAR UP curve."
+      ]
+    },
+    {
+      "page": 7,
+      "chapter": "No Steering when Gear is up",
+      "chapter_start": 365,
+      "topic": "Locate the condition",
+      "start": 365,
+      "end_exclusive": 439,
+      "additional_video_points": [
+        383,
+        418,
+        428
+      ],
+      "video": "https://www.youtube.com/watch?v=pAF24etcZWs&t=365s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#free-mix",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#curve_2"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-07A.png",
+          "sha256": "85df2afaf13c8544ed6914aeca8f50df4e86ec431b5c15d9fde7c4610fecae1f",
+          "observation": "The Vars condition picker illustrates Always on and switch positions."
+        },
+        {
+          "file": "assets/x20rs-07B.png",
+          "sha256": "f0cda6a7a5c3c04b9e122de38e7542662e1ce4625bb917378a0705c242f22de3",
+          "observation": "A position includes a switch name and a direction marker."
+        }
+      ],
+      "scope": "Unverified - The condition picker here belongs to Vars. An inactive mix display cannot establish the signal sent by a receiver.",
+      "lesson": [
+        "The video compares disabling a whole mix with changing the response inside an active mix. The distinction matters when reading the graph.",
+        "Why the presenter backs out",
+        "At 06:23 he considers making the entire STEER mix conditional on gear down. He describes the inactive state as having no output and restores Always on at 06:58.",
+        "At 07:08 the newly added action still reads Weight 100%. The narration anticipates a curve. Watch the action type change before interpreting that screen as the finished rule."
+      ]
+    },
+    {
+      "page": 8,
+      "chapter": "No Steering when Gear is up",
+      "chapter_start": 365,
+      "topic": "Read the flat curve",
+      "start": 439,
+      "end_exclusive": 528,
+      "additional_video_points": [
+        445,
+        487,
+        513
+      ],
+      "video": "https://www.youtube.com/watch?v=pAF24etcZWs&t=439s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/curves/#custom",
+        "https://ethos-doc.frsky-rc.com/model-setup/curves/#points-count",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#reordering-free-mix-actions"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-08A.png",
+          "sha256": "8f0afa84855e971508e42e276a16cbc8a297774be1400b02a9d8d13d592c0c4f",
+          "observation": "The practice library contains FLP LIMIT, a different custom curve."
+        },
+        {
+          "file": "assets/x20rs-08B.png",
+          "sha256": "bbc2237126092fd596296a0a851a2cb8e80440db0f46df8bc2cc58d86fb73b84",
+          "observation": "The practice output field is blank despite the count of one."
+        }
+      ],
+      "scope": "Unverified - A later Offset can change the final value. A flat curve alone cannot prove that the complete channel reads zero.",
+      "lesson": [
+        "The video names a custom curve GEAR UP. Its purpose is to remove the stick-dependent part of the steering response while that condition holds.",
+        "Two points can describe a constant",
+        "From 07:25 the presenter describes two points with both vertical values at zero. The line between them stays level across the input range. At 08:07 he limits this action to gear up.",
+        "At 08:19–08:45 the presenter compares a centered response with the changing graph when gear is down. At 08:33 the video shows CH7 STEER. Neither practice screen reproduces that completed assignment."
+      ]
+    },
+    {
+      "page": 9,
+      "chapter": "Add Trim for Steering",
+      "chapter_start": 528,
+      "topic": "Separate the trim jobs",
+      "start": 528,
+      "end_exclusive": 584,
+      "additional_video_points": [
+        554
+      ],
+      "video": "https://www.youtube.com/watch?v=pAF24etcZWs&t=528s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/variables-vars/#variables-vars",
+        "https://ethos-doc.frsky-rc.com/model-setup/variables-vars/#repurposed-trim"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-09A.png",
+          "sha256": "90ba32caccf58203407d8142f206e36a545ae46348026f1ada16395137a212dc",
+          "observation": "The second Model page contains Curves and Vars."
+        },
+        {
+          "file": "assets/x20rs-09B.png",
+          "sha256": "1c297e856fd4f3018e62cc63e575a81556836788b34064c4eb24cb0e0f0026cf",
+          "observation": "The empty Vars list is the starting point in this model."
+        }
+      ],
+      "scope": "The name identifies the stored value. It does not automatically connect the variable to the steering mix.",
+      "lesson": [
+        "The same trim control has two intended jobs. With gear up the presenter wants rudder trim. With gear down he wants a separate stored correction for steering.",
+        "Why keep a variable?",
+        "At 08:50 the presenter distinguishes a rudder adjustment from the wheel correction. Sharing the finished rudder channel would make those adjustments harder to separate.",
+        "At 09:14 he opens Vars and creates an entry called NOSE TRIM. Think of the value as a number that an action can change and another field can read."
+      ]
+    },
+    {
+      "page": 10,
+      "chapter": "Add Trim for Steering",
+      "chapter_start": 528,
+      "topic": "Read a variable from the top",
+      "start": 584,
+      "end_exclusive": 606,
+      "additional_video_points": [
+        599
+      ],
+      "video": "https://www.youtube.com/watch?v=pAF24etcZWs&t=584s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/variables-vars/#range",
+        "https://ethos-doc.frsky-rc.com/model-setup/variables-vars/#value",
+        "https://ethos-doc.frsky-rc.com/model-setup/variables-vars/#actions"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-10A.png",
+          "sha256": "e914c441564c18e9ac34fb630e0516f7f8b64f047af4d6f914ed823df9cbc7b7",
+          "observation": "The new practice variable still has its default identity."
+        },
+        {
+          "file": "assets/x20rs-10B.png",
+          "sha256": "32ada6ec98b3e8ae84db8e0a3d75b1ed808fa02bdf1dca06e352d40918c76daa",
+          "observation": "Values and Actions occupy different rows."
+        }
+      ],
+      "scope": "Compare the heading and current readout before interpreting a number as a step size.",
+      "lesson": [
+        "At 09:59 the original display shows Var1 named NOSE TRIM. The range runs from −100 to 100 and the displayed value is 0.0%.",
+        "Range, value and action",
+        "Range gives the permitted limits. Value reports the current number. A range extending to 100 does not mean that the stored correction starts at 100.",
+        "The Values area describes the starting or selected value. The Actions area is where the presenter directs a trim event. Adding a second value would answer a different question."
+      ]
+    },
+    {
+      "page": 11,
+      "chapter": "Add Trim for Steering",
+      "chapter_start": 528,
+      "topic": "Recognize a trim action",
+      "start": 606,
+      "end_exclusive": 638,
+      "additional_video_points": [
+        620
+      ],
+      "video": "https://www.youtube.com/watch?v=pAF24etcZWs&t=606s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/variables-vars/#actions",
+        "https://ethos-doc.frsky-rc.com/model-setup/variables-vars/#repurposed-trim"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-11A.png",
+          "sha256": "c272c7b4742e69b862d6a9b1ae59ba5bd45abd8cd852217f48ea76385e20982e",
+          "observation": "A fresh action initially offers arithmetic addition."
+        },
+        {
+          "file": "assets/x20rs-11B.png",
+          "sha256": "6c1b0d7b41378491b343db4be2861b355fe9174693ed673d2cab0a3c51d7818c",
+          "observation": "The function menu also contains Assign and arithmetic operations."
+        }
+      ],
+      "scope": "Unverified - The practice list demonstrates the interface only. No live gear state was connected or inferred.",
+      "lesson": [
+        "The presenter adds an action to the variable and chooses a gear-down condition. The function determines what happens when that condition holds.",
+        "Find Repurpose in the longer list",
+        "The first visible choices describe arithmetic. The presenter scrolls to Repurpose, which directs a trim control to the variable during the chosen condition.",
+        "The switch position and trim member occupy different fields. The switch decides when the action applies. The trim identifies which control supplies the adjustment."
+      ]
+    },
+    {
+      "page": 12,
+      "chapter": "Add Trim for Steering",
+      "chapter_start": 528,
+      "topic": "Identify the step size",
+      "start": 638,
+      "end_exclusive": 676,
+      "additional_video_points": [
+        644
+      ],
+      "video": "https://www.youtube.com/watch?v=pAF24etcZWs&t=638s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/variables-vars/#repurposed-trim",
+        "https://ethos-doc.frsky-rc.com/model-setup/variables-vars/#value"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-12A.png",
+          "sha256": "a552bb3ff77d3460a580b8ad53c212b4c69eb033a403d2ce510c18d7551280ae",
+          "observation": "The isolated practice row shows Trim Rudder and 1.0."
+        },
+        {
+          "file": "assets/x20rs-12B.png",
+          "sha256": "7c0d2268ccc04405ad7a2c04e8a1ee7c62fc6f3319d5831ca962a02c6fb6153a",
+          "observation": "The menu distinguishes Trim Rudder from other trims."
+        }
+      ],
+      "scope": "Unverified - The conditional click sequence and persistence across power cycles were not independently reproduced.",
+      "lesson": [
+        "The number at the right of the Repurpose row describes a change per trim event. Compare it with the variable's current value above.",
+        "The default differs from the example",
+        "The presenter describes a step of 0.5 per click. The newly opened practice row reads 1.0. These numbers belong to different states and should not be combined.",
+        "From 10:44 he reports no change to the variable with gear up and a changing value with gear down. This comparison concerns the variable readout before it is used as an offset."
+      ]
+    },
+    {
+      "page": 13,
+      "chapter": "Add Trim for Steering",
+      "chapter_start": 528,
+      "topic": "Trace the offset back to Vars",
+      "start": 676,
+      "end_exclusive": 764,
+      "additional_video_points": [
+        706,
+        724,
+        733
+      ],
+      "video": "https://www.youtube.com/watch?v=pAF24etcZWs&t=676s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#offset",
+        "https://ethos-doc.frsky-rc.com/model-setup/variables-vars/#value"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-13A.png",
+          "sha256": "97a2916ca9c687cf9d9ebb6e1bc344bf4d13912282c5f152540bf6998240cbd0",
+          "observation": "Offset has separate active and inactive fields."
+        },
+        {
+          "file": "assets/x20rs-13B.png",
+          "sha256": "b747dfd91dc7e49ebc9120a0dbba2e7eb0df35ac43035462917012682070563c",
+          "observation": "The practice list shows Weight followed by Offset."
+        }
+      ],
+      "scope": "Unverified - The practice action list does not establish a live link to the named variable or its gear-up behavior.",
+      "lesson": [
+        "At 11:16 the presenter returns to STEER and chooses Offset. The stored correction is a source for this action.",
+        "Resolve the caption at 12:04",
+        "At 11:46 he holds the active offset field and chooses Use a source. Under Vars the selected member reads NOSE TRIM at 12:04. The caption sounds like “no trim”, which would suggest the opposite meaning.",
+        "At 12:13 he returns to the graph. A vertical shift can indicate an added correction even when the stick is centered. Read the action order before drawing conclusions about the result."
+      ]
+    },
+    {
+      "page": 14,
+      "chapter": "Add Trim for Steering",
+      "chapter_start": 528,
+      "topic": "Compare the channel tiles",
+      "start": 764,
+      "end_exclusive": 838,
+      "additional_video_points": [
+        790,
+        812
+      ],
+      "video": "https://www.youtube.com/watch?v=pAF24etcZWs&t=764s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#channels",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#channel-preview",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#offset"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-14A.png",
+          "sha256": "eb04a5947b6434c5b04a187e469cb138c4ed863f05ba64fc080ea17810d517b5",
+          "observation": "None in Channels identifies an unassigned practice mix."
+        },
+        {
+          "file": "assets/x20rs-14B.png",
+          "sha256": "e21d67a1099250692192b672efd4e9a858be18eeb3dea42da8a832c4600feba2",
+          "observation": "The channel tiles separate Output and Mixes readings."
+        }
+      ],
+      "scope": "Unverified - Exact video decimals, final neutral position, receiver behavior and physical movement were not established.",
+      "lesson": [
+        "At 13:10 the video shows CH4 Rudders, CH6 GEAR and CH7 STEER. Read the names first because another model can use different numbers.",
+        "What the closing comparison establishes",
+        "The presenter compares which reading changes with rudder trim. From 13:32 he also describes the response to stick movement in each gear state. Trim events and stick movement are separate observations.",
+        "A stored offset may remain when a stick response is flat. The important unresolved question is whether a nonzero correction survives the gear-up transition at the final output."
+      ]
+    },
+    {
+      "page": 15,
+      "chapter": "Thanks and Goodbye",
+      "chapter_start": 838,
+      "topic": "Video and evidence index",
+      "start": 838,
+      "end_exclusive": 856,
+      "additional_video_points": [
+        850
+      ],
+      "video": "https://www.youtube.com/watch?v=pAF24etcZWs&t=838s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#free-mix",
+        "https://ethos-doc.frsky-rc.com/model-setup/variables-vars/#repurposed-trim"
+      ],
+      "displays": [],
+      "scope": "Unverified - Audio transcription accuracy, equipment installation and operation on an actual model remain outside this review.",
+      "lesson": [
+        "The presenter closes with contact information at 14:04 and thanks at 14:11. The final home screen adds no further configuration.",
+        "How to read this guide",
+        "The links open the official FrSky RC video. Manual links point to individual ETHOS topics. Screenshots show an independent X20RS EU practice session. The video uses an X20 Pro.",
+        "The offline folder includes a chapter map, a cue log and timestamped frame observations. All times refer to the video player. The English transcript was reviewed separately from the simulator."
+      ]
+    }
+  ],
+  "review_scope": {
+    "caption_entries": 112,
+    "frame_notes": 11,
+    "scope": "Selected frames only. The illustrations are from an isolated X20RS simulator. No independent audio or physical behavior verification."
+  }
+}

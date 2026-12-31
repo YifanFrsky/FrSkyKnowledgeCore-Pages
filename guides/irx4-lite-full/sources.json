@@ -192,7 +192,7 @@
       "lesson": [
         "The video selects ETHOS Suite when connecting over USB. A saved USB preference can explain why the selection prompt does not appear.",
         "Match the setting to the drive",
-        "At 04:43 the presenter distinguishes the radio data volume from a separate flash volume. He recognizes the data volume by folders such as audio, bitmaps and models. Leave system storage alone.",
+        "At 04:43 the presenter distinguishes radio data from flash storage. At 05:02 Explorer shows X20P_RADIO alongside audio, bitmaps and documents. Use the volume label and folders together. Drive letters vary by host. Leave system storage alone.",
         "On supported X20 variants, storage can be split between internal storage and an SD card. Check the Scripts row before assuming which volume ETHOS reads. From 26.1, system fonts and bitmaps are part of firmware."
       ]
     },
@@ -361,7 +361,7 @@
         "The video uses the ETHOS package of the DSM Tools project. Its files and menu entry are separate from the MULTI interface.",
         "Compare the two System pages",
         "The presenter discusses an archive around 19:15 and the extracted tool folder under scripts at 20:19. Compare the release’s ETHOS folder structure with the selected Scripts storage. A ZIP filename alone does not show that ETHOS loaded a tool.",
-        "At 21:25 the video clearly shows DSM Tools on the second System page. The presenter limits his demonstration to installation. If a tile is missing, record the release, folder structure and any Lua error for the developer."
+        "At 21:15 IRX4 labels the Home profile above three timers. At 21:25 DSM Tools appears on a System page. One is a profile name and the other a tool tile. Neither establishes accessory communication. A missing tile report should include the release, folder layout and any Lua error."
       ]
     },
     {
@@ -382,9 +382,84 @@
       "lesson": [
         "The closing chapter contains acknowledgments. Use the links below to revisit the five chapters of FrSky RC’s IRX4 Lite setup.",
         "Scope of this edition",
-        "The review mapped 171 English cue starts to nine intervals. Six visual samples cover folder naming, file type, the module menu and the DSM Tools tile. The initial player and catalog show 22:16. Later playback showed 22:15.",
+        "The review mapped 171 English entries to nine intervals. Six original samples and three later checks include the storage volume, a desktop view that leaves the archive contents unclear, and the Home profile. The player showed 22:16 and later 22:15.",
         "The 16 figures show generic ETHOS screens from an isolated simulator. See sources.json for frame observations and project links from the video description. The coverage table separates captions, examples and limitations."
       ]
     }
-  ]
+  ],
+  "caption_review": {
+    "source": "https://www.youtube.com/watch?v=XGm9crINDfk",
+    "caption_rows": 171,
+    "distinct_start_times": 171,
+    "scope": "English captions and selected playback observations. Seek times are approximate. The original simulator images are unchanged. No independent audio or hardware verification.",
+    "playback_rechecks": [
+      {
+        "seconds": 302,
+        "url": "https://www.youtube.com/watch?v=XGm9crINDfk&t=302s",
+        "observation": "X20P_RADIO and data folders in Explorer."
+      },
+      {
+        "seconds": 1155,
+        "url": "https://www.youtube.com/watch?v=XGm9crINDfk&t=1155s",
+        "observation": "Desktop only. Archive contents unclear."
+      },
+      {
+        "seconds": 1275,
+        "url": "https://www.youtube.com/watch?v=XGm9crINDfk&t=1275s",
+        "observation": "IRX4 profile and three timers on Home."
+      }
+    ],
+    "manual_sources": {
+      "https://ethos-doc.frsky-rc.com/system-setup/file-manager/": {
+        "modified": "Tue, 29 Dec 2026 10:17:29 GMT",
+        "sha256": "5e7c0df9aa3cfdbe5ee0e1399430cd32b67cfe7826fc8b0dce34e4bf42de6a72"
+      },
+      "https://ethos-doc.frsky-rc.com/model-setup/rf-system/": {
+        "modified": "Tue, 29 Dec 2026 10:17:13 GMT",
+        "sha256": "d39e756617fcc17a76406c3bf3b67e5aed8b70f99953e0a154bd8a206337d549"
+      },
+      "https://ethos-doc.frsky-rc.com/system-setup/general/": {
+        "modified": "Tue, 29 Dec 2026 10:17:13 GMT",
+        "sha256": "c42ece7b724bd904d7f0516c103a29a4a8798aa030ee651007aaf8ec425aae1d"
+      },
+      "https://ethos-doc.frsky-rc.com/frsky-suite/operation/": {
+        "modified": "Tue, 29 Dec 2026 10:17:29 GMT",
+        "sha256": "217635261f6fcaa860292623c4650acb42012ba38857e041328ad823ec3c00d6"
+      },
+      "https://ethos-doc.frsky-rc.com/system-setup/info/": {
+        "modified": "Tue, 29 Dec 2026 10:17:29 GMT",
+        "sha256": "12162cef2c5723565553d6aa37fb33aa64490f6048967d5b93ae2034d145fca0"
+      },
+      "https://ethos-doc.frsky-rc.com/model-setup/channels/": {
+        "modified": "Tue, 29 Dec 2026 10:17:29 GMT",
+        "sha256": "9bf59314ac510b9582dbb3ab0798c058e5ddb2a31dd40dd12771d94f5a942f5d"
+      },
+      "https://ethos-doc.frsky-rc.com/model-setup/mixes/": {
+        "modified": "Tue, 29 Dec 2026 10:17:29 GMT",
+        "sha256": "1b7c8fdee61776122c94a401bd3f380247c09da4b17dfdba40ff24974f570745"
+      }
+    },
+    "reader_pages": {
+      "3": {
+        "page_id": "p3",
+        "review_links": [
+          "https://www.youtube.com/watch?v=XGm9crINDfk&t=302s"
+        ]
+      },
+      "8": {
+        "page_id": "p8",
+        "review_links": [
+          "https://www.youtube.com/watch?v=XGm9crINDfk&t=1275s",
+          "https://www.youtube.com/watch?v=XGm9crINDfk&t=1285s"
+        ]
+      },
+      "9": {
+        "page_id": "sources",
+        "review_links": [
+          "https://www.youtube.com/watch?v=XGm9crINDfk&t=1155s",
+          "https://www.youtube.com/watch?v=XGm9crINDfk&t=1275s"
+        ]
+      }
+    }
+  }
 }

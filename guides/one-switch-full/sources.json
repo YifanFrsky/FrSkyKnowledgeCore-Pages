@@ -1,0 +1,632 @@
+{
+  "title": "One Switch Multiple Uses - FrSky EthOS Instructional Series",
+  "video": "https://www.youtube.com/watch?v=kADdqw6o744",
+  "guide_sections": [
+    [
+      0,
+      "Overview",
+      15
+    ],
+    [
+      109,
+      "Preparation",
+      8
+    ],
+    [
+      171,
+      "Naming",
+      6
+    ],
+    [
+      224,
+      "Edge",
+      11
+    ],
+    [
+      308,
+      "Timing",
+      22
+    ],
+    [
+      475,
+      "Audio",
+      3
+    ],
+    [
+      499,
+      "Condition",
+      2
+    ],
+    [
+      515,
+      "Units",
+      4
+    ],
+    [
+      549,
+      "Repeat",
+      4
+    ],
+    [
+      578,
+      "Maximum",
+      15
+    ],
+    [
+      706,
+      "Labels",
+      16
+    ],
+    [
+      830,
+      "Editing",
+      15
+    ],
+    [
+      926,
+      "Order",
+      4
+    ],
+    [
+      958,
+      "History",
+      19
+    ],
+    [
+      1095,
+      "Sources",
+      7
+    ]
+  ],
+  "review": "Selected video frames only. 218 approximate, 339 obscured, 950/984/1025 uncertain. No video frames embedded. English cue topic groups are editorial. Physical responses and audio unverified.",
+  "frames": {
+    "142": "Air speed menu with Edit and Configure",
+    "152": "Model page Telemetry selected",
+    "209": "Incomplete name and keyboard",
+    "218": "Keyboard visible, time approximate",
+    "275": "Instant 0.0 to 0.3",
+    "339": "Obscured",
+    "347": "Switch positions chooser",
+    "356": "Hold 0.4 to 1.5",
+    "410": "Long hold 1.6 to dash",
+    "469": "Three logic entries",
+    "499": "Instant member highlighted",
+    "533": "Air speed Unit on",
+    "662": "Air speed",
+    "675": "Air speed Max",
+    "684": "File then Max",
+    "833": "Blank Play file",
+    "950": "Transition unreliable",
+    "984": "Transition, source uncertain",
+    "994": "Only row two Min",
+    "1025": "Transition unclear",
+    "1034": "Four Min rows",
+    "470": "Prior catalog check. Three logic entries, thresholds unverified.",
+    "576": "Prior catalog check. Play audio settings visible, Play value not established."
+  },
+  "video_chapter_starts": [
+    0,
+    109,
+    156,
+    171,
+    475,
+    1095
+  ],
+  "limits": "No physical switch, timing, audio or sensor tests. RF details excluded.",
+  "manuals": {
+    "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/": {
+      "modified": "Tue, 29 Dec 2026 10:17:33 GMT",
+      "sha256": "a937c0792b411578e7a3fe0f8fcf67454a363196c313065538babc3110cfe77b"
+    },
+    "https://ethos-doc.frsky-rc.com/model-setup/special-functions/": {
+      "modified": "Tue, 29 Dec 2026 10:17:13 GMT",
+      "sha256": "9c1944b817e0067896c563ea3b983081a3a27956caf950060c9e5f1c910a704a"
+    },
+    "https://ethos-doc.frsky-rc.com/system-setup/general/": {
+      "modified": "Tue, 29 Dec 2026 10:17:13 GMT",
+      "sha256": "c42ece7b724bd904d7f0516c103a29a4a8798aa030ee651007aaf8ec425aae1d"
+    },
+    "https://ethos-doc.frsky-rc.com/model-setup/telemetry/": {
+      "modified": "Tue, 29 Dec 2026 10:17:33 GMT",
+      "sha256": "9cb96a1cd2064be62aa45ccc5b77efa15e347d136de848a4944e7d2505f26668"
+    }
+  },
+  "simulator": "X20RS EU 26.2.2, isolated in-memory practice model. No physical verification.",
+  "pages": [
+    {
+      "page": 1,
+      "chapter": "Overview",
+      "chapter_start": 0,
+      "topic": "One Switch Multiple Uses",
+      "start": 0,
+      "end_exclusive": 109,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=kADdqw6o744&t=0s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#logic-switches",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#special-functions"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-01A.png",
+          "sha256": "4bcc2c0cba0e0af7c8000266384d064ce52cee24ba03d178dada628f8f27db6e",
+          "observation": "Three timers on the practice model give us familiar values to read."
+        },
+        {
+          "file": "assets/x20rs-01B.png",
+          "sha256": "ac3de9187819fcd1da31e3df0ca5b510250f5e4cb00a760f1dc29e1c23f15d45",
+          "observation": "The Model menu is the starting point for both lists."
+        }
+      ],
+      "scope": "Unverified — The timer example illustrates the idea only. All screens come from an isolated X20RS EU simulator with no connected equipment.",
+      "lesson": [
+        "How does one button ask three different questions? Follow a press from the Logic switches list to a spoken readout in ETHOS.",
+        "Three questions, one control",
+        "In the FrSky lesson a tap asks for current airspeed. A hold asks for the highest reading. A longer hold calls up a summary of reception readings. Each gesture has its own name and its own response.",
+        "For a simpler example, imagine asking for Timer 1 with a tap and Timer 2 with a hold. The gesture chooses which question to ask. The timer supplies the answer."
+      ]
+    },
+    {
+      "page": 2,
+      "chapter": "Preparation",
+      "chapter_start": 109,
+      "topic": "Find the two lists",
+      "start": 109,
+      "end_exclusive": 171,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=kADdqw6o744&t=109s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#adding-logic-switches",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#special-functions"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-02A.png",
+          "sha256": "90e82f691e2dede65449711332451cb9215a4ebdd6aa046b1b68605ca3f6176c",
+          "observation": "The two editors sit side by side in the upper row."
+        },
+        {
+          "file": "assets/x20rs-02B.png",
+          "sha256": "94991eb689a485ed82820fab0bd8bc2e41a7bd41b65a1bcfe2aaa3be94d6e0ba",
+          "observation": "No sensor rows are present in this isolated profile."
+        }
+      ],
+      "scope": "Unverified — The video begins with a prepared sensor. Hardware preparation and physical switch selection are outside this overview.",
+      "lesson": [
+        "Open Model and look for Logic switches and Special functions on the next menu page. Start with the first list.",
+        "What returns to rest?",
+        "At 02:22 Air speed offers Edit and Configure separately. The captions describe changing knots to mph. The final selection was not visible in this sample. At 02:36 the presenter chooses a momentary control. It returns to its resting position when released. The time between pressing and releasing it can distinguish a tap from a hold.",
+        "Logic switches describe when an event occurs. Special functions describe what ETHOS should do with that event. Keep those questions separate when reading an existing model."
+      ]
+    },
+    {
+      "page": 3,
+      "chapter": "Naming",
+      "chapter_start": 171,
+      "topic": "Correct a name in place",
+      "start": 171,
+      "end_exclusive": 224,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=kADdqw6o744&t=171s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#name",
+        "https://ethos-doc.frsky-rc.com/system-setup/general/#keyboard"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-03A.png",
+          "sha256": "28a78576f8bad3c396c0c7bc7902e1cc5d732f56a87b772628e711c2a961b90a",
+          "observation": "The empty list has a central add button."
+        },
+        {
+          "file": "assets/x20rs-03B.png",
+          "sha256": "003a066c7bac2ba88d233200740921851b71df7bab69239d9b14bd97d896ef92",
+          "observation": "The text cursor is in Name above the virtual keyboard."
+        }
+      ],
+      "scope": "Unverified — The keyboard and later spelling were visible. Physical cursor controls were not tested.",
+      "lesson": [
+        "Select + and open Name. A short label will help you recognise this entry later in the Active condition picker.",
+        "Repair a typo without starting over",
+        "At 03:29 the keyboard is open with a letter missing from Instant. The presenter describes moving the cursor to the mistake, deleting with the centre control and inserting the missing letter. At 04:35 the name reads INSTANT SW.",
+        "Read the name back before leaving. The keyboard layout depends on system preferences. Correcting the label leaves the choice of Function as a separate decision."
+      ]
+    },
+    {
+      "page": 4,
+      "chapter": "Edge",
+      "chapter_start": 224,
+      "topic": "Recognize an Edge event",
+      "start": 224,
+      "end_exclusive": 308,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=kADdqw6o744&t=224s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#name",
+        "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#function",
+        "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#edge"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-04A.png",
+          "sha256": "8fe91d8bafbcdd1eb73daa565d1285a108489f1ec21458317efb8ae07e628c02",
+          "observation": "A new entry opens with a comparison function."
+        },
+        {
+          "file": "assets/x20rs-04B.png",
+          "sha256": "e4e0494a386e0a1b0b390a7e90e6671c2ad62eacdbe88bdb5b60425d446e6c86",
+          "observation": "Edge is one of the choices in the Function menu."
+        }
+      ],
+      "scope": "Unverified — Instant is a name chosen in the lesson. It does not establish the precise trigger time or a universal tap threshold.",
+      "lesson": [
+        "In Logic switches, the plus sign opens a new entry. Read the Name and Function fields before interpreting the rows below them.",
+        "Why use a name like Instant?",
+        "At 03:14 the presenter names the first gesture. At 03:44 the lesson turns to Edge. A short name makes it easier to recognize the event later in the audio editor.",
+        "The 04:06 discussion focuses on release. ETHOS can evaluate a completed press when the switch returns to rest. The indicator change around 04:35 concerns the logic result alone. It cannot confirm that a sound played."
+      ]
+    },
+    {
+      "page": 5,
+      "chapter": "Timing",
+      "chapter_start": 308,
+      "topic": "Read the timing fields",
+      "start": 308,
+      "end_exclusive": 475,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=kADdqw6o744&t=308s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#edge",
+        "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#pulse-option",
+        "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#during-00s_3"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-05A.png",
+          "sha256": "1195070ecb53c25a2487622dc625e0e15c9f3295ac4b67236682381ac5426832",
+          "observation": "Trigger ON condition, During and Duration appear on separate rows."
+        },
+        {
+          "file": "assets/x20rs-05B.png",
+          "sha256": "4a28299525d1c8a38b16b8ca77ccbc4d10b047580f0006911354e44287ce1c9f",
+          "observation": "The summary here represents one sample entry only."
+        }
+      ],
+      "scope": "Unverified — Rounding between displayed tenths and physical response were not established. Do not treat the displayed defaults as the video settings.",
+      "lesson": [
+        "During and Duration answer different questions. Confusing them can make a brief event look like a long press in a written description.",
+        "Which interval belongs to the user?",
+        "During describes the qualifying input. The manual’s Pulse option uses both ends of a time window to judge a completed press. Duration describes how long the resulting logic switch stays true.",
+        "Instant shows 0.0–0.3 s at 04:35. Hold shows 0.4–1.5 s at 05:56. Long hold shows 1.6 s and a dash at 06:50. The manual describes this last form as release after a minimum hold. At 07:50 a prior video frame check found three entries for Instant, Hold and Long hold. The screen here shows the simulator default to illustrate the field layout."
+      ]
+    },
+    {
+      "page": 6,
+      "chapter": "Audio",
+      "chapter_start": 475,
+      "topic": "Follow the event to Play audio",
+      "start": 475,
+      "end_exclusive": 499,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=kADdqw6o744&t=475s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#action-play-audio",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#state",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#active-condition"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-06A.png",
+          "sha256": "1b36f7e9f7596a214f53123853f33653eb902d3f75c333d83010969c1e302c74",
+          "observation": "The empty Special functions page invites a new entry."
+        },
+        {
+          "file": "assets/x20rs-06B.png",
+          "sha256": "6434e8e4c10fb6b68a20d3b753f816fbfecdad678e56527e3590e903f956b1af",
+          "observation": "Play audio appears in the action list."
+        }
+      ],
+      "scope": "Unverified — No sound was recorded or tested. The practice entry stays disabled throughout this guide.",
+      "lesson": [
+        "Return to Model and open Special functions. The plus sign opens a list of actions. Look for Play audio.",
+        "Which gesture calls this action?",
+        "Around 08:11 the presenter uses the first logic switch as the Active condition. That field connects the named gesture to the audio action. State tells you separately whether the action is enabled.",
+        "At 08:53 the lesson introduces Play value and the option to include units. A prior 09:36 frame shows Play audio, Voice, Repeat and Skip on startup. That frame alone cannot identify the sequence line."
+      ]
+    },
+    {
+      "page": 7,
+      "chapter": "Condition",
+      "chapter_start": 499,
+      "topic": "Match the name to the gesture",
+      "start": 499,
+      "end_exclusive": 515,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=kADdqw6o744&t=499s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#active-condition",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#sequence"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-07A.png",
+          "sha256": "4fcb3ab426046d7d9f9525130eca6831b885133b1494a375b124aed3c2c7b247",
+          "observation": "The sample list shows a one-letter name, R."
+        },
+        {
+          "file": "assets/x20rs-07B.png",
+          "sha256": "36caec1d1f432b34e1e41f3a4ce2fc6dea150a5c5d2a48481d60c713c304bb2d",
+          "observation": "R appears again under Logic switches in the condition picker."
+        }
+      ],
+      "scope": "Unverified — R demonstrates name lookup only. No physical input was exercised.",
+      "lesson": [
+        "In Active condition read Category on the left and Member on the right. Look for the name you wrote earlier.",
+        "Why a number can mislead",
+        "At 08:19 INSTANT SW is highlighted among three names. When discussing the next action the captions refer loosely to a number. Look for Hold by name. Always on does not identify a particular gesture.",
+        "Scroll to Sequence and open Add a new line in sequence. Read Type before looking for Source. A missing Source field may simply mean the line is still set to Play file."
+      ]
+    },
+    {
+      "page": 8,
+      "chapter": "Units",
+      "chapter_start": 515,
+      "topic": "Choose the reading and its unit",
+      "start": 515,
+      "end_exclusive": 549,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=kADdqw6o744&t=515s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/telemetry/#unit",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#play-value"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-08A.png",
+          "sha256": "90ec1fbff93c72d0df0184de8a66dccda291f14cec26fb04a7a7846d640ff7c5",
+          "observation": "The member list offers Timer1, Timer2 and Timer3."
+        },
+        {
+          "file": "assets/x20rs-08B.png",
+          "sha256": "8a3cd52abe88c05dafa400ff90153ee45d689755e56946bb07e71093d1d54d21",
+          "observation": "Timer1 appears above the Unit option."
+        }
+      ],
+      "scope": "Unverified — Timer selection was visible. Neither pronunciation nor conversion was tested.",
+      "lesson": [
+        "At 08:53 Play value shows Air speed and Unit on. For a screen-only alternative open Source and scroll down to Timers.",
+        "Two meanings of unit",
+        "The earlier Telemetry edit concerns how speed is expressed. This Unit option concerns whether the announcement includes the unit. The caption example contrasts a bare zero with a zero followed by a speed unit.",
+        "The source determines what is measured. A change to the speech option cannot identify whether a value is current or historical. Check the source name independently."
+      ]
+    },
+    {
+      "page": 9,
+      "chapter": "Repeat",
+      "chapter_start": 549,
+      "topic": "Check what repeats",
+      "start": 549,
+      "end_exclusive": 578,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=kADdqw6o744&t=549s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#repeat",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#skip-on-startup",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#sequence"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-09A.png",
+          "sha256": "8518a7857b0f9d05142b84acba199f5ec4d8d948afdf7b00d9f04915366fd322",
+          "observation": "Timer1 remains selected after Unit changes to off."
+        },
+        {
+          "file": "assets/x20rs-09B.png",
+          "sha256": "b98917bf7326c954066448bb863922535bfe4dd80f228ba3ca7136aec9f8694c",
+          "observation": "The action now lists one numbered Play value row."
+        }
+      ],
+      "scope": "Unverified — Repeat and startup behaviour come from the manual. The practice action stayed disabled.",
+      "lesson": [
+        "The first response needs one value. For a second gesture the presenter creates another action. A line within the first action would share its condition.",
+        "One action can contain many lines",
+        "Repeat controls how often the action plays. Once can still include several lines. Skip on startup concerns the initial announcement. Neither field selects the gesture.",
+        "At 09:23 the presenter returns to add another action. At 09:38 the captions describe replacing Always on. Check the member name again before reading the next sequence."
+      ]
+    },
+    {
+      "page": 10,
+      "chapter": "Maximum",
+      "chapter_start": 578,
+      "topic": "Separate the label from the number",
+      "start": 578,
+      "end_exclusive": 706,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=kADdqw6o744&t=578s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#sequence",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#play-file",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#play-value"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-10A.png",
+          "sha256": "c3acf6407be68d3e093965699de32e784e78170655f28d8d7619f5b3d0cba020",
+          "observation": "State is disabled. Active condition still shows Always on."
+        },
+        {
+          "file": "assets/x20rs-10B.png",
+          "sha256": "8585e0c780c8a9faf4cf0695ef0d29414856111d64f89eb531be3fbb7c8aea75",
+          "observation": "Add a new line in sequence sits below the playback options."
+        }
+      ],
+      "scope": "Unverified — The illustrated entry has no gesture assigned. Custom recordings and a sensor history menu were not reproduced.",
+      "lesson": [
+        "The hold example adds context before the reading. Read the audio editor from top to bottom, then follow the sequence in order.",
+        "Why two lines help",
+        "The second gesture is discussed around 09:09–09:48. At 10:30 the presenter describes a custom recording to identify maximum airspeed. That recording tells the listener what the next number means.",
+        "Around 10:54–11:24 the lesson distinguishes a current value from a maximum. At 11:02 the screen reads Air speed. The presenter describes holding Source to choose a statistic. At 11:15 it reads Air speed Max. At 11:24 the file precedes the value. The selected statistic must agree with the label."
+      ]
+    },
+    {
+      "page": 11,
+      "chapter": "Labels",
+      "chapter_start": 706,
+      "topic": "Read a longer sequence",
+      "start": 706,
+      "end_exclusive": 830,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=kADdqw6o744&t=706s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#sequence",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#play-file",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#sequence-management"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-11A.png",
+          "sha256": "4f0a3bc986794ab6ecd740f01cd7f2ca19bcb1ef11eaa75f5022154e70d931ec",
+          "observation": "A Play file line has a File field. The blank field identifies no recording."
+        },
+        {
+          "file": "assets/x20rs-11B.png",
+          "sha256": "dc552a5aad47040ec6c9a6657062d6436e225898afba719ad760b958ba0de66b",
+          "observation": "The Type menu distinguishes Play file and Play value."
+        }
+      ],
+      "scope": "Unverified — The custom files, sound order in playback and availability of individual telemetry sources were not checked.",
+      "lesson": [
+        "The third gesture collects several readings into a single response. Treat each label and its following value as a pair.",
+        "Trace each pair in order",
+        "The presenter discusses labels for RSSI and VFR readings. The presenter groups two RSSI pairs before two VFR pairs. A custom label file is separate from its live value. This overview covers only how the sequence communicates meaning. Radio settings and performance tests are excluded.",
+        "In the timer example, a first pair could identify and read Timer 1. A second pair could identify and read Timer 2. If the order is unclear, read the lines as a sentence and check which number follows each label."
+      ]
+    },
+    {
+      "page": 12,
+      "chapter": "Editing",
+      "chapter_start": 830,
+      "topic": "Edit a line without losing its place",
+      "start": 830,
+      "end_exclusive": 926,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=kADdqw6o744&t=830s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#sequence-management",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#play-value"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-12A.png",
+          "sha256": "98a02142d781629c1a2335c15223892320e8d98939343ddb72ff710abbed4d2e",
+          "observation": "A single row offers Edit, Add, Clone and Delete."
+        },
+        {
+          "file": "assets/x20rs-12B.png",
+          "sha256": "575ac0a9d9f9c3a4e6e8915d14a19988d15ef638d8cdc7a7ced11e7066b5f5b4",
+          "observation": "The cloned line now has Timer2 as its source."
+        }
+      ],
+      "scope": "Unverified — Clone was observed in 26.2.2. Earlier releases may differ.",
+      "lesson": [
+        "At 13:53 a new line still shows Play file. Check Type again for every number. In the timer example tap the existing numbered row to see its menu.",
+        "When to use Edit, Add or Clone",
+        "Edit corrects the current row. Add starts another entry. In this simulator Clone opened a copy with Timer1 still selected. Opening Source and choosing Timer2 changed the copy. Returning to the list left the first row intact.",
+        "Cloning is an alternative to the repeated Add steps in the lesson. A copied line can retain the previous source. Compare each value with its intended label."
+      ]
+    },
+    {
+      "page": 13,
+      "chapter": "Order",
+      "chapter_start": 926,
+      "topic": "Read the sequence as a list",
+      "start": 926,
+      "end_exclusive": 958,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=kADdqw6o744&t=926s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#sequence-management",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#sequence"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-13A.png",
+          "sha256": "e814a4d3edd466b558f35483b66eb277f28d86cef69596005b3177a3ff56ca5b",
+          "observation": "Timer1 and Timer2 are separate numbered entries."
+        },
+        {
+          "file": "assets/x20rs-13B.png",
+          "sha256": "0f2c8ebaffb556d93b7c151512f43f92f958d14a189bb9b191e88b811246e434",
+          "observation": "The second row offers Move in addition to Clone."
+        }
+      ],
+      "scope": "Unverified — The menu was opened. No move or deletion was performed. Custom files are not supplied.",
+      "lesson": [
+        "At 15:26 the presenter reviews a long announcement. The later list puts labels on odd rows and readings on even rows. ETHOS does not require this pattern.",
+        "Why Move may be missing",
+        "Compare the previous page with this menu. Move was absent for one row and visible with two. The manual describes moving a line up or down. Recheck the adjacent label after reordering an individual line.",
+        "The timer example has two values and no label files. For the eight-row video list, trace pairs 1–2, 3–4, 5–6 and 7–8. Each pair answers one question."
+      ]
+    },
+    {
+      "page": 14,
+      "chapter": "History",
+      "chapter_start": 958,
+      "topic": "Check what the number means",
+      "start": 958,
+      "end_exclusive": 1095,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=kADdqw6o744&t=958s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#play-value",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#sequence"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-14A.png",
+          "sha256": "276c0d69539c4b04053490b6c2eadb6a8eded6ab54145655b2571a20edf2ad24",
+          "observation": "Play value replaces File with Source and adds a Unit option."
+        },
+        {
+          "file": "assets/x20rs-14B.png",
+          "sha256": "44d99d0fa588a6103a9f4ba9bc58f1bff0f4f961b5c5893bc84befa125e92c96",
+          "observation": "The source browser divides choices into Category and Member."
+        }
+      ],
+      "scope": "Unverified — No reset was performed. Source history, persistence and actual announcements remain untested. The picker shown here has no selected value.",
+      "lesson": [
+        "A live reading answers “what is it now?” A minimum or maximum also needs a time interval. Check both before describing a spoken value.",
+        "Where does the history begin?",
+        "From 15:58 to about 17:21 the presenter discusses minima since the most recent telemetry reset. At 16:34 only row 2 shows Min. At 17:14 rows 2, 4, 6 and 8 show Min. Editing one row did not update the others. The captions describe Edit followed by holding Source to choose Minimum.",
+        "At 17:46 the lesson returns to remembering the gestures. A useful reference card pairs each name with the intended question, such as Instant for now and Hold for highest so far. The manual also lists timers as Play value sources."
+      ]
+    },
+    {
+      "page": 15,
+      "chapter": "Sources",
+      "chapter_start": 1095,
+      "topic": "Video index and evidence",
+      "start": 1095,
+      "end_exclusive": 1152,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=kADdqw6o744&t=1095s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#edge",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#action-play-audio"
+      ],
+      "displays": [],
+      "scope": "Unverified — Selected frames and captions do not establish continuous viewing or independent narration verification. Hardware, radio configuration and operational testing are excluded.",
+      "lesson": [
+        "Use the six original chapter links to revisit the lesson. The page numbers link back to the corresponding parts of this guide.",
+        "How to read the evidence",
+        "The presenter prefers remembering one location with three gestures. FrSky RC published One Switch Multiple Uses on 25 August 2025. The closing section starts at 18:15. The coverage table groups 151 English caption starts into 15 reading sections. See cues.csv for individual links. The player showed 19:12, one second shorter than the catalog duration.",
+        "The two video observations at 07:50 and 09:36 come from earlier catalog checks. New observations appear in sources.json. All 28 images come from isolated ETHOS 26.2.2 sessions. Manual links document interface terms. The offline package includes a coverage table and source record."
+      ]
+    }
+  ],
+  "review_scope": {
+    "caption_entries": 151,
+    "frame_notes": 23,
+    "scope": "Selected frames only. The illustrations are from an isolated X20RS simulator. No independent audio or physical behavior verification."
+  }
+}

@@ -80,7 +80,7 @@
     448,
     528
   ],
-  "limits": "Description duplicates 03:06 for closing. Player chapter list places closing at 08:48. Later seeks remained near 07:06. Duration initially 9:12 and later 9:11. Samples only. No audio verification.",
+  "limits": "Closing is listed at 08:48 in the player, with a duplicate 03:06 in the description. The player duration varied by one second. Earlier seeks stalled near 07:06. Later checks include a sampled editor at 08:19. No independent audio verification.",
   "manuals": {
     "https://ethos-doc.frsky-rc.com/model-setup/mixes/": {
       "modified": "Tue, 29 Dec 2026 10:17:29 GMT",
@@ -155,9 +155,9 @@
       "scope": "Unverified — No physical travel or timing measurements. The practice FLAPS entry is a Free mix with a custom name.",
       "lesson": [
         "The video assumes the flaps can travel above neutral. Many models only allow travel from neutral downward.",
-        "Find where the delay lives",
+        "Where does the gradual change happen?",
         "A graph cannot prove that a linkage has room to move. If the model documentation does not establish the required travel, stop at the simulator. The lesson assumes an existing flap setup.",
-        "The presenter places any deployment delay in the original flap mix. An output delay acts on the combined channel and can also slow the elevator contribution. The manual describes both locations."
+        "Slow spreads a change over time. A delay would postpone its start. On the flap mix, Slow affects the flap contribution. On the combined output it can also slow the elevator contribution. Compare the location of the setting before interpreting the graph."
       ]
     },
     {
@@ -188,7 +188,7 @@
       ],
       "scope": "The written description repeats 03:06 as a closing time. The chapter list and captions put mix creation here and closing at 08:48.",
       "lesson": [
-        "In Model › Mixes, use the plus button and choose Free mix. The presenter inserts it immediately after Elevators.",
+        "The presenter describes adding a Free mix after Elevators in Model › Mixes. At 03:19 the picker highlights Last position, with Elevators farther down. This frame leaves the saved order unverified.",
         "Give the new entry a readable name",
         "Choose Elevators in the placement list. This sets the row order. It does not assign the source or the destination. The video uses ELEV TO FLP, visible at 07:06.",
         "The presenter initially leaves Active condition at Always on. The switch comes later. The simulator retains the generic name so you can identify the new entry by its position and source."
@@ -253,9 +253,9 @@
           "observation": "The first example selects CH6. The lower bar reports the channel result."
         }
       ],
-      "scope": "Unverified — The CH5 reference comes from captions. The sampled 04:13 frame showed sky and could not confirm the channel.",
+      "scope": "Unverified — The initial 04:13 sample was inconclusive. Later frames show the channel label. No physical destination or movement was verified.",
       "lesson": [
-        "Scroll to Output. The presenter uses CH5. In this practice model CH5 belongs to Ailerons, so copying that number would address the wrong control.",
+        "At 04:31 the Outputs grid labels CH5 Free mix. At 08:19 the editor again shows CH5 (Free mix). The presenter describes flaps. In this practice profile CH5 belongs to Ailerons. A number alone cannot identify the destination.",
         "Compare the two contributions",
         "The video uses the output screen to distinguish slow deployment from the elevator contribution. First identify which existing row feeds the flap channel. Then compare the new source with that same destination.",
         "A centered elevator can coexist with a nonzero flap display. In this simulator the selected channel reads −10% with the elevator centered. Other contributions still matter."
@@ -453,7 +453,7 @@
       ],
       "scope": "Unverified — Both destinations were selected in memory. Distinct rates, physical symmetry and the video’s final output display were not reproduced.",
       "lesson": [
-        "The presenter compares low, mid and high on his output screen. Check the conditions before interpreting any percentage.",
+        "At 08:19 the editor shows two conditional entries and an Otherwise line in one Weight action. The presenter discusses three responses. The editor alone cannot demonstrate the output for each one.",
         "Recognize unfinished rates",
         "Three equal entries with two blank conditions do not demonstrate three different responses. In the example the extra weights need distinct conditions and values. Check the overall mix condition as well.",
         "Review both assigned channels. The presenter assumes the original flaps already match. If their displayed behavior differs, record the source, condition, weights and each output for support."
@@ -477,9 +477,82 @@
       "lesson": [
         "The final chapter contains closing remarks. Use these links to compare the seven official chapters with the simulator examples.",
         "What was checked",
-        "The review mapped 69 English cue starts to 12 intervals. The clearest video samples were at 07:06, 07:09, 07:12 and 07:16. Later seeks stayed in that section. The player initially showed 09:12 and later 09:11. This guide uses the catalog end of 09:12.",
+        "The review mapped 69 English caption entries to 12 intervals. Initial seeks stalled near 07:06. Later samples include the placement list at 03:19, the output grid at 04:31 and the editor at 08:19. The player showed 09:12 and later 09:11. The index uses 09:12.",
         "All 22 illustrations are native X20RS EU simulator displays. The coverage table identifies the video intervals, manual references and limits of each page."
       ]
     }
-  ]
+  ],
+  "caption_review": {
+    "source": "https://www.youtube.com/watch?v=Ix-9pCq5taY",
+    "caption_rows": 69,
+    "distinct_start_times": 69,
+    "scope": "English captions and selected playback observations. Seek times are approximate. The original simulator images are unchanged. No independent audio or hardware verification.",
+    "playback_rechecks": [
+      {
+        "seconds": 199,
+        "url": "https://www.youtube.com/watch?v=Ix-9pCq5taY&t=199s",
+        "observation": "Last position highlighted. Elevators is also listed."
+      },
+      {
+        "seconds": 271,
+        "url": "https://www.youtube.com/watch?v=Ix-9pCq5taY&t=271s",
+        "observation": "CH5 Free mix on Outputs."
+      },
+      {
+        "seconds": 452,
+        "url": "https://www.youtube.com/watch?v=Ix-9pCq5taY&t=452s",
+        "observation": "Repeated grid, possible seek delay. Inconclusive."
+      },
+      {
+        "seconds": 499,
+        "url": "https://www.youtube.com/watch?v=Ix-9pCq5taY&t=499s",
+        "observation": "ELEV TO FLP editor with CH5, two conditions and Otherwise."
+      }
+    ],
+    "manual_sources": {
+      "https://ethos-doc.frsky-rc.com/model-setup/mixes/": {
+        "modified": "Tue, 29 Dec 2026 10:17:29 GMT",
+        "sha256": "1b7c8fdee61776122c94a401bd3f380247c09da4b17dfdba40ff24974f570745"
+      },
+      "https://ethos-doc.frsky-rc.com/model-setup/channels/": {
+        "modified": "Tue, 29 Dec 2026 10:17:29 GMT",
+        "sha256": "9bf59314ac510b9582dbb3ab0798c058e5ddb2a31dd40dd12771d94f5a942f5d"
+      }
+    },
+    "reader_pages": {
+      "2": {
+        "page_id": "p2",
+        "review_links": [
+          "https://www.youtube.com/watch?v=Ix-9pCq5taY&t=160s"
+        ]
+      },
+      "3": {
+        "page_id": "p3",
+        "review_links": [
+          "https://www.youtube.com/watch?v=Ix-9pCq5taY&t=199s"
+        ]
+      },
+      "5": {
+        "page_id": "p5",
+        "review_links": [
+          "https://www.youtube.com/watch?v=Ix-9pCq5taY&t=271s",
+          "https://www.youtube.com/watch?v=Ix-9pCq5taY&t=499s"
+        ]
+      },
+      "11": {
+        "page_id": "p11",
+        "review_links": [
+          "https://www.youtube.com/watch?v=Ix-9pCq5taY&t=499s"
+        ]
+      },
+      "12": {
+        "page_id": "sources",
+        "review_links": [
+          "https://www.youtube.com/watch?v=Ix-9pCq5taY&t=199s",
+          "https://www.youtube.com/watch?v=Ix-9pCq5taY&t=271s",
+          "https://www.youtube.com/watch?v=Ix-9pCq5taY&t=499s"
+        ]
+      }
+    }
+  }
 }

@@ -1,0 +1,214 @@
+{
+  "title": "Auto Hover and Knife Edge for Stabilized Receivers - FrSky EthOS Instructional Series",
+  "video": "https://www.youtube.com/watch?v=Z-pMw4Kmtqo",
+  "chapters": [
+    [
+      0,
+      "Terminology",
+      null
+    ],
+    [
+      134,
+      "Device categories",
+      null
+    ],
+    [
+      240,
+      "Version evidence",
+      null
+    ],
+    [
+      513,
+      "Source index",
+      null
+    ]
+  ],
+  "chapter_basis": "Editorial coverage only, not video chapters",
+  "prior_catalog_cues": 173,
+  "individually_rechecked": 0,
+  "frames": {
+    "148": "Previous visual review only. TD SR6, Stabilizer config, Script version and Remote version."
+  },
+  "player_end": "21:47 catalog",
+  "manuals": {
+    "https://ethos-doc.frsky-rc.com/model-setup/flight-modes/": {
+      "modified": "Tue, 29 Dec 2026 10:17:29 GMT",
+      "sha256": "4b348d883e9a0ac9ab4f5e60b08693e1d0abcdc8a1be16502f80e3118964247c"
+    },
+    "https://ethos-doc.frsky-rc.com/system-setup/device-config/": {
+      "modified": "Tue, 29 Dec 2026 10:17:29 GMT",
+      "sha256": "7deee414f018325a8e0321047772186e085713da9ba94d6094e5d55b1adbfc1c"
+    },
+    "https://ethos-doc.frsky-rc.com/system-setup/info/": {
+      "modified": "Tue, 29 Dec 2026 10:17:29 GMT",
+      "sha256": "12162cef2c5723565553d6aa37fb33aa64490f6048967d5b93ae2034d145fca0"
+    }
+  },
+  "simulator": "X20RS EU 26.2.2, isolated in-memory practice model. No physical verification.",
+  "pages": [
+    {
+      "page": 1,
+      "chapter": "Terminology",
+      "chapter_start": 0,
+      "topic": "Auto Hover and Knife Edge",
+      "start": 0,
+      "end_exclusive": 134,
+      "additional_video_points": [
+        121
+      ],
+      "video": "https://www.youtube.com/watch?v=Z-pMw4Kmtqo&t=0s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/flight-modes/#flight-modes",
+        "https://ethos-doc.frsky-rc.com/system-setup/device-config/#device-config"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-01A.png",
+          "sha256": "d932aa066420dd4915e5ee3a99ceece4de0c6bdb8d86e5c17f29db7525cb3c94",
+          "observation": "The simulator opens on a generic model home screen."
+        },
+        {
+          "file": "assets/x20rs-01B.png",
+          "sha256": "21bc04a6f1e2a5df93d31882f9e664d978f7a66d11bbbd196022591b4ac25bc5",
+          "observation": "Flight modes appears among the transmitter’s model tools."
+        }
+      ],
+      "scope": "Unverified - No receiver compatibility or flight behavior was established. The opening setup discussion is omitted.",
+      "lesson": [
+        "FrSky uses these names for assisted aerobatic features on some stabilized receivers for recreational model aircraft. This overview identifies the terms and the relevant ETHOS menu labels.",
+        "What the names describe",
+        "Hover refers to an upright, nose-up attitude. Knife edge describes a model on its side with the wings nearly vertical. Neither name by itself promises position holding, altitude holding or autonomous flight.",
+        "The video discusses these terms around 02:01. A transmitter’s Flight modes tile identifies a model menu. It provides no evidence that a particular receiver supports either feature."
+      ]
+    },
+    {
+      "page": 2,
+      "chapter": "Device categories",
+      "chapter_start": 134,
+      "topic": "Recognize the device category",
+      "start": 134,
+      "end_exclusive": 240,
+      "additional_video_points": [
+        148
+      ],
+      "video": "https://www.youtube.com/watch?v=Z-pMw4Kmtqo&t=134s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/system-setup/device-config/#device-config",
+        "https://ethos-doc.frsky-rc.com/system-setup/device-config/#receivers-example"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-02A.png",
+          "sha256": "824cdb5e4756b9567119a8d97f15a9d8218b32ce863bf9e73b8fa868a7574c2f",
+          "observation": "Device config is the lower-right tile on this System page."
+        },
+        {
+          "file": "assets/x20rs-02B.png",
+          "sha256": "e76e926314e6f967c6e41436296dc90a56df861a6b975135b83fb02b5480910a",
+          "observation": "Sensors is highlighted. Receivers is another category in the left column."
+        }
+      ],
+      "scope": "Unverified - The video screen was not reproduced. Device configuration and any procedure shown in this interval are skipped.",
+      "lesson": [
+        "The System page groups radio tools. Device config organizes device families. Its opening view may show a different category from the one discussed in the video.",
+        "Read the selected category first",
+        "The list on the right belongs to the highlighted category. In this image, the sensor list gives no information about receiver support. The official ETHOS Device config manual describes these groups.",
+        "An earlier review of the video at 02:28 recorded a TD SR6 screen labeled Stabilizer config. It showed separate Script version and Remote version rows. Only the labels are retained here."
+      ]
+    },
+    {
+      "page": 3,
+      "chapter": "Version evidence",
+      "chapter_start": 240,
+      "topic": "Separate the version labels",
+      "start": 240,
+      "end_exclusive": 513,
+      "additional_video_points": [],
+      "video": "https://www.youtube.com/watch?v=Z-pMw4Kmtqo&t=240s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/system-setup/info/#firmware-version",
+        "https://ethos-doc.frsky-rc.com/system-setup/device-config/#device-config"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-03A.png",
+          "sha256": "98be150a790ff1993d7d144247d962801d7668c50321388a12d3f4e7dd06de41",
+          "observation": "In this offline session the Receivers category listed only SxR."
+        },
+        {
+          "file": "assets/x20rs-03B.png",
+          "sha256": "b71554425f3c261ba354d757f44754ce6c94c9ec34cf32c150be28599d8454ca",
+          "observation": "Info appears on the second System page. It concerns the radio."
+        }
+      ],
+      "scope": "Unverified - The reason for the different menus remains unknown. Receiver settings, procedures and tests are excluded.",
+      "lesson": [
+        "The simulator and the video show different screens. These independent screenshots provide context for the omitted setup material.",
+        "What can be identified?",
+        "The simulator ran X20RS EU ETHOS 26.2.2. That version identifies the radio software used for these images. The version of a device tool and the firmware of a connected receiver are separate facts.",
+        "The SxR entry alone cannot establish a TD SR6 feature list. A reliable product claim needs the exact receiver model, its firmware revision and a matching FrSky document. No device tool was opened."
+      ]
+    },
+    {
+      "page": 4,
+      "chapter": "Source index",
+      "chapter_start": 513,
+      "topic": "Source index and exclusions",
+      "start": 513,
+      "end_exclusive": 1307,
+      "additional_video_points": [],
+      "video": "https://www.youtube.com/watch?v=Z-pMw4Kmtqo&t=513s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/system-setup/device-config/#device-config",
+        "https://ethos-doc.frsky-rc.com/system-setup/info/#info"
+      ],
+      "displays": [],
+      "scope": "Unverified - No hardware, performance, compatibility or safety claims were tested. No settings or model files are included.",
+      "lesson": [
+        "FrSky RC · Auto Hover and Knife Edge for Stabilized Receivers · Z-pMw4Kmtqo · 21:47. These are editorial intervals. The last interval is indexed only.",
+        "What the sources establish",
+        "The prior catalog records 173 English cues. This overview uses selected earlier research notes and one earlier frame observation. There was no new cue-by-cue or audio review. The six images are independent simulator captures.",
+        "The scope register lists eight continuous intervals. Setup, mode selection, response checks and tuning are skipped. The closing portion remains unreviewed. Coverage links each page to the ETHOS manual. External references require internet access."
+      ]
+    }
+  ],
+  "review_basis": "Overview only. The eight chapter starts are an index. None of the 173 historical caption entries count as individually reviewed here. One earlier observation and a separate opening screen sample at 00:11 provide context only. No setup, receiver or flight validation.",
+  "chapter_index": [
+    {
+      "seconds": 0,
+      "url": "https://www.youtube.com/watch?v=Z-pMw4Kmtqo&t=0s"
+    },
+    {
+      "seconds": 130,
+      "url": "https://www.youtube.com/watch?v=Z-pMw4Kmtqo&t=130s"
+    },
+    {
+      "seconds": 231,
+      "url": "https://www.youtube.com/watch?v=Z-pMw4Kmtqo&t=231s"
+    },
+    {
+      "seconds": 380,
+      "url": "https://www.youtube.com/watch?v=Z-pMw4Kmtqo&t=380s"
+    },
+    {
+      "seconds": 504,
+      "url": "https://www.youtube.com/watch?v=Z-pMw4Kmtqo&t=504s"
+    },
+    {
+      "seconds": 924,
+      "url": "https://www.youtube.com/watch?v=Z-pMw4Kmtqo&t=924s"
+    },
+    {
+      "seconds": 993,
+      "url": "https://www.youtube.com/watch?v=Z-pMw4Kmtqo&t=993s"
+    },
+    {
+      "seconds": 1283,
+      "url": "https://www.youtube.com/watch?v=Z-pMw4Kmtqo&t=1283s"
+    }
+  ],
+  "opening_sample": {
+    "url": "https://www.youtube.com/watch?v=Z-pMw4Kmtqo&t=11s",
+    "note": "Home screen only. No new device evidence."
+  }
+}
