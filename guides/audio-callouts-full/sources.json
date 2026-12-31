@@ -1,0 +1,406 @@
+{
+  "title": "Sounds for switches, sliders and knobs",
+  "scope": "Voice prompt guide. Reviewers classified 292 English caption entries in nine chapters and sampled six frames. The 16 earlier simulator images come from separate examples. No audio is bundled. No new simulator, continuous soundtrack or hardware check.",
+  "video": {
+    "title": "Adding Sounds to Switches, Sliders and Knobs -FrSky ETHOS Tutorial Series",
+    "url": "https://www.youtube.com/watch?v=7vptLDJvKLI",
+    "publisher": "FrSky RC",
+    "published": "2025-02-20T12:37:24-08:00"
+  },
+  "illustrations": [
+    {
+      "path": "assets/view-1.png",
+      "source": "Prior isolated X20RS EU capture, guide 9, figure 07A",
+      "sha256": "4618480d03eb60facf51d374487b473bc94b4ea9fbedba11c58e9b336506aeb8"
+    },
+    {
+      "path": "assets/view-2.png",
+      "source": "Prior isolated X20RS EU capture, guide 9, figure 07B",
+      "sha256": "6434e8e4c10fb6b68a20d3b753f816fbfecdad678e56527e3590e903f956b1af"
+    },
+    {
+      "path": "assets/view-3.png",
+      "source": "Prior isolated X20RS EU capture, guide 15, figure 16B",
+      "sha256": "f7bcab55b6bc4ad0f206974c7e161566e823c3549feeaefc8c21f609ea106ac7"
+    },
+    {
+      "path": "assets/view-4.png",
+      "source": "Prior isolated X20RS EU capture, guide 15, figure 17A",
+      "sha256": "43c7441d1558fee2f3bcc0dd08c46500a4c51356bf997cf9b439a92017c7e6fa"
+    },
+    {
+      "path": "assets/view-5.png",
+      "source": "Prior isolated X20RS EU capture, guide 9, figure 03B",
+      "sha256": "880ce0c959fc0a2da35740c054208f0294444228d2c2160182b54d1b2f2ce0da"
+    },
+    {
+      "path": "assets/view-6.png",
+      "source": "Prior isolated X20RS EU capture, guide 9, figure 13B",
+      "sha256": "a0a12e2d34ed32db4eef6b286d48d5fa84d834899b66f251ff282f3cbe204c9d"
+    },
+    {
+      "path": "assets/view-7.png",
+      "source": "Prior isolated X20RS EU capture, guide 9, figure 11A",
+      "sha256": "2561d8f86fdf8a6e83723b626db2bb5536caf7ba134ea66e5d08a0efaccb7d14"
+    },
+    {
+      "path": "assets/view-8.png",
+      "source": "Prior isolated X20RS EU capture, guide 9, figure 12B",
+      "sha256": "e166053e39fb29cb15b14734040026dd3ac6cb9964a5fdf7d92de6d72101e3c0"
+    },
+    {
+      "path": "assets/view-9.png",
+      "source": "Prior isolated X20RS EU capture, guide 17, figure 05A",
+      "sha256": "d5c06e912e03bfa4893d331416cd4d2f1604d6bc599c16e6cbf2f47643a96224"
+    },
+    {
+      "path": "assets/view-10.png",
+      "source": "Prior isolated X20RS EU capture, guide 17, figure 06A",
+      "sha256": "831c900149b4db7afe0c3a993049e089c3ff8b0694fd8790167453757868c995"
+    },
+    {
+      "path": "assets/view-11.png",
+      "source": "Prior isolated X20RS EU capture, guide 9, figure 09B",
+      "sha256": "dc552a5aad47040ec6c9a6657062d6436e225898afba719ad760b958ba0de66b"
+    },
+    {
+      "path": "assets/view-12.png",
+      "source": "Prior isolated X20RS EU capture, guide 9, figure 02A",
+      "sha256": "99827a19433e4f0e47a0271ac7c865627f20bde92b818ac78a92840bc0ecf17c"
+    },
+    {
+      "path": "assets/view-13.png",
+      "source": "Prior isolated X20RS EU capture, guide 15, figure 18A",
+      "sha256": "2a52a31af2dd60cd1a8eb66a28741619dea4b1b05af0dc05f4eda4a008886fd4"
+    },
+    {
+      "path": "assets/view-14.png",
+      "source": "Prior isolated X20RS EU capture, guide 9, figure 13A",
+      "sha256": "92853ef290097beac4732b54d9f8e52445c87569451f123fbad5a83bf27df80e"
+    },
+    {
+      "path": "assets/view-15.png",
+      "source": "Prior isolated X20RS EU capture, guide 15, figure 23A",
+      "sha256": "3c2e5405e4cd431a3221d67466c927d966f05a734cb5d363550c7c93b09bea12"
+    },
+    {
+      "path": "assets/view-16.png",
+      "source": "Prior isolated X20RS EU capture, guide 15, figure 23B",
+      "sha256": "085caa11f06e10a79d99f3c0184647032c03a398ecb366972c4823676c35d9c3"
+    }
+  ],
+  "topics": [
+    {
+      "page": 1,
+      "heading": "Sounds for switches, sliders and knobs",
+      "url": "https://www.youtube.com/watch?v=7vptLDJvKLI&t=5s",
+      "reference": "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#action-play-audio",
+      "times": [
+        5,
+        34,
+        197,
+        215,
+        244
+      ]
+    },
+    {
+      "page": 2,
+      "heading": "Give each switch position a name",
+      "url": "https://www.youtube.com/watch?v=7vptLDJvKLI&t=230s",
+      "reference": "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#play-file",
+      "times": [
+        230,
+        278,
+        345,
+        359,
+        367,
+        413,
+        452
+      ]
+    },
+    {
+      "page": 3,
+      "heading": "Divide a slider into three zones",
+      "url": "https://www.youtube.com/watch?v=7vptLDJvKLI&t=559s",
+      "reference": "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#a-x_2",
+      "times": [
+        559,
+        586,
+        611,
+        636,
+        738,
+        754,
+        813,
+        843
+      ]
+    },
+    {
+      "page": 4,
+      "heading": "Make each zone speak once",
+      "url": "https://www.youtube.com/watch?v=7vptLDJvKLI&t=653s",
+      "reference": "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#delay-before-active",
+      "times": [
+        653,
+        860,
+        901,
+        953,
+        978,
+        1010,
+        1070
+      ]
+    },
+    {
+      "page": 5,
+      "heading": "Ask for a value with a button",
+      "url": "https://www.youtube.com/watch?v=7vptLDJvKLI&t=1107s",
+      "reference": "https://ethos-doc.frsky-rc.com/model-setup/edit-model/#function-switches",
+      "times": [
+        1107,
+        1193,
+        1219,
+        1251,
+        1271,
+        1290
+      ]
+    },
+    {
+      "page": 6,
+      "heading": "Announce a knob after it settles",
+      "url": "https://www.youtube.com/watch?v=7vptLDJvKLI&t=1339s",
+      "reference": "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#x_1",
+      "times": [
+        1339,
+        1393,
+        1429,
+        1456,
+        1487,
+        1495,
+        1589,
+        1605
+      ]
+    },
+    {
+      "page": 7,
+      "heading": "Choose what the number means",
+      "url": "https://www.youtube.com/watch?v=7vptLDJvKLI&t=1642s",
+      "reference": "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#play-value",
+      "times": [
+        1642,
+        1656,
+        1671,
+        1701,
+        1728,
+        1749
+      ]
+    },
+    {
+      "page": 8,
+      "heading": "Repeat a reminder inside a zone",
+      "url": "https://www.youtube.com/watch?v=7vptLDJvKLI&t=1926s",
+      "reference": "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#a-x_3",
+      "times": [
+        139,
+        1888,
+        1926,
+        1969,
+        1977,
+        2013,
+        2030
+      ]
+    },
+    {
+      "page": 9,
+      "heading": "Advance a practice list one press at a time",
+      "url": "https://www.youtube.com/watch?v=7vptLDJvKLI&t=2099s",
+      "reference": "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#wait-condition",
+      "times": [
+        2099,
+        2123,
+        2158,
+        2194,
+        2217,
+        2257,
+        2286,
+        2309,
+        2347
+      ]
+    },
+    {
+      "page": 10,
+      "heading": "Video and evidence index",
+      "url": "https://www.youtube.com/watch?v=7vptLDJvKLI&t=2360s",
+      "reference": "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#voice",
+      "times": [
+        0,
+        31,
+        198,
+        359,
+        479,
+        953,
+        1090,
+        1271,
+        1326,
+        1429,
+        1775,
+        1926,
+        2045,
+        2194,
+        2360
+      ]
+    }
+  ],
+  "frames": [
+    {
+      "time": "05:59",
+      "url": "https://www.youtube.com/watch?v=7vptLDJvKLI&t=359s",
+      "observation": "Repeat Once, Skip on startup on, rate-high file."
+    },
+    {
+      "time": "15:53",
+      "url": "https://www.youtube.com/watch?v=7vptLDJvKLI&t=953s",
+      "observation": "Logic switches category and named members."
+    },
+    {
+      "time": "21:11",
+      "url": "https://www.youtube.com/watch?v=7vptLDJvKLI&t=1271s",
+      "observation": "Type picker with Play value highlighted and two wait options."
+    },
+    {
+      "time": "23:49",
+      "url": "https://www.youtube.com/watch?v=7vptLDJvKLI&t=1429s",
+      "observation": "Absolute delta, intermediate Rudder selection and 100 ms interval."
+    },
+    {
+      "time": "32:06",
+      "url": "https://www.youtube.com/watch?v=7vptLDJvKLI&t=1926s",
+      "observation": "Slider right below +80%, delays appear to be 0.2 seconds."
+    },
+    {
+      "time": "36:34",
+      "url": "https://www.youtube.com/watch?v=7vptLDJvKLI&t=2194s",
+      "observation": "Play file followed by Wait condition."
+    }
+  ],
+  "references": [
+    {
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#action-play-audio",
+      "label": "Action Play Audio",
+      "sha256": "9c1944b817e0067896c563ea3b983081a3a27956caf950060c9e5f1c910a704a"
+    },
+    {
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#state",
+      "label": "State",
+      "sha256": "9c1944b817e0067896c563ea3b983081a3a27956caf950060c9e5f1c910a704a"
+    },
+    {
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#active-condition",
+      "label": "Active Condition",
+      "sha256": "9c1944b817e0067896c563ea3b983081a3a27956caf950060c9e5f1c910a704a"
+    },
+    {
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#play-file",
+      "label": "Play File",
+      "sha256": "9c1944b817e0067896c563ea3b983081a3a27956caf950060c9e5f1c910a704a"
+    },
+    {
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#global",
+      "label": "Global",
+      "sha256": "9c1944b817e0067896c563ea3b983081a3a27956caf950060c9e5f1c910a704a"
+    },
+    {
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#skip-on-startup",
+      "label": "Skip On Startup",
+      "sha256": "9c1944b817e0067896c563ea3b983081a3a27956caf950060c9e5f1c910a704a"
+    },
+    {
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#a-x_2",
+      "label": "Above",
+      "sha256": "a937c0792b411578e7a3fe0f8fcf67454a363196c313065538babc3110cfe77b"
+    },
+    {
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#a-x_3",
+      "label": "Below",
+      "sha256": "a937c0792b411578e7a3fe0f8fcf67454a363196c313065538babc3110cfe77b"
+    },
+    {
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#range",
+      "label": "Range",
+      "sha256": "a937c0792b411578e7a3fe0f8fcf67454a363196c313065538babc3110cfe77b"
+    },
+    {
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#delay-before-active",
+      "label": "Delay Before Active",
+      "sha256": "a937c0792b411578e7a3fe0f8fcf67454a363196c313065538babc3110cfe77b"
+    },
+    {
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#delay-before-inactive",
+      "label": "Delay Before Inactive",
+      "sha256": "a937c0792b411578e7a3fe0f8fcf67454a363196c313065538babc3110cfe77b"
+    },
+    {
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#repeat",
+      "label": "Repeat",
+      "sha256": "9c1944b817e0067896c563ea3b983081a3a27956caf950060c9e5f1c910a704a"
+    },
+    {
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/edit-model/#function-switches",
+      "label": "Function Switches",
+      "sha256": "ae4be9c4fd10b3867718a429fa76069538ec4eb118b2b38e26b9977a2ce59756"
+    },
+    {
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/edit-model/#momentary",
+      "label": "Momentary",
+      "sha256": "ae4be9c4fd10b3867718a429fa76069538ec4eb118b2b38e26b9977a2ce59756"
+    },
+    {
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#play-value",
+      "label": "Play Value",
+      "sha256": "9c1944b817e0067896c563ea3b983081a3a27956caf950060c9e5f1c910a704a"
+    },
+    {
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#x_1",
+      "label": "Absolute delta",
+      "sha256": "a937c0792b411578e7a3fe0f8fcf67454a363196c313065538babc3110cfe77b"
+    },
+    {
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#sequence-management",
+      "label": "Sequence Management",
+      "sha256": "9c1944b817e0067896c563ea3b983081a3a27956caf950060c9e5f1c910a704a"
+    },
+    {
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#priority",
+      "label": "Priority",
+      "sha256": "9c1944b817e0067896c563ea3b983081a3a27956caf950060c9e5f1c910a704a"
+    },
+    {
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#wait-condition",
+      "label": "Wait Condition",
+      "sha256": "9c1944b817e0067896c563ea3b983081a3a27956caf950060c9e5f1c910a704a"
+    },
+    {
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#wait-duration",
+      "label": "Wait Duration",
+      "sha256": "9c1944b817e0067896c563ea3b983081a3a27956caf950060c9e5f1c910a704a"
+    },
+    {
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#reset_1",
+      "label": "Reset",
+      "sha256": "9c1944b817e0067896c563ea3b983081a3a27956caf950060c9e5f1c910a704a"
+    },
+    {
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#voice",
+      "label": "Voice",
+      "sha256": "9c1944b817e0067896c563ea3b983081a3a27956caf950060c9e5f1c910a704a"
+    },
+    {
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#sequence",
+      "label": "Sequence",
+      "sha256": "9c1944b817e0067896c563ea3b983081a3a27956caf950060c9e5f1c910a704a"
+    }
+  ],
+  "limits": [
+    "The decimal in the caption at 14:20 is unclear.",
+    "The 32:02 caption conflicts with the apparent 0.2 s display at 32:06. That display belongs to a separate example.",
+    "The reported playback intervals have not been measured."
+  ]
+}

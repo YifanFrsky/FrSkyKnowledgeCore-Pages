@@ -1,0 +1,144 @@
+{
+  "title": "Rates and Expo",
+  "type": "Terminology overview",
+  "scope": "Concept overview only. The review used condensed caption text and context for 234 entries in seven chapters. No verbatim audit. Five frames were sampled. The two earlier simulator images add no new tests.",
+  "video": {
+    "publisher": "FrSky RC",
+    "title": "Rates and Expo - FrSky ETHOS Tutorial Series",
+    "url": "https://www.youtube.com/watch?v=IW6rGk_l-Jg",
+    "published": "2025-02-11T17:18:58-08:00"
+  },
+  "observations": [
+    {
+      "time": "02:08",
+      "type": "Frame",
+      "summary": "The fallback row and curve order",
+      "url": "https://www.youtube.com/watch?v=IW6rGk_l-Jg&t=128s",
+      "reference": "https://ethos-doc.frsky-rc.com/model-setup/mixes/#weight-rates"
+    },
+    {
+      "time": "15:04",
+      "type": "Caption context",
+      "summary": "The discussion distinguishes a source from a number.",
+      "url": "https://www.youtube.com/watch?v=IW6rGk_l-Jg&t=904s",
+      "reference": "https://ethos-doc.frsky-rc.com/model-setup/mixes/#curve"
+    },
+    {
+      "time": "15:35",
+      "type": "Frame",
+      "summary": "The Expo menu includes the term Convert to value.",
+      "url": "https://www.youtube.com/watch?v=IW6rGk_l-Jg&t=935s",
+      "reference": "https://ethos-doc.frsky-rc.com/model-setup/mixes/#curve"
+    },
+    {
+      "time": "15:53",
+      "type": "Caption context",
+      "summary": "The presenter describes a fixed number.",
+      "url": "https://www.youtube.com/watch?v=IW6rGk_l-Jg&t=953s",
+      "reference": "https://ethos-doc.frsky-rc.com/model-setup/mixes/#curve"
+    },
+    {
+      "time": "16:10",
+      "type": "Caption context",
+      "summary": "The presenter discusses a preset.",
+      "url": "https://www.youtube.com/watch?v=IW6rGk_l-Jg&t=970s",
+      "reference": "https://ethos-doc.frsky-rc.com/model-setup/mixes/#curve"
+    },
+    {
+      "time": "17:09",
+      "type": "Frame",
+      "summary": "Named curves and two different defaults",
+      "url": "https://www.youtube.com/watch?v=IW6rGk_l-Jg&t=1029s",
+      "reference": "https://ethos-doc.frsky-rc.com/model-setup/curves/#expo"
+    },
+    {
+      "time": "18:19",
+      "type": "Caption context",
+      "summary": "The example describes reusing named curves.",
+      "url": "https://www.youtube.com/watch?v=IW6rGk_l-Jg&t=1099s",
+      "reference": "https://ethos-doc.frsky-rc.com/model-setup/mixes/#curve"
+    },
+    {
+      "time": "19:40",
+      "type": "Caption context",
+      "summary": "A named quantity can be referenced elsewhere.",
+      "url": "https://www.youtube.com/watch?v=IW6rGk_l-Jg&t=1180s",
+      "reference": "https://ethos-doc.frsky-rc.com/model-setup/variables-vars/#variables-vars"
+    },
+    {
+      "time": "24:19",
+      "type": "Frame",
+      "summary": "A name, a range and a current value",
+      "url": "https://www.youtube.com/watch?v=IW6rGk_l-Jg&t=1459s",
+      "reference": "https://ethos-doc.frsky-rc.com/model-setup/variables-vars/#variables-vars"
+    },
+    {
+      "time": "26:39",
+      "type": "Caption context",
+      "summary": "The Actions area is discussed.",
+      "url": "https://www.youtube.com/watch?v=IW6rGk_l-Jg&t=1599s",
+      "reference": "https://ethos-doc.frsky-rc.com/model-setup/variables-vars/#actions"
+    },
+    {
+      "time": "31:33",
+      "type": "Frame",
+      "summary": "The Model grid shows the Vars tile.",
+      "url": "https://www.youtube.com/watch?v=IW6rGk_l-Jg&t=1893s",
+      "reference": "https://ethos-doc.frsky-rc.com/model-setup/variables-vars/#variables-vars"
+    }
+  ],
+  "references": [
+    {
+      "label": "Weight / Rates",
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/mixes/#weight-rates",
+      "sha256": "1b7c8fdee61776122c94a401bd3f380247c09da4b17dfdba40ff24974f570745"
+    },
+    {
+      "label": "Mixes · Curve",
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/mixes/#curve",
+      "sha256": "1b7c8fdee61776122c94a401bd3f380247c09da4b17dfdba40ff24974f570745"
+    },
+    {
+      "label": "Curves · Expo",
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/curves/#expo",
+      "sha256": "30ff5ca278be01a3c2644d7fe9ba43e04c489f4a1078d0e0dc4140afc9f99d9a"
+    },
+    {
+      "label": "Variables",
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/variables-vars/#variables-vars",
+      "sha256": "a7296f8d0b50a230c8f01cc5e4b9267019628d6e9dd4af4d7d6061ce9e882cfe"
+    },
+    {
+      "label": "Range",
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/variables-vars/#range",
+      "sha256": "a7296f8d0b50a230c8f01cc5e4b9267019628d6e9dd4af4d7d6061ce9e882cfe"
+    },
+    {
+      "label": "Value",
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/variables-vars/#value",
+      "sha256": "a7296f8d0b50a230c8f01cc5e4b9267019628d6e9dd4af4d7d6061ce9e882cfe"
+    },
+    {
+      "label": "Values",
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/variables-vars/#values",
+      "sha256": "a7296f8d0b50a230c8f01cc5e4b9267019628d6e9dd4af4d7d6061ce9e882cfe"
+    },
+    {
+      "label": "Actions",
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/variables-vars/#actions",
+      "sha256": "a7296f8d0b50a230c8f01cc5e4b9267019628d6e9dd4af4d7d6061ce9e882cfe"
+    }
+  ],
+  "illustrations": [
+    {
+      "path": "assets/curve.png",
+      "source": "X20RS EU 26.2.2 simulator image reused from guide 10, figure 14A",
+      "sha256": "343ed10835886441c457ef2b6c97cfdc09cb8e3de108e9f50514ff5bfd531cf3"
+    },
+    {
+      "path": "assets/mixes.png",
+      "source": "X20RS EU 26.2.2 simulator image reused from guide 10, figure 09B",
+      "sha256": "e936594329aa5efd2c49e39f7080e333e03008aedc5eb588a0d825351e8a5a04"
+    }
+  ]
+}

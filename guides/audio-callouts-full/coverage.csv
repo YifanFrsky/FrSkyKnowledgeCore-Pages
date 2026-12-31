@@ -1,0 +1,79 @@
+Page,Topic,Time,Video,Reference
+1,"Sounds for switches, sliders and knobs",00:05,https://www.youtube.com/watch?v=7vptLDJvKLI&t=5s,https://ethos-doc.frsky-rc.com/model-setup/special-functions/#action-play-audio
+1,"Sounds for switches, sliders and knobs",00:34,https://www.youtube.com/watch?v=7vptLDJvKLI&t=34s,https://ethos-doc.frsky-rc.com/model-setup/special-functions/#action-play-audio
+1,"Sounds for switches, sliders and knobs",03:17,https://www.youtube.com/watch?v=7vptLDJvKLI&t=197s,https://ethos-doc.frsky-rc.com/model-setup/special-functions/#action-play-audio
+1,"Sounds for switches, sliders and knobs",03:35,https://www.youtube.com/watch?v=7vptLDJvKLI&t=215s,https://ethos-doc.frsky-rc.com/model-setup/special-functions/#action-play-audio
+1,"Sounds for switches, sliders and knobs",04:04,https://www.youtube.com/watch?v=7vptLDJvKLI&t=244s,https://ethos-doc.frsky-rc.com/model-setup/special-functions/#action-play-audio
+2,Give each switch position a name,03:50,https://www.youtube.com/watch?v=7vptLDJvKLI&t=230s,https://ethos-doc.frsky-rc.com/model-setup/special-functions/#play-file
+2,Give each switch position a name,04:38,https://www.youtube.com/watch?v=7vptLDJvKLI&t=278s,https://ethos-doc.frsky-rc.com/model-setup/special-functions/#play-file
+2,Give each switch position a name,05:45,https://www.youtube.com/watch?v=7vptLDJvKLI&t=345s,https://ethos-doc.frsky-rc.com/model-setup/special-functions/#play-file
+2,Give each switch position a name,05:59,https://www.youtube.com/watch?v=7vptLDJvKLI&t=359s,https://ethos-doc.frsky-rc.com/model-setup/special-functions/#play-file
+2,Give each switch position a name,06:07,https://www.youtube.com/watch?v=7vptLDJvKLI&t=367s,https://ethos-doc.frsky-rc.com/model-setup/special-functions/#play-file
+2,Give each switch position a name,06:53,https://www.youtube.com/watch?v=7vptLDJvKLI&t=413s,https://ethos-doc.frsky-rc.com/model-setup/special-functions/#play-file
+2,Give each switch position a name,07:32,https://www.youtube.com/watch?v=7vptLDJvKLI&t=452s,https://ethos-doc.frsky-rc.com/model-setup/special-functions/#play-file
+3,Divide a slider into three zones,09:19,https://www.youtube.com/watch?v=7vptLDJvKLI&t=559s,https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#a-x_2
+3,Divide a slider into three zones,09:46,https://www.youtube.com/watch?v=7vptLDJvKLI&t=586s,https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#a-x_2
+3,Divide a slider into three zones,10:11,https://www.youtube.com/watch?v=7vptLDJvKLI&t=611s,https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#a-x_2
+3,Divide a slider into three zones,10:36,https://www.youtube.com/watch?v=7vptLDJvKLI&t=636s,https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#a-x_2
+3,Divide a slider into three zones,12:18,https://www.youtube.com/watch?v=7vptLDJvKLI&t=738s,https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#a-x_2
+3,Divide a slider into three zones,12:34,https://www.youtube.com/watch?v=7vptLDJvKLI&t=754s,https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#a-x_2
+3,Divide a slider into three zones,13:33,https://www.youtube.com/watch?v=7vptLDJvKLI&t=813s,https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#a-x_2
+3,Divide a slider into three zones,14:03,https://www.youtube.com/watch?v=7vptLDJvKLI&t=843s,https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#a-x_2
+4,Make each zone speak once,10:53,https://www.youtube.com/watch?v=7vptLDJvKLI&t=653s,https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#delay-before-active
+4,Make each zone speak once,14:20,https://www.youtube.com/watch?v=7vptLDJvKLI&t=860s,https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#delay-before-active
+4,Make each zone speak once,15:01,https://www.youtube.com/watch?v=7vptLDJvKLI&t=901s,https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#delay-before-active
+4,Make each zone speak once,15:53,https://www.youtube.com/watch?v=7vptLDJvKLI&t=953s,https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#delay-before-active
+4,Make each zone speak once,16:18,https://www.youtube.com/watch?v=7vptLDJvKLI&t=978s,https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#delay-before-active
+4,Make each zone speak once,16:50,https://www.youtube.com/watch?v=7vptLDJvKLI&t=1010s,https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#delay-before-active
+4,Make each zone speak once,17:50,https://www.youtube.com/watch?v=7vptLDJvKLI&t=1070s,https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#delay-before-active
+5,Ask for a value with a button,18:27,https://www.youtube.com/watch?v=7vptLDJvKLI&t=1107s,https://ethos-doc.frsky-rc.com/model-setup/edit-model/#function-switches
+5,Ask for a value with a button,19:53,https://www.youtube.com/watch?v=7vptLDJvKLI&t=1193s,https://ethos-doc.frsky-rc.com/model-setup/edit-model/#function-switches
+5,Ask for a value with a button,20:19,https://www.youtube.com/watch?v=7vptLDJvKLI&t=1219s,https://ethos-doc.frsky-rc.com/model-setup/edit-model/#function-switches
+5,Ask for a value with a button,20:51,https://www.youtube.com/watch?v=7vptLDJvKLI&t=1251s,https://ethos-doc.frsky-rc.com/model-setup/edit-model/#function-switches
+5,Ask for a value with a button,21:11,https://www.youtube.com/watch?v=7vptLDJvKLI&t=1271s,https://ethos-doc.frsky-rc.com/model-setup/edit-model/#function-switches
+5,Ask for a value with a button,21:30,https://www.youtube.com/watch?v=7vptLDJvKLI&t=1290s,https://ethos-doc.frsky-rc.com/model-setup/edit-model/#function-switches
+6,Announce a knob after it settles,22:19,https://www.youtube.com/watch?v=7vptLDJvKLI&t=1339s,https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#x_1
+6,Announce a knob after it settles,23:13,https://www.youtube.com/watch?v=7vptLDJvKLI&t=1393s,https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#x_1
+6,Announce a knob after it settles,23:49,https://www.youtube.com/watch?v=7vptLDJvKLI&t=1429s,https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#x_1
+6,Announce a knob after it settles,24:16,https://www.youtube.com/watch?v=7vptLDJvKLI&t=1456s,https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#x_1
+6,Announce a knob after it settles,24:47,https://www.youtube.com/watch?v=7vptLDJvKLI&t=1487s,https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#x_1
+6,Announce a knob after it settles,24:55,https://www.youtube.com/watch?v=7vptLDJvKLI&t=1495s,https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#x_1
+6,Announce a knob after it settles,26:29,https://www.youtube.com/watch?v=7vptLDJvKLI&t=1589s,https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#x_1
+6,Announce a knob after it settles,26:45,https://www.youtube.com/watch?v=7vptLDJvKLI&t=1605s,https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#x_1
+7,Choose what the number means,27:22,https://www.youtube.com/watch?v=7vptLDJvKLI&t=1642s,https://ethos-doc.frsky-rc.com/model-setup/special-functions/#play-value
+7,Choose what the number means,27:36,https://www.youtube.com/watch?v=7vptLDJvKLI&t=1656s,https://ethos-doc.frsky-rc.com/model-setup/special-functions/#play-value
+7,Choose what the number means,27:51,https://www.youtube.com/watch?v=7vptLDJvKLI&t=1671s,https://ethos-doc.frsky-rc.com/model-setup/special-functions/#play-value
+7,Choose what the number means,28:21,https://www.youtube.com/watch?v=7vptLDJvKLI&t=1701s,https://ethos-doc.frsky-rc.com/model-setup/special-functions/#play-value
+7,Choose what the number means,28:48,https://www.youtube.com/watch?v=7vptLDJvKLI&t=1728s,https://ethos-doc.frsky-rc.com/model-setup/special-functions/#play-value
+7,Choose what the number means,29:09,https://www.youtube.com/watch?v=7vptLDJvKLI&t=1749s,https://ethos-doc.frsky-rc.com/model-setup/special-functions/#play-value
+8,Repeat a reminder inside a zone,02:19,https://www.youtube.com/watch?v=7vptLDJvKLI&t=139s,https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#a-x_3
+8,Repeat a reminder inside a zone,31:28,https://www.youtube.com/watch?v=7vptLDJvKLI&t=1888s,https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#a-x_3
+8,Repeat a reminder inside a zone,32:06,https://www.youtube.com/watch?v=7vptLDJvKLI&t=1926s,https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#a-x_3
+8,Repeat a reminder inside a zone,32:49,https://www.youtube.com/watch?v=7vptLDJvKLI&t=1969s,https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#a-x_3
+8,Repeat a reminder inside a zone,32:57,https://www.youtube.com/watch?v=7vptLDJvKLI&t=1977s,https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#a-x_3
+8,Repeat a reminder inside a zone,33:33,https://www.youtube.com/watch?v=7vptLDJvKLI&t=2013s,https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#a-x_3
+8,Repeat a reminder inside a zone,33:50,https://www.youtube.com/watch?v=7vptLDJvKLI&t=2030s,https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#a-x_3
+9,Advance a practice list one press at a time,34:59,https://www.youtube.com/watch?v=7vptLDJvKLI&t=2099s,https://ethos-doc.frsky-rc.com/model-setup/special-functions/#wait-condition
+9,Advance a practice list one press at a time,35:23,https://www.youtube.com/watch?v=7vptLDJvKLI&t=2123s,https://ethos-doc.frsky-rc.com/model-setup/special-functions/#wait-condition
+9,Advance a practice list one press at a time,35:58,https://www.youtube.com/watch?v=7vptLDJvKLI&t=2158s,https://ethos-doc.frsky-rc.com/model-setup/special-functions/#wait-condition
+9,Advance a practice list one press at a time,36:34,https://www.youtube.com/watch?v=7vptLDJvKLI&t=2194s,https://ethos-doc.frsky-rc.com/model-setup/special-functions/#wait-condition
+9,Advance a practice list one press at a time,36:57,https://www.youtube.com/watch?v=7vptLDJvKLI&t=2217s,https://ethos-doc.frsky-rc.com/model-setup/special-functions/#wait-condition
+9,Advance a practice list one press at a time,37:37,https://www.youtube.com/watch?v=7vptLDJvKLI&t=2257s,https://ethos-doc.frsky-rc.com/model-setup/special-functions/#wait-condition
+9,Advance a practice list one press at a time,38:06,https://www.youtube.com/watch?v=7vptLDJvKLI&t=2286s,https://ethos-doc.frsky-rc.com/model-setup/special-functions/#wait-condition
+9,Advance a practice list one press at a time,38:29,https://www.youtube.com/watch?v=7vptLDJvKLI&t=2309s,https://ethos-doc.frsky-rc.com/model-setup/special-functions/#wait-condition
+9,Advance a practice list one press at a time,39:07,https://www.youtube.com/watch?v=7vptLDJvKLI&t=2347s,https://ethos-doc.frsky-rc.com/model-setup/special-functions/#wait-condition
+10,Video and evidence index,00:00,https://www.youtube.com/watch?v=7vptLDJvKLI&t=0s,https://ethos-doc.frsky-rc.com/model-setup/special-functions/#voice
+10,Video and evidence index,00:31,https://www.youtube.com/watch?v=7vptLDJvKLI&t=31s,https://ethos-doc.frsky-rc.com/model-setup/special-functions/#voice
+10,Video and evidence index,03:18,https://www.youtube.com/watch?v=7vptLDJvKLI&t=198s,https://ethos-doc.frsky-rc.com/model-setup/special-functions/#voice
+10,Video and evidence index,05:59,https://www.youtube.com/watch?v=7vptLDJvKLI&t=359s,https://ethos-doc.frsky-rc.com/model-setup/special-functions/#voice
+10,Video and evidence index,07:59,https://www.youtube.com/watch?v=7vptLDJvKLI&t=479s,https://ethos-doc.frsky-rc.com/model-setup/special-functions/#voice
+10,Video and evidence index,15:53,https://www.youtube.com/watch?v=7vptLDJvKLI&t=953s,https://ethos-doc.frsky-rc.com/model-setup/special-functions/#voice
+10,Video and evidence index,18:10,https://www.youtube.com/watch?v=7vptLDJvKLI&t=1090s,https://ethos-doc.frsky-rc.com/model-setup/special-functions/#voice
+10,Video and evidence index,21:11,https://www.youtube.com/watch?v=7vptLDJvKLI&t=1271s,https://ethos-doc.frsky-rc.com/model-setup/special-functions/#voice
+10,Video and evidence index,22:06,https://www.youtube.com/watch?v=7vptLDJvKLI&t=1326s,https://ethos-doc.frsky-rc.com/model-setup/special-functions/#voice
+10,Video and evidence index,23:49,https://www.youtube.com/watch?v=7vptLDJvKLI&t=1429s,https://ethos-doc.frsky-rc.com/model-setup/special-functions/#voice
+10,Video and evidence index,29:35,https://www.youtube.com/watch?v=7vptLDJvKLI&t=1775s,https://ethos-doc.frsky-rc.com/model-setup/special-functions/#voice
+10,Video and evidence index,32:06,https://www.youtube.com/watch?v=7vptLDJvKLI&t=1926s,https://ethos-doc.frsky-rc.com/model-setup/special-functions/#voice
+10,Video and evidence index,34:05,https://www.youtube.com/watch?v=7vptLDJvKLI&t=2045s,https://ethos-doc.frsky-rc.com/model-setup/special-functions/#voice
+10,Video and evidence index,36:34,https://www.youtube.com/watch?v=7vptLDJvKLI&t=2194s,https://ethos-doc.frsky-rc.com/model-setup/special-functions/#voice
+10,Video and evidence index,39:20,https://www.youtube.com/watch?v=7vptLDJvKLI&t=2360s,https://ethos-doc.frsky-rc.com/model-setup/special-functions/#voice

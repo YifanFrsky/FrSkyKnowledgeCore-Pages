@@ -1,0 +1,12 @@
+Time,Evidence,Topic,Video,Reference
+02:08,Frame,The fallback row and curve order,https://www.youtube.com/watch?v=IW6rGk_l-Jg&t=128s,https://ethos-doc.frsky-rc.com/model-setup/mixes/#weight-rates
+15:04,Caption context,The discussion distinguishes a source from a number.,https://www.youtube.com/watch?v=IW6rGk_l-Jg&t=904s,https://ethos-doc.frsky-rc.com/model-setup/mixes/#curve
+15:35,Frame,The Expo menu includes the term Convert to value.,https://www.youtube.com/watch?v=IW6rGk_l-Jg&t=935s,https://ethos-doc.frsky-rc.com/model-setup/mixes/#curve
+15:53,Caption context,The presenter describes a fixed number.,https://www.youtube.com/watch?v=IW6rGk_l-Jg&t=953s,https://ethos-doc.frsky-rc.com/model-setup/mixes/#curve
+16:10,Caption context,The presenter discusses a preset.,https://www.youtube.com/watch?v=IW6rGk_l-Jg&t=970s,https://ethos-doc.frsky-rc.com/model-setup/mixes/#curve
+17:09,Frame,Named curves and two different defaults,https://www.youtube.com/watch?v=IW6rGk_l-Jg&t=1029s,https://ethos-doc.frsky-rc.com/model-setup/curves/#expo
+18:19,Caption context,The example describes reusing named curves.,https://www.youtube.com/watch?v=IW6rGk_l-Jg&t=1099s,https://ethos-doc.frsky-rc.com/model-setup/mixes/#curve
+19:40,Caption context,A named quantity can be referenced elsewhere.,https://www.youtube.com/watch?v=IW6rGk_l-Jg&t=1180s,https://ethos-doc.frsky-rc.com/model-setup/variables-vars/#variables-vars
+24:19,Frame,"A name, a range and a current value",https://www.youtube.com/watch?v=IW6rGk_l-Jg&t=1459s,https://ethos-doc.frsky-rc.com/model-setup/variables-vars/#variables-vars
+26:39,Caption context,The Actions area is discussed.,https://www.youtube.com/watch?v=IW6rGk_l-Jg&t=1599s,https://ethos-doc.frsky-rc.com/model-setup/variables-vars/#actions
+31:33,Frame,The Model grid shows the Vars tile.,https://www.youtube.com/watch?v=IW6rGk_l-Jg&t=1893s,https://ethos-doc.frsky-rc.com/model-setup/variables-vars/#variables-vars
