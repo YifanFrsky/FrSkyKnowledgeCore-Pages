@@ -746,11 +746,11 @@
           "observation": "The second action uses LS1, with State disabled and Repeat at Once."
         }
       ],
-      "scope": "Unverified — LS1 and Play value were assigned. Triggering, repeat cadence, audio output and response to link loss remain untested.",
+      "scope": "Unverified — LS1 and Play value were assigned. The exact spoken reading, trigger, repeat cadence, audio and response to link loss were not verified.",
       "lesson": [
         "Add another Play audio action. Set Active condition to Logic switches and select the consumption warning row. Check the actual name or number even when there is only one choice.",
         "Choose what to announce",
-        "At 14:14 the presenter adds Play value for Telemetry › Consumption. The logical switch supplies the trigger. The sensor supplies the number. Keep this sequence separate from the two-line manual request.",
+        "At 14:04 CONS WARN looks dim beside Logic switches. The presenter attributes this to a single choice. Check the member name after leaving the picker. Shading alone cannot establish the action state. At 14:14 Play value uses Telemetry › Consumption. The comparison triggers the action, but the reading may already exceed the threshold when announced. Keep this sequence separate from the two-line manual request.",
         "At 14:41 the lesson compares Once with a repeating reminder. Choose a suitable interval only after reviewing other alerts. Enable State for a controlled verification when valid telemetry and audio are available. A silent action is not proof of a healthy battery."
       ]
     },
@@ -920,7 +920,7 @@
         "At 18:24 the video shows approximately 24.3 V, 0.0 A and 4 mAh. The large battery graphic reads 100%, while Voltage Percentage reads 85%.",
         "Different numbers can coexist",
         "Instantaneous current can fall back to zero after some charge has been consumed. Four mAh is also small enough to round away in a whole-percent calculation on a large pack. This is a possible explanation, not a verified account of the widget’s algorithm.",
-        "The presenter also identifies the transmitter voltage, receiver voltage, signal readings and space for a model picture. Compare the raw readings first. Do not treat either percentage as an independent measurement of remaining usable capacity."
+        "At 18:40 the header shows RxBatt at 5.3 V and TxBatt at 7.6 V. The larger Battery panel reads 24.3 V. The long model name crowds the signal labels. Check the source in the native list before interpreting a number. Neither percentage independently measures usable capacity."
       ]
     },
     {
@@ -941,9 +941,89 @@
       "lesson": [
         "FrSky RC · The Current Sensors - FrSky Ethos Instructional Series · 0EighmTxlGg · February 27, 2026. The closing remarks start at 18:52.",
         "Review the source chain",
-        "The nine chapters cover 147 English cue starts through 19:01. The coverage table divides them into 23 sections. Eleven selected playback checks are recorded in sources.json, including inconclusive product views.",
+        "Nine chapters cover 147 caption starts through 19:01 across 23 guide sections. The original log has eleven playback observations. Four later checks include two that did not show the intended screen. See sources.json for both groups.",
         "All 44 illustrations come from an isolated X20RS simulator. DIY means a placeholder without incoming data. The optional widget project is linked below the HTML reader."
       ]
     }
-  ]
+  ],
+  "caption_review": {
+    "source": "https://www.youtube.com/watch?v=0EighmTxlGg",
+    "caption_rows": 147,
+    "distinct_start_times": 147,
+    "scope": "English captions and selected playback observations. Seek times are approximate. The original simulator images are unchanged. No independent audio or hardware verification.",
+    "playback_rechecks": [
+      {
+        "seconds": 576,
+        "url": "https://www.youtube.com/watch?v=0EighmTxlGg&t=576s",
+        "observation": "The Model menu alone does not confirm the tile comparison."
+      },
+      {
+        "seconds": 844,
+        "url": "https://www.youtube.com/watch?v=0EighmTxlGg&t=844s",
+        "observation": "A dim CONS WARN member appears beside the Logic switches category."
+      },
+      {
+        "seconds": 1026,
+        "url": "https://www.youtube.com/watch?v=0EighmTxlGg&t=1026s",
+        "observation": "The category list highlights System event during navigation. The intended screen is unconfirmed."
+      },
+      {
+        "seconds": 1120,
+        "url": "https://www.youtube.com/watch?v=0EighmTxlGg&t=1120s",
+        "observation": "RxBatt and TxBatt appear in the crowded header at 5.3 V and 7.6 V. The separate Battery panel shows 24.3 V."
+      }
+    ],
+    "manual_sources": {
+      "https://ethos-doc.frsky-rc.com/model-setup/telemetry/": {
+        "modified": "Tue, 29 Dec 2026 10:17:33 GMT",
+        "sha256": "9cb96a1cd2064be62aa45ccc5b77efa15e347d136de848a4944e7d2505f26668"
+      },
+      "https://ethos-doc.frsky-rc.com/configure-screens/standard-widgets/": {
+        "modified": "Tue, 29 Dec 2026 10:17:30 GMT",
+        "sha256": "81b9bb39d1059bbeb0868a4310a1c08754a3f9726b1bf431b6e02713b2a00afc"
+      },
+      "https://ethos-doc.frsky-rc.com/model-setup/special-functions/": {
+        "modified": "Tue, 29 Dec 2026 10:17:13 GMT",
+        "sha256": "9c1944b817e0067896c563ea3b983081a3a27956caf950060c9e5f1c910a704a"
+      },
+      "https://ethos-doc.frsky-rc.com/model-setup/rf-system/": {
+        "modified": "Tue, 29 Dec 2026 10:17:13 GMT",
+        "sha256": "d39e756617fcc17a76406c3bf3b67e5aed8b70f99953e0a154bd8a206337d549"
+      },
+      "https://ethos-doc.frsky-rc.com/system-setup/hardware/": {
+        "modified": "Tue, 29 Dec 2026 10:17:13 GMT",
+        "sha256": "0f3efccff3573b90ac0c597aa2e3183f0d8ef2ecdf5814680888041b2c0261ba"
+      },
+      "https://ethos-doc.frsky-rc.com/user-interface-and-navigation/editing-controls/": {
+        "modified": "Tue, 29 Dec 2026 10:17:13 GMT",
+        "sha256": "46d6b142f71c2ee31cf940552e774703af1ba6690f4a27a520d8967063749946"
+      },
+      "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/": {
+        "modified": "Tue, 29 Dec 2026 10:17:33 GMT",
+        "sha256": "a937c0792b411578e7a3fe0f8fcf67454a363196c313065538babc3110cfe77b"
+      }
+    },
+    "reader_pages": {
+      "17": {
+        "page_id": "p17",
+        "review_links": [
+          "https://www.youtube.com/watch?v=0EighmTxlGg&t=844s",
+          "https://www.youtube.com/watch?v=0EighmTxlGg&t=854s"
+        ]
+      },
+      "22": {
+        "page_id": "p22",
+        "review_links": [
+          "https://www.youtube.com/watch?v=0EighmTxlGg&t=1120s"
+        ]
+      },
+      "23": {
+        "page_id": "sources",
+        "review_links": [
+          "https://www.youtube.com/watch?v=0EighmTxlGg&t=576s",
+          "https://www.youtube.com/watch?v=0EighmTxlGg&t=1026s"
+        ]
+      }
+    }
+  }
 }

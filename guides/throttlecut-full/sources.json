@@ -79,7 +79,7 @@
     334,
     393
   ],
-  "limits": "English text only for later audio examples. Seeks to 461 and 522 stayed at 269. No audio verification. Guide intervals are editorial.",
+  "limits": "Two initial playback samples and four later views of audio editors. An earlier seek failed. No playback of the named recordings or hardware behavior was verified. Guide intervals are editorial.",
   "manuals": {
     "https://ethos-doc.frsky-rc.com/model-setup/checklist/": {
       "modified": "Tue, 29 Dec 2026 10:17:33 GMT",
@@ -391,11 +391,11 @@
           "observation": "The empty list offers a central plus button."
         }
       ],
-      "scope": "Unverified — The later video seeks did not resolve. The alert walkthrough uses captions, manual references and separate simulator views.",
+      "scope": "Unverified — This frame cannot establish a working reminder or a physical stop. The X20RS images show a separate practice session.",
       "lesson": [
         "At 06:33 the video moves to an optional cue for switch position. It supplements the safety checks.",
         "Start with a separate action",
-        "Open Model › Special functions. Use the plus sign and choose Play audio. Inspect State and Active condition before looking for a sound file.",
+        "In Model › Special functions, the presenter opens Play audio. At 06:51 SF3 still shows Disable and Always on while the next choice is being discussed. This is the starting state of the audio action.",
         "The lesson assigns the cut position to the first alert. A condition that says Always on would not distinguish positions. Keep unfinished practice entries disabled."
       ]
     },
@@ -429,7 +429,7 @@
       "lesson": [
         "Scroll to Sequence and inspect the action that supplies the words. A file must be available in the installed voice set.",
         "Trace the first announcement",
-        "The presenter looks for a throttle cut recording. A Play file line names a recording, whereas Play value reads a source. Check the file shown in the line before relying on it.",
+        "At 07:21 SF3 shows Repeat set to Once and Skip on startup enabled. The highlighted line still invites a sequence item. Repeat controls frequency. The startup option concerns the first announcement. Neither identifies a recording. Play file names a recording and Play value reads a source.",
         "Skip on startup affects whether speech plays at startup. Silence at startup cannot establish a safe state. Retain safety warnings and verify the intended alert policy separately."
       ]
     },
@@ -463,7 +463,7 @@
         "The presenter uses another Play audio action to cover both remaining positions of a three-position switch.",
         "Check the meaning of the second label",
         "At 08:32 the captions describe Invert on the audio condition. The complement of up includes both middle and down. A condition matching down alone would miss the middle.",
-        "This logic belongs to an announcement. Leave the throttle mix alone. The screenshot shows the starting selection only. Two identical conditions would not distinguish the requests."
+        "At 08:42 the original SF4 audio editor shows an exclamation mark before SG up. This is the complement of that position for the announcement only. The simulator illustration shows the earlier selection. Leave the throttle mix alone."
       ]
     },
     {
@@ -498,7 +498,7 @@
         "The lesson ends with a second file and a comparison of switch positions. Read the labels as reports of switch intent.",
         "Diagnose silence without powering a model",
         "Review the action state, condition, voice, startup policy and sequence. If the file list is empty, check installed language resources and the documented sound location. Keep incomplete entries disabled.",
-        "The video calls the second alert throttle active. That wording cannot confirm the interlock has cleared. If the display and announcement disagree, stop and document the discrepancy."
+        "At 09:14 the SF4 Play file line names the recording “throttle active”. That label cannot establish whether the clip played or the interlock released. If the display and announcement disagree, stop and document the discrepancy."
       ]
     },
     {
@@ -519,9 +519,90 @@
       "lesson": [
         "Use these links to revisit the lesson. Times mark guide topics. The closing captions contain no further setup.",
         "What was checked",
-        "The review mapped 76 English cue starts across 13 intervals. Playback checks at 01:15 and 04:29 were selective. All 24 images come from isolated X20RS simulator sessions.",
+        "The 76 English cue starts span 13 intervals. In addition to the two earlier checks at 01:15 and 04:29, four later samples show the audio editor at 06:51, 07:21, 08:42 and 09:14. All 24 images are original isolated X20RS simulator captures.",
         "For support, record the model name, firmware, warning text and relevant field labels. Keep propulsion disconnected while resolving uncertainty."
       ]
     }
-  ]
+  ],
+  "caption_review": {
+    "source": "https://www.youtube.com/watch?v=HmZTGjG021Q",
+    "caption_rows": 76,
+    "distinct_start_times": 76,
+    "scope": "English captions and selected playback observations. Seek times are approximate. The original simulator images are unchanged. No independent audio or hardware verification.",
+    "playback_rechecks": [
+      {
+        "seconds": 411,
+        "url": "https://www.youtube.com/watch?v=HmZTGjG021Q&t=411s",
+        "observation": "SF3 is still disabled and displays Always on."
+      },
+      {
+        "seconds": 441,
+        "url": "https://www.youtube.com/watch?v=HmZTGjG021Q&t=441s",
+        "observation": "SF3 shows Once and Skip on startup with the sequence item still pending."
+      },
+      {
+        "seconds": 522,
+        "url": "https://www.youtube.com/watch?v=HmZTGjG021Q&t=522s",
+        "observation": "The SF4 audio condition includes a complement marker before SG up."
+      },
+      {
+        "seconds": 554,
+        "url": "https://www.youtube.com/watch?v=HmZTGjG021Q&t=554s",
+        "observation": "The named Play file item is visible. Its playback is unverified."
+      }
+    ],
+    "manual_sources": {
+      "https://ethos-doc.frsky-rc.com/model-setup/checklist/": {
+        "modified": "Tue, 29 Dec 2026 10:17:33 GMT",
+        "sha256": "26490804147050329ce02590381e44d8c7532dab7dd434e93250614d77dc7342"
+      },
+      "https://ethos-doc.frsky-rc.com/model-setup/mixes/": {
+        "modified": "Tue, 29 Dec 2026 10:17:29 GMT",
+        "sha256": "1b7c8fdee61776122c94a401bd3f380247c09da4b17dfdba40ff24974f570745"
+      },
+      "https://ethos-doc.frsky-rc.com/model-setup/special-functions/": {
+        "modified": "Tue, 29 Dec 2026 10:17:13 GMT",
+        "sha256": "9c1944b817e0067896c563ea3b983081a3a27956caf950060c9e5f1c910a704a"
+      },
+      "https://ethos-doc.frsky-rc.com/system-setup/general/": {
+        "modified": "Tue, 29 Dec 2026 10:17:13 GMT",
+        "sha256": "c42ece7b724bd904d7f0516c103a29a4a8798aa030ee651007aaf8ec425aae1d"
+      }
+    },
+    "reader_pages": {
+      "9": {
+        "page_id": "p9",
+        "review_links": [
+          "https://www.youtube.com/watch?v=HmZTGjG021Q&t=411s"
+        ]
+      },
+      "10": {
+        "page_id": "p10",
+        "review_links": [
+          "https://www.youtube.com/watch?v=HmZTGjG021Q&t=441s"
+        ]
+      },
+      "11": {
+        "page_id": "p11",
+        "review_links": [
+          "https://www.youtube.com/watch?v=HmZTGjG021Q&t=522s"
+        ]
+      },
+      "12": {
+        "page_id": "p12",
+        "review_links": [
+          "https://www.youtube.com/watch?v=HmZTGjG021Q&t=554s"
+        ]
+      },
+      "13": {
+        "page_id": "sources",
+        "review_links": [
+          "https://www.youtube.com/watch?v=HmZTGjG021Q&t=411s",
+          "https://www.youtube.com/watch?v=HmZTGjG021Q&t=441s",
+          "https://www.youtube.com/watch?v=HmZTGjG021Q&t=522s",
+          "https://www.youtube.com/watch?v=HmZTGjG021Q&t=554s"
+        ]
+      }
+    }
+  }
 }

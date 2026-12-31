@@ -272,12 +272,12 @@
           "observation": "The new third entry starts at 0.0% in this session."
         }
       ],
-      "scope": "Unverified — The picker and blank entry were reproduced. The two elevator assignments were reviewed from captions only.",
+      "scope": "Unverified — The simulator shows the picker and blank entry. The later video view covers one entry only and cannot confirm both assignments.",
       "lesson": [
         "The third and fourth variables follow the same switch pattern. Change the trim field to Trim Elevator for both.",
         "Read the columns across each pair",
         "For KNF ELE RT the video uses SB middle. For KNF ELE LT it uses SB down. Both use 0.5% increments. The presenter corrects the unit to percent near 05:45.",
-        "An elevator entry that still names Trim Aileron can respond to the wrong control. Check the trim label independently of the variable name."
+        "At 05:54 Var4 shows a stored value of 0.0% and an action labeled Trim Elevator with 0.5 highlighted. The latter is the edit step. Check the action label separately from the variable name. A different trim can affect the wrong entry."
       ]
     },
     {
@@ -608,12 +608,12 @@
           "observation": "SB up is selected here before inversion. This is the opposite of the final example."
         }
       ],
-      "scope": "Unverified — The simulator shows the selection before inversion only. The two final conditions and their behavior were not tested.",
+      "scope": "Unverified — The simulator shows the selection before inversion. The video still does not show a transition. Neither final condition was tested.",
       "lesson": [
         "The optional switch condition controls whether the correction contributes. Repurpose controls which value a trim edits.",
         "Read the exclamation mark",
         "At 20:22 the video shows Invert. The presenter describes !SB↑ as every position except up. In the optional arrangement, up excludes the correction and the other two positions include it. Review both Free mixes separately.",
-        "With Always on, returning the trims to ordinary use does not remove stored corrections. The presenter discusses both choices. Neither is a universal default for every model."
+        "At 20:31 Weight and Curve each show Always on under Actions. The mix has a separate condition near its name. At 21:20 both RUD rows look dim, but the graph belongs to the highlighted Throttle row. Its label cannot establish the state of either RUD mix. Stored corrections can persist when trims return to ordinary use."
       ]
     },
     {
@@ -635,9 +635,72 @@
       "lesson": [
         "The closing remarks add no further setup. Use the chapter links to compare the lesson with this simulator walkthrough.",
         "What the evidence covers",
-        "All 161 visible English cues were reviewed. Playback samples at 06:02, 10:19 and 20:22 confirm the variable list, three-point curve and Invert menu. The player shows 22:04, one second shorter than the catalog.",
+        "All 161 English cues were reviewed. The original three video checks at 06:02, 10:19 and 20:22 cover the variable list, curve and Invert menu. Four additional samples include a partially obscured editor. The player shows 22:04, one second shorter than the catalog.",
         "The 30 images are native simulator displays from an isolated practice model. The coverage table records the source intervals and the limits of each illustration."
       ]
     }
-  ]
+  ],
+  "caption_review": {
+    "source": "https://www.youtube.com/watch?v=fACGOjBpt3c",
+    "caption_rows": 161,
+    "distinct_start_times": 161,
+    "scope": "English captions and selected playback observations. Seek times are approximate. The original simulator images are unchanged. No independent audio or hardware verification.",
+    "playback_rechecks": [
+      {
+        "seconds": 354,
+        "url": "https://www.youtube.com/watch?v=fACGOjBpt3c&t=354s",
+        "observation": "Var4 displays 0.0%. The Trim Elevator action highlights an increment of 0.5."
+      },
+      {
+        "seconds": 646,
+        "url": "https://www.youtube.com/watch?v=fACGOjBpt3c&t=646s",
+        "observation": "The point list is partly obscured. The source menu cannot be verified."
+      },
+      {
+        "seconds": 1231,
+        "url": "https://www.youtube.com/watch?v=fACGOjBpt3c&t=1231s",
+        "observation": "A separate mix condition appears above two Always on action labels."
+      },
+      {
+        "seconds": 1280,
+        "url": "https://www.youtube.com/watch?v=fACGOjBpt3c&t=1280s",
+        "observation": "Throttle is selected while both lower RUD rows appear dim. No transition can be confirmed."
+      }
+    ],
+    "manual_sources": {
+      "https://ethos-doc.frsky-rc.com/model-setup/variables-vars/": {
+        "modified": "Tue, 29 Dec 2026 10:17:29 GMT",
+        "sha256": "a7296f8d0b50a230c8f01cc5e4b9267019628d6e9dd4af4d7d6061ce9e882cfe"
+      },
+      "https://ethos-doc.frsky-rc.com/model-setup/mixes/": {
+        "modified": "Tue, 29 Dec 2026 10:17:29 GMT",
+        "sha256": "1b7c8fdee61776122c94a401bd3f380247c09da4b17dfdba40ff24974f570745"
+      },
+      "https://ethos-doc.frsky-rc.com/model-setup/curves/": {
+        "modified": "Tue, 29 Dec 2026 10:17:33 GMT",
+        "sha256": "30ff5ca278be01a3c2644d7fe9ba43e04c489f4a1078d0e0dc4140afc9f99d9a"
+      }
+    },
+    "reader_pages": {
+      "5": {
+        "page_id": "p5",
+        "review_links": [
+          "https://www.youtube.com/watch?v=fACGOjBpt3c&t=354s"
+        ]
+      },
+      "15": {
+        "page_id": "p15",
+        "review_links": [
+          "https://www.youtube.com/watch?v=fACGOjBpt3c&t=1231s",
+          "https://www.youtube.com/watch?v=fACGOjBpt3c&t=1280s"
+        ]
+      },
+      "16": {
+        "page_id": "sources",
+        "review_links": [
+          "https://www.youtube.com/watch?v=fACGOjBpt3c&t=646s"
+        ]
+      }
+    }
+  }
 }
