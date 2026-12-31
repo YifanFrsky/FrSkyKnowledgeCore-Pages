@@ -528,7 +528,8 @@
       "video": "https://www.youtube.com/watch?v=LFZJFldGAvI&t=372s",
       "manual": [
         "https://ethos-doc.frsky-rc.com/model-setup/mixes/#reverse",
-        "https://ethos-doc.frsky-rc.com/model-setup/channels/#direction"
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#direction",
+        "https://ethos-doc.frsky-rc.com/model-setup/curves/#easy-mode-on"
       ],
       "displays": [
         {
@@ -547,7 +548,7 @@
         "Compare ordinary aileron movement with the extra movement contributed by the switch. They answer different questions.",
         "Check the contribution in isolation",
         "With the switch up the added amount should be zero. With the stick centered compare the middle and full positions. In the video ordinary roll moves the surfaces oppositely, while the added spoiler command raises both.",
-        "At 07:29 the presenter sets the middle point to zero for full-only use. At 07:56 he corrects the affected output inside SPOILERS. Changing a channel direction would also affect other contributions."
+        "At 07:29 the middle point is zero for full-only use. The 07:56 correction is local to SPOILERS. Reversing a channel would affect other mixes too. At 08:10 the presenter corrects the point number. With three points, the middle and end heights are independent. With two, the straight line fixes the middle reading."
       ]
     },
     {
@@ -850,7 +851,7 @@
         "The presenter recommends Slow → Curve → Weight for both paths. Verify the sequence before interpreting the output display.",
         "Why the same number can look different",
         "The manual gives a useful timing check. With Slow first at two seconds and Weight at 50%, a full input sweep takes four seconds. Placing Weight first reduces the change seen by Slow and the example takes two seconds.",
-        "At 12:16 the video shows Curve above Weight and the first destination. The upper row is outside that frame. The complete order comes from the captions and manual."
+        "At 12:02 the list is still changing. In the wider view around 12:15, Slow comes first, then Curve, then Weight. Curve has moved above Weight. At 12:16, only the lower pair is clear. These views establish the on-screen order only."
       ]
     },
     {
@@ -921,5 +922,59 @@
         "The source frames were sampled. No independent audio review, hardware test or flight validation was performed. The offline edition contains only original text and simulator displays."
       ]
     }
-  ]
+  ],
+  "caption_review": {
+    "source": "https://www.youtube.com/watch?v=LFZJFldGAvI",
+    "caption_rows": 105,
+    "distinct_start_times": 105,
+    "scope": "English caption context and selected video frames. No independent audio or physical test. The existing X20RS illustrations are unchanged.",
+    "playback_rechecks": [
+      {
+        "seconds": 735,
+        "url": "https://www.youtube.com/watch?v=LFZJFldGAvI&t=735s",
+        "observation": "The wider view around 12:15 shows Slow, Curve and Weight in that order. The narrower 12:16 observation only captured Curve above Weight."
+      }
+    ],
+    "manual_sources": {
+      "https://ethos-doc.frsky-rc.com/model-setup/mixes/": {
+        "sha256": "1b7c8fdee61776122c94a401bd3f380247c09da4b17dfdba40ff24974f570745",
+        "modified": "Tue, 29 Dec 2026 10:17:29 GMT"
+      },
+      "https://ethos-doc.frsky-rc.com/model-setup/channels/": {
+        "sha256": "9bf59314ac510b9582dbb3ab0798c058e5ddb2a31dd40dd12771d94f5a942f5d",
+        "modified": "Tue, 29 Dec 2026 10:17:29 GMT"
+      },
+      "https://ethos-doc.frsky-rc.com/model-setup/curves/": {
+        "sha256": "30ff5ca278be01a3c2644d7fe9ba43e04c489f4a1078d0e0dc4140afc9f99d9a",
+        "modified": "Tue, 29 Dec 2026 10:17:33 GMT"
+      },
+      "https://ethos-doc.frsky-rc.com/model-setup/variables-vars/": {
+        "sha256": "a7296f8d0b50a230c8f01cc5e4b9267019628d6e9dd4af4d7d6061ce9e882cfe",
+        "modified": "Tue, 29 Dec 2026 10:17:29 GMT"
+      },
+      "https://ethos-doc.frsky-rc.com/model-setup/trims/": {
+        "sha256": "cd0a497626a9ba0d651bbf5fb095c2c863c1206bc52eebe379a42a4cf556b339",
+        "modified": "Tue, 29 Dec 2026 10:17:33 GMT"
+      },
+      "https://ethos-doc.frsky-rc.com/user-interface-and-navigation/editing-controls/": {
+        "sha256": "46d6b142f71c2ee31cf940552e774703af1ba6690f4a27a520d8967063749946",
+        "modified": "Tue, 29 Dec 2026 10:17:13 GMT"
+      }
+    },
+    "reader_pages": {
+      "13": {
+        "page_id": "p13",
+        "review_links": [
+          "https://www.youtube.com/watch?v=LFZJFldGAvI&t=490s"
+        ]
+      },
+      "21": {
+        "page_id": "p21",
+        "review_links": [
+          "https://www.youtube.com/watch?v=LFZJFldGAvI&t=722s",
+          "https://www.youtube.com/watch?v=LFZJFldGAvI&t=735s"
+        ]
+      }
+    }
+  }
 }

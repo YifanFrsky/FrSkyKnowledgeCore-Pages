@@ -808,7 +808,7 @@
       "page": 8,
       "topic": "Quarter and half travel",
       "scope": "explained",
-      "review": "Pages 8–9 separate the high, low and unchanged cases. Each simulated change has before and after captures."
+      "review": "Pages 8–9 separate the high, low and unchanged cases. Each simulated change has before and after captures. The second numbered row is selected at quarter travel."
     },
     {
       "seconds": 266,
@@ -816,7 +816,7 @@
       "page": 9,
       "topic": "Alignment and three quarters",
       "scope": "explained",
-      "review": "At 4:35 the presenter discusses three quarters. At 4:43 and 4:47 row 4 is selected at X +50%, Y +42.3%. Page 9 labels the separate X20RS example."
+      "review": "At 4:35 the presenter discusses three quarters. At 4:43 and 4:47 row 4 is selected at X +50%, Y +42.3%. Page 9 labels the separate X20RS example. The selected row is still 2. Its Y value has changed."
     },
     {
       "seconds": 287,
@@ -929,5 +929,51 @@
       ],
       "detail": "A command of Y = 0% is halfway along the signed scale. It does not establish half of maximum RPM or thrust. Linkage and carburetor response vary. Neither the lesson nor our simulator check provides a measured conversion from curve output to engine speed."
     }
-  ]
+  ],
+  "caption_review": {
+    "source": "https://www.youtube.com/watch?v=5VQJaPcrJds",
+    "caption_rows": 63,
+    "distinct_start_times": 63,
+    "scope": "English caption context and selected video frames. No independent audio or physical test. The existing X20RS illustrations are unchanged.",
+    "playback_rechecks": [
+      {
+        "seconds": 240,
+        "url": "https://www.youtube.com/watch?v=5VQJaPcrJds&t=240s",
+        "observation": "The second numbered row is selected at quarter travel."
+      },
+      {
+        "seconds": 265,
+        "url": "https://www.youtube.com/watch?v=5VQJaPcrJds&t=265s",
+        "observation": "The selected row is still 2. Its Y value has changed."
+      }
+    ],
+    "manual_sources": {
+      "https://ethos-doc.frsky-rc.com/model-setup/curves/": {
+        "sha256": "30ff5ca278be01a3c2644d7fe9ba43e04c489f4a1078d0e0dc4140afc9f99d9a",
+        "modified": "Tue, 29 Dec 2026 10:17:33 GMT"
+      },
+      "https://ethos-doc.frsky-rc.com/model-setup/mixes/": {
+        "sha256": "1b7c8fdee61776122c94a401bd3f380247c09da4b17dfdba40ff24974f570745",
+        "modified": "Tue, 29 Dec 2026 10:17:13 GMT"
+      }
+    },
+    "reader_pages": {
+      "8": {
+        "page_id": "quarter",
+        "review_links": [
+          "https://www.youtube.com/watch?v=5VQJaPcrJds&t=231s"
+        ]
+      },
+      "9": {
+        "page_id": "upper",
+        "review_links": [
+          "https://www.youtube.com/watch?v=5VQJaPcrJds&t=265s"
+        ]
+      },
+      "20": {
+        "page_id": "sources",
+        "review_links": []
+      }
+    }
+  }
 }

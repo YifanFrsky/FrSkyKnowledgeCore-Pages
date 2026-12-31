@@ -30,7 +30,7 @@
     [
       482,
       "Airspeed / build",
-      131
+      132
     ],
     [
       1500,
@@ -279,7 +279,7 @@
       "lesson": [
         "Set the interval between reminders separately from the initial wait.",
         "Give the alert a single meaning",
-        "In the build, change Repeat to five seconds. At 05:01 add Play file to Sequence and select a short brake-on announcement. There is no separate release announcement in this example.",
+        "In the build, Repeat is five seconds. At 05:01 the presenter adds Play file to Sequence for the active reminder only. At 05:10 he is unsure whether the pack included that recording. If the file is missing, check its name and voice pack. The logic indicator can still be correct.",
         "For a local test check the active condition before enabling State. Around 05:23–05:41 compare first activation, the next reminder and release. If it speaks immediately, check for Always on or the raw slider."
       ]
     },
@@ -312,7 +312,7 @@
       "lesson": [
         "One demonstration knob stands in for a changing speed. The same reading feeds an automatic announcement and two manual requests.",
         "Listen for which value was requested",
-        "At 06:33 a tap requests the maximum, 102 in this run. At 06:45 holding and releasing requests the current reading, then 44. At 06:54 the automatic example needs gear down, flaps deployed and sufficient speed.",
+        "In this lesson a tap requests the peak (102 at 06:33). Holding and releasing requests the live reading (44 at 06:45). These assignments belong to this example. At 06:54 the automatic announcement depends on gear down, flaps deployed and sufficient speed.",
         "The demo repeats about every three seconds and stops below 15 mph. At 07:42 the presenter contrasts airspeed with GPS ground speed. A direct headwind can make ground speed lower even at steady airspeed."
       ]
     },
@@ -328,7 +328,9 @@
       "manual": [
         "https://ethos-doc.frsky-rc.com/model-setup/telemetry/#discover-new-sensors",
         "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#a-x_2",
-        "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#logic-switches-use-with-telemetry"
+        "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#logic-switches-use-with-telemetry",
+        "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#name",
+        "https://ethos-doc.frsky-rc.com/user-interface-and-navigation/editing-controls/#virtual-keyboard"
       ],
       "displays": [
         {
@@ -347,7 +349,7 @@
         "Start with the correct telemetry source. A plausible number alone cannot distinguish ground speed from airspeed.",
         "Check the source before setting a threshold",
         "The lesson starts with simulated telemetry. For an actual sensor, check Telemetry › Discover new sensors, identify the intended airspeed entry and inspect its unit. Do not substitute a similarly named GPS field.",
-        "At 09:55 create an A > X comparison using the airspeed reading. Name it for the question it answers, such as Above speed. Keep the action separate until this one comparison makes sense."
+        "At 09:06 the presenter scrolls for more symbols in the name editor. A comparison sign in Name only labels the row. Check Function and Value separately. At 09:55 the comparison is A > X with Airspeed as the source."
       ]
     },
     {
@@ -362,7 +364,8 @@
       "manual": [
         "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#delay-before-active",
         "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#delay-before-inactive",
-        "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#and"
+        "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#and",
+        "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#a-x_2"
       ],
       "displays": [
         {
@@ -378,9 +381,9 @@
       ],
       "scope": "Unverified — The precise suggested filter interval is unclear. The four-second brake delay belongs to a different exercise.",
       "lesson": [
-        "At 10:19 the source video displays Airspeed > 15 mph. The English captions give 50 in this passage.",
+        "At 10:19 and again around 10:22, the video editor shows Airspeed > 15 mph. Nearby captions suggest 50 or a comparison in the opposite direction.",
         "Use the displayed example",
-        "The 15 mph field agrees with the earlier stopping demonstration. Use 15 only to reproduce the simulated comparison. If your source shows a different unit, resolve that difference first.",
+        "Read Function and Value together. The screen shows greater than and 15 mph, consistent with the earlier demonstration. Check units before comparing numbers. The delay is still being edited at 10:22, so this frame cannot establish its final value.",
         "From 10:20 the presenter discusses filtering brief excursions. Delay before active postpones a new true state. Delay before inactive keeps an existing true state through a short dip."
       ]
     },
@@ -496,7 +499,8 @@
       "video": "https://www.youtube.com/watch?v=wMA0JGpzqi4&t=973s",
       "manual": [
         "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#edge",
-        "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#pulse-option"
+        "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#pulse-option",
+        "https://ethos-doc.frsky-rc.com/user-interface-and-navigation/editing-controls/#virtual-keyboard"
       ],
       "displays": [
         {
@@ -512,7 +516,7 @@
       ],
       "scope": "Unverified — The picker confirms SH↓. The completed short window and exact boundary behavior were not measured in this session.",
       "lesson": [
-        "Create a new Edge switch named Max Airspeed. Choose the pressed position of the momentary control as Trigger ON condition.",
+        "Name the new Edge switch Max Airspeed. At 16:54 the presenter moves the cursor and deletes a typo. Only the label changes. For Trigger ON condition, choose the pressed position of the momentary control.",
         "Set the short window",
         "Set During from 0.0 to 0.4 seconds for the quick request. Press and release promptly. A longer hold should fail this short window. Edge produces a brief event for a one-time action.",
         "During describes the input gesture. Duration describes the resulting pulse. Increasing Duration is not how to distinguish a long hold from a tap."
@@ -564,7 +568,8 @@
       "manual": [
         "https://ethos-doc.frsky-rc.com/configure-screens/standard-widgets/#value",
         "https://ethos-doc.frsky-rc.com/user-interface-and-navigation/editing-controls/#sensor-options",
-        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#active-condition"
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#active-condition",
+        "https://ethos-doc.frsky-rc.com/configure-screens/standard-widgets/#minmax-value"
       ],
       "displays": [
         {
@@ -582,8 +587,8 @@
       "lesson": [
         "Add a second one-time audio action gated by Current Airspeed. Select the live reading without the Max modifier.",
         "Compare the two readings on screen",
-        "At 22:43 the presenter replaces a Timer 3 home slot with a Value widget. Select the same live source or its maximum variant. Use an unmistakable label for each.",
-        "At 23:50 silence the automatic action. Raise the simulated value and lower it again. A tap should recall the peak, while a hold and release should report the newer reading. The video illustrates a peak of 102 and later readings of 21 and 39."
+        "At 22:43 a Value widget replaces Timer 3. At 23:24 the presenter backs out of the sensor editor and chooses Configure widget. At 23:36 it shows Airspeed. He leaves the live reading visible even though Max is available. A peak request can therefore differ from the display.",
+        "At 23:50 the automatic announcement is silenced. After a simulated rise and fall, a tap recalls the peak and a hold followed by release requests the current value. The example peak is 102. Later readings are 21 and 39."
       ]
     },
     {
@@ -619,7 +624,7 @@
         "The demonstration uses two short vibrations near halfway and one longer vibration near one quarter. Work only with a disconnected simulator.",
         "Find halfway on a signed scale",
         "At 25:36 start a logic switch using A ~ X and select Throttle. On a −100% to +100% input scale the middle is 0%. Approximate equality allows a small neighborhood around the chosen value.",
-        "At 27:00 set Delay before inactive to 0.4 s. Briefly leaving and returning to the neighborhood can then keep one event active instead of starting several alerts."
+        "The decimal in the 27:06 caption is unclear. At 27:34 the explanation gives four tenths of a second. The 0.4 s Delay before inactive keeps the condition true through a brief departure from the range. Pattern determines the vibration separately."
       ]
     },
     {
@@ -634,7 +639,8 @@
       "manual": [
         "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#a-x",
         "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#action-haptic",
-        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#pattern"
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#pattern",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#select-haptic-motors"
       ],
       "displays": [
         {
@@ -653,7 +659,7 @@
         "A quarter of the 200-point span is 50 points above −100%. The second comparison therefore uses −50%.",
         "Give each marker its own response",
         "Keep the same 0.4 s inactive delay. The lesson’s 28:39 frame shows the lower comparison during delay editing. Name the rows Half and Quarter so they remain easy to find.",
-        "At 29:12 add a Haptic special function. Select Half as its active condition. Use a single occurrence for each new entry into the range and choose two short marks in Pattern."
+        "At 29:12 the presenter adds a Haptic action for Half. The example uses one occurrence and two short marks in Pattern. At 30:07–30:33 the discussion turns to Select and Strength. Compare the radio and software version before treating a missing option as a fault."
       ]
     },
     {
@@ -686,7 +692,7 @@
       "lesson": [
         "Add another Haptic action for Quarter. Choose one long mark so the two positions feel different.",
         "Check the mapping in both directions",
-        "Review each condition alongside its pattern. The first pairs Half with two dots. The second pairs Quarter with a dash. The presenter also discusses motor selection and strength in the first action.",
+        "Half uses two dots and Quarter uses a dash. Select identifies the available motors. Strength sets the intensity. The choices shown in figure 17B belong to this X20RS session. Check the model and firmware when comparing another radio.",
         "For an isolated interface check, watch the two logic rows change separately as the input crosses the marks. If a cue repeats near one mark, check the inactive delay and Repeat before widening the comparison."
       ]
     },
@@ -981,9 +987,134 @@
       "lesson": [
         "FrSky RC · Logic Switches Part 2 Demo Builds - FrSky EthOS Instructional Series · wMA0JGpzqi4. Each example includes its demonstration and build.",
         "How to use this guide",
-        "The closing section points back to Part 1. Video links open the original lesson. Manual links describe ETHOS fields. The chapter guide begins at 00:24. coverage.csv maps the English caption review to these pages.",
-        "The 383 caption starts include the closing cue at 49:59. Six selected video frames are logged in sources.json. All 50 illustrations are separate X20RS simulator captures. The last time uses the catalog boundary."
+        "Part 1 covers definitions. The chapter guide starts at 00:24. Video links open the lesson. Manual links explain the fields. The coverage table lists chapter totals and page references.",
+        "The 384 English caption rows have 383 distinct start times. Two begin at 12:48. The last begins at 49:59. The end time uses the catalog boundary. Six original video samples and two later checks are logged separately. All 50 illustrations are X20RS simulator captures."
       ]
     }
-  ]
+  ],
+  "caption_count": {
+    "rows": 384,
+    "distinct_starts": 383,
+    "shared_start_seconds": [
+      768
+    ],
+    "last_start_seconds": 2999
+  },
+  "caption_review": {
+    "source": "https://www.youtube.com/watch?v=wMA0JGpzqi4",
+    "caption_rows": 384,
+    "distinct_start_times": 383,
+    "scope": "English caption context and selected video frames. No independent audio or physical test. The existing X20RS illustrations are unchanged.",
+    "playback_rechecks": [
+      {
+        "seconds": 622,
+        "url": "https://www.youtube.com/watch?v=wMA0JGpzqi4&t=622s",
+        "observation": "The editor shows A > X, Airspeed and 15 mph during an edit. No final delay is established."
+      },
+      {
+        "seconds": 1416,
+        "url": "https://www.youtube.com/watch?v=wMA0JGpzqi4&t=1416s",
+        "observation": "The Value widget shows Airspeed without a visible Max suffix. The explanation identifies the live display."
+      }
+    ],
+    "manual_sources": {
+      "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/": {
+        "sha256": "a937c0792b411578e7a3fe0f8fcf67454a363196c313065538babc3110cfe77b",
+        "modified": "Tue, 29 Dec 2026 10:17:33 GMT"
+      },
+      "https://ethos-doc.frsky-rc.com/model-setup/special-functions/": {
+        "sha256": "9c1944b817e0067896c563ea3b983081a3a27956caf950060c9e5f1c910a704a",
+        "modified": "Tue, 29 Dec 2026 10:17:13 GMT"
+      },
+      "https://ethos-doc.frsky-rc.com/model-setup/telemetry/": {
+        "sha256": "9cb96a1cd2064be62aa45ccc5b77efa15e347d136de848a4944e7d2505f26668",
+        "modified": "Tue, 29 Dec 2026 10:17:33 GMT"
+      },
+      "https://ethos-doc.frsky-rc.com/user-interface-and-navigation/editing-controls/": {
+        "sha256": "46d6b142f71c2ee31cf940552e774703af1ba6690f4a27a520d8967063749946",
+        "modified": "Tue, 29 Dec 2026 10:17:13 GMT"
+      },
+      "https://ethos-doc.frsky-rc.com/configure-screens/standard-widgets/": {
+        "sha256": "81b9bb39d1059bbeb0868a4310a1c08754a3f9726b1bf431b6e02713b2a00afc",
+        "modified": "Tue, 29 Dec 2026 10:17:30 GMT"
+      },
+      "https://ethos-doc.frsky-rc.com/model-setup/channels/": {
+        "sha256": "9bf59314ac510b9582dbb3ab0798c058e5ddb2a31dd40dd12771d94f5a942f5d",
+        "modified": "Tue, 29 Dec 2026 10:17:29 GMT"
+      },
+      "https://ethos-doc.frsky-rc.com/model-setup/edit-model/": {
+        "sha256": "ae4be9c4fd10b3867718a429fa76069538ec4eb118b2b38e26b9977a2ce59756",
+        "modified": "Tue, 29 Dec 2026 10:17:33 GMT"
+      }
+    },
+    "reader_pages": {
+      "5": {
+        "page_id": "p5",
+        "review_links": [
+          "https://www.youtube.com/watch?v=wMA0JGpzqi4&t=310s"
+        ]
+      },
+      "6": {
+        "page_id": "p6",
+        "review_links": [
+          "https://www.youtube.com/watch?v=wMA0JGpzqi4&t=393s",
+          "https://www.youtube.com/watch?v=wMA0JGpzqi4&t=405s"
+        ]
+      },
+      "7": {
+        "page_id": "p7",
+        "review_links": [
+          "https://www.youtube.com/watch?v=wMA0JGpzqi4&t=546s"
+        ]
+      },
+      "8": {
+        "page_id": "p8",
+        "review_links": [
+          "https://www.youtube.com/watch?v=wMA0JGpzqi4&t=622s",
+          "https://www.youtube.com/watch?v=wMA0JGpzqi4&t=627s"
+        ]
+      },
+      "12": {
+        "page_id": "p12",
+        "review_links": [
+          "https://www.youtube.com/watch?v=wMA0JGpzqi4&t=1014s"
+        ]
+      },
+      "14": {
+        "page_id": "p14",
+        "review_links": [
+          "https://www.youtube.com/watch?v=wMA0JGpzqi4&t=1404s",
+          "https://www.youtube.com/watch?v=wMA0JGpzqi4&t=1416s",
+          "https://www.youtube.com/watch?v=wMA0JGpzqi4&t=1420s"
+        ]
+      },
+      "15": {
+        "page_id": "p15",
+        "review_links": [
+          "https://www.youtube.com/watch?v=wMA0JGpzqi4&t=1626s",
+          "https://www.youtube.com/watch?v=wMA0JGpzqi4&t=1654s"
+        ]
+      },
+      "16": {
+        "page_id": "p16",
+        "review_links": [
+          "https://www.youtube.com/watch?v=wMA0JGpzqi4&t=1807s",
+          "https://www.youtube.com/watch?v=wMA0JGpzqi4&t=1833s"
+        ]
+      },
+      "17": {
+        "page_id": "p17",
+        "review_links": [
+          "https://www.youtube.com/watch?v=wMA0JGpzqi4&t=1807s"
+        ]
+      },
+      "26": {
+        "page_id": "sources",
+        "review_links": [
+          "https://www.youtube.com/watch?v=wMA0JGpzqi4&t=768s",
+          "https://www.youtube.com/watch?v=wMA0JGpzqi4&t=2999s"
+        ]
+      }
+    }
+  }
 }
