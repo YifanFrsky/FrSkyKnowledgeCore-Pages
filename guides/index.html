@@ -1,24 +1,156 @@
 <!doctype html><html lang="en"><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Illustrated ETHOS guides | FrSky Knowledge Core</title><style>
-*{box-sizing:border-box}body{font:16px/1.53 system-ui;color:#18394b;margin:0 auto;padding:30px 5%;max-width:1010px}
-a{color:#00665e;text-underline-offset:3px}h1,h2{line-height:1.12;letter-spacing:-.035em}
-h1{font-size:clamp(2rem,5vw,3.2rem);margin:.35em 0}h2{margin:1.35em 0 .4em}
-small{color:#506879;font-weight:600}article{border-top:1px solid #ccdae0;display:grid;
-grid-template-columns:4em 1fr 6em 4em;gap:12px;padding:12px 0;align-items:baseline}
-article a:first-child{font-variant-numeric:tabular-nums;font-weight:bold}p{max-width:77ch}
-aside{border-left:4px solid #ce692b;padding:10px 18px;background:#fff5ec;margin:18px 0}
-nav{margin:14px 0}nav a{display:inline-block;margin-right:18px;font-weight:600}
+*{box-sizing:border-box}
+:root{font:15px/1.5 "Segoe UI",Arial,sans-serif;color:#152c42;background:#f3f6fa;--sea:#006b64;--line:#dce5ec;--mute:#52677d}
+body,h1,h2,p,nav{margin:0}
+[hidden]{display:none!important}
+a{color:var(--sea);text-underline-offset:3px}
+:focus-visible{outline:3px solid #ff9458;outline-offset:3px}
+main,header nav{width:min(1080px,91%);margin:auto}
+header{background:#101e31;color:white}
+header nav,.row,.formats,.links,.label,.filters,.bottom,#formats,.intro,.meta{display:flex;align-items:center}
+header nav,.row,.filters,.bottom,.intro,.meta{justify-content:space-between;gap:15px}
+header nav{min-height:62px}
+header a{font-size:14px;display:flex;align-items:center;color:white;gap:11px;text-decoration:none;font-weight:600}
+header svg{height:30px;width:27px}
+header a:hover,.links a:hover,.read:hover,.bottom a:hover{text-decoration:underline}
+header a:last-child{color:#c7d6e8;font-weight:500}
+.intro{margin:36px 0 24px}
+h1{font-size:clamp(28px,3.25vw,40px);line-height:1.2;letter-spacing:-.04em}
+.intro p{color:var(--mute);margin-top:9px}
+.bundle{display:inline-flex;gap:9px;align-items:center;flex-shrink:0;background:var(--sea);border-radius:8px;font-weight:600;text-decoration:none;color:white;font-size:14px;padding:11px 16px}
+.bundle:hover{background:#075650}
+.bundle svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2}
+button,select,input{font:inherit;color:inherit;cursor:pointer;background:white}
+button{border:0}
+input{cursor:text}
+.search{display:grid;grid-template-columns:1fr minmax(195px,27%);gap:12px}
+.search label{display:flex;align-items:center;color:#506c7b;background:white;border:1px solid #afc4ce;border-radius:9px;gap:10px;padding:0 14px}
+.search svg{width:20px;height:20px;flex-shrink:0}
+.search label:focus-within{box-shadow:0 0 0 3px #117a7926;border-color:var(--sea)}
+input{border:none;outline:0!important;flex:1;min-width:0;font-size:16px;padding:12px 0;color:#162a43}
+input::placeholder{color:#5f7181}
+select{width:100%;padding:10px 14px;border-radius:9px;border:1px solid #afc4ce}
+kbd{font:12px "Segoe UI";border:1px solid var(--line);padding:2px 5px;border-radius:4px}
+.filters{margin-top:12px}
+#formats{gap:24px}
+#formats button{font-size:14px;padding:12px 0;background:none;color:var(--mute);border-bottom:3px solid transparent;font-weight:600}
+#formats button:hover,#reset:hover{color:#004341}
+#formats [aria-pressed=true]{color:var(--sea);border-color:var(--sea)}
+.total{font-size:12px;margin-left:6px;padding:1px 6px;background:#e4eaf1;border-radius:6px}
+[aria-pressed=true] .total{background:#d7eee9}
+.meta{color:var(--mute);font-size:13px}
+#reset{color:var(--sea);background:none;font-weight:600;padding:6px 0}
+#reset:disabled{visibility:hidden}
+#readers{background:white;border:1px solid var(--line);border-radius:0 12px 12px 12px}
+.reader{position:relative;padding:19px 23px;scroll-margin-top:14px}
+.reader:not(:last-child){border-bottom:1px solid var(--line)}
+.reader:hover{background:#fbfdfd}
+.label{font-size:13px;color:var(--mute);gap:10px}
+.kind{font-size:11px;line-height:1.7;font-weight:650;background:#e0f4ee;color:#046556;border-radius:4px;padding:0 7px}
+.kind.overview{color:#5d4993;background:#f0ecfa}
+h2{font-size:20px;line-height:1.3;letter-spacing:-.4px;margin:6px 0 5px;scroll-margin:60px}
+.read{color:#132d46;text-decoration:none}
+.formats{gap:18px;flex-shrink:0;font-size:13px;color:var(--mute);font-variant-numeric:tabular-nums}
+.links{gap:7px}
+.links a{display:inline-flex;justify-content:center;padding:8px 12px;border:1px solid #cddbe2;border-radius:7px;min-width:56px;font-weight:600;text-decoration:none;background:white;color:#1c415a}
+.links a:first-child{background:#e8f6f3;color:#005f55;border-color:#c3e3dc}
+details summary,.primer{font-weight:600;color:var(--sea);font-size:13px;cursor:pointer;width:fit-content;padding:4px 0}
+details summary:hover{text-decoration:underline}
+.primer{display:block}
+.reader details[open]{margin:5px 0}
+.reader small{display:block;color:var(--mute);margin:9px 0}
+.reader nav a,#jump a{display:inline-block;margin:0 18px 10px 0;font-size:14px;font-weight:500}
+article{border-top:1px solid var(--line);display:grid;grid-template-columns:4em 1fr 6em 5em;gap:12px;padding:11px 0;align-items:baseline}
+article a:first-child{font-variant-numeric:tabular-nums;font-weight:600}
+article.hit{background:#fff5d8}
+aside{border-left:3px solid #ce692b;padding:12px 17px;background:#fff5ec;margin:12px 0 0;font-size:14px}
 aside ul{margin:.7em 0 0;padding-left:1.3em}aside li{margin:.4em 0}aside b{color:#523572}
-@media(max-width:650px){article{grid-template-columns:3em 1fr 5em;gap:5px 10px}
-article span{grid-column:2/4}article a:nth-child(3){grid-column:2}body{font-size:15px}}
-@media print{body{font-size:10pt}article{break-inside:avoid;padding:6px}h2{break-after:avoid}}
-</style><body>
-<small>FRSKY KNOWLEDGE CORE &nbsp; / &nbsp; ENGLISH FIELD GUIDES &nbsp; / &nbsp; 31 DEC 2026 UTC</small>
-<h1>Illustrated ETHOS guides</h1>
-<nav><a href="../">← Knowledge Core</a><a href="ETHOS-Illustrated-Guides.zip" download>Download all 41 guides and overviews (ZIP)</a></nav>
-<nav aria-label="Jump to a lesson"><a href="#timers">Five timers</a><a href="#curve">Throttle curve</a><a href="#flaps">Flap flight modes</a><a href="#butterfly-full">Butterfly mix</a><a href="#logs-full">Flight logs</a><a href="#logic1-full">Logic switches I</a><a href="#logic2-full">Logic switches II</a><a href="#sequencer-full">Sequencer</a><a href="#gyro-full">Gyro callouts</a><a href="#shortcuts-full">Shortcuts</a><a href="#checklist-full">Checklist</a><a href="#outputs-full">Outputs</a><a href="#output-full">Limits and center</a><a href="#current-full">Current sensors</a><a href="#flvs-full">FLVS ADV</a><a href="#throttlecut-full">Throttle cut</a><a href="#instant-trim-full">Instant trim</a><a href="#knifeedge-full">Knife edge</a><a href="#gain-full">Gain display</a><a href="#elevator-flaps-full">Elevator to flaps</a><a href="#calibration-full">Calibration</a><a href="#irx4-lite-full">IRX4 Lite</a><a href="#hover-overview">Auto Hover overview</a><a href="#fwtm-full">FWTM overview</a><a href="#nose-wheel-full">Nose wheel steering</a><a href="#one-switch-full">One switch</a><a href="#register-bind-full">Receiver glossary</a><a href="#pgc-versions-full">PGC versions</a><a href="#pgc-display-full">PGC display</a><a href="#gas-glow-full">Gas and glow</a><a href="#differential-terms-full">Differential terms</a><a href="#nfc-switch-full">NFC switch</a><a href="#trainer-terms-full">Trainer terms</a><a href="#rf007-full">VANTAC RF007</a><a href="#trainer-rates-full">Trainer rates</a><a href="#audio-callouts-full">Audio callouts</a><a href="#rates-expo-full">Rates and Expo</a><a href="#button-navigation-full">Button navigation</a><a href="#update-160-full">ETHOS 1.6.0</a><a href="#cnc-tray-full">CNC tray</a><a href="#para-terms-full">Wireless PARA</a></nav>
-<p>These 41 illustrated guides and overviews include 270 linked video sections and 523 PDF pages. The collection uses 838 X20RS simulator captures. Several overviews reuse earlier captures. The PGC and NFC overviews also include nine details from product manuals. Select a time to open the video, a page to read the guide or a manual link to check a control.</p>
+.reader p,.scope p{margin:10px 0;font-size:14px}
+#empty{text-align:center;padding:46px 16px}
+.scope{padding:14px 0 6px;max-width:86ch;color:#3c556b}
+.scope summary{font-size:14px}
+.bottom{margin:10px 0 30px;padding:16px 0 0;border-top:1px solid var(--line);font-size:13px;color:var(--mute)}
+.bottom a{text-decoration:none;font-weight:600}
+@media(max-width:800px){
+ .intro{align-items:flex-start;flex-direction:column;gap:13px;margin:24px 0 18px}
+ .intro p{font-size:14px}.bundle{padding:8px 13px;font-size:13px}
+ .formats{gap:10px}.reader{padding:18px}
+ .links a{padding:7px 10px;min-width:50px}
+ .row{align-items:flex-start}
+ .label{font-size:12px}
+ h2{font-size:18px}kbd{display:none}
+}
+@media(max-width:680px){
+ main,header nav{width:calc(100% - 32px)}
+ header a{font-size:13px;gap:7px}header nav{min-height:54px}
+ header svg{width:20px}
+ header a:last-child{font-size:12px}
+ h1{font-size:27px}
+ .search{grid-template-columns:1fr;gap:9px}
+ .search label{padding:0 10px}
+ .search input{font-size:16px}
+ select{font-size:16px;padding:9px}
+ .filters{align-items:stretch;flex-direction:column;gap:0;margin-top:6px}
+ #formats{gap:0;justify-content:space-between;border-bottom:1px solid var(--line)}
+ #formats button{font-size:13px}
+ .total{margin-left:4px;padding:1px 5px}
+ .meta{min-height:37px;font-size:13px}
+ #readers{border-radius:11px}
+ .row{flex-direction:column;gap:6px}
+ .reader{padding:15px}
+ .formats{flex-direction:row-reverse;justify-content:space-between;width:100%;margin-bottom:5px}
+ .links a{padding:9px 10px}
+ article{grid-template-columns:3em minmax(0,1fr) 5em;gap:6px 9px;font-size:14px}
+ article span{grid-column:2/4}article a:nth-child(3){grid-column:2}
+ .reader details summary,.primer{padding:8px 0}
+ .bottom{flex-wrap:wrap}
+}
+@media(max-width:365px){header svg,.length,.total{display:none}main,header nav{width:calc(100% - 22px)}.links{gap:10px}.intro{margin-top:18px}.label{font-size:11px}}
+@media print{
+ :root{font-size:10pt;background:white}
+ header,#controls,.bundle,.bottom,.links{display:none}
+ main{width:100%}
+ article{break-inside:avoid;padding:6px}
+ h2,.row{break-after:avoid}
+}
+@media screen and (min-height:670px){
+ #controls{position:sticky;top:0;z-index:2;padding-top:10px;background:#f3f6fa;box-shadow:0 1px 0 #dce5ec}
+ .intro{margin-bottom:14px}
+ .reader{scroll-margin-top:138px}
+ input{scroll-margin-top:20px}
+}
+@media screen and (min-height:670px) and (max-width:680px){
+ #controls{position:static;padding-top:2px;box-shadow:none}
+ #controls .search{grid-template-columns:minmax(0,1fr)}
+ .reader{scroll-margin-top:10px}
+}
+#return{position:fixed;right:13px;bottom:14px;color:white;background:#132d46;border-radius:50%;width:42px;height:42px;align-items:center;justify-content:center;text-decoration:none;box-shadow:0 4px 12px #152c4230;font-size:22px;z-index:4;display:none}
+@media screen and (max-width:680px),screen and (max-height:669px){#return{display:flex}}
+@media print{#return{display:none}}
+</style>
+<body id="top">
+<header><nav><a href="../"><svg viewBox="0 0 42 44" width="38" height="40" aria-hidden="true"><path fill="#fd773d" d="M1 11 21 1l20 10-20 10zM1 18l20 10 20-10v7L21 35 1 25z"/><path fill="#fff" d="m1 32 8 4v7l-8-4zm40 0-8 4v7l8-4z"/></svg> FrSky Knowledge Core</a><a href="../#video">Video tutorials →</a></nav></header>
+<main>
+<div class="intro">
+ <div><h1>Illustrated ETHOS guides</h1>
+ <p>27 guides and 14 overviews with 270 linked video sections and 523 PDF pages.</p></div>
+ <a class="bundle" href="ETHOS-Illustrated-Guides.zip" download><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v13m-5-5 5 5 5-5M3 16v5h18v-5"/></svg>Download all 41 (ZIP)</a>
+</div>
+<div id="controls" hidden>
+ <div class="search">
+  <label><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input type="search" id="query" aria-label="Search titles, sections and timestamps" placeholder="Find a guide or section" autocomplete="off"><kbd>Ctrl K</kbd></label>
+  <select id="topic" aria-label="Topic"><option value="">All topics</option></select>
+ </div>
+ <div class="filters">
+  <div id="formats" role="group" aria-label="Filter by format"><button value="All">All</button><button value="Guide">Guides</button><button value="Overview">Overviews</button></div>
+  <div class="meta"><button id="reset">Clear filters</button><span id="status" role="status"></span></div>
+ </div>
+</div>
+<nav id="jump" aria-label="Jump to a lesson"><a href="#timers">Five timers</a><a href="#curve">Throttle curve</a><a href="#flaps">Flap flight modes</a><a href="#butterfly-full">Butterfly mix</a><a href="#logs-full">Flight logs</a><a href="#logic1-full">Logic switches I</a><a href="#logic2-full">Logic switches II</a><a href="#sequencer-full">Sequencer</a><a href="#gyro-full">Gyro callouts</a><a href="#shortcuts-full">Shortcuts</a><a href="#checklist-full">Checklist</a><a href="#outputs-full">Outputs</a><a href="#output-full">Limits and center</a><a href="#current-full">Current sensors</a><a href="#flvs-full">FLVS ADV</a><a href="#throttlecut-full">Throttle cut</a><a href="#instant-trim-full">Instant trim</a><a href="#knifeedge-full">Knife edge</a><a href="#gain-full">Gain display</a><a href="#elevator-flaps-full">Elevator to flaps</a><a href="#calibration-full">Calibration</a><a href="#irx4-lite-full">IRX4 Lite</a><a href="#hover-overview">Auto Hover overview</a><a href="#fwtm-full">FWTM overview</a><a href="#nose-wheel-full">Nose wheel steering</a><a href="#one-switch-full">One switch</a><a href="#register-bind-full">Receiver glossary</a><a href="#pgc-versions-full">PGC versions</a><a href="#pgc-display-full">PGC display</a><a href="#gas-glow-full">Gas and glow</a><a href="#differential-terms-full">Differential terms</a><a href="#nfc-switch-full">NFC switch</a><a href="#trainer-terms-full">Trainer terms</a><a href="#rf007-full">VANTAC RF007</a><a href="#trainer-rates-full">Trainer rates</a><a href="#audio-callouts-full">Audio callouts</a><a href="#rates-expo-full">Rates and Expo</a><a href="#button-navigation-full">Button navigation</a><a href="#update-160-full">ETHOS 1.6.0</a><a href="#cnc-tray-full">CNC tray</a><a href="#para-terms-full">Wireless PARA</a></nav>
+<div id="readers">
+<p id="empty" hidden>No titles match these filters. Try a shorter phrase or clear the filters.</p>
 <h2 id="timers">Five timers in ETHOS</h2>
 <small>11 chapters · 215 caption entries · 20 pages · 37 X20RS captures</small>
 <nav><a href="timer-full/index.html">Illustrated guide</a><a href="timer-full/timer-full.pdf">PDF</a>
@@ -441,4 +573,138 @@ article span{grid-column:2/4}article a:nth-child(3){grid-column:2}body{font-size
 <h2 id="para-terms-full">Wireless PARA in ETHOS</h2><small>2 pages · 23 caption entries classified · 2 reused simulator images</small><nav><a href="para-terms-full/index.html">Read overview</a><a href="para-terms-full/para-terms-full.pdf">PDF</a><a href="para-terms-full/sources.json">Sources</a><a href="para-terms-full/coverage.csv">Topic index</a><a href="para-terms-full.zip" download>Offline ZIP</a></nav><article><a href="https://www.youtube.com/watch?v=s3q8dvd1hfo&amp;t=33s">00:33</a><span>Wireless and the two speed labels</span><a href="para-terms-full/index.html#start">p. 1</a><a href="https://ethos-doc.frsky-rc.com/model-setup/trainer/#bluetooth">Manual</a></article>
 <article><a href="https://www.youtube.com/watch?v=s3q8dvd1hfo&amp;t=64s">01:04</a><span>Trainer roles and radio identity</span><a href="para-terms-full/index.html#sources">p. 2</a><a href="https://ethos-doc.frsky-rc.com/model-setup/trainer/#trainer">Manual</a></article>
 <aside>Historical terminology only. Reviewers classified 23 captions in four chapters and the opening, with five frame samples. Two earlier simulator illustrations. No hardware, connection, performance or current compatibility check.</aside>
-<h2>What the review covers</h2><p>Reviewers classified 4,642 English caption entries across 35 videos, including repeats, exclusions and inconclusive items. The Auto Hover overview uses a separate chapter index and adds no reviewed captions. The PGC display and Differential glossaries use topic screening of 244 and 106 caption starts respectively. The Rates and Expo overview and the ETHOS 1.6.0 guide use condensed contextual reviews of 234 and 284 entries respectively. The CNC tray guide uses product and video images without captions. These reviews are separate from the classified count. The linked ETHOS manual explains the relevant screens. Visual review was sampled. Narration was not independently verified. See each guide for its scope and Unverified notes.</p><p>The X20RS simulator captures come from isolated ETHOS 26.2.2 EU simulations. The flight log exercise also checks a synthetic file in FrSky Suite 2.0.2. No physical radio, receiver or aircraft performance was tested.</p><p>The guides and PDFs work offline. Video timestamps and the English manual require an internet connection.</p></body></html>
+</div>
+<details class="scope"><summary>What the review covers</summary>
+<p>These 41 illustrated guides and overviews include 270 linked video sections and 523 PDF pages. The collection uses 838 X20RS simulator captures. Several overviews reuse earlier captures. The PGC and NFC overviews also include nine details from product manuals. Select a time to open the video, a page to read the guide or a manual link to check a control.</p>
+<p>Reviewers classified 4,642 English caption entries across 35 videos, including repeats, exclusions and inconclusive items. The Auto Hover overview uses a separate chapter index and adds no reviewed captions. The PGC display and Differential glossaries use topic screening of 244 and 106 caption starts respectively. The Rates and Expo overview and the ETHOS 1.6.0 guide use condensed contextual reviews of 234 and 284 entries respectively. The CNC tray guide uses product and video images without captions. These reviews are separate from the classified count. The linked ETHOS manual explains the relevant screens. Visual review was sampled. Narration was not independently verified. See each guide for its scope and Unverified notes.</p><p>The X20RS simulator captures come from isolated ETHOS 26.2.2 EU simulations. The flight log exercise also checks a synthetic file in FrSky Suite 2.0.2. No physical radio, receiver or aircraft performance was tested.</p><p>The guides and PDFs work offline. Video timestamps and the English manual require an internet connection.</p></details>
+<a id="return" hidden href="#top" aria-label="Back to filters">↑</a>
+<div class="bottom"><a href="../">← Knowledge Core</a><span>English edition · 31 Dec 2026 UTC</span><a href="#top">Back to top ↑</a></div>
+</main>
+<script>
+// Enhance the existing chapter index. Without JavaScript all sections and links remain available.
+const topics={
+ 'Navigation & basics':'timers shortcuts-full button-navigation-full checklist-full calibration-full throttlecut-full',
+ 'Switches & audio':'logic1-full logic2-full gyro-full one-switch-full audio-callouts-full',
+ 'Mixes & outputs':'curve flaps butterfly-full sequencer-full outputs-full output-full instant-trim-full knifeedge-full gain-full elevator-flaps-full hover-overview nose-wheel-full differential-terms-full rates-expo-full',
+ 'Telemetry & logs':'logs-full current-full flvs-full',
+ 'Radios & accessories':'irx4-lite-full register-bind-full pgc-versions-full pgc-display-full gas-glow-full nfc-switch-full rf007-full cnc-tray-full update-160-full',
+ 'Trainer':'fwtm-full trainer-terms-full trainer-rates-full para-terms-full'
+};
+const overviews=new Set(["hover-overview", "irx4-lite-full", "fwtm-full", "register-bind-full", "pgc-versions-full", "pgc-display-full", "gas-glow-full", "differential-terms-full", "nfc-switch-full", "trainer-terms-full", "rf007-full", "trainer-rates-full", "rates-expo-full", "para-terms-full"]);
+const byId=id=>document.getElementById(id);
+const node=(tag,cls='',text='')=>{
+ const el=document.createElement(tag);
+ el.className=cls;
+ el.textContent=text;
+ return el;
+};
+const clean=s=>s.normalize('NFKC').toLowerCase().replace(/[\s_‐‑–—-]+/g,'');
+const query=byId('query'),topic=byId('topic'),list=byId('readers');
+const counts=new Map([['All',0],['Guide',0],['Overview',0]]);
+const catalog=Array.from(list.querySelectorAll('h2[id]'),h=>{
+ const name=h.textContent,id=h.id,topicName=Object.keys(topics).find(t=>topics[t].split(' ').includes(id))||'Other';
+ const kind=overviews.has(id)?'Overview':'Guide',section=node('section','reader');
+ counts.set(kind,counts.get(kind)+1);
+ counts.set('All',counts.get('All')+1);
+ section.setAttribute('aria-labelledby',id);
+ h.before(section);
+ section.append(h);
+ while(section.nextSibling&&section.nextSibling.tagName!=='H2')section.append(section.nextSibling);
+ const details=node('details'),nav=section.querySelector('nav'),info=section.querySelector('small');
+ const actions=node('div','formats'),mainLink=nav.querySelector('a'),pdf=nav.querySelector('a[href$=".pdf"]'),zip=nav.querySelector('a[href$=".zip"]');
+ const title=node('a','read',name);title.href=mainLink.getAttribute('href');h.replaceChildren(title);
+ const chapters=Array.from(section.querySelectorAll('article'));
+ const pageLabel=info.textContent.match(/\b\d+ pages?\b/);
+ const tag=node('span','kind '+kind.toLowerCase(),kind);
+ const type=node('div','label');type.append(tag,document.createTextNode(topicName));
+ const summary=node('summary','','Sections & sources ('+chapters.length+')');
+ const links=node('div','links');
+ mainLink.textContent='Read';links.append(mainLink,pdf);
+ if(zip){zip.textContent='ZIP';links.append(zip)}
+ for(const a of links.children)a.setAttribute('aria-label',a.textContent+' · '+name);
+ const top=node('div','row'),text=node('div','name');
+ text.append(type,h);
+ actions.append(node('span','length',pageLabel?pageLabel[0]:''),links);
+ top.append(text,actions);
+ const other=Array.from(section.children);
+ details.append(summary,...other);
+ const extra=details.querySelector('p a[href$="What-is-an-MPM.html"]');
+ section.append(top,details);
+ if(extra){
+  const intro=node('a','primer','What is an MPM? →');intro.href=extra.getAttribute('href');
+  details.before(intro);
+ }
+ const keywords=clean([name,topicName,id,byId('jump').querySelector('a[href="#'+id+'"]')?.textContent||'',...Array.from(details.querySelectorAll('p'),p=>p.textContent), ...chapters.map(ch=>ch.textContent)].join(' '));
+ return {id,section,kind,topicName,keywords,details,chapters};
+});
+const tabs=Array.from(document.querySelectorAll('#formats button'));
+for(const b of tabs)b.append(node('span','total',counts.get(b.value)));
+for(const t of Object.keys(topics))topic.add(new Option(t,t));
+function paint(mode){
+ for(const button of tabs)button.setAttribute('aria-pressed',String(button.value===mode));
+ const terms=query.value.trim().split(/\s+/).map(clean).filter(Boolean);
+ let total=0;
+ for(const r of catalog){
+  const match=(mode==='All'||mode===r.kind)&&(!topic.value||topic.value===r.topicName)&&terms.every(s=>r.keywords.includes(s));
+  r.section.hidden=!match;
+  if(!match)continue;
+  total++;
+  let found=false;
+  for(const ch of r.chapters){
+   const text=clean(ch.textContent);
+   const hit=terms.length>0&&terms.every(s=>text.includes(s));
+   ch.classList.toggle('hit',hit);
+   if(hit)found=true;
+  }
+  r.details.open=!!(found||terms.length&&r.id==='irx4-lite-full'&&terms.includes('mpm'));
+ }
+ byId('status').textContent=total+' of '+catalog.length+' titles';
+ byId('empty').hidden=total!==0;
+ byId('reset').disabled=!(topic.value||query.value||mode!=='All');
+}
+const activeMode=()=>tabs.find(b=>b.getAttribute('aria-pressed')==='true')?.value||'All';
+function edit(mode=activeMode()){
+ const offset=list.getBoundingClientRect().top-byId('controls').offsetHeight;
+ if(offset<0)window.scrollBy(0,offset);
+ const params=new URLSearchParams();
+ if(query.value.trim())params.set('q',query.value.trim());
+ if(topic.value)params.set('topic',topic.value);
+ if(mode!=='All')params.set('type',mode);
+ paint(mode);
+ const path=location.pathname+(params.size?'?'+params:'');
+ if(location.protocol!=='file:')history.replaceState(null,'',path);
+}
+function initial(){
+ const r=catalog.find(row=>'#'+row.id===location.hash);
+ const params=new URLSearchParams(location.search);
+ query.value=r?'':params.get('q')||'';
+ topic.value=!r&&Object.hasOwn(topics,params.get('topic'))?params.get('topic'):'';
+ paint(!r&&counts.has(params.get('type'))?params.get('type'):'All');
+ if(r){
+  r.details.open=true;
+  requestAnimationFrame(()=>r.section.scrollIntoView({block:'start'}));
+ }
+}
+byId('controls').hidden=false;byId('jump').hidden=true;
+query.oninput=()=>edit();
+topic.onchange=()=>edit();
+for(const tab of tabs)tab.onclick=()=>edit(tab.value);
+byId('reset').onclick=()=>{query.value='';topic.value='';edit('All');query.focus()};
+window.addEventListener('hashchange',()=>{if(location.hash!=='#top')initial()});
+window.addEventListener('keydown',ev=>{
+ if((ev.ctrlKey||ev.metaKey)&&ev.key.toLowerCase()==='k'){ev.preventDefault();query.focus();query.select()}
+});
+initial();
+const returnLink=byId('return');
+function checkPosition(){returnLink.hidden=window.scrollY<600||window.scrollY+innerHeight>=document.body.scrollHeight-60}
+window.addEventListener('scroll',checkPosition,{passive:true});
+checkPosition();
+let expanded=[];
+window.addEventListener('beforeprint',()=>{
+ expanded=Array.from(document.querySelectorAll('details:not([open])'));
+ expanded.forEach(d=>d.open=true);
+});
+window.addEventListener('afterprint',()=>expanded.forEach(d=>d.open=false));
+
+</script>
+</body></html>

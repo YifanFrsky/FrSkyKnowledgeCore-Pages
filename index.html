@@ -238,6 +238,129 @@ nav a[data-view=video],nav a[data-view=support]{white-space:nowrap}
 .historyCopy{margin-top:6px;overflow-wrap:anywhere}
 .historyResults .scroll{max-height:max(360px,calc(100vh - 410px))}
 @media(max-width:760px){.historyResults .scroll{max-height:none}}
+/* Library navigation and overview */
+:root{--muted:#53677e;--line:#dbe4ec;--sea:#056b65}
+#rail .brand{padding:22px 10px 20px}
+#rail .caption{font:600 10px/1.4 "Segoe UI",sans-serif;text-transform:uppercase;color:#99b2c8;letter-spacing:1.45px;margin:18px 10px 6px}
+#rail nav a,#rail .more a{padding:8px 10px;gap:10px;margin-bottom:1px;min-height:36px;font-size:13px}
+#rail .more{border-top:1px solid #2c3f55;padding:0;margin:14px 0 16px}
+#rail .db{padding:9px 10px}
+#rail .i{width:17px;height:17px}
+#rail .active{font-weight:650}
+#rail .caption,#rail .brand,#rail .more,#rail .db{flex-shrink:0}
+@media(min-width:1021px){body.overview header{display:none}:root{--rail:222px}}
+@media(min-width:1400px){:root{--rail:236px}}
+@media(max-width:1020px){
+ #rail{--rail:246px}
+ #rail nav a,#rail .more a{min-height:42px;font-size:14px}
+ .overview #crumb{display:flex;font-size:16px;letter-spacing:-.2px}
+ .overview #info{margin-left:auto}
+ #menu{padding:7px;margin-left:-5px}
+}
+.overview main{max-width:1460px;padding:clamp(18px,2.35vw,36px) clamp(18px,2.8vw,44px) 18px}
+.welcome{position:relative;background:linear-gradient(102deg,#f8fcfc 0%,#edf9f7 55%,#d1efed);border:1px solid #c6e1e0;border-radius:16px}
+.welcome:before{content:"";position:absolute;inset:0;border-radius:inherit;background-image:linear-gradient(#18867a12 1px,transparent 1px),linear-gradient(90deg,#18867a12 1px,transparent 1px);background-size:24px 24px;mask-image:linear-gradient(90deg,transparent 44%,#000);pointer-events:none}
+.welcomeText{position:relative;width:68%;padding:clamp(22px,2.3vw,36px) 0 clamp(20px,2vw,28px) clamp(22px,2.65vw,42px)}
+.radioArt{position:absolute;right:0;top:5%;height:90%;width:33%;pointer-events:none}
+.welcome h1{font-weight:720;font-size:clamp(30px,2.65vw,41px);line-height:1.15;letter-spacing:-1.25px;color:#102b3f}
+.welcome p{font-size:15px;color:#3c5869;margin:7px 0 20px}
+#startSearch .searchbox{margin:0;width:100%;background:white;border:1px solid #9bbbbf;border-radius:10px;color:var(--sea);height:54px;gap:11px;padding:0 16px;box-shadow:0 4px 10px #1548500b}
+#startSearch .searchbox:focus-within{box-shadow:0 0 0 3px #17857233;border-color:var(--sea)}
+#startSearch .i{width:21px;height:21px}
+#startSearch input{font-size:16px}
+#startSearch kbd{font-size:12px;color:#53677e;padding:2px 6px}
+#startSearch #suggest{position:absolute;top:calc(100% + 6px);width:100%;z-index:5;left:0;max-height:min(480px,56vh)}
+#suggest button small{white-space:normal;text-align:right;max-width:48%}
+.try{display:flex;flex-wrap:wrap;gap:4px 16px;color:#53677e;font-size:13px;margin-top:10px;align-items:center}
+.try button{color:#07665f;font-weight:600;padding:3px 0}
+.try button:hover,.resource:hover strong,.shelf a:hover strong{text-decoration:underline;text-underline-offset:3px}
+.shelf{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:white;border:1px solid var(--line);border-radius:13px;margin:18px 0;overflow:hidden}
+.shelf a{display:flex;align-items:center;gap:13px;color:inherit;padding:19px clamp(12px,1.65vw,26px);border-left:1px solid var(--line)}
+.shelf a:first-child{border:0}
+.shelf strong,.shelf small{display:block}
+.shelf strong{font-size:15px;font-weight:650}
+.shelf small{font-size:13px;margin-top:1px}
+.shelf a:hover,.resource:hover{background:#f3f8fa;text-decoration:none}
+.shelf .i{color:#2064a1;width:38px;height:38px;padding:9px;border-radius:10px;background:#edf5ff}
+.shelf a:nth-child(2) .i{color:var(--sea);background:#e2f5f1}
+.shelf a:nth-child(3) .i{color:#6653a0;background:#f1eefb}
+.shelf a:last-child .i{color:#ad451d;background:#fff0e6}
+.desk,.exampleGrid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:18px}
+.desk .panel,.samples{margin:0;padding:clamp(17px,1.75vw,26px)}
+.overview .spread{margin:0;flex-wrap:wrap;gap:5px 12px}
+.desk h2,.samples summary{font-size:19px;letter-spacing:-.35px;font-weight:650;line-height:1.4}
+.desk .link,.samples .link{color:var(--sea);font-weight:600}
+.desk p{color:var(--muted);margin:7px 0 11px;line-height:1.55}
+.check{display:flex;flex-direction:column}
+.picker{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:auto 0 20px}
+.picker label{font-size:13px;font-weight:600}
+.picker select{margin-top:6px;display:block;width:100%;min-height:42px;font-weight:400;color:#233c53;padding-left:9px}
+.checkAction{display:flex;align-items:center;gap:16px}
+.checkAction .primary{flex-shrink:0;min-height:42px;padding:10px 16px}
+.checkAction small{font-size:12px;line-height:1.5}
+.resource{display:flex;align-items:center;gap:9px;min-height:42px;padding:7px 0;border-bottom:1px solid #e8edf3;color:#213b54}
+.resource strong{font-weight:550}
+.resource:last-child{border:0}
+.resource small{margin-left:auto;text-align:right;font-size:12px}
+.resource .i{width:15px;height:15px;color:#53677e}
+.resource .i:first-child{height:17px;width:17px;color:var(--sea)}
+.resources h2,.groups .spread{margin-bottom:10px}
+.groups .bar{font-size:13px}
+.overview .samples{margin-top:18px;padding-block:17px}
+.samples summary{font-size:16px;cursor:pointer}
+.samples summary small{margin-left:12px;font-weight:400;font-size:13px;letter-spacing:0}
+.exampleGrid{margin-top:20px}
+.samples .tools{flex-wrap:wrap}
+.samples .ringArea{min-height:154px}
+#results .guidebar{padding:11px 15px;gap:12px;justify-content:space-between}
+#results .guidebar>span{flex:1 1 230px}
+#results .guidebar details{font-size:13px;color:var(--sea);font-weight:600}
+#results .guidebar summary{cursor:pointer;padding:6px 0}
+#results .guidebar details[open]{width:100%}
+#results .guidebar details div{display:flex;gap:8px;flex-wrap:wrap}
+@media(max-width:1210px){
+ .shelf a{padding:16px 11px;gap:9px}.shelf strong{font-size:14px}.shelf small{font-size:12px}.shelf .i{width:30px;height:30px;padding:6px}
+ .desk{gap:14px}.picker{gap:8px}.checkAction{gap:12px}.checkAction .primary{padding:10px}
+}
+@media(max-width:840px){
+ .shelf a{gap:8px}.shelf strong{font-size:13px}.shelf small{font-size:11px}
+ .desk,.exampleGrid{grid-template-columns:1fr}.picker{margin:4px 0 16px}
+ .try{gap:3px 11px}
+}
+@media(max-width:720px){
+ .overview main{padding:14px}
+ .welcomeText{width:100%;padding:20px}
+ .radioArt{right:0;top:7px;width:26%;height:100px}
+ .welcome p{max-width:72%;font-size:14px}
+ .shelf{grid-template-columns:1fr 1fr;margin:13px 0}
+ .shelf a{padding:12px}.shelf a:nth-child(3){border-left:0}.shelf a:nth-child(n+3){border-top:1px solid var(--line)}
+ .shelf strong{font-size:14px}.shelf small{font-size:12px}
+ .samples summary small{display:block;margin:5px 0 0}
+ .desk h2{font-size:18px}
+ header .searchbox input,.picker select{font-size:16px}
+}
+@media(max-width:520px){
+ .radioArt{display:none}.welcomeText{padding:18px 15px 12px}.welcome h1{font-size:clamp(22px,6.6vw,29px);letter-spacing:-.75px}
+ .welcome p{max-width:none;font-size:13px;margin-bottom:14px}
+ #startSearch .searchbox{height:48px;padding:0 9px;gap:7px}
+ .try{gap:3px 12px;font-size:12px;margin-top:6px}
+ .shelf a{padding:12px 9px;gap:7px}
+ .shelf strong{font-size:13px}.shelf small{font-size:11px}
+ .desk .panel,.samples{padding:16px}
+ .desk .link{font-size:12px}.check p{font-size:13px}
+ .picker select{font-size:14px;padding:6px}
+ .checkAction small{font-size:11px}.resource{font-size:13px;min-height:44px}
+}
+@media(max-width:380px){
+ .overview main{padding:10px}.shelf .i{display:none}.shelf a{padding-left:14px}.picker{grid-template-columns:1fr}
+ .try{gap:3px 8px}.desk .panel{padding:14px}.resource small{font-size:11px}
+ .checkAction{flex-wrap:wrap}.checkAction .primary{justify-content:center;width:100%}
+}
+@media(max-width:465px){.picker{grid-template-columns:1fr;gap:12px}.picker select{font-size:16px}}
+@media(min-width:521px) and (max-width:595px){.welcome h1{font-size:26px}.radioArt{height:85px}}
+#startSearch{scroll-margin-top:86px}
+#startSearch input{scroll-margin-top:95px}
+
 </style>
 </head>
 <body>
@@ -358,10 +481,6 @@ function desktopList(){
  $('results').innerHTML='<div class="learnnote">FrSky Suite 2.0.2 on Windows · Twin XLite · ETHOS 26.2.2 EU #32a2f65d. These observations come from an isolated desktop simulation. No receiver or radio was connected. They establish menu behavior only.</div>'+
  '<div class="learnlist">'+list.map(r=>'<article class="panel reference"><div class="spread">'+badge('Desktop UI','ok')+'<small>'+esc(r.time.slice(0,10))+' · '+esc(r.time.slice(11,19))+' UTC</small></div><h2>'+esc(r.title)+'</h2><p>'+esc(r.note)+'</p><div class="tags">'+jump(r.url,'ETHOS manual context')+'</div></article>').join('')+'</div>'+(list.length?'':htmlNone());
 }
-function referenceLinks(){
- return '<section class="learnlinks">'+[['compat','Compatibility',fmt(CX.items.length)+' combinations · Compare evidence and limitations'],['software','Software history',fmt(BULLETINS.length)+' source records · 89 GitHub releases'],['tools','Receiver tools',D.tools.length+' model references · Stabilizer config and SxR'],['sim','Desktop simulator',D.desktop.length+' UI observations · Twin XLite']].map(([k,name,label])=>
- '<a href="#'+k+'">'+icon(k)+'<span><strong>'+name+'</strong><small>'+label+'</small></span>'+icon('right')+'</a>').join('')+'</section>';
-}
 function referenceSuggest(t,qs){
  const n=D.tools.filter(r=>matches(toolText(r),t)).length;
  return n?go('tools?term='+qs,'Receiver tools · '+n+' →'):'';
@@ -379,15 +498,11 @@ const themeText=D.topics.map(q=>[q.title,q.answer,q.scope,...q.clips.map(([id])=
 const matches=(xs,t)=>!t||xs.some(x=>x.includes(t));
 const books={'j5_wix9xw4I':'timer-full','5VQJaPcrJds':'curve-full','F4DMmFwaiqg':'flaps-full','LFZJFldGAvI':'butterfly-full','lV_cRLS0xbk':'logs-full','wMA0JGpzqi4':'logic2-full','cXn2z0vGRLw':'logic1-full','SG4RoiUOU8Y':'sequencer-full','2aEkfZLoqUI':'gyro-full','2eTg3psrOKE':'shortcuts-full','Oc86EeFHPAU':'checklist-full','kjwwY_dqasQ':'outputs-full','HcId-nLLUVk':'output-full','0EighmTxlGg':'current-full','9SnTLMlyC5Q':'flvs-full','HmZTGjG021Q':'throttlecut-full','owHPLpcSbjc':'instant-trim-full','fACGOjBpt3c':'knifeedge-full','4YDG27A5sxs':'gain-full','Ix-9pCq5taY':'elevator-flaps-full','P5pd3d8fZBc':'calibration-full','XGm9crINDfk':'irx4-lite-full','Z-pMw4Kmtqo':'hover-overview','xSuzrsA6YAM':'fwtm-full','pAF24etcZWs':'nose-wheel-full','kADdqw6o744':'one-switch-full','vJe7CnQvcC0':'register-bind-full','wzHffj2JXWM':'pgc-versions-full','EP74E7UJeqs':'pgc-display-full','gCRktCih7tY':'gas-glow-full','Iadiir3l6wk':'differential-terms-full','7gCoLnsiNA4':'nfc-switch-full','A5NsYFz9ojs':'trainer-terms-full','SE0Vc6pvX_U':'rf007-full','OCCHxiwSsRI':'trainer-rates-full','7vptLDJvKLI':'audio-callouts-full','IW6rGk_l-Jg':'rates-expo-full','fOvPZnRH-UE':'button-navigation-full','KmZrxfvo-OI':'update-160-full','TgeBAVkh-Vk':'cnc-tray-full','s3q8dvd1hfo':'para-terms-full'};
 function guideBar(){
- return '<section class="guidebar" aria-label="Illustrated ETHOS guides"><span><a href="guides/">Illustrated ETHOS guides →</a><small>X20RS walkthroughs · Chapter links, PDFs and offline reading</small></span><a class="booklink" href="guides/timer-full/">Five timers</a><a class="booklink" href="guides/curve-full/">Throttle curve</a><a class="booklink" href="guides/flaps-full/">Flap flight modes</a><a class="booklink" href="guides/butterfly-full/">Butterfly mix</a><a class="booklink" href="guides/logs-full/">Flight logs</a><a class="booklink" href="guides/logic1-full/">Logic switches I</a><a class="booklink" href="guides/logic2-full/">Logic switches II</a><a class="booklink" href="guides/sequencer-full/">Sequencer</a><a class="booklink" href="guides/gyro-full/">Gyro callouts</a><a class="booklink" href="guides/shortcuts-full/">Shortcuts</a><a class="booklink" href="guides/checklist-full/">Checklist</a><a class="booklink" href="guides/outputs-full/">Outputs</a><a class="booklink" href="guides/output-full/">Limits and center</a><a class="booklink" href="guides/current-full/">Current sensors</a><a class="booklink" href="guides/flvs-full/">FLVS ADV</a><a class="booklink" href="guides/throttlecut-full/">Throttle cut</a><a class="booklink" href="guides/instant-trim-full/">Instant trim</a><a class="booklink" href="guides/knifeedge-full/">Knife edge</a><a class="booklink" href="guides/gain-full/">Gain display</a><a class="booklink" href="guides/elevator-flaps-full/">Elevator to flaps</a><a class="booklink" href="guides/calibration-full/">Calibration</a><a class="booklink" href="guides/irx4-lite-full/">IRX4 Lite</a><a class="booklink" href="guides/hover-overview/">Auto Hover overview</a><a class="booklink" href="guides/fwtm-full/">FWTM overview</a><a class="booklink" href="guides/nose-wheel-full/">Nose wheel steering</a><a class="booklink" href="guides/one-switch-full/">One switch</a><a class="booklink" href="guides/register-bind-full/">Receiver glossary</a><a class="booklink" href="guides/pgc-versions-full/">PGC versions</a><a class="booklink" href="guides/pgc-display-full/">PGC display</a><a class="booklink" href="guides/gas-glow-full/">Gas and glow</a><a class="booklink" href="guides/differential-terms-full/">Differential terms</a><a class="booklink" href="guides/nfc-switch-full/">NFC switch</a><a class="booklink" href="guides/trainer-terms-full/">Trainer terms</a><a class="booklink" href="guides/rf007-full/">VANTAC RF007</a><a class="booklink" href="guides/trainer-rates-full/">Trainer rates</a><a class="booklink" href="guides/audio-callouts-full/">Audio callouts</a><a class="booklink" href="guides/rates-expo-full/">Rates and Expo</a><a class="booklink" href="guides/button-navigation-full/">Button navigation</a><a class="booklink" href="guides/update-160-full/">ETHOS 1.6.0</a><a class="booklink" href="guides/cnc-tray-full/">CNC tray</a><a class="booklink" href="guides/para-terms-full/">Wireless PARA</a></section>';
+ return '<section class="guidebar" aria-label="Illustrated ETHOS guides"><span><a href="guides/">Illustrated ETHOS guides →</a><small>Chapter links, PDFs and offline reading</small></span><details><summary>Quick links to all guides</summary><div><a class="booklink" href="guides/timer-full/">Five timers</a><a class="booklink" href="guides/curve-full/">Throttle curve</a><a class="booklink" href="guides/flaps-full/">Flap flight modes</a><a class="booklink" href="guides/butterfly-full/">Butterfly mix</a><a class="booklink" href="guides/logs-full/">Flight logs</a><a class="booklink" href="guides/logic1-full/">Logic switches I</a><a class="booklink" href="guides/logic2-full/">Logic switches II</a><a class="booklink" href="guides/sequencer-full/">Sequencer</a><a class="booklink" href="guides/gyro-full/">Gyro callouts</a><a class="booklink" href="guides/shortcuts-full/">Shortcuts</a><a class="booklink" href="guides/checklist-full/">Checklist</a><a class="booklink" href="guides/outputs-full/">Outputs</a><a class="booklink" href="guides/output-full/">Limits and center</a><a class="booklink" href="guides/current-full/">Current sensors</a><a class="booklink" href="guides/flvs-full/">FLVS ADV</a><a class="booklink" href="guides/throttlecut-full/">Throttle cut</a><a class="booklink" href="guides/instant-trim-full/">Instant trim</a><a class="booklink" href="guides/knifeedge-full/">Knife edge</a><a class="booklink" href="guides/gain-full/">Gain display</a><a class="booklink" href="guides/elevator-flaps-full/">Elevator to flaps</a><a class="booklink" href="guides/calibration-full/">Calibration</a><a class="booklink" href="guides/irx4-lite-full/">IRX4 Lite</a><a class="booklink" href="guides/hover-overview/">Auto Hover overview</a><a class="booklink" href="guides/fwtm-full/">FWTM overview</a><a class="booklink" href="guides/nose-wheel-full/">Nose wheel steering</a><a class="booklink" href="guides/one-switch-full/">One switch</a><a class="booklink" href="guides/register-bind-full/">Receiver glossary</a><a class="booklink" href="guides/pgc-versions-full/">PGC versions</a><a class="booklink" href="guides/pgc-display-full/">PGC display</a><a class="booklink" href="guides/gas-glow-full/">Gas and glow</a><a class="booklink" href="guides/differential-terms-full/">Differential terms</a><a class="booklink" href="guides/nfc-switch-full/">NFC switch</a><a class="booklink" href="guides/trainer-terms-full/">Trainer terms</a><a class="booklink" href="guides/rf007-full/">VANTAC RF007</a><a class="booklink" href="guides/trainer-rates-full/">Trainer rates</a><a class="booklink" href="guides/audio-callouts-full/">Audio callouts</a><a class="booklink" href="guides/rates-expo-full/">Rates and Expo</a><a class="booklink" href="guides/button-navigation-full/">Button navigation</a><a class="booklink" href="guides/update-160-full/">ETHOS 1.6.0</a><a class="booklink" href="guides/cnc-tray-full/">CNC tray</a><a class="booklink" href="guides/para-terms-full/">Wireless PARA</a></div></details></section>';
 }
 function bookLinks(id){
  const dir=books[id];
  return dir?'<div class="booknav"><a href="guides/'+dir+'/">'+(['hover-overview','irx4-lite-full','fwtm-full','register-bind-full','pgc-versions-full','pgc-display-full','gas-glow-full','differential-terms-full','nfc-switch-full','trainer-terms-full','rf007-full','trainer-rates-full','rates-expo-full','para-terms-full'].includes(dir)?'Read illustrated overview':'Read illustrated guide')+' →</a><a href="guides/'+dir+'/'+dir+'.pdf">PDF · '+({"butterfly-full": 23, "logs-full": 28, "logic2-full": 26, "flaps-full": 33, "logic1-full": 20, "sequencer-full": 37, "gyro-full": 16, "shortcuts-full": 16, "checklist-full": 14, "outputs-full": 24, "output-full": 16, "current-full": 23, "flvs-full": 24, "throttlecut-full": 13, "instant-trim-full": 14, "knifeedge-full": 16, "gain-full": 9, "elevator-flaps-full": 12, "calibration-full": 7, "irx4-lite-full": 12, "hover-overview": 4, "fwtm-full": 6, "nose-wheel-full": 15, "one-switch-full": 15, "register-bind-full": 6, "pgc-versions-full": 4, "pgc-display-full": 2, "gas-glow-full": 3, "differential-terms-full": 1, "nfc-switch-full": 5, "trainer-terms-full": 4, "rf007-full": 4, "trainer-rates-full": 2, "audio-callouts-full": 10, "rates-expo-full": 3, "button-navigation-full": 5, "update-160-full": 5, "cnc-tray-full": 4, "para-terms-full": 2}[dir]||20)+(dir==='differential-terms-full'?' page':' pages')+'</a></div>':'';
-}
-function learningLinks(){
- return '<section class="learnlinks">'+[['video','Video tutorials',D.tutorials.length+' official videos · '+evidenceCount+' timestamped notes'],['support','Support topics',D.topics.length+' questions with sources']].map(([k,name,label])=>
- '<a href="#'+k+'">'+icon(k)+'<span><strong>'+name+'</strong><small>'+label+'</small></span>'+icon('right')+'</a>').join('')+'</section>';
 }
 function learnSuggest(t,qs){
  const a=videoText.filter(xs=>matches(xs,t)).length,b=themeText.filter(xs=>matches(xs,t)).length;
@@ -461,12 +576,7 @@ function topicDetail(i){
 }
 
 function landing(){
- const cards=[
- ['model','Models',D.models.length,'With English sources','#2266af','#e9f2fd'],
- ['doc','English documents',D.docs.length,fmt(sum(D.docs,d=>d.pages))+' indexed pages','#008576','#def5ef'],
- ['pair','Manual examples',D.pairs.length,txs.length+' radios · '+rxs.length+' receivers','#7356ad','#f0ebfa'],
- ['ethos','ETHOS topics',D.chapters.length,'Official manual sections','#c7551c','#fff0e5']];
-  const counts=cats.map((name,i)=>({name,i,n:D.models.filter(m=>m.cat===i).length})).filter(x=>x.n).sort((a,b)=>b.n-a.n);
+ const counts=cats.map((name,i)=>({name,i,n:D.models.filter(m=>m.cat===i).length})).filter(x=>x.n).sort((a,b)=>b.n-a.n);
   const bars=counts.map(x=>'<button class="bar" data-go="model?category='+x.i+'"><span>'+x.name+'</span><div class="track"><span style="--c:#157a74;width:'+x.n*100/counts[0].n+'%"></span></div><b>'+x.n+'</b></button>').join('');
   let total=0,parts=[],keys='';
   for(const [m,c] of Object.entries(modes)){
@@ -474,16 +584,60 @@ function landing(){
     parts.push(c+' '+start+'% '+total+'%');
     keys+='<button data-go="pair?mode='+encodeURIComponent(m)+'">'+mark(c)+m+'<b>'+fmt(n)+'</b></button>';
   }
- const quick=[['model?term=R6%20Mini','Archer Plus Mini','Compare four SKUs'],['model?term=X20%20Pro','X20 Pro & Pro AW','Compare models'],['model?term=PAS','PAS sensors','Find former names'],['ethos','ETHOS online manual','Browse topics']];
- $('main').innerHTML=head('Product reference','Find a model, check its documentation and compare protocol evidence.',ctrl('data-go="model"','Browse products','model','primary'))+
- '<div class="cards">'+cards.map(([v,k,n,desc,c,b])=>'<button data-go="'+v+'" class="card" style="--color:'+c+';--pale:'+b+'">'+icon(v)+'<span>'+k+'</span><b>'+fmt(n)+'</b><small>'+desc+'</small></button>').join('')+'</div>'+
- guideBar()+referenceLinks()+learningLinks()+'<section class="panel landing"><h2>Find a manual example</h2><p class="sub">Select a radio and receiver to see where the manual shows them together. Examples describe the cited edition only.</p><div class="tools">'+choose('host',txs,'Radio')+choose('receiver',rxs,'Receiver')+'<button class="primary" id="compare">View evidence →</button></div></section>'+
- '<div class="duo"><section class="panel">'+col('Products by group',go('model','Browse all'))+bars+
- '<small>Each model has a checked English title or section reference.</small></section>'+
- '<section class="panel">'+col('Examples by mode',go('pair','Open matrix →'))+
- '<div class="ringArea"><div class="ring" style="background:conic-gradient('+parts.join(',')+')"><div class="hole"><b>'+fmt(D.pairs.length)+'</b><small>pairs</small></div></div><div class="keys">'+keys+'</div></div>'+
- notice('Each entry links to a manual example. Hardware and firmware combinations have not been tested.')+'</section></div>'+
- '<section class="panel">'+col('Explore the catalog',liveLink('about','About the data →'))+'<div class="quicklist">'+quick.map(([route,name,desc])=>'<button class="shortcut" data-go="'+route+'"><b>'+name+'</b><span>'+desc+'</span>'+icon('right')+'</button>').join('')+'</div></section>';
+ const shelf=[
+  ['#model','model','Products',D.models.length+' models'],
+  ['#doc','doc','Documents',D.docs.length+' English sources'],
+  ['#software','software','Software history',fmt(BULLETINS.length)+' records'],
+  ['guides/','ethos','Illustrated guides',Object.keys(books).length+' guides & overviews']
+ ];
+ const resources=[
+  ['ethos','ETHOS manual',D.chapters.length+' topics'],
+  ['video','Video tutorials',D.tutorials.length+' videos'],
+  ['support','Support topics',D.topics.length+' questions'],
+  ['tools','Receiver tools',D.tools.length+' model references'],
+  ['sim','Desktop simulator',D.desktop.length+' UI observations']
+ ];
+ const picks=[
+  ['timer-full/','Five timers in ETHOS','Guide'],
+  ['button-navigation-full/','Button navigation','Guide'],
+  ['irx4-lite-full/What-is-an-MPM.html','What is an MPM?','Primer'],
+  ['irx4-lite-full/','IRX4 Lite interface','Overview']
+ ];
+ const radio='<svg class="radioArt" viewBox="0 0 380 244" aria-hidden="true" fill="none" stroke-linecap="round" stroke-linejoin="round"> <g stroke="#379692" opacity=".48"> <circle cx="190" cy="126" r="114" stroke-dasharray="3 6"/><circle cx="190" cy="126" r="138"/> <path d="M20 126h340M190 2v240M45 57h18m-9-9v18m270 107h18m-9-9v18"/> <path d="M26 122v8m10-8v8m308-8v8m10-8v8"/> </g> <g stroke="#166568" stroke-width="1.8"> <path fill="#add9d8" d="M147 62V27q0-9 10-9h66q10 0 10 9v35h-9V28h-68v34z"/> <rect x="175" y="32" width="30" height="30" rx="5" fill="#d7eeee"/> <g id="toggle" fill="#d4ecea"><path d="M101 76l-7-32 5-1 8 31m17-14-1-25h5l3 27"/><rect x="90" y="32" width="10" height="14" rx="3" transform="rotate(-13 95 39)"/><rect x="120" y="28" width="10" height="13" rx="3"/></g> <use href="#toggle" transform="translate(380 0) scale(-1 1)"/> <path fill="#a3cece" d="M83 88Q64 117 76 196l5 17q3 11 17 11h36l10-12h92l10 12h36q14 0 17-11l5-17q12-79-7-108Z"/> <path fill="#f5fcfb" d="M87 84q3-13 18-17l47-15h76l47 15q15 4 18 17l7 43-10 72q0 12-13 12H103q-13 0-13-12l-10-72Z"/> <g id="stick"> <circle cx="127" cy="122" r="36" fill="#d1edeb"/><circle cx="127" cy="122" r="30" fill="#f7fdfc"/> <circle cx="127" cy="122" r="23" stroke-width="1" stroke-dasharray="2 4"/> <path d="M101 122h52m-26-26v52" stroke-width="1"/> <circle cx="127" cy="122" r="9" fill="#8ebdbe"/><circle cx="127" cy="122" r="5" stroke="#b44a17" fill="#ff8540"/> <path d="M105 77l10-3m3-1 10-3m4-1 10-3" stroke-width="4"/> <rect x="168" y="108" width="5" height="28" rx="2" fill="#d1edeb"/><path d="M166 121h9" stroke-width="3"/> <path d="M103 177h9m-9 8h9m-9 8h9" stroke-width="3"/> </g> <use href="#stick" transform="translate(380 0) scale(-1 1)"/> <path d="M178 68h24m-21 6h18m-14 6h10"/><rect x="183" y="92" width="14" height="10" rx="3" fill="#ff8540"/> <rect x="124" y="164" width="132" height="39" rx="4" fill="#c2e4e2"/> <path d="M134 192v-9m6 9v-16m6 16v-12m6 12v-19m12 3h22m-22 7h16m-16 7h28" stroke-width="2.5"/> <path d="M209 193l9-8h11l14-12" stroke="#d75c1c" stroke-width="2.5"/> </g> </svg>';
+ $('main').innerHTML=
+ '<section class="welcome">'+radio+'<div class="welcomeText">'+
+ '<h1>FrSky Knowledge Core</h1><p>Find a model, look up a manual or explore ETHOS.</p>'+
+ '<div id="startSearch"></div><div class="try">Try '+['X20 Pro','Archer Plus','ETHOS 1.6.0','MPM'].map(t=>'<button data-try="'+t+'">'+t+'</button>').join('')+'</div></div></section>'+
+ '<section class="shelf" aria-label="Browse the library">'+shelf.map(([url,k,title,caption])=>
+ '<a href="'+url+'">'+icon(k)+'<span><strong>'+title+'</strong><small>'+caption+'</small></span></a>').join('')+'</section>'+
+ '<div class="desk">'+
+ '<section class="panel check">'+col('Check compatibility',liveLink('compat','All combinations →'))+
+ '<p>Look up the evidence for a radio and receiver across <b>'+fmt(CX.items.length)+'</b> combinations.</p>'+
+ '<div class="picker"><label>Radio or module'+choose('radioId',cxRadios,'All models')+'</label>'+
+ '<label>Receiver'+choose('receiverId',cxReceivers,'All receivers')+'</label></div>'+
+ '<div class="checkAction"><button class="primary" id="checkEvidence">View evidence '+icon('right')+'</button>'+
+ '<small>Documented scope only. Check versions and region before use.</small></div></section>'+
+ '<section class="panel picks">'+col('Illustrated guides','<a class="link" href="guides/">Browse all →</a>')+
+ '<p>Read online or save a PDF for later.</p>'+
+ picks.map(([slug,title,kind])=>'<a class="resource" href="guides/'+slug+'"><strong>'+title+'</strong><small>'+kind+'</small>'+icon('right')+'</a>').join('')+'</section>'+
+ '<section class="panel groups">'+col('Products by category',liveLink('model','All products →'))+bars+'</section>'+
+ '<section class="panel resources"><h2>Learning &amp; tools</h2>'+
+ resources.map(([k,name,n])=>'<a class="resource" href="#'+k+'">'+icon(k)+'<strong>'+name+'</strong><small>'+n+'</small>'+icon('right')+'</a>').join('')+
+ '</section></div>'+
+ '<details class="samples panel"><summary>Pairing examples in the manuals <small>'+D.pairs.length+' examples · '+txs.length+' radios · '+rxs.length+' receivers</small></summary>'+
+ '<div class="exampleGrid"><section class="landing"><h2>Find a named example</h2><p class="sub">This smaller collection shows specific pairings in the cited manuals. For other combinations, use <a href="#compat">Compatibility</a>.</p>'+
+ '<div class="tools">'+choose('host',txs,'Radio')+choose('receiver',rxs,'Receiver')+'<button class="btn" id="compare">See example →</button></div></section>'+
+ '<section>'+col('Examples by mode',liveLink('pair','Open matrix →'))+
+ '<div class="ringArea"><div class="ring" style="background:conic-gradient('+parts.join(',')+')"><div class="hole"><b>'+fmt(D.pairs.length)+'</b><small>pairs</small></div></div><div class="keys">'+keys+'</div></div></section></div></details>';
+ $('startSearch').append(document.querySelector('.searchbox'));
+ document.querySelectorAll('[data-try]').forEach(btn=>btn.addEventListener('click',event=>{
+   event.stopPropagation();$('search').value=btn.dataset.try;$('search').focus();suggest();
+ }));
+ $('checkEvidence').onclick=()=>{
+  const tx=$('radioId').value,rx=$('receiverId').value,k=tx+'~'+rx;
+  if(cxById.has(k))pop('comparison:'+k);
+  else navigate('compat?'+new URLSearchParams({tx,rx}));
+ };
  $('compare').onclick=()=>{const a=$('host').value,b=$('receiver').value;if(a&&b&&pairs.has(a+'~'+b))pop('pair:'+a+'~'+b);else navigate('pair?tx='+a+'&rx='+b)};
 }
 
@@ -980,15 +1134,26 @@ function discovery(query,ms){
  return items.join('');
 }
 
+function setSearchHint(){
+ $('search').placeholder=innerWidth<460?'Search the library':view==='home'?'Search models, manuals, software or guides':'Model, version, manual or video';
+}
+window.addEventListener('resize',setSearchHint);
 function route(){
  closeDetail();hideMenu();$('suggest').hidden=true;
  const [target,query]=location.hash.slice(1).split('?');
  view=target==='cases'?'tools':Object.hasOwn(titles,target)?target:'home';
  params=Object.fromEntries(new URLSearchParams(query));page=1;
- document.querySelectorAll('[data-view]').forEach(a=>a.classList.toggle('active',a.dataset.view===view));
+ document.querySelectorAll('[data-view]').forEach(a=>{
+  a.classList.toggle('active',a.dataset.view===view);
+  if(a.dataset.view===view)a.setAttribute('aria-current','page');
+  else a.removeAttribute('aria-current');
+ });
  $('crumb').innerHTML='<span>Knowledge Core</span><b>/</b>'+titles[view];
  document.title=titles[view]+' · FrSky Knowledge Core';
- if(view==='home')landing();
+ document.body.classList.toggle('overview',view==='home');
+ $('info').before(document.querySelector('.searchbox'));
+ setSearchHint();
+ if(view==='home'){$('crumb').textContent='Overview';landing()}
  else if(view==='about')about();
  else if(view==='ethos')$('main').innerHTML=head('ETHOS guide','Open the official English manual at the relevant section.')+'<div class="quicklist">'+D.chapters.map(c=>chapter(c,c.topic)).join('')+'</div>';
  else listing();window.scrollTo(0,0);
@@ -1016,7 +1181,7 @@ document.addEventListener('keydown',e=>{
   else if(!box.hidden)box.querySelector('[data-go]')?.click();
  }
  if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){
-  e.preventDefault();closeDetail();$('search').focus();$('search').select();
+  e.preventDefault();closeDetail();hideMenu();$('search').scrollIntoView({block:'nearest'});$('search').focus();$('search').select();
  }
 });
 $('detail').addEventListener('cancel',()=>{stack=[]});
@@ -1043,7 +1208,17 @@ document.addEventListener('click',event=>{
  else if('export' in a)download();
 });
 window.addEventListener('hashchange',route);
-$('nav').innerHTML='<div class="caption">Explore</div>'+Object.entries(titles).filter(([k])=>k!=='about').map(([k,name])=>'<a href="#'+k+'" data-view="'+k+'">'+icon(k==='ethos'?'review':k)+name+'</a>').join('');
+const menus=[
+ ['',['home']],
+ ['Product library',['model','doc','compat','pair','software']],
+ ['Learn ETHOS',['guides','ethos','video','support']],
+ ['Tools & simulator',['tools','sim']]
+];
+$('nav').innerHTML=menus.map(([label,ids])=>
+ (label?'<div class="caption">'+label+'</div>':'')+
+ ids.map(id=>id==='guides'?'<a href="guides/">'+icon('ethos')+'Illustrated guides</a>':
+ '<a href="#'+id+'" data-view="'+id+'">'+icon(id==='ethos'?'review':id)+(id==='ethos'?'Manual topics':titles[id])+'</a>').join('')
+).join('');
 $('menu').innerHTML=icon('menu');$('lookup').innerHTML=icon('find');$('info').innerHTML=icon('info');
 route();
 </script>
