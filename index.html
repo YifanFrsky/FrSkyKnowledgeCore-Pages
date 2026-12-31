@@ -343,13 +343,13 @@ const topicAt=(v,j)=>D.topics.flatMap((q,i)=>q.clips.some(([id,k])=>v.id===id&&(
 const videoText=D.tutorials.map(v=>[v.title,v.id,v.scope,v.transcript,...v.clips.flatMap(c=>[c.note,atTime(c.second),c.method,...c.pages.map(p=>p[0])]),...topicAt(v).map(i=>D.topics[i].title)].map(norm));
 const themeText=D.topics.map(q=>[q.title,q.answer,q.scope,...q.clips.map(([id])=>tutorialById.get(id).title)].map(norm));
 const matches=(xs,t)=>!t||xs.some(x=>x.includes(t));
-const books={'j5_wix9xw4I':'timer-full','5VQJaPcrJds':'curve-full'};
+const books={'j5_wix9xw4I':'timer-full','5VQJaPcrJds':'curve-full','F4DMmFwaiqg':'flaps-full'};
 function guideBar(){
- return '<section class="guidebar" aria-label="Illustrated ETHOS guides"><span><a href="guides/">Illustrated ETHOS guides →</a><small>X20RS walkthroughs · Chapter links, PDFs and offline reading</small></span><a class="booklink" href="guides/timer-full/">Five timers</a><a class="booklink" href="guides/curve-full/">Throttle curve</a></section>';
+ return '<section class="guidebar" aria-label="Illustrated ETHOS guides"><span><a href="guides/">Illustrated ETHOS guides →</a><small>X20RS walkthroughs · Chapter links, PDFs and offline reading</small></span><a class="booklink" href="guides/timer-full/">Five timers</a><a class="booklink" href="guides/curve-full/">Throttle curve</a><a class="booklink" href="guides/flaps-full/">Flap flight modes</a></section>';
 }
 function bookLinks(id){
  const dir=books[id];
- return dir?'<div class="booknav"><a href="guides/'+dir+'/">Read illustrated guide →</a><a href="guides/'+dir+'/'+dir+'.pdf">PDF · 20 pages</a></div>':'';
+ return dir?'<div class="booknav"><a href="guides/'+dir+'/">Read illustrated guide →</a><a href="guides/'+dir+'/'+dir+'.pdf">PDF · '+(dir==='flaps-full'?33:20)+' pages</a></div>':'';
 }
 function learningLinks(){
  return '<section class="learnlinks">'+[['video','Video tutorials',D.tutorials.length+' official videos · '+evidenceCount+' timestamped notes'],['support','Support topics',D.topics.length+' questions with sources']].map(([k,name,label])=>

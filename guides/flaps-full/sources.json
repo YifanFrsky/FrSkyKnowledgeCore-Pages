@@ -1,0 +1,1791 @@
+{
+  "title": "Better flight modes for flaps",
+  "language": "en",
+  "video": {
+    "title": "Better Flight Modes for Flaps - FrSky EthOS Instructional Series",
+    "id": "F4DMmFwaiqg",
+    "url": "https://www.youtube.com/watch?v=F4DMmFwaiqg",
+    "publisher": "FrSky RC",
+    "date": "2025-08-21",
+    "duration_s": 758,
+    "cue_count": 98,
+    "last_caption_s": 756,
+    "caption_starts_seconds": [
+      1,
+      4,
+      11,
+      21,
+      29,
+      36,
+      43,
+      50,
+      58,
+      69,
+      76,
+      84,
+      89,
+      96,
+      103,
+      115,
+      121,
+      129,
+      140,
+      149,
+      156,
+      165,
+      174,
+      182,
+      192,
+      198,
+      205,
+      213,
+      217,
+      224,
+      227,
+      236,
+      245,
+      249,
+      256,
+      266,
+      275,
+      286,
+      296,
+      303,
+      310,
+      318,
+      327,
+      335,
+      345,
+      352,
+      359,
+      370,
+      374,
+      380,
+      387,
+      395,
+      399,
+      408,
+      416,
+      425,
+      432,
+      441,
+      450,
+      458,
+      465,
+      472,
+      481,
+      490,
+      498,
+      506,
+      515,
+      519,
+      527,
+      537,
+      539,
+      546,
+      555,
+      564,
+      573,
+      586,
+      589,
+      593,
+      601,
+      611,
+      620,
+      629,
+      639,
+      647,
+      656,
+      666,
+      676,
+      686,
+      694,
+      702,
+      705,
+      714,
+      721,
+      731,
+      735,
+      744,
+      753,
+      756
+    ],
+    "chapter_starts_seconds": [
+      0,
+      21,
+      110,
+      156,
+      236,
+      374,
+      401,
+      461,
+      538,
+      662,
+      733
+    ],
+    "review": "All visible English caption cues reviewed. Selected paused images checked. No independent audio verification or uninterrupted viewing claim.",
+    "frame_notes": {
+      "217": "SB in the Free mix Source field on an X20 Pro.",
+      "227": "Count 2 and CH6 in Output 1.",
+      "370": "Three custom Y values, descending trace.",
+      "395": "Slow up and down each read 2.0 s.",
+      "416": "Curve above Weight, Slow still below.",
+      "425": "CH6 and CH7 both labelled FLAPS.",
+      "537": "FULL FLP on SB down with two 1.0 s fields.",
+      "639": "Offset + FM1 (HLF FLP) near bottom of menu.",
+      "656": "Two Offset rows in Trims.",
+      "686": "Elevator readout near 4.3%.",
+      "694": "Flap bars in motion.",
+      "705": "Second correction visible in Outputs.",
+      "714": "Both flap channels near full example value.",
+      "721": "Final channel comparison."
+    },
+    "chapter_map": [
+      {
+        "second": 0,
+        "topic": "Introduction",
+        "anchor": "start",
+        "page": 1
+      },
+      {
+        "second": 21,
+        "topic": "Basic flight modes",
+        "anchor": "independent",
+        "page": 3
+      },
+      {
+        "second": 110,
+        "topic": "Custom flight modes",
+        "anchor": "chain",
+        "page": 5
+      },
+      {
+        "second": 156,
+        "topic": "Build a flap mix",
+        "anchor": "airplane",
+        "page": 6
+      },
+      {
+        "second": 236,
+        "topic": "Flap limit curve",
+        "anchor": "endpoints",
+        "page": 10
+      },
+      {
+        "second": 374,
+        "topic": "Add Slow",
+        "anchor": "slow",
+        "page": 14
+      },
+      {
+        "second": 401,
+        "topic": "Move actions",
+        "anchor": "reorder",
+        "page": 15
+      },
+      {
+        "second": 461,
+        "topic": "Set up flight modes",
+        "anchor": "default",
+        "page": 17
+      },
+      {
+        "second": 538,
+        "topic": "Trims for flight modes",
+        "anchor": "trim",
+        "page": 20
+      },
+      {
+        "second": 662,
+        "topic": "Test flight modes",
+        "anchor": "zero",
+        "page": 24
+      },
+      {
+        "second": 733,
+        "topic": "Closing remarks",
+        "anchor": "diagnose",
+        "page": 32
+      }
+    ]
+  },
+  "manuals": {
+    "mixes": {
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/mixes/",
+      "modified": "Tue, 29 Dec 2026 10:17:13 GMT",
+      "sha256": "1b7c8fdee61776122c94a401bd3f380247c09da4b17dfdba40ff24974f570745",
+      "checked": "2026-12-31T05:10:30.544466+00:00",
+      "anchors": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#free-mix",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#source",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#flaps",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#add-mix",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#operation",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#actions",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#channels-count_2",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#output",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#reverse",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#curve_2",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#slow",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#weight-action",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#reordering-free-mix-actions",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#flight-modes_2",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#trim"
+      ]
+    },
+    "flight-modes": {
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/flight-modes/",
+      "modified": "Tue, 29 Dec 2026 10:17:13 GMT",
+      "sha256": "4b348d883e9a0ac9ab4f5e60b08693e1d0abcdc8a1be16502f80e3118964247c",
+      "checked": "2026-12-31T05:10:30.490175+00:00",
+      "anchors": [
+        "https://ethos-doc.frsky-rc.com/model-setup/flight-modes/#flight-modes",
+        "https://ethos-doc.frsky-rc.com/model-setup/flight-modes/#active-condition",
+        "https://ethos-doc.frsky-rc.com/model-setup/flight-modes/#fade-in-out",
+        "https://ethos-doc.frsky-rc.com/model-setup/flight-modes/#name"
+      ]
+    },
+    "trims": {
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/trims/",
+      "modified": "Tue, 29 Dec 2026 10:17:29 GMT",
+      "sha256": "cd0a497626a9ba0d651bbf5fb095c2c863c1206bc52eebe379a42a4cf556b339",
+      "checked": "2026-12-31T05:10:30.722989+00:00",
+      "anchors": [
+        "https://ethos-doc.frsky-rc.com/model-setup/trims/#offset-another-trim",
+        "https://ethos-doc.frsky-rc.com/model-setup/trims/#independent-per-flight-mode",
+        "https://ethos-doc.frsky-rc.com/model-setup/trims/#mode",
+        "https://ethos-doc.frsky-rc.com/model-setup/trims/#easy-mode",
+        "https://ethos-doc.frsky-rc.com/model-setup/trims/#custom",
+        "https://ethos-doc.frsky-rc.com/model-setup/trims/#offset-trim-example",
+        "https://ethos-doc.frsky-rc.com/model-setup/trims/#step",
+        "https://ethos-doc.frsky-rc.com/model-setup/trims/#equal-to-another-trim",
+        "https://ethos-doc.frsky-rc.com/model-setup/trims/#disable-trims",
+        "https://ethos-doc.frsky-rc.com/model-setup/trims/#trims"
+      ]
+    },
+    "channels": {
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/channels/",
+      "modified": "Tue, 29 Dec 2026 10:17:33 GMT",
+      "sha256": "9bf59314ac510b9582dbb3ab0798c058e5ddb2a31dd40dd12771d94f5a942f5d",
+      "checked": "2026-12-31T05:10:30.648466+00:00",
+      "anchors": [
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#channel-preview",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#direction",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#minmax",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#channels"
+      ]
+    },
+    "model-select": {
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/model-select/",
+      "modified": "Tue, 29 Dec 2026 10:17:33 GMT",
+      "sha256": "0acdf36cdef54b0860e18459284de0f414be65ccb2fc78c5acb8bcbc965b0a64",
+      "checked": "2026-12-31T05:10:30.785608+00:00",
+      "anchors": [
+        "https://ethos-doc.frsky-rc.com/model-setup/model-select/#adding-a-new-model",
+        "https://ethos-doc.frsky-rc.com/model-setup/model-select/#wizard-output-channel-naming"
+      ]
+    },
+    "curves": {
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/curves/",
+      "modified": "Tue, 29 Dec 2026 10:17:29 GMT",
+      "sha256": "30ff5ca278be01a3c2644d7fe9ba43e04c489f4a1078d0e0dc4140afc9f99d9a",
+      "checked": "2026-12-31T05:10:30.617367+00:00",
+      "anchors": [
+        "https://ethos-doc.frsky-rc.com/model-setup/curves/#points-count",
+        "https://ethos-doc.frsky-rc.com/model-setup/curves/#points",
+        "https://ethos-doc.frsky-rc.com/model-setup/curves/#easy-mode-on",
+        "https://ethos-doc.frsky-rc.com/model-setup/curves/#smooth"
+      ]
+    }
+  },
+  "frames": {
+    "assets/x20rs-15.png": {
+      "sha256": "f5b3f011349345e94969b649d351aae64f23e0af36795c76f0423f23df15995e",
+      "captured_utc": "2026-12-31T05:04:10.383920+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-60.png": {
+      "sha256": "5bcd4888148b758dfe61b90509269db138980de52bf44e343acd39c624c6ca7f",
+      "captured_utc": "2026-12-31T05:08:39.920886+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-59.png": {
+      "sha256": "985895ca68372573bb02740ad83ce6ad447d63a9cbc2a327c0c9ae308eaa5ade",
+      "captured_utc": "2026-12-31T05:08:35.940225+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-22.png": {
+      "sha256": "eac8ae4d29471eeca3dbc0eb795ba10ec5425bb886147f6c0a0a311e19a21e09",
+      "captured_utc": "2026-12-31T05:05:12.522479+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-31.png": {
+      "sha256": "631974801796b97a31156cc56b7fde933c7b9788db0c4afce6ba52a9741df9fd",
+      "captured_utc": "2026-12-31T05:06:25.920505+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-32.png": {
+      "sha256": "e22f783efebced85e00624b194f7b5df14b49b9acf3a0fac7458630ecd7b9ce2",
+      "captured_utc": "2026-12-31T05:06:29.698180+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-30.png": {
+      "sha256": "def24d3b04545caf8e0b34acf5d12efb97501e7a937bf32a55ea99bdf168ef6d",
+      "captured_utc": "2026-12-31T05:06:21.377605+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-33.png": {
+      "sha256": "63f5553c26acbd160fee10b517b4fc9655feae4a7eca5d0fd6c7b4dd045edc7d",
+      "captured_utc": "2026-12-31T05:06:34.178082+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-43.png": {
+      "sha256": "65201216faac4c0d76bd2e53ce1f8912a39a06eba4da05ce95b442765297d4da",
+      "captured_utc": "2026-12-31T05:07:39.869096+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-45.png": {
+      "sha256": "16b4175a185ac7e5e80dc8106c9bd3df18c27c81c4923dd1d0b8aa6b39612581",
+      "captured_utc": "2026-12-31T05:07:48.685917+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-01.png": {
+      "sha256": "06eaeddef11354034b56575fc0465aeaf90d794e5348e55a3cf7b6a7d23756cf",
+      "captured_utc": "2026-12-31T05:00:53.963797+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-02.png": {
+      "sha256": "8fef1157cfcadbca44a1c6b0b75ff1ff9f17f3280acf4021b73d7f8547bc191b",
+      "captured_utc": "2026-12-31T05:01:13.161138+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-03.png": {
+      "sha256": "200004523774b1da8db120daaafba88242a6642c68cedab85098d5b4a378d326",
+      "captured_utc": "2026-12-31T05:01:33.003102+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-04.png": {
+      "sha256": "c731640b1b4a8aa8ca81ee9eeb890055b1655964c3666785ddb875b86662c464",
+      "captured_utc": "2026-12-31T05:01:39.647797+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-05.png": {
+      "sha256": "68353e08577fe52171d1cfbeb4788aa02533c6f3b831c0bdc47b21a568479202",
+      "captured_utc": "2026-12-31T05:01:44.986447+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-06.png": {
+      "sha256": "745e061fcb7add3240e74a97dcd41eba3fd650576895789f7f887c4369094cea",
+      "captured_utc": "2026-12-31T05:02:10.414375+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-07.png": {
+      "sha256": "75b0a90ff514e2723cae4f52a17104f821bba326a7ace044e93fb07601b2b137",
+      "captured_utc": "2026-12-31T05:02:26.993709+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-08.png": {
+      "sha256": "188cbe31223dece2567517d6c633673d7febac43c9054893f1ba947438fe03fd",
+      "captured_utc": "2026-12-31T05:02:41.955012+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-09.png": {
+      "sha256": "828cc3d2f60d13904e3b3e9a035f2b966c540641b55a9cb296d812b4f34e3da5",
+      "captured_utc": "2026-12-31T05:02:45.868436+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-10.png": {
+      "sha256": "582735b36a0ec4e412cca4dbdb3c7655f5b0689eb25f347f85b26928eb76f9fb",
+      "captured_utc": "2026-12-31T05:02:50.162676+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-11.png": {
+      "sha256": "40f5b9b8bdca5a9c78e4a295a0ba24c6400e06a5cb7627066d146a02a79bb69f",
+      "captured_utc": "2026-12-31T05:03:11.393969+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-12.png": {
+      "sha256": "f0b2d2a27793ad0d40d739f5c2de0a1630c9356ba16b4396bf049847dd5c891d",
+      "captured_utc": "2026-12-31T05:03:26.982585+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-13.png": {
+      "sha256": "f4038e5ef597dff4fdd0ad1446a216230a9c9c4789140f5aac46a5d1309fb99c",
+      "captured_utc": "2026-12-31T05:03:48.875644+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-14.png": {
+      "sha256": "a764a51e601c03bc642f0e5b38b37297744955790a5ee3bfa8d91b34fb3c7423",
+      "captured_utc": "2026-12-31T05:04:07.137448+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-16.png": {
+      "sha256": "64651b2dea9ce989e045f2f0472f5d79adb6444eb4b16fcfb16e2359c00924f4",
+      "captured_utc": "2026-12-31T05:04:13.661050+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-17.png": {
+      "sha256": "9502daa67e629c3926e1b82f41316bcd53e48779d1f3a7c108b207eba4253036",
+      "captured_utc": "2026-12-31T05:04:31.791904+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-18.png": {
+      "sha256": "6154f8faf5b68886d2ca5a64180ec59b71fbfb339c8721430b0a99d487cb3d90",
+      "captured_utc": "2026-12-31T05:04:39.287992+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-19.png": {
+      "sha256": "65dbcca9a109d11fc46fabc743bee4233c39ae4a677bf3840bb273c3ddee1029",
+      "captured_utc": "2026-12-31T05:04:42.831688+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-20.png": {
+      "sha256": "d71326a84706d8bc56da9f2899d513e85fc0cc906a41462e84c4e2813fe08a0c",
+      "captured_utc": "2026-12-31T05:05:03.383218+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-21.png": {
+      "sha256": "d6ae1351a5b3a287ee8f967c9ee98fcdb9d9fed1b3081410a5a7f831a4eee2bc",
+      "captured_utc": "2026-12-31T05:05:08.119035+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-23.png": {
+      "sha256": "21bee5bbe61e8ea96d981346f364aba30ed6322ebba6434f1d4df511ee799bdc",
+      "captured_utc": "2026-12-31T05:05:17.686224+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-24.png": {
+      "sha256": "7f1521191654d6270f1713081aff528142795184ea61389122a37b3e3d89e191",
+      "captured_utc": "2026-12-31T05:05:31.285262+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-25.png": {
+      "sha256": "497550229579d188867d23d5b0b4554e47505f8baf2afb616f330b68f18cc29d",
+      "captured_utc": "2026-12-31T05:05:35.771475+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-26.png": {
+      "sha256": "157b4acd52959743f7a4db8e1fcb7dde49a83c418bd74fdb8b30530e062bc78d",
+      "captured_utc": "2026-12-31T05:05:43.784916+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-27.png": {
+      "sha256": "102cb233970936e09004dcc7c81e38fcde8caa92eecd0d7271f777831e86418e",
+      "captured_utc": "2026-12-31T05:05:47.585263+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-28.png": {
+      "sha256": "539d8943d20f5adeaf314f9c38946d747aeaaf3d602f3150ea25f49ecbfd0490",
+      "captured_utc": "2026-12-31T05:05:55.353002+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-29.png": {
+      "sha256": "b78c78f585af1b3bb25c2919930cfc1a7587f7117f087bda8014106d7e8314d7",
+      "captured_utc": "2026-12-31T05:06:08.261075+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-34.png": {
+      "sha256": "7a0f58869c0ba3d8162ced9278da34cc4ee7b96fdbdd914c0aa86c221e1ef38b",
+      "captured_utc": "2026-12-31T05:06:44.946532+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-35.png": {
+      "sha256": "de0d508cbac966668ce39be2f60fbd269647992d7b875a94dd0b4bee66342ce8",
+      "captured_utc": "2026-12-31T05:07:00.634133+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-36.png": {
+      "sha256": "565d1cc5770cf745e03bc7a4a92329ccf5329b04150040037c876cbe95cdee1f",
+      "captured_utc": "2026-12-31T05:07:05.891542+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-37.png": {
+      "sha256": "8ee0c3b8a29a149358223183aed8b523f9e79a143b4d26233cf375fb5f41fffe",
+      "captured_utc": "2026-12-31T05:07:13.992787+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-38.png": {
+      "sha256": "a4be15e88507055888f759eb4ab395fe317e6d2d70b11b9dae0ec2240c75215f",
+      "captured_utc": "2026-12-31T05:07:17.822251+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-39.png": {
+      "sha256": "b4a7734a54b3cc4eaada89a6c0d5fa80631b68203caba8943b0a25d4dae7597a",
+      "captured_utc": "2026-12-31T05:07:21.840102+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-40.png": {
+      "sha256": "c11cbb1f37dd26c25838fe4a955463d11d49bff3a4352c97d4705613d3b0c5c6",
+      "captured_utc": "2026-12-31T05:07:25.629492+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-41.png": {
+      "sha256": "7a8cfa1b45d714dbc338eb6930b718756911bcd60586f3ffc171a6833c47c68f",
+      "captured_utc": "2026-12-31T05:07:32.003302+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-42.png": {
+      "sha256": "eb6c2cb02c59e29f6cc2bd946f5dd6f306b6218c4a574d75ff38f049dfc0f21f",
+      "captured_utc": "2026-12-31T05:07:35.449049+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-44.png": {
+      "sha256": "b131a6080e392db96bf1de92b2e534b8374fbd60ef316dc875f56d6d74dae7a2",
+      "captured_utc": "2026-12-31T05:07:43.505007+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-46.png": {
+      "sha256": "5a5a6021ee31382dd2dba899c8ecf26035d31a22d840a00c38c6cecb1ecefa8e",
+      "captured_utc": "2026-12-31T05:07:52.864916+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-61.png": {
+      "sha256": "2cc54c125b6868b2d7cd582ab554f8266ad63f4415593357afd343795c0e0a69",
+      "captured_utc": "2026-12-31T05:08:47.978070+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-62.png": {
+      "sha256": "a40c1b18ff44bd82b384cfd1bce2073835fc413a5838adf1c148d98406d5bfd9",
+      "captured_utc": "2026-12-31T05:08:53.266389+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-63.png": {
+      "sha256": "1ece4542e44c2d7ebf1dbf4dba94e5e14139c1deea7931862df3d3e7f1a57685",
+      "captured_utc": "2026-12-31T05:08:58.573763+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-52.png": {
+      "sha256": "6a54702e03aee1c07321d62c98eae738126451ad284a8a8b6e2308125a1c9c4e",
+      "captured_utc": "2026-12-31T05:08:12.962047+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-54.png": {
+      "sha256": "381a73a6cfd2eb4954e52e1428addd98884d4f9ab5a79c20385cca8060446762",
+      "captured_utc": "2026-12-31T05:08:14.177236+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-56.png": {
+      "sha256": "536baf4ed37ba40cfae4a8328cf26d41d65dd47d1caeeee3481e953ff46928e9",
+      "captured_utc": "2026-12-31T05:08:19.472590+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-50.png": {
+      "sha256": "f45574ad1e846cca41c080a99131f6dc8d4bc1a24d68d29d520ac05d257be436",
+      "captured_utc": "2026-12-31T05:08:07.564472+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-53.png": {
+      "sha256": "cafab9dd3043c47872495fb22c67aabc3f653ccd6e3e7bc7c9949101f70498cc",
+      "captured_utc": "2026-12-31T05:08:13.570069+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    }
+  },
+  "sections": [
+    {
+      "page": 1,
+      "anchor": "start",
+      "title": "Better flight modes for flaps",
+      "video_seconds": [
+        0,
+        1,
+        4,
+        11,
+        110,
+        662
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#free-mix",
+        "https://ethos-doc.frsky-rc.com/model-setup/flight-modes/#flight-modes",
+        "https://ethos-doc.frsky-rc.com/model-setup/trims/#offset-another-trim"
+      ],
+      "figures": [
+        "assets/x20rs-15.png",
+        "assets/x20rs-60.png"
+      ]
+    },
+    {
+      "page": 2,
+      "anchor": "route",
+      "title": "Read the two paths separately",
+      "video_seconds": [
+        21,
+        213,
+        217,
+        458,
+        539,
+        656
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#source",
+        "https://ethos-doc.frsky-rc.com/model-setup/flight-modes/#active-condition",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#channel-preview"
+      ],
+      "figures": [
+        "assets/x20rs-59.png",
+        "assets/x20rs-22.png"
+      ]
+    },
+    {
+      "page": 3,
+      "anchor": "independent",
+      "title": "Why did the trim go back to zero?",
+      "video_seconds": [
+        21,
+        29,
+        36,
+        43,
+        50,
+        58,
+        69,
+        76
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/trims/#independent-per-flight-mode",
+        "https://ethos-doc.frsky-rc.com/model-setup/trims/#mode",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#channel-preview"
+      ],
+      "figures": [
+        "assets/x20rs-31.png",
+        "assets/x20rs-32.png"
+      ]
+    },
+    {
+      "page": 4,
+      "anchor": "stored",
+      "title": "Check what the radio remembered",
+      "video_seconds": [
+        76,
+        84,
+        89,
+        96,
+        103
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/trims/#easy-mode",
+        "https://ethos-doc.frsky-rc.com/model-setup/trims/#independent-per-flight-mode",
+        "https://ethos-doc.frsky-rc.com/model-setup/trims/#custom",
+        "https://ethos-doc.frsky-rc.com/model-setup/trims/#mode"
+      ],
+      "figures": [
+        "assets/x20rs-30.png",
+        "assets/x20rs-33.png"
+      ]
+    },
+    {
+      "page": 5,
+      "anchor": "chain",
+      "title": "Carry the correction forward",
+      "video_seconds": [
+        96,
+        103,
+        110,
+        115,
+        121,
+        129,
+        140,
+        149
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/trims/#offset-another-trim",
+        "https://ethos-doc.frsky-rc.com/model-setup/trims/#offset-trim-example"
+      ],
+      "figures": [
+        "assets/x20rs-43.png",
+        "assets/x20rs-45.png"
+      ]
+    },
+    {
+      "page": 6,
+      "anchor": "airplane",
+      "title": "Start without wizard flaps",
+      "video_seconds": [
+        156,
+        165,
+        174,
+        182
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/model-select/#adding-a-new-model",
+        "https://ethos-doc.frsky-rc.com/model-setup/model-select/#wizard-output-channel-naming",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#flaps"
+      ],
+      "figures": [
+        "assets/x20rs-01.png",
+        "assets/x20rs-02.png"
+      ]
+    },
+    {
+      "page": 7,
+      "anchor": "free",
+      "title": "Add a Free mix at the end",
+      "video_seconds": [
+        165,
+        174,
+        182,
+        192,
+        198,
+        205
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#add-mix",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#free-mix",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#flaps"
+      ],
+      "figures": [
+        "assets/x20rs-03.png",
+        "assets/x20rs-04.png"
+      ]
+    },
+    {
+      "page": 8,
+      "anchor": "source",
+      "title": "Use SB as a numeric source",
+      "video_seconds": [
+        205,
+        213,
+        217
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#free-mix",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#source",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#operation",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#actions"
+      ],
+      "figures": [
+        "assets/x20rs-05.png",
+        "assets/x20rs-06.png"
+      ]
+    },
+    {
+      "page": 9,
+      "anchor": "outputs",
+      "title": "Assign both destinations explicitly",
+      "video_seconds": [
+        217,
+        224,
+        227,
+        236,
+        425
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#channels-count_2",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#output",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#reverse",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#direction"
+      ],
+      "figures": [
+        "assets/x20rs-07.png",
+        "assets/x20rs-08.png"
+      ]
+    },
+    {
+      "page": 10,
+      "anchor": "endpoints",
+      "title": "See the raw endpoint before limiting it",
+      "video_seconds": [
+        236,
+        245,
+        249,
+        256,
+        266
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#output",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#minmax",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#channels"
+      ],
+      "figures": [
+        "assets/x20rs-09.png",
+        "assets/x20rs-10.png"
+      ]
+    },
+    {
+      "page": 11,
+      "anchor": "limit",
+      "title": "Create the curve from this mix",
+      "video_seconds": [
+        266,
+        275,
+        286,
+        296,
+        303
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#actions",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#curve_2",
+        "https://ethos-doc.frsky-rc.com/model-setup/curves/#points-count",
+        "https://ethos-doc.frsky-rc.com/model-setup/curves/#points"
+      ],
+      "figures": [
+        "assets/x20rs-11.png",
+        "assets/x20rs-12.png"
+      ]
+    },
+    {
+      "page": 12,
+      "anchor": "flat",
+      "title": "Begin with a flat line",
+      "video_seconds": [
+        296,
+        303,
+        310,
+        318,
+        327,
+        335,
+        345
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/curves/#points-count",
+        "https://ethos-doc.frsky-rc.com/model-setup/curves/#easy-mode-on",
+        "https://ethos-doc.frsky-rc.com/model-setup/curves/#points",
+        "https://ethos-doc.frsky-rc.com/model-setup/curves/#smooth"
+      ],
+      "figures": [
+        "assets/x20rs-13.png",
+        "assets/x20rs-14.png"
+      ]
+    },
+    {
+      "page": 13,
+      "anchor": "points",
+      "title": "Give each position its own value",
+      "video_seconds": [
+        327,
+        335,
+        345,
+        352,
+        359,
+        370
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/curves/#easy-mode-on",
+        "https://ethos-doc.frsky-rc.com/model-setup/curves/#points",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#curve_2",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#channels"
+      ],
+      "figures": [
+        "assets/x20rs-15.png",
+        "assets/x20rs-16.png"
+      ]
+    },
+    {
+      "page": 14,
+      "anchor": "slow",
+      "title": "Add two directions of Slow",
+      "video_seconds": [
+        374,
+        380,
+        387,
+        395,
+        399
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#slow",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#actions",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#weight-action"
+      ],
+      "figures": [
+        "assets/x20rs-17.png",
+        "assets/x20rs-18.png"
+      ]
+    },
+    {
+      "page": 15,
+      "anchor": "reorder",
+      "title": "Move Slow to the top",
+      "video_seconds": [
+        399,
+        401,
+        408,
+        416,
+        425,
+        450
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#reordering-free-mix-actions",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#actions",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#slow"
+      ],
+      "figures": [
+        "assets/x20rs-19.png",
+        "assets/x20rs-20.png"
+      ]
+    },
+    {
+      "page": 16,
+      "anchor": "timing",
+      "title": "Why two seconds can mean four",
+      "video_seconds": [
+        425,
+        432,
+        441,
+        450,
+        458
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#slow",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#reordering-free-mix-actions",
+        "https://ethos-doc.frsky-rc.com/model-setup/flight-modes/#fade-in-out"
+      ],
+      "figures": [
+        "assets/x20rs-21.png",
+        "assets/x20rs-22.png"
+      ]
+    },
+    {
+      "page": 17,
+      "anchor": "default",
+      "title": "Reserve the up position for FM0",
+      "video_seconds": [
+        458,
+        461,
+        465,
+        472,
+        481
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/flight-modes/#flight-modes",
+        "https://ethos-doc.frsky-rc.com/model-setup/flight-modes/#name",
+        "https://ethos-doc.frsky-rc.com/model-setup/flight-modes/#active-condition"
+      ],
+      "figures": [
+        "assets/x20rs-23.png",
+        "assets/x20rs-24.png"
+      ]
+    },
+    {
+      "page": 18,
+      "anchor": "modes",
+      "title": "Give half and full separate conditions",
+      "video_seconds": [
+        481,
+        490,
+        498,
+        506,
+        515,
+        519,
+        527,
+        537
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/flight-modes/#active-condition",
+        "https://ethos-doc.frsky-rc.com/model-setup/flight-modes/#fade-in-out",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#flight-modes_2"
+      ],
+      "figures": [
+        "assets/x20rs-25.png",
+        "assets/x20rs-26.png"
+      ]
+    },
+    {
+      "page": 19,
+      "anchor": "priority",
+      "title": "Find the active row in bold",
+      "video_seconds": [
+        472,
+        481,
+        519,
+        537,
+        539
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/flight-modes/#active-condition",
+        "https://ethos-doc.frsky-rc.com/model-setup/flight-modes/#fade-in-out",
+        "https://ethos-doc.frsky-rc.com/model-setup/flight-modes/#flight-modes"
+      ],
+      "figures": [
+        "assets/x20rs-27.png",
+        "assets/x20rs-59.png"
+      ]
+    },
+    {
+      "page": 20,
+      "anchor": "trim",
+      "title": "Open the elevator section",
+      "video_seconds": [
+        538,
+        539,
+        546,
+        555,
+        564
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/trims/#mode",
+        "https://ethos-doc.frsky-rc.com/model-setup/trims/#step",
+        "https://ethos-doc.frsky-rc.com/model-setup/trims/#custom",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#trim"
+      ],
+      "figures": [
+        "assets/x20rs-28.png",
+        "assets/x20rs-29.png"
+      ]
+    },
+    {
+      "page": 21,
+      "anchor": "rule",
+      "title": "Set the condition before the reference",
+      "video_seconds": [
+        564,
+        573,
+        586,
+        589,
+        593
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/trims/#custom",
+        "https://ethos-doc.frsky-rc.com/model-setup/flight-modes/#active-condition",
+        "https://ethos-doc.frsky-rc.com/model-setup/trims/#offset-another-trim"
+      ],
+      "figures": [
+        "assets/x20rs-34.png",
+        "assets/x20rs-35.png"
+      ]
+    },
+    {
+      "page": 22,
+      "anchor": "parents",
+      "title": "Choose a different parent for each row",
+      "video_seconds": [
+        589,
+        593,
+        601,
+        611,
+        620,
+        629,
+        639,
+        647
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/trims/#custom",
+        "https://ethos-doc.frsky-rc.com/model-setup/trims/#equal-to-another-trim",
+        "https://ethos-doc.frsky-rc.com/model-setup/trims/#offset-another-trim",
+        "https://ethos-doc.frsky-rc.com/model-setup/trims/#disable-trims"
+      ],
+      "figures": [
+        "assets/x20rs-36.png",
+        "assets/x20rs-37.png"
+      ]
+    },
+    {
+      "page": 23,
+      "anchor": "readback",
+      "title": "Reopen both lists to catch a missed choice",
+      "video_seconds": [
+        611,
+        620,
+        629,
+        639,
+        647,
+        656
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/trims/#offset-trim-example",
+        "https://ethos-doc.frsky-rc.com/model-setup/trims/#offset-another-trim",
+        "https://ethos-doc.frsky-rc.com/model-setup/trims/#custom"
+      ],
+      "figures": [
+        "assets/x20rs-38.png",
+        "assets/x20rs-39.png"
+      ]
+    },
+    {
+      "page": 24,
+      "anchor": "zero",
+      "title": "Establish a baseline in Channels",
+      "video_seconds": [
+        656,
+        662,
+        666,
+        676
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#channels",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#channel-preview",
+        "https://ethos-doc.frsky-rc.com/model-setup/trims/#custom"
+      ],
+      "figures": [
+        "assets/x20rs-40.png",
+        "assets/x20rs-41.png"
+      ]
+    },
+    {
+      "page": 25,
+      "anchor": "base-test",
+      "title": "First change only the base",
+      "video_seconds": [
+        666,
+        676,
+        686,
+        694
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/trims/#step",
+        "https://ethos-doc.frsky-rc.com/model-setup/trims/#offset-another-trim",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#channel-preview"
+      ],
+      "figures": [
+        "assets/x20rs-42.png",
+        "assets/x20rs-43.png"
+      ]
+    },
+    {
+      "page": 26,
+      "anchor": "half-test",
+      "title": "Add only the extra half-flap trim",
+      "video_seconds": [
+        694,
+        702,
+        705,
+        714
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/trims/#offset-another-trim",
+        "https://ethos-doc.frsky-rc.com/model-setup/trims/#offset-trim-example",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#channel-preview"
+      ],
+      "figures": [
+        "assets/x20rs-44.png",
+        "assets/x20rs-45.png"
+      ]
+    },
+    {
+      "page": 27,
+      "anchor": "full-test",
+      "title": "Finish the chain and walk back",
+      "video_seconds": [
+        705,
+        714,
+        721,
+        731
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/trims/#offset-another-trim",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#channel-preview"
+      ],
+      "figures": [
+        "assets/x20rs-46.png",
+        "assets/x20rs-60.png"
+      ]
+    },
+    {
+      "page": 28,
+      "anchor": "upstream",
+      "title": "Change the middle value again",
+      "video_seconds": [
+        140,
+        149,
+        601,
+        647,
+        735
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/trims/#custom",
+        "https://ethos-doc.frsky-rc.com/model-setup/trims/#offset-another-trim",
+        "https://ethos-doc.frsky-rc.com/model-setup/trims/#offset-trim-example"
+      ],
+      "figures": [
+        "assets/x20rs-61.png",
+        "assets/x20rs-62.png"
+      ]
+    },
+    {
+      "page": 29,
+      "anchor": "downstream",
+      "title": "Change only the last value",
+      "video_seconds": [
+        639,
+        647,
+        714,
+        735
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/trims/#offset-another-trim",
+        "https://ethos-doc.frsky-rc.com/model-setup/trims/#custom"
+      ],
+      "figures": [
+        "assets/x20rs-63.png",
+        "assets/x20rs-40.png"
+      ]
+    },
+    {
+      "page": 30,
+      "anchor": "transition",
+      "title": "Do both channels finish together?",
+      "video_seconds": [
+        432,
+        441,
+        490,
+        498,
+        506,
+        721,
+        731
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#slow",
+        "https://ethos-doc.frsky-rc.com/model-setup/flight-modes/#fade-in-out",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#channel-preview"
+      ],
+      "figures": [
+        "assets/x20rs-52.png",
+        "assets/x20rs-53.png",
+        "assets/x20rs-54.png",
+        "assets/x20rs-46.png"
+      ]
+    },
+    {
+      "page": 31,
+      "anchor": "adjacent",
+      "title": "Test one step and two steps separately",
+      "video_seconds": [
+        425,
+        432,
+        441,
+        721,
+        731
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#slow",
+        "https://ethos-doc.frsky-rc.com/model-setup/flight-modes/#fade-in-out",
+        "https://ethos-doc.frsky-rc.com/model-setup/flight-modes/#active-condition"
+      ],
+      "figures": [
+        "assets/x20rs-56.png",
+        "assets/x20rs-50.png"
+      ]
+    },
+    {
+      "page": 32,
+      "anchor": "diagnose",
+      "title": "Trace a surprise to the right screen",
+      "video_seconds": [
+        149,
+        450,
+        620,
+        735,
+        744,
+        753
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#channel-preview",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#reordering-free-mix-actions",
+        "https://ethos-doc.frsky-rc.com/model-setup/flight-modes/#active-condition",
+        "https://ethos-doc.frsky-rc.com/model-setup/trims/#custom"
+      ],
+      "figures": [
+        "assets/x20rs-27.png",
+        "assets/x20rs-21.png"
+      ]
+    },
+    {
+      "page": 33,
+      "anchor": "sources",
+      "title": "Follow all eleven chapters",
+      "video_seconds": [
+        0,
+        21,
+        110,
+        156,
+        236,
+        374,
+        401,
+        461,
+        538,
+        662,
+        733,
+        756
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/model-select/#adding-a-new-model",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#free-mix",
+        "https://ethos-doc.frsky-rc.com/model-setup/curves/#points",
+        "https://ethos-doc.frsky-rc.com/model-setup/flight-modes/#flight-modes",
+        "https://ethos-doc.frsky-rc.com/model-setup/trims/#trims",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#channels"
+      ],
+      "figures": []
+    }
+  ],
+  "review_notes": [
+    {
+      "page": 13,
+      "section": "points",
+      "anchor": "throws",
+      "label": "Unverified",
+      "topic": "Travel and direction",
+      "detail": "The small video readout is approximate. Neither set of numbers establishes a physical angle, a safe endpoint or the required direction on another model.",
+      "video_seconds": [
+        335,
+        352,
+        370
+      ],
+      "manual_sections": [
+        "https://ethos-doc.frsky-rc.com/model-setup/curves/#easy-mode-on",
+        "https://ethos-doc.frsky-rc.com/model-setup/curves/#points",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#curve_2",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#channels"
+      ]
+    },
+    {
+      "page": 18,
+      "section": "modes",
+      "anchor": "fade-sum",
+      "label": "Unverified",
+      "topic": "Adding the two fade fields",
+      "detail": "José suggests that one second in plus one second out will match the two-second Slow. The manual gives no general sum rule. Keep his settings as an example and compare the traces on pages 30–31.",
+      "video_seconds": [
+        490,
+        498,
+        506
+      ],
+      "manual_sections": [
+        "https://ethos-doc.frsky-rc.com/model-setup/flight-modes/#active-condition",
+        "https://ethos-doc.frsky-rc.com/model-setup/flight-modes/#fade-in-out",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#flight-modes_2"
+      ]
+    },
+    {
+      "page": 19,
+      "section": "priority",
+      "anchor": "mode-limit",
+      "label": "Unverified",
+      "topic": "Maximum mode count",
+      "detail": "The manual’s Flight modes introduction says 20 per model. Its Fade in, out section says 100. This exercise uses only FM0, FM1 and FM2. The maximum for this build was not tested.",
+      "video_seconds": [],
+      "manual_sections": [
+        "https://ethos-doc.frsky-rc.com/model-setup/flight-modes/#active-condition",
+        "https://ethos-doc.frsky-rc.com/model-setup/flight-modes/#fade-in-out",
+        "https://ethos-doc.frsky-rc.com/model-setup/flight-modes/#flight-modes"
+      ]
+    },
+    {
+      "page": 20,
+      "section": "trim",
+      "anchor": "aileron",
+      "label": "Unverified",
+      "topic": "Optional aileron application",
+      "detail": "The presenter mentions the idea without building a second worked example. There is no simulated or physical aileron result in this guide.",
+      "video_seconds": [
+        546
+      ],
+      "manual_sections": [
+        "https://ethos-doc.frsky-rc.com/model-setup/trims/#mode",
+        "https://ethos-doc.frsky-rc.com/model-setup/trims/#step",
+        "https://ethos-doc.frsky-rc.com/model-setup/trims/#custom",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#trim"
+      ]
+    },
+    {
+      "page": 23,
+      "section": "readback",
+      "anchor": "missed-choice",
+      "label": "Unverified",
+      "topic": "Cause of the correction",
+      "detail": "The video shows a selection being revisited. It does not establish a firmware fault. Both reference choices could be reopened and read in this X20RS session.",
+      "video_seconds": [
+        620,
+        629,
+        639
+      ],
+      "manual_sections": [
+        "https://ethos-doc.frsky-rc.com/model-setup/trims/#offset-trim-example",
+        "https://ethos-doc.frsky-rc.com/model-setup/trims/#offset-another-trim",
+        "https://ethos-doc.frsky-rc.com/model-setup/trims/#custom"
+      ]
+    },
+    {
+      "page": 30,
+      "section": "transition",
+      "anchor": "synchrony",
+      "label": "Unverified",
+      "topic": "Exact timing and synchronization",
+      "detail": "The direct jump did not finish together on the display. This observation cannot establish an exact fade duration, a universal mismatch or the mechanical response of an aircraft.",
+      "video_seconds": [
+        490,
+        498,
+        506,
+        721,
+        731
+      ],
+      "manual_sections": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#slow",
+        "https://ethos-doc.frsky-rc.com/model-setup/flight-modes/#fade-in-out",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#channel-preview"
+      ]
+    },
+    {
+      "page": 31,
+      "section": "adjacent",
+      "anchor": "single-step",
+      "label": "Unverified",
+      "topic": "Adjacent timing",
+      "detail": "The sample shows both outputs moving. The captures do not settle whether the adjacent transition ends at precisely the same instant. Firmware, mix dependency and the selected transition matter.",
+      "video_seconds": [
+        425,
+        721,
+        731
+      ],
+      "manual_sections": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#slow",
+        "https://ethos-doc.frsky-rc.com/model-setup/flight-modes/#fade-in-out",
+        "https://ethos-doc.frsky-rc.com/model-setup/flight-modes/#active-condition"
+      ]
+    },
+    {
+      "page": 33,
+      "section": "sources",
+      "anchor": "scope",
+      "label": "Review limit",
+      "topic": "Video review",
+      "detail": "Visual review sampled selected frames. Narration was not independently verified. Look for Unverified on pages 13, 18, 19, 20, 23, 30 and 31.",
+      "video_seconds": [
+        756
+      ],
+      "manual_sections": [
+        "https://ethos-doc.frsky-rc.com/model-setup/model-select/#adding-a-new-model",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#free-mix",
+        "https://ethos-doc.frsky-rc.com/model-setup/curves/#points",
+        "https://ethos-doc.frsky-rc.com/model-setup/flight-modes/#flight-modes",
+        "https://ethos-doc.frsky-rc.com/model-setup/trims/#trims",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#channels"
+      ]
+    }
+  ],
+  "simulator": {
+    "product": "FrSky Suite 2.0.2",
+    "radio": "X20RS",
+    "release": "ETHOS 26.2.2 EU",
+    "profile": "Fresh Airplane in an isolated training copy. Two ailerons, no wizard flaps. SB, CH2, CH6 and CH7.",
+    "capture": "Native display PNG via Suite screenshot, unmodified",
+    "limits": "Captured UI and channel values only. No RF, real transmitter, receiver, actuator, mechanical or flight verification. Capture times are file writes, not synchronized measurements."
+  },
+  "observations": {
+    "independent_CH2_pct": [
+      0.8,
+      0,
+      0.8
+    ],
+    "custom_settled_CH2_pct": [
+      1.2,
+      2.3,
+      3.9
+    ],
+    "practice_curve_Y_pct": [
+      -10,
+      -30,
+      -80
+    ],
+    "custom_rows_pct": [
+      [
+        1.2,
+        2.3,
+        3.9
+      ],
+      [
+        2.5,
+        3.7,
+        5.3
+      ],
+      [
+        2.5,
+        4.9,
+        6.4
+      ],
+      [
+        2.5,
+        4.9,
+        7.4
+      ]
+    ],
+    "direct_up_to_down_samples_CH2_CH6_CH7_pct": [
+      [
+        2.7,
+        -22.3,
+        -22.3
+      ],
+      [
+        3.9,
+        -36.5,
+        -36.5
+      ],
+      [
+        3.9,
+        -51.2,
+        -51.2
+      ]
+    ],
+    "repeat_checks": [
+      {
+        "frame": 42,
+        "returned_to_same_display": true,
+        "when_utc": "2026-12-31T05:08:01.100748+00:00",
+        "sha256": "eb6c2cb02c59e29f6cc2bd946f5dd6f306b6218c4a574d75ff38f049dfc0f21f"
+      },
+      {
+        "frame": 44,
+        "returned_to_same_display": true,
+        "when_utc": "2026-12-31T05:07:56.978372+00:00",
+        "sha256": "b131a6080e392db96bf1de92b2e534b8374fbd60ef316dc875f56d6d74dae7a2"
+      },
+      {
+        "frame": 46,
+        "returned_to_same_display": true,
+        "when_utc": "2026-12-31T05:08:06.956150+00:00",
+        "sha256": "5a5a6021ee31382dd2dba899c8ecf26035d31a22d840a00c38c6cecb1ecefa8e"
+      }
+    ],
+    "transition_readings": {
+      "CH2_CH6_CH7_percent": {
+        "52": [
+          2.7,
+          -22.3,
+          -22.3
+        ],
+        "53": [
+          3.9,
+          -36.5,
+          -36.5
+        ],
+        "54": [
+          3.9,
+          -51.2,
+          -51.2
+        ],
+        "56": [
+          2.9,
+          -46.4,
+          -46.4
+        ],
+        "50": [
+          2.3,
+          -49,
+          -49
+        ]
+      },
+      "source": "Local X20RS display only, image numbers are capture sequence IDs."
+    }
+  }
+}
