@@ -1,0 +1,220 @@
+{
+  "title": "Button Navigation",
+  "type": "Interface guide",
+  "scope": "Button and keyboard navigation. Reviewers read 66 English caption entries across six chapters and sampled five frames. The eight illustrations are earlier X20RS captures. The exact radio suffix, firmware and physical key behavior were not verified.",
+  "video": {
+    "publisher": "FrSky RC",
+    "title": "Button Navigation - FrSky ETHOS Tutorial Series",
+    "url": "https://www.youtube.com/watch?v=fOvPZnRH-UE",
+    "published": "2025-01-29T14:34:38-08:00"
+  },
+  "observations": [
+    {
+      "time": "00:39",
+      "type": "Frame",
+      "summary": "Focus, the wheel and Enter",
+      "url": "https://www.youtube.com/watch?v=fOvPZnRH-UE&t=39s",
+      "reference": "https://ethos-doc.frsky-rc.com/user-interface-and-navigation/#user-interface-and-navigation"
+    },
+    {
+      "time": "00:47",
+      "type": "Caption context",
+      "summary": "Button Navigation",
+      "url": "https://www.youtube.com/watch?v=fOvPZnRH-UE&t=47s",
+      "reference": "https://ethos-doc.frsky-rc.com/user-interface-and-navigation/#user-interface-and-navigation"
+    },
+    {
+      "time": "01:12",
+      "type": "Caption context",
+      "summary": "Button Navigation",
+      "url": "https://www.youtube.com/watch?v=fOvPZnRH-UE&t=72s",
+      "reference": "https://ethos-doc.frsky-rc.com/user-interface-and-navigation/#user-interface-and-navigation"
+    },
+    {
+      "time": "01:29",
+      "type": "Caption context",
+      "summary": "When the wheel stays in one list",
+      "url": "https://www.youtube.com/watch?v=fOvPZnRH-UE&t=89s",
+      "reference": "https://ethos-doc.frsky-rc.com/system-setup/hardware/#home-keymap"
+    },
+    {
+      "time": "01:45",
+      "type": "Caption context",
+      "summary": "When the wheel stays in one list",
+      "url": "https://www.youtube.com/watch?v=fOvPZnRH-UE&t=105s",
+      "reference": "https://ethos-doc.frsky-rc.com/system-setup/hardware/#home-keymap"
+    },
+    {
+      "time": "02:08",
+      "type": "Caption context",
+      "summary": "When the wheel stays in one list",
+      "url": "https://www.youtube.com/watch?v=fOvPZnRH-UE&t=128s",
+      "reference": "https://ethos-doc.frsky-rc.com/system-setup/hardware/#home-keymap"
+    },
+    {
+      "time": "02:47",
+      "type": "Caption context",
+      "summary": "When the wheel stays in one list",
+      "url": "https://www.youtube.com/watch?v=fOvPZnRH-UE&t=167s",
+      "reference": "https://ethos-doc.frsky-rc.com/system-setup/hardware/#home-keymap"
+    },
+    {
+      "time": "03:10",
+      "type": "Frame",
+      "summary": "Moving between sections",
+      "url": "https://www.youtube.com/watch?v=fOvPZnRH-UE&t=190s",
+      "reference": "https://ethos-doc.frsky-rc.com/user-interface-and-navigation/#user-interface-and-navigation"
+    },
+    {
+      "time": "03:59",
+      "type": "Caption context",
+      "summary": "Read the saved assignments",
+      "url": "https://www.youtube.com/watch?v=fOvPZnRH-UE&t=239s",
+      "reference": "https://ethos-doc.frsky-rc.com/system-setup/hardware/#home-keymap"
+    },
+    {
+      "time": "04:16",
+      "type": "Frame",
+      "summary": "Home keymap in the filmed example",
+      "url": "https://www.youtube.com/watch?v=fOvPZnRH-UE&t=256s",
+      "reference": "https://ethos-doc.frsky-rc.com/system-setup/hardware/#home-keymap"
+    },
+    {
+      "time": "04:16",
+      "type": "Caption context",
+      "summary": "When the wheel stays in one list",
+      "url": "https://www.youtube.com/watch?v=fOvPZnRH-UE&t=256s",
+      "reference": "https://ethos-doc.frsky-rc.com/system-setup/hardware/#home-keymap"
+    },
+    {
+      "time": "04:25",
+      "type": "Caption context",
+      "summary": "Read the saved assignments",
+      "url": "https://www.youtube.com/watch?v=fOvPZnRH-UE&t=265s",
+      "reference": "https://ethos-doc.frsky-rc.com/system-setup/hardware/#home-keymap"
+    },
+    {
+      "time": "04:41",
+      "type": "Caption context",
+      "summary": "Read the saved assignments",
+      "url": "https://www.youtube.com/watch?v=fOvPZnRH-UE&t=281s",
+      "reference": "https://ethos-doc.frsky-rc.com/system-setup/hardware/#home-keymap"
+    },
+    {
+      "time": "04:49",
+      "type": "Caption context",
+      "summary": "Read the saved assignments",
+      "url": "https://www.youtube.com/watch?v=fOvPZnRH-UE&t=289s",
+      "reference": "https://ethos-doc.frsky-rc.com/system-setup/hardware/#home-keymap"
+    },
+    {
+      "time": "05:23",
+      "type": "Caption context",
+      "summary": "Remove a stray space",
+      "url": "https://www.youtube.com/watch?v=fOvPZnRH-UE&t=323s",
+      "reference": "https://ethos-doc.frsky-rc.com/user-interface-and-navigation/editing-controls/#virtual-keyboard"
+    },
+    {
+      "time": "06:30",
+      "type": "Caption context",
+      "summary": "Remove a stray space",
+      "url": "https://www.youtube.com/watch?v=fOvPZnRH-UE&t=390s",
+      "reference": "https://ethos-doc.frsky-rc.com/user-interface-and-navigation/editing-controls/#virtual-keyboard"
+    },
+    {
+      "time": "06:38",
+      "type": "Frame",
+      "summary": "The keyboard and the cursor",
+      "url": "https://www.youtube.com/watch?v=fOvPZnRH-UE&t=398s",
+      "reference": "https://ethos-doc.frsky-rc.com/user-interface-and-navigation/editing-controls/#virtual-keyboard"
+    },
+    {
+      "time": "07:23",
+      "type": "Caption context",
+      "summary": "Keep the initial capital",
+      "url": "https://www.youtube.com/watch?v=fOvPZnRH-UE&t=443s",
+      "reference": "https://ethos-doc.frsky-rc.com/user-interface-and-navigation/editing-controls/#virtual-keyboard"
+    },
+    {
+      "time": "07:45",
+      "type": "Frame",
+      "summary": "Letter case and the scope of MDL",
+      "url": "https://www.youtube.com/watch?v=fOvPZnRH-UE&t=465s",
+      "reference": "https://ethos-doc.frsky-rc.com/user-interface-and-navigation/editing-controls/#radios-without-a-touchscreen"
+    }
+  ],
+  "references": [
+    {
+      "label": "Navigation",
+      "url": "https://ethos-doc.frsky-rc.com/user-interface-and-navigation/#user-interface-and-navigation",
+      "sha256": "39582940d8ec86cc0b7c276d5b342d9b2fbd3c75b95f5a89e381e0128bb8290b"
+    },
+    {
+      "label": "Home keymap",
+      "url": "https://ethos-doc.frsky-rc.com/system-setup/hardware/#home-keymap",
+      "sha256": "0f3efccff3573b90ac0c597aa2e3183f0d8ef2ecdf5814680888041b2c0261ba"
+    },
+    {
+      "label": "SYS and MDL",
+      "url": "https://ethos-doc.frsky-rc.com/system-setup/hardware/#sys-and-mdl-keys",
+      "sha256": "0f3efccff3573b90ac0c597aa2e3183f0d8ef2ecdf5814680888041b2c0261ba"
+    },
+    {
+      "label": "DISP",
+      "url": "https://ethos-doc.frsky-rc.com/system-setup/hardware/#disp-key",
+      "sha256": "0f3efccff3573b90ac0c597aa2e3183f0d8ef2ecdf5814680888041b2c0261ba"
+    },
+    {
+      "label": "Virtual keyboard",
+      "url": "https://ethos-doc.frsky-rc.com/user-interface-and-navigation/editing-controls/#virtual-keyboard",
+      "sha256": "46d6b142f71c2ee31cf940552e774703af1ba6690f4a27a520d8967063749946"
+    },
+    {
+      "label": "Non-touch radios",
+      "url": "https://ethos-doc.frsky-rc.com/user-interface-and-navigation/editing-controls/#radios-without-a-touchscreen",
+      "sha256": "46d6b142f71c2ee31cf940552e774703af1ba6690f4a27a520d8967063749946"
+    }
+  ],
+  "illustrations": [
+    {
+      "path": "assets/x20rs-03A.png",
+      "source": "X20RS EU 26.2.2 simulator image reused from guide 10, x20rs-03A",
+      "sha256": "30fe51ba408c85a2ea7dc7c2f8561188421388f015339393c20cf9eee7630c41"
+    },
+    {
+      "path": "assets/x20rs-04A.png",
+      "source": "X20RS EU 26.2.2 simulator image reused from guide 10, x20rs-04A",
+      "sha256": "7e5b250c9c5dc88380bf58dbee4fb8caee2e731f6b6fbbc1d6c95c788d0abc6e"
+    },
+    {
+      "path": "assets/x20rs-04B.png",
+      "source": "X20RS EU 26.2.2 simulator image reused from guide 10, x20rs-04B",
+      "sha256": "24ad6f43a22897fa88c432cfea0ea51c15b6ca71380f42d1414d236285834084"
+    },
+    {
+      "path": "assets/x20rs-05A.png",
+      "source": "X20RS EU 26.2.2 simulator image reused from guide 10, x20rs-05A",
+      "sha256": "89f0df6fa8f9470e674e7513d309ded033b68fdd957c8a1a6d61d1a0d612088e"
+    },
+    {
+      "path": "assets/x20rs-06A.png",
+      "source": "X20RS EU 26.2.2 simulator image reused from guide 10, x20rs-06A",
+      "sha256": "1f4ee0a64edc3548937113caa23d9841295c973232d4466fd338aae9ca4f6806"
+    },
+    {
+      "path": "assets/x20rs-06B.png",
+      "source": "X20RS EU 26.2.2 simulator image reused from guide 10, x20rs-06B",
+      "sha256": "5cc1d15b7bfcb44c6692f30db2efdaa4d44bea80f49dd28b776f64f1a63e9cbe"
+    },
+    {
+      "path": "assets/x20rs-07A.png",
+      "source": "X20RS EU 26.2.2 simulator image reused from guide 10, x20rs-07A",
+      "sha256": "7b4eabffe451f9a9fd0dbca76bf5410f7ae858382ffdaf1bc7ccc7ecca4913c4"
+    },
+    {
+      "path": "assets/x20rs-07B.png",
+      "source": "X20RS EU 26.2.2 simulator image reused from guide 10, x20rs-07B",
+      "sha256": "dbd917a8b706234f120a436e11af12076b403a0eef2f5a55d00988cca421b2ae"
+    }
+  ]
+}
