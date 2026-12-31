@@ -1,0 +1,527 @@
+{
+  "title": "Throttle Cut and the Built in Safeties - FrSky EthOS Instructional Series",
+  "video": "https://www.youtube.com/watch?v=HmZTGjG021Q",
+  "guide_sections": [
+    [
+      0,
+      "Safety first",
+      4
+    ],
+    [
+      29,
+      "Model menu",
+      4
+    ],
+    [
+      63,
+      "Graph",
+      5
+    ],
+    [
+      100,
+      "Interlock",
+      6
+    ],
+    [
+      145,
+      "Switch request",
+      5
+    ],
+    [
+      186,
+      "Sticky",
+      9
+    ],
+    [
+      261,
+      "Trigger",
+      8
+    ],
+    [
+      330,
+      "Idle output",
+      6
+    ],
+    [
+      381,
+      "Voice alerts",
+      7
+    ],
+    [
+      441,
+      "Sequence",
+      4
+    ],
+    [
+      469,
+      "Second alert",
+      9
+    ],
+    [
+      536,
+      "Review",
+      5
+    ],
+    [
+      575,
+      "Sources",
+      4
+    ]
+  ],
+  "frames": {
+    "75": "Throttle cut expanded, SG up and graph visible",
+    "269": "Trigger selected, Sticky on, Idle output -100%. Trigger sign indistinct."
+  },
+  "video_chapter_starts": [
+    0,
+    104,
+    186,
+    334,
+    393
+  ],
+  "limits": "English text only for later audio examples. Seeks to 461 and 522 stayed at 269. No audio verification. Guide intervals are editorial.",
+  "manuals": {
+    "https://ethos-doc.frsky-rc.com/model-setup/checklist/": {
+      "modified": "Tue, 29 Dec 2026 10:17:33 GMT",
+      "sha256": "26490804147050329ce02590381e44d8c7532dab7dd434e93250614d77dc7342"
+    },
+    "https://ethos-doc.frsky-rc.com/model-setup/mixes/": {
+      "modified": "Tue, 29 Dec 2026 10:17:29 GMT",
+      "sha256": "1b7c8fdee61776122c94a401bd3f380247c09da4b17dfdba40ff24974f570745"
+    },
+    "https://ethos-doc.frsky-rc.com/model-setup/special-functions/": {
+      "modified": "Tue, 29 Dec 2026 10:17:13 GMT",
+      "sha256": "9c1944b817e0067896c563ea3b983081a3a27956caf950060c9e5f1c910a704a"
+    },
+    "https://ethos-doc.frsky-rc.com/system-setup/general/": {
+      "modified": "Tue, 29 Dec 2026 10:17:13 GMT",
+      "sha256": "c42ece7b724bd904d7f0516c103a29a4a8798aa030ee651007aaf8ec425aae1d"
+    }
+  },
+  "simulator": "X20RS EU 26.2.2, isolated in-memory practice model. No physical verification.",
+  "pages": [
+    {
+      "page": 1,
+      "chapter": "Safety first",
+      "chapter_start": 0,
+      "topic": "Throttle Cut and the Built in Safeties",
+      "start": 0,
+      "end_exclusive": 29,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=HmZTGjG021Q&t=0s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/checklist/#throttle-check",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#throttle-cut"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-01A.png",
+          "sha256": "694a492da032e210a05b686c1b1d64414751a674f8f22e49773aa4d2703fabd7",
+          "observation": "The startup checklist reports that throttle is not idle."
+        },
+        {
+          "file": "assets/x20rs-01B.png",
+          "sha256": "b61c5c198252618b0c75776fa9db22d155562cc3934fd79ac6f6c2f86bb4b511",
+          "observation": "Model › Checklist shows its own throttle test."
+        }
+      ],
+      "scope": "Unverified — No physical stop, receiver or power system was tested. Instructions that weaken protection are omitted.",
+      "lesson": [
+        "A switch request, a channel indication and a stopped motor are three different things. Use this guide with an isolated simulator only.",
+        "Start with the warning",
+        "Keep propulsion disconnected. If the warning appears, stop and check the selected model and its documented idle position. Never dismiss the warning to continue.",
+        "The checklist compares the input with a preflight limit. The throttle mix has a separate interlock. Passing one check cannot establish that the other is configured."
+      ]
+    },
+    {
+      "page": 2,
+      "chapter": "Model menu",
+      "chapter_start": 29,
+      "topic": "Find the throttle mix",
+      "start": 29,
+      "end_exclusive": 63,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=HmZTGjG021Q&t=29s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#throttle-mix",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#throttle-hold",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#active-condition_1"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-02A.png",
+          "sha256": "7ff590cff620d0e94268c0a3f8e6202ece8514b6c8ba1050678837f926c47902",
+          "observation": "Mixes appears at the right of the first row."
+        },
+        {
+          "file": "assets/x20rs-02B.png",
+          "sha256": "0978b78d95b562b6f19fe69543c381be9d1b52f742516b7773ac237e745c4b0c",
+          "observation": "Throttle appears on channel 3 in this profile."
+        }
+      ],
+      "scope": "Channel numbers and switch assignments vary. The video uses SG up. These simulator examples use SA up.",
+      "lesson": [
+        "Read the model name before entering Model › Mixes. The example uses a disposable profile.",
+        "Identify the row by name",
+        "Select Throttle and open its menu. Choose Edit, then expand Throttle cut. Look for Active condition, which identifies the switch position requesting a cut.",
+        "The nearby Throttle hold lacks the same input interlock. The manual recommends Cut for electric models. If the expected mix is absent, pause and check the model documentation."
+      ]
+    },
+    {
+      "page": 3,
+      "chapter": "Graph",
+      "chapter_start": 63,
+      "topic": "Read both indicators",
+      "start": 63,
+      "end_exclusive": 100,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=HmZTGjG021Q&t=63s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#throttle-mix",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#throttle-cut"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-03A.png",
+          "sha256": "b4a330805c8d4d10511e8bebe0f56b8a08c97bdcd76b950425fef4f1c54d0aca",
+          "observation": "Edit opens the selected Throttle row."
+        },
+        {
+          "file": "assets/x20rs-03B.png",
+          "sha256": "fb642bb84d43dbc2bf27e95531ee661a6aa316bd84638e4e1579e17f519f0158",
+          "observation": "The graph is on the right. Cut and Hold have separate rows."
+        }
+      ],
+      "scope": "Unverified — Marker colors come from the captions. A displayed minimum cannot confirm a stopped motor.",
+      "lesson": [
+        "At 01:15 the radio shows SG up and a graph. The captions distinguish stick position from the displayed result.",
+        "What does the line tell you?",
+        "The presenter describes an orange input marker and a red result at the lower edge during cut. A stick indication alone cannot tell you what the mix is requesting.",
+        "Look at the graph alongside the selected condition. The simulator image here shows the editor before assignment. It illustrates where to look, without reproducing a moving stick test."
+      ]
+    },
+    {
+      "page": 4,
+      "chapter": "Interlock",
+      "chapter_start": 100,
+      "topic": "Why the output may stay low",
+      "start": 100,
+      "end_exclusive": 145,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=HmZTGjG021Q&t=100s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#idle-output-value",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#active-condition_1"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-04A.png",
+          "sha256": "509d9973261c60f4defc5496c410cfce37b7ad9c2eba454233601e6e1b07ae18",
+          "observation": "The expanded condition is blank in the initial model."
+        },
+        {
+          "file": "assets/x20rs-04B.png",
+          "sha256": "fe180957d69961d2141218aedb7967c9c5098be301ea688cd8fa1717d59e94ff",
+          "observation": "The condition picker includes Switch positions."
+        }
+      ],
+      "scope": "Unverified — Static screens show the controls. No release or restart test was performed.",
+      "lesson": [
+        "The lesson asks what happens if someone bumps the stick while preparing an electric model.",
+        "A low input is required",
+        "The manual explains that the output can remain at idle after the cut request ends. The interlock checks for a low input first. This protects against an unexpected response to a raised stick.",
+        "A blank field gives you no assigned switch to rely on. Keep the model unpowered and check the intended assignment before treating an indication as meaningful."
+      ]
+    },
+    {
+      "page": 5,
+      "chapter": "Switch request",
+      "chapter_start": 145,
+      "topic": "A request can precede the cut",
+      "start": 145,
+      "end_exclusive": 186,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=HmZTGjG021Q&t=145s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#sticky",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#active-condition_1"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-05A.png",
+          "sha256": "32b0218b05b19c8dd56f69128344768f15fb721f0208b0498dd674b77693a5f3",
+          "observation": "The list distinguishes up, middle and down positions."
+        },
+        {
+          "file": "assets/x20rs-05B.png",
+          "sha256": "6c806c4ad35f2bd43181fbc8b9de80a34564858bf49db8d74da9dff4368b6e04",
+          "observation": "SA up is selected in the isolated example."
+        }
+      ],
+      "scope": "Unverified — No airborne behavior or stop time was tested. SA up is a simulator example only.",
+      "lesson": [
+        "The reverse example matters too. Moving a switch may leave the previous channel command in effect.",
+        "Read the condition and Sticky together",
+        "The presenter describes an accidental switch movement. With the delayed behavior described in the manual, the output can wait for a low input before changing to idle.",
+        "If the indication is unexpected, treat the system as live. Do not handle moving parts or rely on a spoken switch label. Follow the manufacturer’s safe shutdown procedure."
+      ]
+    },
+    {
+      "page": 6,
+      "chapter": "Sticky",
+      "chapter_start": 186,
+      "topic": "What Sticky changes",
+      "start": 186,
+      "end_exclusive": 261,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=HmZTGjG021Q&t=186s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#sticky",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#idle-output-value"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-06A.png",
+          "sha256": "ab7c0fa7476057aad8c37083747cc9907eb423c61473e79b8dd16ed9490fbd9c",
+          "observation": "The reopened editor shows SA up and Sticky on."
+        },
+        {
+          "file": "assets/x20rs-06B.png",
+          "sha256": "8cb3be388ccb8506bd2929ce3e1e953a2d3c43f6dc9840542798a77f70ea3db2",
+          "observation": "The three settings appear together below Active condition."
+        }
+      ],
+      "scope": "Immediate refers to the channel command. Mechanical stopping time remains unverified.",
+      "lesson": [
+        "Separate the timing of a cut request from the protection against an unexpected restart.",
+        "Two separate questions",
+        "When Sticky is on, the manual says an active cut commands Idle output value immediately. The other behavior discussed at 02:25 can defer that command. Do not assume a switch alone guarantees an instant stop.",
+        "The low-input requirement still matters when the request ends. This explains why the presenter discusses the two directions separately. Leave protections intact."
+      ]
+    },
+    {
+      "page": 7,
+      "chapter": "Trigger",
+      "chapter_start": 261,
+      "topic": "Recognize the trigger threshold",
+      "start": 261,
+      "end_exclusive": 330,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=HmZTGjG021Q&t=261s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#trigger-value",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#sticky"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-07A.png",
+          "sha256": "821be6a24c18d55659ef27adb7a4132774b763ea2ed35160fdabb0aaaa728fb6",
+          "observation": "The initial field reads −85%. The condition is still blank here."
+        },
+        {
+          "file": "assets/x20rs-07B.png",
+          "sha256": "3c843c2a40328dd4dab249e8837c936cf29c798af8a2cca4669810b2ec9d06ad",
+          "observation": "The selected field retains the negative sign in the assigned example."
+        }
+      ],
+      "scope": "Unverified — The sign is indistinct in the sampled video frame. Instructions that weaken protection are omitted.",
+      "lesson": [
+        "Trigger value describes an input comparison. It does not specify the output sent during cut.",
+        "Read the sign and the label",
+        "At 04:29 the presenter identifies the trigger. The manual describes an input below the threshold and gives −85% as the default in the Sticky section. The simulator agrees.",
+        "Do not copy an unsigned caption or interpret a threshold as a physical stop. If a profile differs, preserve the protections and ask support to review the model."
+      ]
+    },
+    {
+      "page": 8,
+      "chapter": "Idle output",
+      "chapter_start": 330,
+      "topic": "Identify the idle command",
+      "start": 330,
+      "end_exclusive": 381,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=HmZTGjG021Q&t=330s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#idle-output-value",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#sticky"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-08A.png",
+          "sha256": "be3495ed793b2c3295265f6f9c7035988cd2a1c3331c20ce921bc2a458240543",
+          "observation": "The selected idle field reads −100% in this profile."
+        },
+        {
+          "file": "assets/x20rs-08B.png",
+          "sha256": "ec4f41d7ad964f73a27964dc958721909a6b2a84d203367802e333ae9c4a8322",
+          "observation": "The editor graph has a red line along the lower edge."
+        }
+      ],
+      "scope": "Unverified — No endpoint, calibration, engine or controller behavior was checked.",
+      "lesson": [
+        "Idle output value is the channel target during cut. The lesson returns to this field after discussing the trigger.",
+        "Do not infer mechanical travel",
+        "The video shows −100% as the example command. The manual lists this default. It serves a different purpose from the −85% input comparison above it.",
+        "The presenter separately mentions mechanical endpoints on combustion models. A software value cannot verify linkage travel or engine shutdown. Leave physical adjustment to qualified guidance."
+      ]
+    },
+    {
+      "page": 9,
+      "chapter": "Voice alerts",
+      "chapter_start": 381,
+      "topic": "Locate the voice reminder",
+      "start": 381,
+      "end_exclusive": 441,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=HmZTGjG021Q&t=381s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#special-functions",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#action-play-audio",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#active-condition"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-09A.png",
+          "sha256": "19c62ab10be42adb4c4bd0579eee3ccc18a0fec4471fae21d4ddd41d82f2eebb",
+          "observation": "Special functions appears on the second Model page."
+        },
+        {
+          "file": "assets/x20rs-09B.png",
+          "sha256": "1b36f7e9f7596a214f53123853f33653eb902d3f75c333d83010969c1e302c74",
+          "observation": "The empty list offers a central plus button."
+        }
+      ],
+      "scope": "Unverified — The later video seeks did not resolve. The alert walkthrough uses captions, manual references and separate simulator views.",
+      "lesson": [
+        "At 06:33 the video moves to an optional cue for switch position. It supplements the safety checks.",
+        "Start with a separate action",
+        "Open Model › Special functions. Use the plus sign and choose Play audio. Inspect State and Active condition before looking for a sound file.",
+        "The lesson assigns the cut position to the first alert. A condition that says Always on would not distinguish positions. Keep unfinished practice entries disabled."
+      ]
+    },
+    {
+      "page": 10,
+      "chapter": "Sequence",
+      "chapter_start": 441,
+      "topic": "Check the file before trusting a cue",
+      "start": 441,
+      "end_exclusive": 469,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=HmZTGjG021Q&t=441s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#sequence",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#play-file",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#skip-on-startup"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-10A.png",
+          "sha256": "8585e0c780c8a9faf4cf0695ef0d29414856111d64f89eb531be3fbb7c8aea75",
+          "observation": "Skip on startup and Add a new line in sequence are separate controls."
+        },
+        {
+          "file": "assets/x20rs-10B.png",
+          "sha256": "4f0a3bc986794ab6ecd740f01cd7f2ca19bcb1ef11eaa75f5022154e70d931ec",
+          "observation": "A Play file line has an empty File field."
+        }
+      ],
+      "scope": "Unverified — No voice file or audible confirmation was available in this session.",
+      "lesson": [
+        "Scroll to Sequence and inspect the action that supplies the words. A file must be available in the installed voice set.",
+        "Trace the first announcement",
+        "The presenter looks for a throttle cut recording. A Play file line names a recording, whereas Play value reads a source. Check the file shown in the line before relying on it.",
+        "Skip on startup affects whether speech plays at startup. Silence at startup cannot establish a safe state. Retain safety warnings and verify the intended alert policy separately."
+      ]
+    },
+    {
+      "page": 11,
+      "chapter": "Second alert",
+      "chapter_start": 469,
+      "topic": "Account for the middle position",
+      "start": 469,
+      "end_exclusive": 536,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=HmZTGjG021Q&t=469s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#active-condition",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#action-play-audio"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-11A.png",
+          "sha256": "4077ffab68e4fdb215b929659b8ef36b9df23aff37ebb270be408638a4601111",
+          "observation": "The plus button opens New function with Play audio."
+        },
+        {
+          "file": "assets/x20rs-11B.png",
+          "sha256": "f7bcab55b6bc4ad0f206974c7e161566e823c3549feeaefc8c21f609ea106ac7",
+          "observation": "The disabled second example still shows the original SA up condition."
+        }
+      ],
+      "scope": "Unverified — Invert was not reproduced in this simulator. The manual link documents the condition field only.",
+      "lesson": [
+        "The presenter uses another Play audio action to cover both remaining positions of a three-position switch.",
+        "Check the meaning of the second label",
+        "At 08:32 the captions describe Invert on the audio condition. The complement of up includes both middle and down. A condition matching down alone would miss the middle.",
+        "This logic belongs to an announcement. Leave the throttle mix alone. The screenshot shows the starting selection only. Two identical conditions would not distinguish the requests."
+      ]
+    },
+    {
+      "page": 12,
+      "chapter": "Review",
+      "chapter_start": 536,
+      "topic": "What if the reminder is missing?",
+      "start": 536,
+      "end_exclusive": 575,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=HmZTGjG021Q&t=536s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#state",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#voice",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#play-file",
+        "https://ethos-doc.frsky-rc.com/system-setup/general/#user-sound-files"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-12A.png",
+          "sha256": "a9f1c31560f75d82216de3ba7ab6d395e9d7562567cd799d32105d571009bdf6",
+          "observation": "The WAV picker contains only a blank choice."
+        },
+        {
+          "file": "assets/x20rs-12B.png",
+          "sha256": "ae4fc1d975cf5dccd7feed52be115cff8a64544d0921fa1b87c158b08dc91e5c",
+          "observation": "SF1 and SF2 have empty audio summaries. SF2 is disabled."
+        }
+      ],
+      "scope": "Unverified — Both practice actions stayed disabled. No audio, repeat behavior or physical output was verified.",
+      "lesson": [
+        "The lesson ends with a second file and a comparison of switch positions. Read the labels as reports of switch intent.",
+        "Diagnose silence without powering a model",
+        "Review the action state, condition, voice, startup policy and sequence. If the file list is empty, check installed language resources and the documented sound location. Keep incomplete entries disabled.",
+        "The video calls the second alert throttle active. That wording cannot confirm the interlock has cleared. If the display and announcement disagree, stop and document the discrepancy."
+      ]
+    },
+    {
+      "page": 13,
+      "chapter": "Sources",
+      "chapter_start": 575,
+      "topic": "Video index and evidence",
+      "start": 575,
+      "end_exclusive": 594,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=HmZTGjG021Q&t=575s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#throttle-cut",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#special-functions"
+      ],
+      "displays": [],
+      "scope": "Unverified — No continuous viewing, independent audio review or hardware validation. Instructions that weaken protection were omitted.",
+      "lesson": [
+        "Use these links to revisit the lesson. Times mark guide topics. The closing captions contain no further setup.",
+        "What was checked",
+        "The review mapped 76 English cue starts across 13 intervals. Playback checks at 01:15 and 04:29 were selective. All 24 images come from isolated X20RS simulator sessions.",
+        "For support, record the model name, firmware, warning text and relevant field labels. Keep propulsion disconnected while resolving uncertainty."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,954 @@
+{
+  "title": "FLVS ADV Lipo Voltage Sensor - FrSky EthOS Instructional Series",
+  "video": "https://www.youtube.com/watch?v=9SnTLMlyC5Q",
+  "chapters": [
+    [
+      0,
+      "Introduction",
+      22
+    ],
+    [
+      159,
+      "Initial Setup",
+      36
+    ],
+    [
+      454,
+      "Configure Displays",
+      7
+    ],
+    [
+      506,
+      "Set up a Lipo Widget",
+      11
+    ],
+    [
+      591,
+      "Set up a lowest cell display",
+      10
+    ],
+    [
+      685,
+      "Set up a Total Pack display",
+      5
+    ],
+    [
+      722,
+      "Set up a Minimum Voltage Display",
+      4
+    ],
+    [
+      756,
+      "Set up a Lipo Cell Count Display",
+      20
+    ],
+    [
+      905,
+      "Change Displays by a Switch",
+      13
+    ],
+    [
+      1000,
+      "Voltage Call Out when you press a Button",
+      17
+    ],
+    [
+      1125,
+      "Set a Voltage Alarm",
+      46
+    ],
+    [
+      1511,
+      "Thanks and Goodbye",
+      5
+    ]
+  ],
+  "frames": {
+    "527": "Prior review, LiPo between GPS Map and Channels",
+    "1278": "X20 Pro TD SR12, LS1 LOW CELL TRIG Normal A < X LiPo Lowest 3.50 V Always on delays 0.0 s",
+    "1308": "Same comparison, active delay 0.7 s, inactive 0.0 s"
+  },
+  "player_end": "25:47",
+  "product_documents": {
+    "F0051": {
+      "manual": "F0051_TD R12 SR12 Manual.pdf",
+      "sha256": "df69b40ba63a1d4513d550733bf6e44cff62342932dd3949bde0f7db5bc1cde3",
+      "url": "https://www.frsky-rc.com/wp-content/uploads/Downloads/Amanual/TD%20R12%20SR12%20Manual.pdf"
+    },
+    "F0221": {
+      "manual": "F0221_FLVS ADV Manual.pdf",
+      "sha256": "f890a8d7037cc652f92f08e7fb9b65e22d159692a057a66e871144c0df45f0ac",
+      "url": "https://www.frsky-rc.com/wp-content/uploads/Downloads/Amanual/FLVS%20ADV%20Manual.pdf"
+    }
+  },
+  "pages_used": {
+    "F0221": "1–2",
+    "F0051": "1–2, 8"
+  },
+  "manuals": {
+    "https://ethos-doc.frsky-rc.com/model-setup/telemetry/": {
+      "modified": "Tue, 29 Dec 2026 10:17:33 GMT",
+      "sha256": "9cb96a1cd2064be62aa45ccc5b77efa15e347d136de848a4944e7d2505f26668"
+    },
+    "https://ethos-doc.frsky-rc.com/configure-screens/standard-widgets/": {
+      "modified": "Tue, 29 Dec 2026 10:17:30 GMT",
+      "sha256": "81b9bb39d1059bbeb0868a4310a1c08754a3f9726b1bf431b6e02713b2a00afc"
+    },
+    "https://ethos-doc.frsky-rc.com/model-setup/special-functions/": {
+      "modified": "Tue, 29 Dec 2026 10:17:13 GMT",
+      "sha256": "9c1944b817e0067896c563ea3b983081a3a27956caf950060c9e5f1c910a704a"
+    },
+    "https://ethos-doc.frsky-rc.com/model-setup/rf-system/": {
+      "modified": "Tue, 29 Dec 2026 10:17:13 GMT",
+      "sha256": "d39e756617fcc17a76406c3bf3b67e5aed8b70f99953e0a154bd8a206337d549"
+    },
+    "https://ethos-doc.frsky-rc.com/user-interface-and-navigation/editing-controls/": {
+      "modified": "Tue, 29 Dec 2026 10:17:13 GMT",
+      "sha256": "46d6b142f71c2ee31cf940552e774703af1ba6690f4a27a520d8967063749946"
+    },
+    "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/": {
+      "modified": "Tue, 29 Dec 2026 10:17:33 GMT",
+      "sha256": "a937c0792b411578e7a3fe0f8fcf67454a363196c313065538babc3110cfe77b"
+    }
+  },
+  "simulator": "X20RS EU 26.2.2, isolated in-memory practice model. No physical verification.",
+  "pages": [
+    {
+      "page": 1,
+      "chapter": "Introduction",
+      "chapter_start": 0,
+      "topic": "Read an FLVS ADV on ETHOS",
+      "start": 0,
+      "end_exclusive": 74,
+      "additional_video_points": [
+        39
+      ],
+      "video": "https://www.youtube.com/watch?v=9SnTLMlyC5Q&t=0s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/telemetry/#telemetry",
+        "https://ethos-doc.frsky-rc.com/configure-screens/standard-widgets/#lipo"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-01A.png",
+          "sha256": "cf2deb8f8fd82054ca009a96a102faca8e3e65072ee5121706f181000b850452",
+          "observation": "Start with an ordinary home screen."
+        },
+        {
+          "file": "assets/x20rs-01B.png",
+          "sha256": "0ffe9512e89315f2f2d8d6a96ce4ff71a1886b2dea1b795fca056a4512afc5d3",
+          "observation": "The upper widget groups cells. The middle tile holds one value."
+        }
+      ],
+      "scope": "Unverified - No physical sensor, battery, RF link or audio playback was tested.",
+      "lesson": [
+        "Use the six-cell example to distinguish pack voltage, weakest cell, recorded minimum and cell count.",
+        "What the sensor reports",
+        "FrSky’s FLVS ADV Li-Po Voltage Sensor manual (F0221, pp. 1–2) covers 2S through 8S and versions with and without a screen. It lists a 128 × 64 OLED for the display version, 0.01 V resolution and 0.05 V detection precision.",
+        "Every screenshot comes from an isolated X20RS EU session. Multi LiPo is a calculated placeholder throughout. Dashes mean no reading."
+      ]
+    },
+    {
+      "page": 2,
+      "chapter": "Introduction",
+      "chapter_start": 0,
+      "topic": "Separate color from sound",
+      "start": 74,
+      "end_exclusive": 159,
+      "additional_video_points": [
+        121
+      ],
+      "video": "https://www.youtube.com/watch?v=9SnTLMlyC5Q&t=74s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/configure-screens/standard-widgets/#lipo",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#action-play-audio"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-02A.png",
+          "sha256": "02ddafeb7a3de288e66786b7a19a0b875ea86b1f6f4e7b33cc62ad579b3323d6",
+          "observation": "The LiPo widget has its own low setting."
+        },
+        {
+          "file": "assets/x20rs-02B.png",
+          "sha256": "0d50994f616c87fa8b54504dd1e91495c9b0403958840ade2468991404744781",
+          "observation": "The editor shows 3.00 V in this session."
+        }
+      ],
+      "scope": "Unverified - Neither the displayed default nor the presenter’s example establishes a safe battery limit.",
+      "lesson": [
+        "The presenter uses color to catch a pack that may already have been used.",
+        "What turns red?",
+        "The ETHOS LiPo widget shows total, count and individual cell readings. Its low threshold changes the display when the lowest cell falls below that value. The presenter uses 4 V per cell as a personal reminder.",
+        "Check count before comparing pack totals. A different cell count changes the sum even when every cell has the same voltage. A color change alone does not configure a spoken alert."
+      ]
+    },
+    {
+      "page": 3,
+      "chapter": "Initial Setup",
+      "chapter_start": 159,
+      "topic": "Identify the receiver first",
+      "start": 159,
+      "end_exclusive": 216,
+      "additional_video_points": [
+        191
+      ],
+      "video": "https://www.youtube.com/watch?v=9SnTLMlyC5Q&t=159s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/rf-system/#receiver-options",
+        "https://ethos-doc.frsky-rc.com/model-setup/telemetry/#fbus-control-and-telemetry"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-03A.png",
+          "sha256": "8850ddb0ecc7bb1fe9592a7572152c3413cf0b2fbe949e37e2304289888a2b96",
+          "observation": "The isolated model begins on Home."
+        },
+        {
+          "file": "assets/x20rs-03B.png",
+          "sha256": "1932271a124556be682fc21cefcf62073c75b75b5ae0acdc3e15aa68e26a2f30",
+          "observation": "Model contains the RF system entry."
+        }
+      ],
+      "scope": "Unverified - Dedicated port examples for TD MX and R6 were not checked. Wiring, power and port changes are outside this guide.",
+      "lesson": [
+        "The video uses a TD SR12. Record the exact receiver variant before interpreting its menus.",
+        "Read the port table",
+        "FrSky’s TD R12 and TD SR12 manual (F0051, pp. 1–2 and 8) lists PWM, SBUS out, FBUS and S.Port options for CP1–CP12. CP1 also lists SBUS In. Available functions depend on receiver configuration.",
+        "F0221 lists both FBUS and S.Port. Its Smart Port example mentions the X8R. That example alone cannot establish compatibility across receivers."
+      ]
+    },
+    {
+      "page": 4,
+      "chapter": "Initial Setup",
+      "chapter_start": 159,
+      "topic": "Record the starting list",
+      "start": 216,
+      "end_exclusive": 267,
+      "additional_video_points": [
+        249
+      ],
+      "video": "https://www.youtube.com/watch?v=9SnTLMlyC5Q&t=216s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/telemetry/#sensors-tab",
+        "https://ethos-doc.frsky-rc.com/model-setup/telemetry/#physical-id"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-04A.png",
+          "sha256": "63dd2ce248379ff151bab722de0b5acc8b98341b0896f4740f71a35422daa58a",
+          "observation": "Open Telemetry on the Model menu."
+        },
+        {
+          "file": "assets/x20rs-04B.png",
+          "sha256": "94991eb689a485ed82820fab0bd8bc2e41a7bd41b65a1bcfe2aaa3be94d6e0ba",
+          "observation": "The Sensors tab is empty offline."
+        }
+      ],
+      "scope": "Unverified - This session had no receiver baseline. An empty list shows only what the simulator could see.",
+      "lesson": [
+        "Before interpreting a new entry, identify what the receiver already reports.",
+        "Keep a baseline",
+        "In the video the receiver already has telemetry. Note existing names and identifiers, especially voltage sources. A receiver supply reading can look plausible even when no cell sensor appears.",
+        "Compare the list again after discovery. Look for a distinct LiPo entry with cell details. A name alone cannot prove which pack is being monitored."
+      ]
+    },
+    {
+      "page": 5,
+      "chapter": "Initial Setup",
+      "chapter_start": 159,
+      "topic": "Follow discovery on screen",
+      "start": 267,
+      "end_exclusive": 386,
+      "additional_video_points": [
+        306,
+        345
+      ],
+      "video": "https://www.youtube.com/watch?v=9SnTLMlyC5Q&t=267s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/telemetry/#discover-new-sensors",
+        "https://ethos-doc.frsky-rc.com/model-setup/telemetry/#smart-port-telemetry"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-05A.png",
+          "sha256": "a9d1cda40ff1c33450ccf52b2de783fe11fe9800f41a33ad2bae5134076bbe6f",
+          "observation": "Open the Sensors menu to find Discover new sensors."
+        },
+        {
+          "file": "assets/x20rs-05B.png",
+          "sha256": "d05cbcdfd4540089e062433ce4be38fa4e93a1ffb75411857d618662328d07ae",
+          "observation": "Discovery runs with zero sources here."
+        }
+      ],
+      "scope": "Unverified - No port was reassigned. The scan demonstrates the interface only.",
+      "lesson": [
+        "The video moves between receiver options and Telemetry. These menus serve different purposes.",
+        "Distinguish a port from a channel",
+        "The presenter reviews the registered TD SR12 under RF system and uses FBUS on physical port 10. CP10 identifies a connector. CH10 identifies a channel. Do not infer one from the other.",
+        "Check the documented protocol for every device on a shared bus. F0221 p. 2 describes slow flashing for S.Port, fast flashing for FBUS, S.Port chaining and changeable physical IDs."
+      ]
+    },
+    {
+      "page": 6,
+      "chapter": "Initial Setup",
+      "chapter_start": 159,
+      "topic": "Recognize the new entry",
+      "start": 386,
+      "end_exclusive": 454,
+      "additional_video_points": [
+        411,
+        437
+      ],
+      "video": "https://www.youtube.com/watch?v=9SnTLMlyC5Q&t=386s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/telemetry/#stop-discovery",
+        "https://ethos-doc.frsky-rc.com/model-setup/telemetry/#editing-and-configuring-sensors",
+        "https://ethos-doc.frsky-rc.com/model-setup/telemetry/#offset"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-06A.png",
+          "sha256": "7051c7bdd06e11aaaab3da2c58823374311551a5bbfe13e291107ba197546d7f",
+          "observation": "The offline scan ends without a new source."
+        },
+        {
+          "file": "assets/x20rs-06B.png",
+          "sha256": "4193bc34ae848c5b4b2346deb2d985c66ae348f8536d6a90ba896577eca060a9",
+          "observation": "Later screens use a separate practice source."
+        }
+      ],
+      "scope": "Unverified - The simulator did not reproduce live discovery, calibration or identification of a physical pack.",
+      "lesson": [
+        "The video repeats discovery and finds LiPo below ADC2. Names and order can vary.",
+        "Inspect before editing",
+        "Stop discovery and open the new sensor’s details. Compare its identity and units with the manual. If only familiar sources remain, record that discovery is incomplete before building widgets.",
+        "Decimals affect presentation. Ratio and offset can change the reported value. Preserve the existing settings unless you have a documented reason and an appropriate reference."
+      ]
+    },
+    {
+      "page": 7,
+      "chapter": "Configure Displays",
+      "chapter_start": 454,
+      "topic": "Reserve space for readings",
+      "start": 454,
+      "end_exclusive": 506,
+      "additional_video_points": [
+        483
+      ],
+      "video": "https://www.youtube.com/watch?v=9SnTLMlyC5Q&t=454s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/configure-screens/standard-widgets/#standard-widgets",
+        "https://ethos-doc.frsky-rc.com/configure-screens/standard-widgets/#value"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-07A.png",
+          "sha256": "51123216cfe4731eb9f5fe173f77bd614d8532009080fb29fa4de21aab6b1387",
+          "observation": "Screen2 is selected. The plus button adds another screen."
+        },
+        {
+          "file": "assets/x20rs-07B.png",
+          "sha256": "65cea9911792af905dd506fc1f1beaa9eb22e86c4b9a658834df7f29332caf07",
+          "observation": "A timer already occupies the selected Value tile."
+        }
+      ],
+      "scope": "Check that you can return to the original page before assigning any shortcuts.",
+      "lesson": [
+        "Open Configure screens and choose a home page with room for the cell display.",
+        "Plan the layout",
+        "Keep a general page and a separate voltage page if you want to switch between them later. Record their numbers. Select a spare tile and open its widget editor.",
+        "Use a larger area for individual cells and smaller Value tiles for the three voltage summaries and count. Replacing a widget changes what that tile displays."
+      ]
+    },
+    {
+      "page": 8,
+      "chapter": "Set up a Lipo Widget",
+      "chapter_start": 506,
+      "topic": "Choose the LiPo widget",
+      "start": 506,
+      "end_exclusive": 536,
+      "additional_video_points": [
+        527
+      ],
+      "video": "https://www.youtube.com/watch?v=9SnTLMlyC5Q&t=506s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/configure-screens/standard-widgets/#lipo",
+        "https://ethos-doc.frsky-rc.com/configure-screens/standard-widgets/#standard-widgets"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-08A.png",
+          "sha256": "fb1245b4cfa1e60b6c27ffdc8e7c86b5055345b96da399c21ac54ff6ec934176",
+          "observation": "Value is the starting type in this example."
+        },
+        {
+          "file": "assets/x20rs-08B.png",
+          "sha256": "9402d9d9e9f0a9e03392201ff15420f2e8e0d18bef14b8656c9aedba2c42ac09",
+          "observation": "LiPo appears between GPS Map and Channels."
+        }
+      ],
+      "scope": "Unverified - The list position was compared. Live colors and cell layout were not reproduced.",
+      "lesson": [
+        "Open the widget type list on the selected tile. Scroll past the first choices.",
+        "Match the video at 08:47",
+        "The earlier video frame review places LiPo in the same group. Select LiPo for the combined view. This changes the widget type and exposes its sensor and low threshold fields.",
+        "If only one number appears, reopen the tile and check its type. A Value widget can use a similar source while presenting much less information."
+      ]
+    },
+    {
+      "page": 9,
+      "chapter": "Set up a Lipo Widget",
+      "chapter_start": 506,
+      "topic": "Point the widget at LiPo",
+      "start": 536,
+      "end_exclusive": 591,
+      "additional_video_points": [
+        570
+      ],
+      "video": "https://www.youtube.com/watch?v=9SnTLMlyC5Q&t=536s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/configure-screens/standard-widgets/#lipo",
+        "https://ethos-doc.frsky-rc.com/model-setup/telemetry/#sensors-tab"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-09A.png",
+          "sha256": "ac4ca69a5e3c408e9066f8399d760deccdea05d7e4e65ffa3ce9b76b1e472aed",
+          "observation": "An empty picker offers no usable sensor."
+        },
+        {
+          "file": "assets/x20rs-09B.png",
+          "sha256": "05681b8d36a14a27fcb9f9e1f3659dd1b6db9754e2201b0ce30ce04075968378",
+          "observation": "The practice picker can now show Multi LiPo."
+        }
+      ],
+      "scope": "Unverified - The placeholder supplies no cells. A successful menu selection cannot establish that readings are current.",
+      "lesson": [
+        "Open Sensor and choose the discovered LiPo entry that belongs to the intended pack.",
+        "Check the home page",
+        "Return to Home and swipe or use page navigation to reach the chosen screen. Look for a count, a total and a row for each cell. Missing values need investigation before any interpretation.",
+        "The presenter revisits the personal 4 V color reminder here. Keep the display threshold separate from the logical switch used for audio later."
+      ]
+    },
+    {
+      "page": 10,
+      "chapter": "Set up a lowest cell display",
+      "chapter_start": 591,
+      "topic": "Show the lowest cell",
+      "start": 591,
+      "end_exclusive": 685,
+      "additional_video_points": [
+        652,
+        661
+      ],
+      "video": "https://www.youtube.com/watch?v=9SnTLMlyC5Q&t=591s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/configure-screens/standard-widgets/#value",
+        "https://ethos-doc.frsky-rc.com/user-interface-and-navigation/editing-controls/#sensor-options"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-10A.png",
+          "sha256": "bf29a39cefcd34ab28c806df0d96a5e2448b1f12462ecaad76548ad9de932cde",
+          "observation": "The source picker starts from a timer."
+        },
+        {
+          "file": "assets/x20rs-10B.png",
+          "sha256": "0ca5f68529eb7884504deda014642f96dfbed96403e01edc09013a31dd4c6cd4",
+          "observation": "Telemetry contains the stand-in source."
+        }
+      ],
+      "scope": "Unverified - The simulator confirmed the source picker. The live sensor’s long-press options are video evidence only.",
+      "lesson": [
+        "Choose Value in a spare tile. Open Source, choose Telemetry and select the discovered LiPo sensor.",
+        "Select the cell statistic",
+        "In the video the presenter long-presses the selected source to expose additional options. Choose Lowest. Check the resulting label before leaving the editor.",
+        "Lowest selects the smallest current cell reading. Highest selects the largest. Minimum and Maximum track history for the selected quantity. Count gives the number of cells."
+      ]
+    },
+    {
+      "page": 11,
+      "chapter": "Set up a Total Pack display",
+      "chapter_start": 685,
+      "topic": "Display the pack total",
+      "start": 685,
+      "end_exclusive": 722,
+      "additional_video_points": [
+        709
+      ],
+      "video": "https://www.youtube.com/watch?v=9SnTLMlyC5Q&t=685s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/configure-screens/standard-widgets/#value",
+        "https://ethos-doc.frsky-rc.com/configure-screens/standard-widgets/#lipo"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-11A.png",
+          "sha256": "6cc363cb6297c3a4dea00b92e6d01b419a3b3349bf35e1074668170d1e2fec02",
+          "observation": "The practice Value tile points to Multi LiPo."
+        },
+        {
+          "file": "assets/x20rs-11B.png",
+          "sha256": "ba931e7434512692ad415419246eadbc0b271d59231c4cd819090c4e679506a1",
+          "observation": "Home shows the source label with dashes."
+        }
+      ],
+      "scope": "Unverified - There was no measured total to compare in this session.",
+      "lesson": [
+        "Use another Value tile for the same LiPo source. Leave its statistic at the ordinary reading shown in the video.",
+        "Read the unit and scale",
+        "The video uses the unmodified source for the sum of the cell voltages. Compare that reading with Total on the combined widget. If the number resembles one cell, review the selected source option.",
+        "A pack sum can look ordinary while a single cell is much lower than its neighbors. Keep Lowest visible nearby."
+      ]
+    },
+    {
+      "page": 12,
+      "chapter": "Set up a Minimum Voltage Display",
+      "chapter_start": 722,
+      "topic": "Keep a minimum in context",
+      "start": 722,
+      "end_exclusive": 756,
+      "additional_video_points": [
+        742
+      ],
+      "video": "https://www.youtube.com/watch?v=9SnTLMlyC5Q&t=722s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/telemetry/#reset",
+        "https://ethos-doc.frsky-rc.com/user-interface-and-navigation/editing-controls/#sensor-options",
+        "https://ethos-doc.frsky-rc.com/model-setup/telemetry/#multi-lipo-sensor"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-12A.png",
+          "sha256": "cfcebdbab23c22945bbba3f1710c2e8627ac091592d4fd8179518bad813c6c45",
+          "observation": "Multi LiPo also appears in the calculated formula list."
+        },
+        {
+          "file": "assets/x20rs-12B.png",
+          "sha256": "1657e7f43eb5fb118adef97f2965ee85d717e56c8527541deff3bf480e5afa43",
+          "observation": "This is the practice source editor, separate from Value."
+        }
+      ],
+      "scope": "Unverified - Reset behavior and live minimum tracking were not tested.",
+      "lesson": [
+        "On the next Value tile, select the pack source and use its Minimum option as demonstrated.",
+        "Time history versus cell ranking",
+        "The minimum pack voltage records the lowest total observed over the applicable history. Lowest compares cells at one moment. Later narration about voltage drop can blur this distinction.",
+        "Check the reset history before comparing two minimums. The calculated source shown here only exposes menus offline. You can skip that editor when using the discovered source in the video."
+      ]
+    },
+    {
+      "page": 13,
+      "chapter": "Set up a Lipo Cell Count Display",
+      "chapter_start": 756,
+      "topic": "Add count and interpret sag",
+      "start": 756,
+      "end_exclusive": 905,
+      "additional_video_points": [
+        771,
+        815,
+        879
+      ],
+      "video": "https://www.youtube.com/watch?v=9SnTLMlyC5Q&t=756s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/configure-screens/standard-widgets/#value",
+        "https://ethos-doc.frsky-rc.com/configure-screens/standard-widgets/#lipo",
+        "https://ethos-doc.frsky-rc.com/user-interface-and-navigation/editing-controls/#sensor-options"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-13A.png",
+          "sha256": "1eb544a27beff25b90896f48b49aa9ee77aa375902d0acad817f8962b35751ec",
+          "observation": "The widget picker lists the substitute source."
+        },
+        {
+          "file": "assets/x20rs-13B.png",
+          "sha256": "5bf0636bfbbbdfbbafb0c7749262f8357d7eaa58298c3315f8d50312a7230e26",
+          "observation": "The combined widget also reserves a field for Cells."
+        }
+      ],
+      "scope": "Unverified - No load test was performed. The example cannot establish a universal operating limit.",
+      "lesson": [
+        "Choose Value again, select the same LiPo source and use the video’s long-press menu to select Count.",
+        "Read the four tiles together",
+        "For the presenter’s 6S example, expect a count of six. If count differs, check the selected pack and sensor before comparing voltages. Count alone says nothing about charge.",
+        "The presenter discusses voltage falling under load and recovering afterward. A historical minimum can stay lower than the present total after recovery. Look at Lowest separately to identify cell imbalance."
+      ]
+    },
+    {
+      "page": 14,
+      "chapter": "Change Displays by a Switch",
+      "chapter_start": 905,
+      "topic": "Switch between home pages",
+      "start": 905,
+      "end_exclusive": 954,
+      "additional_video_points": [
+        939
+      ],
+      "video": "https://www.youtube.com/watch?v=9SnTLMlyC5Q&t=905s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#action-go-to-screen",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#screen"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-14A.png",
+          "sha256": "ef7fdb9721c527197718d8d6251518569506db215b8216895f5c763f2460b47a",
+          "observation": "Find Go to screen in the action list."
+        },
+        {
+          "file": "assets/x20rs-14B.png",
+          "sha256": "1361689abb26147e71ef2b6bc4d921ed4cd06c2ccde3392278a4e7eef52667f2",
+          "observation": "Choose Home as the destination category."
+        }
+      ],
+      "scope": "Check the actual page numbers in Configure screens. The video’s numbering depends on its layout.",
+      "lesson": [
+        "In Model, open Special functions and add an entry. Select Go to screen.",
+        "Set the first destination",
+        "The presenter reuses an existing throttle-cut switch position as a display condition for the first page. This walkthrough covers only the display shortcut. Keep existing control assignments unchanged.",
+        "Choose the active condition and select Home, then Screen1 if that is your general page. Keep the function disabled while checking the destination."
+      ]
+    },
+    {
+      "page": 15,
+      "chapter": "Change Displays by a Switch",
+      "chapter_start": 905,
+      "topic": "Define the return path",
+      "start": 954,
+      "end_exclusive": 1000,
+      "additional_video_points": [
+        981
+      ],
+      "video": "https://www.youtube.com/watch?v=9SnTLMlyC5Q&t=954s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#active-condition",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#action-go-to-screen"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-15A.png",
+          "sha256": "191031c00b5dd7a72c57ef3f2f49674088d85b9f9737004e8b856934a3f51160",
+          "observation": "Home lists three available screens here."
+        },
+        {
+          "file": "assets/x20rs-15B.png",
+          "sha256": "95431bf1aeda6d52b7c06ccbcabbf4603c977c2510e701976245838d5b99cf42",
+          "observation": "The disabled example pairs SA down with Screen2."
+        }
+      ],
+      "scope": "Unverified - SA is a practice example. Automatic transitions were not exercised with a physical switch.",
+      "lesson": [
+        "Add a second Go to screen function for the other switch state and select the voltage page.",
+        "Review both conditions",
+        "Use the inverse of the first condition if you want all remaining positions to select the second page. On a three-position switch, choosing only the opposite endpoint leaves the middle position uncovered.",
+        "Read both rows together. Confirm that each intended position selects one page and that no other active shortcut requests a different destination."
+      ]
+    },
+    {
+      "page": 16,
+      "chapter": "Voltage Call Out when you press a Button",
+      "chapter_start": 1000,
+      "topic": "Request a spoken reading",
+      "start": 1000,
+      "end_exclusive": 1062,
+      "additional_video_points": [
+        1045
+      ],
+      "video": "https://www.youtube.com/watch?v=9SnTLMlyC5Q&t=1000s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#action-play-audio",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#active-condition"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-16A.png",
+          "sha256": "6434e8e4c10fb6b68a20d3b753f816fbfecdad678e56527e3590e903f956b1af",
+          "observation": "The action list includes Play audio."
+        },
+        {
+          "file": "assets/x20rs-16B.png",
+          "sha256": "f7bcab55b6bc4ad0f206974c7e161566e823c3549feeaefc8c21f609ea106ac7",
+          "observation": "The practice entry is disabled and uses SA up."
+        }
+      ],
+      "scope": "Unverified - The screenshot uses a substitute switch. Physical button behavior and startup playback were not tested.",
+      "lesson": [
+        "Add a separate Play audio function for an on-demand pack report.",
+        "Choose a momentary condition",
+        "The presenter holds a spring-return button while selecting the condition, then releases it. Watch the selected position and the bold green indication in the video. Confirm which state corresponds to a press.",
+        "Review Skip on startup so the action matches your intended startup behavior. Keep the entry disabled until the source and sequence are complete."
+      ]
+    },
+    {
+      "page": 17,
+      "chapter": "Voltage Call Out when you press a Button",
+      "chapter_start": 1000,
+      "topic": "Build the audio sequence",
+      "start": 1062,
+      "end_exclusive": 1074,
+      "additional_video_points": [],
+      "video": "https://www.youtube.com/watch?v=9SnTLMlyC5Q&t=1062s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#sequence",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#play-value"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-17A.png",
+          "sha256": "43c7441d1558fee2f3bcc0dd08c46500a4c51356bf997cf9b439a92017c7e6fa",
+          "observation": "The sequence starts with an add-line control."
+        },
+        {
+          "file": "assets/x20rs-17B.png",
+          "sha256": "dc552a5aad47040ec6c9a6657062d6436e225898afba719ad760b958ba0de66b",
+          "observation": "Select Play value for a changing number."
+        }
+      ],
+      "scope": "Check that the new line belongs to the button function before editing its source.",
+      "lesson": [
+        "Scroll within Play audio to Sequence. Choose Add a new line in sequence.",
+        "Choose the line type",
+        "Play value reads the selected source. A fixed sound file would repeat the same recording regardless of the sensor reading. Select Play value and open the new line’s source field.",
+        "Keep this request separate from the automatic low-cell warning. The request will use the total, while the warning later uses Lowest."
+      ]
+    },
+    {
+      "page": 18,
+      "chapter": "Voltage Call Out when you press a Button",
+      "chapter_start": 1000,
+      "topic": "Speak the total once",
+      "start": 1074,
+      "end_exclusive": 1125,
+      "additional_video_points": [
+        1108
+      ],
+      "video": "https://www.youtube.com/watch?v=9SnTLMlyC5Q&t=1074s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#play-value",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#repeat"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-18A.png",
+          "sha256": "2a52a31af2dd60cd1a8eb66a28741619dea4b1b05af0dc05f4eda4a008886fd4",
+          "observation": "Play value shows the practice source with Unit on."
+        },
+        {
+          "file": "assets/x20rs-18B.png",
+          "sha256": "c21eccad926f04d27336b070be31ef5ff869414df187e817f58e810e367c1644",
+          "observation": "Review the sequence line and Repeat setting."
+        }
+      ],
+      "scope": "Unverified - The example comes from captions. Neither voice output nor its agreement with telemetry was checked.",
+      "lesson": [
+        "Choose Telemetry, select LiPo and leave the pack reading selected. Include the unit.",
+        "Listen for the right quantity",
+        "Use Once for the button request. Review the condition, line and enabled state together. A disabled entry cannot announce anything. The example stays disabled here.",
+        "The presenter cites about 23.6 V. That figure describes the example pack at a particular moment. A later reading may differ as load changes. Compare with the current total on the same page."
+      ]
+    },
+    {
+      "page": 19,
+      "chapter": "Set a Voltage Alarm",
+      "chapter_start": 1125,
+      "topic": "Define a low-cell condition",
+      "start": 1125,
+      "end_exclusive": 1209,
+      "additional_video_points": [
+        1186
+      ],
+      "video": "https://www.youtube.com/watch?v=9SnTLMlyC5Q&t=1125s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#logic-switches",
+        "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#a-x_3"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-19A.png",
+          "sha256": "5cbf05e27b8bbd34a8e6c4804250f93d5ebf872b2d383a0527c51cf91a02ba2e",
+          "observation": "The comparison list includes A < X."
+        },
+        {
+          "file": "assets/x20rs-19B.png",
+          "sha256": "c5045bf290f715b9568f13a496e2f96c0b4ae3bbb9b39e43c7afc11d0a0b50ad",
+          "observation": "Choose Telemetry for the left side."
+        }
+      ],
+      "scope": "Unverified - The comparison menu was reproduced. The live Lowest option was unavailable offline.",
+      "lesson": [
+        "Open Model, Logic switches. Create a Normal condition using A < X and give it a recognizable name.",
+        "Choose A before entering X",
+        "The presenter names LS1 LOW CELL TRIG. Select the LiPo sensor, then select Lowest in its options. Read back the entire source label. A plain pack total changes the meaning of the comparison.",
+        "X must refer to the same quantity as A. The video uses a per-cell value. Only use limits appropriate to your documented battery requirements."
+      ]
+    },
+    {
+      "page": 20,
+      "chapter": "Set a Voltage Alarm",
+      "chapter_start": 1125,
+      "topic": "Check the units against the frame",
+      "start": 1209,
+      "end_exclusive": 1263,
+      "additional_video_points": [
+        1232
+      ],
+      "video": "https://www.youtube.com/watch?v=9SnTLMlyC5Q&t=1209s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#a-x_3",
+        "https://ethos-doc.frsky-rc.com/user-interface-and-navigation/editing-controls/#sensor-options"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-20A.png",
+          "sha256": "1b12516f5876ba7cdcec04850ea01e19ee2e49588cb14fb63c6e067f48fee4c8",
+          "observation": "Offline Multi LiPo and 0.00 V are placeholders."
+        },
+        {
+          "file": "assets/x20rs-20B.png",
+          "sha256": "1ba72fd3e28e724944c56e2e0836d6aef6a7c7818d00bd9aa80ac9c541bd174c",
+          "observation": "The delay editor initially reads zero."
+        }
+      ],
+      "scope": "Unverified - The frame documents an example, not a recommended battery limit. The screenshots do not reproduce that comparison.",
+      "lesson": [
+        "Pause at 21:18. The X20 Pro display shows LiPo Lowest below 3.50 V, Always on and both delays at zero during editing.",
+        "Resolve the caption ambiguity",
+        "The caption around 20:32 mixes cell and pack units. Six equal cells at 3.50 V would total 21 V. A total of 21 V could also hide unequal cells. It cannot tell you the lowest cell voltage.",
+        "Use the visible source label to interpret the example. The presenter is comparing one cell statistic with a per-cell threshold."
+      ]
+    },
+    {
+      "page": 21,
+      "chapter": "Set a Voltage Alarm",
+      "chapter_start": 1125,
+      "topic": "Read the activation delay",
+      "start": 1263,
+      "end_exclusive": 1395,
+      "additional_video_points": [
+        1278,
+        1308,
+        1349,
+        1387
+      ],
+      "video": "https://www.youtube.com/watch?v=9SnTLMlyC5Q&t=1263s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#delay-before-active",
+        "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#and"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-21A.png",
+          "sha256": "f253a745676cdcac65d124ae045a96fd446dabc451319b502aecf6fb0b55c5ba",
+          "observation": "The practice editor illustrates a different one-second value."
+        },
+        {
+          "file": "assets/x20rs-21B.png",
+          "sha256": "c9fbc3ec3a294ab7470f480639f9cf8f8ee9dc9ac9666e614a41afa01373eafa",
+          "observation": "The offline LS1 summary still uses a dummy comparison."
+        }
+      ],
+      "scope": "Unverified - No timing or gated warning was tested. The one-second edit is illustrative only.",
+      "lesson": [
+        "At 21:48 the video shows Delay before active at 0.7 s and the inactive delay at 0.0 s.",
+        "Understand the time requirement",
+        "With an activation delay, the condition must persist before the switch becomes active. A brief dip may no longer trigger an announcement. The frame resolves the timing more clearly than the captions.",
+        "The presenter also discusses combining the trigger with a gear position using AND. This excludes warnings outside that position. Review every excluded state before considering such a restriction."
+      ]
+    },
+    {
+      "page": 22,
+      "chapter": "Set a Voltage Alarm",
+      "chapter_start": 1125,
+      "topic": "Connect LS1 to the voice action",
+      "start": 1395,
+      "end_exclusive": 1474,
+      "additional_video_points": [
+        1433
+      ],
+      "video": "https://www.youtube.com/watch?v=9SnTLMlyC5Q&t=1395s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#active-condition",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#sequence",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#play-value"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-22A.png",
+          "sha256": "a5afaefd7bd8cda676bb745e404e3598884bb0959e08cc7d984b0460fc0777f6",
+          "observation": "LS1 appears in the logical switch selector."
+        },
+        {
+          "file": "assets/x20rs-22B.png",
+          "sha256": "d93d3251d5769328da0696ade0a7875871e091623a784a01667ca3a52c181838",
+          "observation": "The separate SF3 entry uses LS1 and remains disabled."
+        }
+      ],
+      "scope": "Unverified - The trigger field was selected offline. No live cell warning or spoken sequence was validated.",
+      "lesson": [
+        "Add another Play audio function. Choose Logic switches under Active condition and select the intended low-cell trigger.",
+        "Specify what the warning says",
+        "If the model uses a combined condition, identify it explicitly. Choosing LS1 directly bypasses any separate AND condition. Confirm the expected trigger by its name and number.",
+        "Add a Play value line under Sequence. Select Telemetry, LiPo and Lowest for the cell reading. Recheck the unit. Keep the button request on the ordinary total."
+      ]
+    },
+    {
+      "page": 23,
+      "chapter": "Set a Voltage Alarm",
+      "chapter_start": 1125,
+      "topic": "Review repeat and silence",
+      "start": 1474,
+      "end_exclusive": 1511,
+      "additional_video_points": [
+        1499
+      ],
+      "video": "https://www.youtube.com/watch?v=9SnTLMlyC5Q&t=1474s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#repeat",
+        "https://ethos-doc.frsky-rc.com/model-setup/telemetry/#sensor-lost-warning-delay"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-23A.png",
+          "sha256": "3c2e5405e4cd431a3221d67466c927d966f05a734cb5d363550c7c93b09bea12",
+          "observation": "Once is available in the audio settings."
+        },
+        {
+          "file": "assets/x20rs-23B.png",
+          "sha256": "085caa11f06e10a79d99f3c0184647032c03a398ecb366972c4823676c35d9c3",
+          "observation": "The practice editor shows one second."
+        }
+      ],
+      "scope": "Unverified - Repetition, sensor loss and voice priority were not tested with equipment.",
+      "lesson": [
+        "Open Repeat on the warning action. The presenter suggests five seconds as an example interval.",
+        "Trace the entire warning",
+        "Once and a recurring interval behave differently while the condition remains true. Check the enabled state, startup option, trigger, delay and spoken source. Consider whether another announcement could obscure the warning.",
+        "A missing sensor may leave the display blank. Treat lost telemetry separately. Silence cannot establish that the cells are within limits, especially if an extra condition blocks the alert."
+      ]
+    },
+    {
+      "page": 24,
+      "chapter": "Thanks and Goodbye",
+      "chapter_start": 1511,
+      "topic": "Video index and evidence",
+      "start": 1511,
+      "end_exclusive": 1547,
+      "additional_video_points": [],
+      "video": "https://www.youtube.com/watch?v=9SnTLMlyC5Q&t=1511s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/telemetry/#telemetry",
+        "https://ethos-doc.frsky-rc.com/configure-screens/standard-widgets/#lipo"
+      ],
+      "displays": [],
+      "scope": "Unverified - Video firmware, live telemetry and audio remain unconfirmed. No electrical procedures are included.",
+      "lesson": [
+        "FLVS ADV Lipo Voltage Sensor · FrSky RC · 9SnTLMlyC5Q. Select a timestamp to open the original chapter.",
+        "How to review this guide",
+        "The two CSV files map 196 English captions by start time and 24 pages to the video. Frame notes cover 08:47, 21:18 and 21:48.",
+        "Sources include the ETHOS manual and FrSky manuals F0221 and F0051. See sources.json for hashes and scope."
+      ]
+    }
+  ]
+}
