@@ -1,0 +1,236 @@
+{
+  "title": "Reading the Remote NFC Panel",
+  "type": "Terminology overview",
+  "scope": "Product and safety overview. Reviewers classified 156 caption entries across 14 chapters and sampled seven frames. Five manual details and four earlier simulator images illustrate terms. Power and isolation were not tested.",
+  "video": {
+    "publisher": "FrSky RC",
+    "title": "Setting Up the NFC Switch - FrSky ETHOS Tutorial Series",
+    "url": "https://www.youtube.com/watch?v=7gCoLnsiNA4",
+    "published": "2025-05-20T18:43:59-07:00"
+  },
+  "observations": [
+    {
+      "time": "00:38",
+      "type": "Caption",
+      "summary": "The panel, key and documented receiver example",
+      "url": "https://www.youtube.com/watch?v=7gCoLnsiNA4&t=38s",
+      "reference": "https://www.frsky-rc.com/wp-content/uploads/Downloads/Manual/TD%20R18/TD%20R18-%20Manual.pdf?_t=1782180204#page=1"
+    },
+    {
+      "time": "00:51",
+      "type": "Caption",
+      "summary": "Independent supplies can remain live.",
+      "url": "https://www.youtube.com/watch?v=7gCoLnsiNA4&t=51s",
+      "reference": "https://www.frsky-rc.com/wp-content/uploads/Downloads/Amanual/RemoteNFC%20Panel%20Manual.pdf#page=1"
+    },
+    {
+      "time": "01:21",
+      "type": "Caption",
+      "summary": "Moving parts are a hazard even when signals stop.",
+      "url": "https://www.youtube.com/watch?v=7gCoLnsiNA4&t=81s",
+      "reference": "https://www.frsky-rc.com/wp-content/uploads/Downloads/Amanual/RemoteNFC%20Panel%20Manual.pdf#page=1"
+    },
+    {
+      "time": "03:42",
+      "type": "Caption",
+      "summary": "A reported change after a lost connection remains unverified.",
+      "url": "https://www.youtube.com/watch?v=7gCoLnsiNA4&t=222s",
+      "reference": "https://www.frsky-rc.com/wp-content/uploads/Downloads/Amanual/RemoteNFC%20Panel%20Manual.pdf#page=1"
+    },
+    {
+      "time": "04:11",
+      "type": "Caption",
+      "summary": "The example establishes no universal reading distance.",
+      "url": "https://www.youtube.com/watch?v=7gCoLnsiNA4&t=251s",
+      "reference": "https://www.frsky-rc.com/wp-content/uploads/Downloads/Amanual/RemoteNFC%20Panel%20Manual.pdf#page=1"
+    },
+    {
+      "time": "06:32",
+      "type": "Frame",
+      "summary": "Remote NFC labels in Device config",
+      "url": "https://www.youtube.com/watch?v=7gCoLnsiNA4&t=392s",
+      "reference": "https://www.frsky-rc.com/wp-content/uploads/Downloads/Amanual/RemoteNFC%20Panel%20Manual.pdf#page=2"
+    },
+    {
+      "time": "07:46",
+      "type": "Caption",
+      "summary": "An unsuccessful attempt is reported.",
+      "url": "https://www.youtube.com/watch?v=7gCoLnsiNA4&t=466s",
+      "reference": "https://www.frsky-rc.com/wp-content/uploads/Downloads/Amanual/RemoteNFC%20Panel%20Manual.pdf#page=3"
+    },
+    {
+      "time": "07:55",
+      "type": "Frame",
+      "summary": "The card and the remote feature",
+      "url": "https://www.youtube.com/watch?v=7gCoLnsiNA4&t=475s",
+      "reference": "https://www.frsky-rc.com/wp-content/uploads/Downloads/Amanual/RemoteNFC%20Panel%20Manual.pdf#page=3"
+    },
+    {
+      "time": "08:46",
+      "type": "Caption",
+      "summary": "The key in the example and the combined-state note",
+      "url": "https://www.youtube.com/watch?v=7gCoLnsiNA4&t=526s",
+      "reference": "https://www.frsky-rc.com/wp-content/uploads/Downloads/Amanual/RemoteNFC%20Panel%20Manual.pdf#page=3"
+    },
+    {
+      "time": "10:22",
+      "type": "Frame",
+      "summary": "A highlight is visible without a success message.",
+      "url": "https://www.youtube.com/watch?v=7gCoLnsiNA4&t=622s",
+      "reference": "https://www.frsky-rc.com/wp-content/uploads/Downloads/Amanual/RemoteNFC%20Panel%20Manual.pdf#page=2"
+    },
+    {
+      "time": "16:14",
+      "type": "Frame",
+      "summary": "A field is still being edited.",
+      "url": "https://www.youtube.com/watch?v=7gCoLnsiNA4&t=974s",
+      "reference": "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#delay-before-inactive"
+    },
+    {
+      "time": "16:23",
+      "type": "Frame",
+      "summary": "Delay and confirmation fields",
+      "url": "https://www.youtube.com/watch?v=7gCoLnsiNA4&t=983s",
+      "reference": "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#confirmation-before-active"
+    },
+    {
+      "time": "16:40",
+      "type": "Caption",
+      "summary": "The initial state is not independently established.",
+      "url": "https://www.youtube.com/watch?v=7gCoLnsiNA4&t=1000s",
+      "reference": "https://www.frsky-rc.com/wp-content/uploads/Downloads/Amanual/RemoteNFC%20Panel%20Manual.pdf#page=1"
+    },
+    {
+      "time": "18:36",
+      "type": "Frame",
+      "summary": "A source picker contains the REM SW label.",
+      "url": "https://www.youtube.com/watch?v=7gCoLnsiNA4&t=1116s",
+      "reference": "https://ethos-doc.frsky-rc.com/configure-screens/standard-widgets/#value"
+    },
+    {
+      "time": "18:45",
+      "type": "Frame",
+      "summary": "A source value and the physical supply",
+      "url": "https://www.youtube.com/watch?v=7gCoLnsiNA4&t=1125s",
+      "reference": "https://ethos-doc.frsky-rc.com/configure-screens/standard-widgets/#value"
+    },
+    {
+      "time": "19:39",
+      "type": "Caption",
+      "summary": "Standby consumption is not measured.",
+      "url": "https://www.youtube.com/watch?v=7gCoLnsiNA4&t=1179s",
+      "reference": "https://www.frsky-rc.com/wp-content/uploads/Downloads/Amanual/RemoteNFC%20Panel%20Manual.pdf#page=1"
+    },
+    {
+      "time": "20:09",
+      "type": "Caption",
+      "summary": "A shutdown request may fail.",
+      "url": "https://www.youtube.com/watch?v=7gCoLnsiNA4&t=1209s",
+      "reference": "https://www.frsky-rc.com/wp-content/uploads/Downloads/Amanual/RemoteNFC%20Panel%20Manual.pdf#page=1"
+    }
+  ],
+  "references": [
+    {
+      "label": "Panel p. 1",
+      "url": "https://www.frsky-rc.com/wp-content/uploads/Downloads/Amanual/RemoteNFC%20Panel%20Manual.pdf#page=1",
+      "sha256": "30002eb32f8c6ca06c68453f3a0260b87ad91fa755dde2404152bef0e9176303"
+    },
+    {
+      "label": "Panel p. 2",
+      "url": "https://www.frsky-rc.com/wp-content/uploads/Downloads/Amanual/RemoteNFC%20Panel%20Manual.pdf#page=2",
+      "sha256": "30002eb32f8c6ca06c68453f3a0260b87ad91fa755dde2404152bef0e9176303"
+    },
+    {
+      "label": "Panel p. 3",
+      "url": "https://www.frsky-rc.com/wp-content/uploads/Downloads/Amanual/RemoteNFC%20Panel%20Manual.pdf#page=3",
+      "sha256": "30002eb32f8c6ca06c68453f3a0260b87ad91fa755dde2404152bef0e9176303"
+    },
+    {
+      "label": "TD R18 p. 1",
+      "url": "https://www.frsky-rc.com/wp-content/uploads/Downloads/Manual/TD%20R18/TD%20R18-%20Manual.pdf?_t=1782180204#page=1",
+      "sha256": "fd4f988bfef5c334cdcdc9b3af8cf77254f29a262803f50f618cdced3ed5ae53"
+    },
+    {
+      "label": "AND",
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#and",
+      "sha256": "a937c0792b411578e7a3fe0f8fcf67454a363196c313065538babc3110cfe77b"
+    },
+    {
+      "label": "Sticky",
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#sticky",
+      "sha256": "a937c0792b411578e7a3fe0f8fcf67454a363196c313065538babc3110cfe77b"
+    },
+    {
+      "label": "Inactive delay",
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#delay-before-inactive",
+      "sha256": "a937c0792b411578e7a3fe0f8fcf67454a363196c313065538babc3110cfe77b"
+    },
+    {
+      "label": "Confirmation",
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#confirmation-before-active",
+      "sha256": "a937c0792b411578e7a3fe0f8fcf67454a363196c313065538babc3110cfe77b"
+    },
+    {
+      "label": "Momentary",
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/edit-model/#momentary",
+      "sha256": "ae4be9c4fd10b3867718a429fa76069538ec4eb118b2b38e26b9977a2ce59756"
+    },
+    {
+      "label": "Value widget",
+      "url": "https://ethos-doc.frsky-rc.com/configure-screens/standard-widgets/#value",
+      "sha256": "81b9bb39d1059bbeb0868a4310a1c08754a3f9726b1bf431b6e02713b2a00afc"
+    },
+    {
+      "label": "Device config",
+      "url": "https://ethos-doc.frsky-rc.com/system-setup/device-config/#device-config",
+      "sha256": "7deee414f018325a8e0321047772186e085713da9ba94d6094e5d55b1adbfc1c"
+    }
+  ],
+  "illustrations": [
+    {
+      "path": "assets/and.png",
+      "source": "X20RS EU 26.2.2 simulator, reused from Guide 08 13A",
+      "sha256": "737cc5a815836f0089110f18e56768d078bd171d3f9d042f215b65e99599ff20"
+    },
+    {
+      "path": "assets/bind.png",
+      "source": "Remote NFC manual p.2 crop",
+      "sha256": "1ea0264df9e3918536b3d290f0fa6fd5dafb8c568cd9bed996c2685f60aab111"
+    },
+    {
+      "path": "assets/card.png",
+      "source": "Remote NFC manual p.3 crop",
+      "sha256": "bfb3ec1ee7c487664d89f061417c9aa87e10ea3be56b427ccb77e82385c5e6c6"
+    },
+    {
+      "path": "assets/confirm.png",
+      "source": "X20RS EU 26.2.2 simulator, reused from Guide 08 06B",
+      "sha256": "77e14475cad31d5fd27eeb1e8af34d530e2ca036167fa887ba3d5f342d056ea5"
+    },
+    {
+      "path": "assets/device.png",
+      "source": "Remote NFC manual p.2 crop",
+      "sha256": "a615d502f7789c072be2dfa97906c20106968fe36f0c287a6856da428fb2c285"
+    },
+    {
+      "path": "assets/model.png",
+      "source": "X20RS EU 26.2.2 simulator, reused from Guide 08 01A",
+      "sha256": "fd935b8745c998b1fb9c0b51e6a7b9a6ce69177c123aceaa6e380e818e243af3"
+    },
+    {
+      "path": "assets/ok.png",
+      "source": "Remote NFC manual p.2 crop",
+      "sha256": "ea72d5c3236153ee90b6b1d2a6a103e6b854957f043d8f3211d5bb1d6e13d069"
+    },
+    {
+      "path": "assets/parts.png",
+      "source": "Remote NFC manual p.1 crop",
+      "sha256": "57ce5806fd7e430c7cdbf5912741f0f15e5f9815015e456ecc0626ca78ef0c70"
+    },
+    {
+      "path": "assets/sticky.png",
+      "source": "X20RS EU 26.2.2 simulator, reused from Guide 08 17A",
+      "sha256": "80d8aa6468371ee9872984e6e764ceb61e94b168a735fc5ca4c311dc85d4a419"
+    }
+  ]
+}

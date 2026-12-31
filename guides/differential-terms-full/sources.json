@@ -1,0 +1,82 @@
+{
+  "title": "What does “differential” mean?",
+  "type": "Terminology overview",
+  "scope": "Terminology only. Reviewers screened 106 caption starts by topic across six chapters. They sampled three frames. Two older observations are separate. No sentence-by-sentence verification or performance tests.",
+  "video": {
+    "publisher": "FrSky RC",
+    "title": "Thrust Differential - FrSky ETHOS Tutorial Series",
+    "url": "https://www.youtube.com/watch?v=Iadiir3l6wk",
+    "published": "2025-06-16T21:57:15-07:00"
+  },
+  "observations": [
+    {
+      "time": "00:09",
+      "type": "Frame",
+      "summary": "The model name and the ETHOS term",
+      "url": "https://www.youtube.com/watch?v=Iadiir3l6wk&t=9s",
+      "reference": "https://ethos-doc.frsky-rc.com/model-setup/mixes/#differential"
+    },
+    {
+      "time": "01:20",
+      "type": "Frame",
+      "summary": "The Mixes view shows Name, Channels and Source.",
+      "url": "https://www.youtube.com/watch?v=Iadiir3l6wk&t=80s",
+      "reference": "https://ethos-doc.frsky-rc.com/model-setup/mixes/#mixes"
+    },
+    {
+      "time": "05:14",
+      "type": "Caption topic",
+      "summary": "The term Active condition",
+      "url": "https://www.youtube.com/watch?v=Iadiir3l6wk&t=314s",
+      "reference": "https://ethos-doc.frsky-rc.com/model-setup/mixes/#active-condition"
+    },
+    {
+      "time": "07:25",
+      "type": "Caption topic",
+      "summary": "The expression logical switches",
+      "url": "https://www.youtube.com/watch?v=Iadiir3l6wk&t=445s",
+      "reference": "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#logic-switches"
+    },
+    {
+      "time": "08:31",
+      "type": "Frame",
+      "summary": "The entry name is partly obscured.",
+      "url": "https://www.youtube.com/watch?v=Iadiir3l6wk&t=511s",
+      "reference": "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#logic-switches"
+    }
+  ],
+  "references": [
+    {
+      "label": "Mixes",
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/mixes/#mixes",
+      "sha256": "1b7c8fdee61776122c94a401bd3f380247c09da4b17dfdba40ff24974f570745"
+    },
+    {
+      "label": "Differential",
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/mixes/#differential",
+      "sha256": "1b7c8fdee61776122c94a401bd3f380247c09da4b17dfdba40ff24974f570745"
+    },
+    {
+      "label": "Active condition",
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/mixes/#active-condition",
+      "sha256": "1b7c8fdee61776122c94a401bd3f380247c09da4b17dfdba40ff24974f570745"
+    },
+    {
+      "label": "Logic switches",
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#logic-switches",
+      "sha256": "a937c0792b411578e7a3fe0f8fcf67454a363196c313065538babc3110cfe77b"
+    }
+  ],
+  "illustrations": [
+    {
+      "path": "assets/logic.png",
+      "source": "X20RS EU 26.2.2 simulator, reused from guide 08 01A",
+      "sha256": "fd935b8745c998b1fb9c0b51e6a7b9a6ce69177c123aceaa6e380e818e243af3"
+    },
+    {
+      "path": "assets/model.png",
+      "source": "X20RS EU 26.2.2 simulator, reused from guide 10 05A",
+      "sha256": "89f0df6fa8f9470e674e7513d309ded033b68fdd957c8a1a6d61d1a0d612088e"
+    }
+  ]
+}

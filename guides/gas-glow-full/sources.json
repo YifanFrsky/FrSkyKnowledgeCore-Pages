@@ -1,0 +1,97 @@
+{
+  "title": "Gas and glow labels in ETHOS",
+  "type": "Terminology overview",
+  "scope": "Terminology only. Reviewers classified 112 caption entries in six chapters and sampled three frames. One earlier simulator image illustrates the menu. No engine, hardware or safety tests.",
+  "video": {
+    "publisher": "FrSky RC",
+    "title": "Throttle Setup for Gas & Glow Planes - FrSky ETHOS Instructional Series",
+    "url": "https://www.youtube.com/watch?v=gCRktCih7tY",
+    "published": "2025-06-17T10:39:26-07:00"
+  },
+  "observations": [
+    {
+      "time": "01:15",
+      "type": "Caption",
+      "summary": "The presenter uses the word outputs.",
+      "url": "https://www.youtube.com/watch?v=gCRktCih7tY&t=75s",
+      "reference": "https://ethos-doc.frsky-rc.com/model-setup/channels/#channel-preview"
+    },
+    {
+      "time": "01:27",
+      "type": "Frame",
+      "summary": "Channels and the output preview",
+      "url": "https://www.youtube.com/watch?v=gCRktCih7tY&t=87s",
+      "reference": "https://ethos-doc.frsky-rc.com/model-setup/channels/#channel-preview"
+    },
+    {
+      "time": "01:58",
+      "type": "Caption",
+      "summary": "Typography as a cue to the current value",
+      "url": "https://www.youtube.com/watch?v=gCRktCih7tY&t=118s",
+      "reference": "https://ethos-doc.frsky-rc.com/model-setup/channels/#channel-preview"
+    },
+    {
+      "time": "04:23",
+      "type": "Frame",
+      "summary": "Recognizing the editor and its graph",
+      "url": "https://www.youtube.com/watch?v=gCRktCih7tY&t=263s",
+      "reference": "https://ethos-doc.frsky-rc.com/model-setup/mixes/#mixes"
+    },
+    {
+      "time": "10:14",
+      "type": "Frame",
+      "summary": "Three fields in the Trims view",
+      "url": "https://www.youtube.com/watch?v=gCRktCih7tY&t=614s",
+      "reference": "https://ethos-doc.frsky-rc.com/model-setup/trims/#trims"
+    }
+  ],
+  "references": [
+    {
+      "label": "Channel Preview",
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/channels/#channel-preview",
+      "sha256": "9bf59314ac510b9582dbb3ab0798c058e5ddb2a31dd40dd12771d94f5a942f5d"
+    },
+    {
+      "label": "Minmax",
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/channels/#minmax",
+      "sha256": "9bf59314ac510b9582dbb3ab0798c058e5ddb2a31dd40dd12771d94f5a942f5d"
+    },
+    {
+      "label": "Mixes",
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/mixes/#mixes",
+      "sha256": "1b7c8fdee61776122c94a401bd3f380247c09da4b17dfdba40ff24974f570745"
+    },
+    {
+      "label": "Throttle Mix",
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/mixes/#throttle-mix",
+      "sha256": "1b7c8fdee61776122c94a401bd3f380247c09da4b17dfdba40ff24974f570745"
+    },
+    {
+      "label": "Range",
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/trims/#range",
+      "sha256": "cd0a497626a9ba0d651bbf5fb095c2c863c1206bc52eebe379a42a4cf556b339"
+    },
+    {
+      "label": "Step",
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/trims/#step",
+      "sha256": "cd0a497626a9ba0d651bbf5fb095c2c863c1206bc52eebe379a42a4cf556b339"
+    },
+    {
+      "label": "Mode",
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/trims/#mode",
+      "sha256": "cd0a497626a9ba0d651bbf5fb095c2c863c1206bc52eebe379a42a4cf556b339"
+    },
+    {
+      "label": "Trims",
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/trims/#trims",
+      "sha256": "cd0a497626a9ba0d651bbf5fb095c2c863c1206bc52eebe379a42a4cf556b339"
+    }
+  ],
+  "illustrations": [
+    {
+      "path": "assets/view-1.png",
+      "source": "Prior isolated X20RS EU capture, guide 17, figure 01B (ETHOS 26.2.2 EU simulator, reused)",
+      "sha256": "2bee831d581801c943340d2507e51a3b33a7b43f551a9f6f1380f3fbcb0aaabe"
+    }
+  ]
+}

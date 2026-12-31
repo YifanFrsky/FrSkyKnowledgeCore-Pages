@@ -1,0 +1,151 @@
+{
+  "title": "Full House Trainer",
+  "type": "Terminology overview",
+  "scope": "Terminology only. Reviewers classified 257 caption entries and sampled two frames. The ten chapter labels come from YouTube. Their authorship is unconfirmed. One earlier simulator image illustrates the menu. No hardware test.",
+  "video": {
+    "publisher": "FrSky RC",
+    "title": "Full House Trainer setup",
+    "url": "https://www.youtube.com/watch?v=A5NsYFz9ojs",
+    "published": "2025-04-27T22:54:43-07:00"
+  },
+  "observations": [
+    {
+      "time": "00:13",
+      "type": "Caption",
+      "summary": "Instructor and learner roles",
+      "url": "https://www.youtube.com/watch?v=A5NsYFz9ojs&t=13s",
+      "reference": "https://ethos-doc.frsky-rc.com/model-setup/trainer/#trainer"
+    },
+    {
+      "time": "00:30",
+      "type": "Caption",
+      "summary": "The presenter prefers a smaller task set for beginners.",
+      "url": "https://www.youtube.com/watch?v=A5NsYFz9ojs&t=30s",
+      "reference": "https://ethos-doc.frsky-rc.com/model-setup/trainer/#trainer"
+    },
+    {
+      "time": "01:04",
+      "type": "Caption",
+      "summary": "Informal training terminology",
+      "url": "https://www.youtube.com/watch?v=A5NsYFz9ojs&t=64s",
+      "reference": "https://ethos-doc.frsky-rc.com/model-setup/trainer/#trainer"
+    },
+    {
+      "time": "02:11",
+      "type": "Caption",
+      "summary": "The role and the type of link are separate.",
+      "url": "https://www.youtube.com/watch?v=A5NsYFz9ojs&t=131s",
+      "reference": "https://ethos-doc.frsky-rc.com/model-setup/trainer/#trainer-mode_1"
+    },
+    {
+      "time": "02:25",
+      "type": "Caption",
+      "summary": "The example mentions eight channels.",
+      "url": "https://www.youtube.com/watch?v=A5NsYFz9ojs&t=145s",
+      "reference": "https://ethos-doc.frsky-rc.com/model-setup/trainer/#channel-range_1"
+    },
+    {
+      "time": "04:49",
+      "type": "Caption",
+      "summary": "Different counts in the same lesson",
+      "url": "https://www.youtube.com/watch?v=A5NsYFz9ojs&t=289s",
+      "reference": "https://ethos-doc.frsky-rc.com/model-setup/trainer/#channel-range_1"
+    },
+    {
+      "time": "06:12",
+      "type": "Frame",
+      "summary": "Two roles and two local identity fields appear.",
+      "url": "https://www.youtube.com/watch?v=A5NsYFz9ojs&t=372s",
+      "reference": "https://ethos-doc.frsky-rc.com/model-setup/trainer/#local-address"
+    },
+    {
+      "time": "10:48",
+      "type": "Caption",
+      "summary": "Analog input vocabulary",
+      "url": "https://www.youtube.com/watch?v=A5NsYFz9ojs&t=648s",
+      "reference": "https://ethos-doc.frsky-rc.com/model-setup/channels/#channels"
+    },
+    {
+      "time": "24:50",
+      "type": "Caption",
+      "summary": "The presenter describes an amber output indicator.",
+      "url": "https://www.youtube.com/watch?v=A5NsYFz9ojs&t=1490s",
+      "reference": "https://ethos-doc.frsky-rc.com/model-setup/channels/#channel-preview"
+    },
+    {
+      "time": "25:29",
+      "type": "Caption",
+      "summary": "A green mix indicator is discussed.",
+      "url": "https://www.youtube.com/watch?v=A5NsYFz9ojs&t=1529s",
+      "reference": "https://ethos-doc.frsky-rc.com/model-setup/channels/#channel-preview"
+    },
+    {
+      "time": "30:58",
+      "type": "Frame",
+      "summary": "Outputs and Channels in context",
+      "url": "https://www.youtube.com/watch?v=A5NsYFz9ojs&t=1858s",
+      "reference": "https://ethos-doc.frsky-rc.com/model-setup/channels/#channel-preview"
+    },
+    {
+      "time": "33:36",
+      "type": "Caption",
+      "summary": "The limits of the example",
+      "url": "https://www.youtube.com/watch?v=A5NsYFz9ojs&t=2016s",
+      "reference": "https://ethos-doc.frsky-rc.com/model-setup/trainer/#trainer"
+    }
+  ],
+  "references": [
+    {
+      "label": "Channel Preview",
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/channels/#channel-preview",
+      "sha256": "9bf59314ac510b9582dbb3ab0798c058e5ddb2a31dd40dd12771d94f5a942f5d"
+    },
+    {
+      "label": "Trainer",
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/trainer/#trainer",
+      "sha256": "2e8766ce1ad2a9ef0ddd4f2f524f60640d426988da579df46371dafafca8f581"
+    },
+    {
+      "label": "Trainer Mode",
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/trainer/#trainer-mode_1",
+      "sha256": "2e8766ce1ad2a9ef0ddd4f2f524f60640d426988da579df46371dafafca8f581"
+    },
+    {
+      "label": "Active Condition",
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/trainer/#active-condition",
+      "sha256": "2e8766ce1ad2a9ef0ddd4f2f524f60640d426988da579df46371dafafca8f581"
+    },
+    {
+      "label": "Channel Range",
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/trainer/#channel-range_1",
+      "sha256": "2e8766ce1ad2a9ef0ddd4f2f524f60640d426988da579df46371dafafca8f581"
+    },
+    {
+      "label": "Trainer Channels",
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/trainer/#trainer-channels",
+      "sha256": "2e8766ce1ad2a9ef0ddd4f2f524f60640d426988da579df46371dafafca8f581"
+    },
+    {
+      "label": "Local Address",
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/trainer/#local-address",
+      "sha256": "2e8766ce1ad2a9ef0ddd4f2f524f60640d426988da579df46371dafafca8f581"
+    },
+    {
+      "label": "Device",
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/trainer/#device",
+      "sha256": "2e8766ce1ad2a9ef0ddd4f2f524f60640d426988da579df46371dafafca8f581"
+    },
+    {
+      "label": "Channels",
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/channels/#channels",
+      "sha256": "9bf59314ac510b9582dbb3ab0798c058e5ddb2a31dd40dd12771d94f5a942f5d"
+    }
+  ],
+  "illustrations": [
+    {
+      "path": "assets/view-1.png",
+      "source": "Prior isolated X20RS EU capture, guide 17, figure 01B (ETHOS 26.2.2 EU simulator, reused)",
+      "sha256": "2bee831d581801c943340d2507e51a3b33a7b43f551a9f6f1380f3fbcb0aaabe"
+    }
+  ]
+}

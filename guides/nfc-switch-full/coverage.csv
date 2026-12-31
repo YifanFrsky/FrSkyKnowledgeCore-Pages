@@ -1,0 +1,18 @@
+Time,Evidence,Topic,Video,Reference
+00:38,Caption,"The panel, key and documented receiver example",https://www.youtube.com/watch?v=7gCoLnsiNA4&t=38s,https://www.frsky-rc.com/wp-content/uploads/Downloads/Manual/TD%20R18/TD%20R18-%20Manual.pdf?_t=1782180204#page=1
+00:51,Caption,Independent supplies can remain live.,https://www.youtube.com/watch?v=7gCoLnsiNA4&t=51s,https://www.frsky-rc.com/wp-content/uploads/Downloads/Amanual/RemoteNFC%20Panel%20Manual.pdf#page=1
+01:21,Caption,Moving parts are a hazard even when signals stop.,https://www.youtube.com/watch?v=7gCoLnsiNA4&t=81s,https://www.frsky-rc.com/wp-content/uploads/Downloads/Amanual/RemoteNFC%20Panel%20Manual.pdf#page=1
+03:42,Caption,A reported change after a lost connection remains unverified.,https://www.youtube.com/watch?v=7gCoLnsiNA4&t=222s,https://www.frsky-rc.com/wp-content/uploads/Downloads/Amanual/RemoteNFC%20Panel%20Manual.pdf#page=1
+04:11,Caption,The example establishes no universal reading distance.,https://www.youtube.com/watch?v=7gCoLnsiNA4&t=251s,https://www.frsky-rc.com/wp-content/uploads/Downloads/Amanual/RemoteNFC%20Panel%20Manual.pdf#page=1
+06:32,Frame,Remote NFC labels in Device config,https://www.youtube.com/watch?v=7gCoLnsiNA4&t=392s,https://www.frsky-rc.com/wp-content/uploads/Downloads/Amanual/RemoteNFC%20Panel%20Manual.pdf#page=2
+07:46,Caption,An unsuccessful attempt is reported.,https://www.youtube.com/watch?v=7gCoLnsiNA4&t=466s,https://www.frsky-rc.com/wp-content/uploads/Downloads/Amanual/RemoteNFC%20Panel%20Manual.pdf#page=3
+07:55,Frame,The card and the remote feature,https://www.youtube.com/watch?v=7gCoLnsiNA4&t=475s,https://www.frsky-rc.com/wp-content/uploads/Downloads/Amanual/RemoteNFC%20Panel%20Manual.pdf#page=3
+08:46,Caption,The key in the example and the combined-state note,https://www.youtube.com/watch?v=7gCoLnsiNA4&t=526s,https://www.frsky-rc.com/wp-content/uploads/Downloads/Amanual/RemoteNFC%20Panel%20Manual.pdf#page=3
+10:22,Frame,A highlight is visible without a success message.,https://www.youtube.com/watch?v=7gCoLnsiNA4&t=622s,https://www.frsky-rc.com/wp-content/uploads/Downloads/Amanual/RemoteNFC%20Panel%20Manual.pdf#page=2
+16:14,Frame,A field is still being edited.,https://www.youtube.com/watch?v=7gCoLnsiNA4&t=974s,https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#delay-before-inactive
+16:23,Frame,Delay and confirmation fields,https://www.youtube.com/watch?v=7gCoLnsiNA4&t=983s,https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#confirmation-before-active
+16:40,Caption,The initial state is not independently established.,https://www.youtube.com/watch?v=7gCoLnsiNA4&t=1000s,https://www.frsky-rc.com/wp-content/uploads/Downloads/Amanual/RemoteNFC%20Panel%20Manual.pdf#page=1
+18:36,Frame,A source picker contains the REM SW label.,https://www.youtube.com/watch?v=7gCoLnsiNA4&t=1116s,https://ethos-doc.frsky-rc.com/configure-screens/standard-widgets/#value
+18:45,Frame,A source value and the physical supply,https://www.youtube.com/watch?v=7gCoLnsiNA4&t=1125s,https://ethos-doc.frsky-rc.com/configure-screens/standard-widgets/#value
+19:39,Caption,Standby consumption is not measured.,https://www.youtube.com/watch?v=7gCoLnsiNA4&t=1179s,https://www.frsky-rc.com/wp-content/uploads/Downloads/Amanual/RemoteNFC%20Panel%20Manual.pdf#page=1
+20:09,Caption,A shutdown request may fail.,https://www.youtube.com/watch?v=7gCoLnsiNA4&t=1209s,https://www.frsky-rc.com/wp-content/uploads/Downloads/Amanual/RemoteNFC%20Panel%20Manual.pdf#page=1
