@@ -1,0 +1,1526 @@
+{
+  "title": "Flight logs",
+  "language": "en",
+  "video": {
+    "title": "Flight Logs",
+    "id": "lV_cRLS0xbk",
+    "url": "https://www.youtube.com/watch?v=lV_cRLS0xbk",
+    "publisher": "FrSky RC",
+    "date": "2026-08-26",
+    "duration_s": 1019,
+    "player_clock": "16:58",
+    "cue_count": 129,
+    "last_caption_s": 1013,
+    "caption_starts_seconds": [
+      0,
+      4,
+      13,
+      21,
+      30,
+      38,
+      45,
+      52,
+      58,
+      65,
+      75,
+      76,
+      86,
+      94,
+      103,
+      111,
+      119,
+      125,
+      131,
+      137,
+      148,
+      158,
+      165,
+      172,
+      178,
+      186,
+      190,
+      198,
+      204,
+      212,
+      223,
+      231,
+      239,
+      246,
+      252,
+      261,
+      270,
+      278,
+      287,
+      296,
+      305,
+      313,
+      319,
+      330,
+      338,
+      346,
+      352,
+      362,
+      369,
+      379,
+      383,
+      387,
+      396,
+      407,
+      419,
+      427,
+      434,
+      441,
+      448,
+      457,
+      464,
+      473,
+      482,
+      488,
+      496,
+      503,
+      509,
+      518,
+      525,
+      533,
+      540,
+      547,
+      555,
+      562,
+      577,
+      582,
+      592,
+      599,
+      609,
+      617,
+      622,
+      629,
+      637,
+      642,
+      649,
+      656,
+      660,
+      667,
+      679,
+      682,
+      688,
+      696,
+      705,
+      713,
+      721,
+      732,
+      741,
+      750,
+      758,
+      766,
+      774,
+      782,
+      790,
+      796,
+      805,
+      814,
+      822,
+      831,
+      841,
+      851,
+      862,
+      871,
+      878,
+      887,
+      896,
+      903,
+      913,
+      921,
+      928,
+      936,
+      945,
+      952,
+      961,
+      971,
+      982,
+      989,
+      996,
+      1004,
+      1013
+    ],
+    "chapter_starts_seconds": [
+      0,
+      50,
+      89,
+      105,
+      157,
+      258,
+      340,
+      545,
+      869,
+      907,
+      1004
+    ],
+    "review": "All visible English cues reviewed. Selected frames only, seconds rounded down. No independent audio verification. Inventory duration rounded to 1,019 seconds.",
+    "frame_notes": {
+      "65": "X20 Pro face and Date & Time editor. Time zone GMT−08:00.",
+      "131": "Sensors populated and + visible.",
+      "148": "Telemetry and Special functions tiles.",
+      "186": "Write logs highlighted below Haptic.",
+      "190": "SF23 initially disabled with Always on.",
+      "204": "Switch positions selector.",
+      "223": "SG down displayed as the condition.",
+      "261": "250 ms interval.",
+      "278": "Input groups on, Channels off.",
+      "319": "Red recording icon and timer display.",
+      "352": "RADIO folder with logs.",
+      "387": "Several files share a truncated name.",
+      "441": "One RSSI trace and add button.",
+      "457": "Aileron trace at a negative value.",
+      "488": "Two RSSI series together.",
+      "518": "VFR 2.4G displayed with two RSSI series.",
+      "577": "USB choices include Ethos Suite.",
+      "617": "Suite identifies X20 Pro AW 26.1.0 FCC and offers Eject drives.",
+      "721": "Desktop file and active traces with different ranges.",
+      "732": "VFR 900M entry, zoom and focus controls.",
+      "805": "No channels selected, S1 and S2 present.",
+      "887": "File manager in RADIO:/logs.",
+      "892": "Confirmation warns that all CSV files in the directory will be removed.",
+      "921": "Windows desktop before spreadsheet example.",
+      "961": "FOX-3M table shows negative Throttle values. One row reads −1024."
+    },
+    "chapter_map": [
+      {
+        "start_s": 0,
+        "title": "Introduction",
+        "anchor": "start",
+        "page": 1
+      },
+      {
+        "start_s": 50,
+        "title": "Confirm Date and Time",
+        "anchor": "clock",
+        "page": 3
+      },
+      {
+        "start_s": 89,
+        "title": "Log file naming convention",
+        "anchor": "name",
+        "page": 4
+      },
+      {
+        "start_s": 105,
+        "title": "Discover Sensors",
+        "anchor": "sensors",
+        "page": 5
+      },
+      {
+        "start_s": 157,
+        "title": "Activate Flight Logging",
+        "anchor": "create",
+        "page": 7
+      },
+      {
+        "start_s": 258,
+        "title": "Flight Log Options",
+        "anchor": "rate",
+        "page": 10
+      },
+      {
+        "start_s": 340,
+        "title": "Using the built-in Log Viewer",
+        "anchor": "files",
+        "page": 12
+      },
+      {
+        "start_s": 545,
+        "title": "Using FrSky Suite to View Logs",
+        "anchor": "desktop",
+        "page": 19
+      },
+      {
+        "start_s": 869,
+        "title": "Clearing Logs",
+        "anchor": "keep",
+        "page": 24
+      },
+      {
+        "start_s": 907,
+        "title": "Open Logs in a Spreadsheet",
+        "anchor": "sheet",
+        "page": 25
+      },
+      {
+        "start_s": 1004,
+        "title": "Thanks and Goodbye",
+        "anchor": "diagnose",
+        "page": 27
+      }
+    ]
+  },
+  "manuals": {
+    "model-setup/special-functions": {
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/special-functions/",
+      "modified": "Tue, 29 Dec 2026 10:17:29 GMT",
+      "sha256": "9c1944b817e0067896c563ea3b983081a3a27956caf950060c9e5f1c910a704a",
+      "checked": "2026-12-31T05:31:49.843352+00:00",
+      "anchors": [
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#action-write-logs",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#log-viewer",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#channels",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#stickspotssliders",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#special-functions",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#sf-common-parameters",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#state",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#active-condition",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#global",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#write-interval",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#switches",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#logic-switches"
+      ]
+    },
+    "frsky-suite/operation": {
+      "url": "https://ethos-doc.frsky-rc.com/frsky-suite/operation/",
+      "modified": "Tue, 29 Dec 2026 10:17:13 GMT",
+      "sha256": "217635261f6fcaa860292623c4650acb42012ba38857e041328ad823ec3c00d6",
+      "checked": "2026-12-31T05:31:50.016300+00:00",
+      "anchors": [
+        "https://ethos-doc.frsky-rc.com/frsky-suite/operation/#log-viewer",
+        "https://ethos-doc.frsky-rc.com/frsky-suite/operation/#display",
+        "https://ethos-doc.frsky-rc.com/frsky-suite/operation/#select-csv-file",
+        "https://ethos-doc.frsky-rc.com/frsky-suite/operation/#channels",
+        "https://ethos-doc.frsky-rc.com/frsky-suite/operation/#refresh-data",
+        "https://ethos-doc.frsky-rc.com/frsky-suite/operation/#eject-drives"
+      ]
+    },
+    "model-setup/telemetry": {
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/telemetry/",
+      "modified": "Tue, 29 Dec 2026 10:17:29 GMT",
+      "sha256": "9cb96a1cd2064be62aa45ccc5b77efa15e347d136de848a4944e7d2505f26668",
+      "checked": "2026-12-31T05:31:49.993674+00:00",
+      "anchors": [
+        "https://ethos-doc.frsky-rc.com/model-setup/telemetry/#sensors-tab",
+        "https://ethos-doc.frsky-rc.com/model-setup/telemetry/#discover-new-sensors",
+        "https://ethos-doc.frsky-rc.com/model-setup/telemetry/#stop-discovery",
+        "https://ethos-doc.frsky-rc.com/model-setup/telemetry/#write-logs",
+        "https://ethos-doc.frsky-rc.com/model-setup/telemetry/#consumption-sensor",
+        "https://ethos-doc.frsky-rc.com/model-setup/telemetry/#write-logs_3"
+      ]
+    },
+    "system-setup/date-and-time": {
+      "url": "https://ethos-doc.frsky-rc.com/system-setup/date-and-time/",
+      "modified": "Tue, 29 Dec 2026 10:17:33 GMT",
+      "sha256": "de4a2a49ef5bf72d086509abcc786c932b4f2ac788c3da5d98c64085655ae1d7",
+      "checked": "2026-12-31T05:35:38.560420+00:00",
+      "anchors": [
+        "https://ethos-doc.frsky-rc.com/system-setup/date-and-time/#date",
+        "https://ethos-doc.frsky-rc.com/system-setup/date-and-time/#time",
+        "https://ethos-doc.frsky-rc.com/system-setup/date-and-time/#time-zone",
+        "https://ethos-doc.frsky-rc.com/system-setup/date-and-time/#adjust-rtc-speed",
+        "https://ethos-doc.frsky-rc.com/system-setup/date-and-time/#auto-adjust-from-gps"
+      ]
+    },
+    "system-setup/file-manager": {
+      "url": "https://ethos-doc.frsky-rc.com/system-setup/file-manager/",
+      "modified": "Tue, 29 Dec 2026 10:17:13 GMT",
+      "sha256": "5e7c0df9aa3cfdbe5ee0e1399430cd32b67cfe7826fc8b0dce34e4bf42de6a72",
+      "checked": "2026-12-31T05:31:49.832360+00:00",
+      "anchors": [
+        "https://ethos-doc.frsky-rc.com/system-setup/file-manager/#logs",
+        "https://ethos-doc.frsky-rc.com/system-setup/file-manager/#file-manager",
+        "https://ethos-doc.frsky-rc.com/system-setup/file-manager/#file-manager-sort-options",
+        "https://ethos-doc.frsky-rc.com/system-setup/file-manager/#file-manager-menu"
+      ]
+    },
+    "system-setup/general": {
+      "url": "https://ethos-doc.frsky-rc.com/system-setup/general/",
+      "modified": "Tue, 29 Dec 2026 10:17:33 GMT",
+      "sha256": "c42ece7b724bd904d7f0516c103a29a4a8798aa030ee651007aaf8ec425aae1d",
+      "checked": "2026-12-31T05:31:49.921439+00:00",
+      "anchors": [
+        "https://ethos-doc.frsky-rc.com/system-setup/general/#storage-location-x18-and-x20-prorrs",
+        "https://ethos-doc.frsky-rc.com/system-setup/general/#usb-mode-preselection",
+        "https://ethos-doc.frsky-rc.com/system-setup/general/#ethos-suite"
+      ]
+    }
+  },
+  "frames": {
+    "assets/x20rs-15.png": {
+      "sha256": "1d0574aa4ddec2bfe71a6d1426151fabdef9a64910f821fd6cda3bb6062116d0",
+      "captured_utc": "2026-12-31T05:38:22.037922+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-31.png": {
+      "sha256": "bb4d03018609e98438e5039e6635c8d3959bf78ac8efdac783328fceac29a4c8",
+      "captured_utc": "2026-12-31T05:40:03.149939+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-03.png": {
+      "sha256": "e31304b374ceb53eda172af33bddf33ac7f3b4feb5390872d4e8fa920517475a",
+      "captured_utc": "2026-12-31T05:37:30.422182+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-13.png": {
+      "sha256": "1989f30e90a7ee03e5cab9f248d58a3a55a9e3c562234c99ded353ee31bef441",
+      "captured_utc": "2026-12-31T05:38:13.890980+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-01.png": {
+      "sha256": "c8f10cb2d7ab6ae18210ee1327fa59035b0268bab44046f6e62126baf2347b81",
+      "captured_utc": "2026-12-31T05:37:22.854274+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-02.png": {
+      "sha256": "c137ff379f41e31b74c9088a614a182f258d1d2c29e89b5665a7eb35b04f4203",
+      "captured_utc": "2026-12-31T05:37:26.558767+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-29.png": {
+      "sha256": "c042ee227d12e01f362f09a2f1cc496ddf6b78d0da9f7ff80bfa80c6c4d80733",
+      "captured_utc": "2026-12-31T05:39:43.381134+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-30.png": {
+      "sha256": "452232edf37b4973246cfca8ac725695fe9e345b9a05b0b9371d6215be0eb025",
+      "captured_utc": "2026-12-31T05:39:48.263690+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-04.png": {
+      "sha256": "8152086d567a0128d72cc8060f25855edf0827cb65304877f3a5eab33b26dac9",
+      "captured_utc": "2026-12-31T05:37:33.530296+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-05.png": {
+      "sha256": "0f9e75ccf81d265556539ac42602183f15096fe0907974be276017563c49581a",
+      "captured_utc": "2026-12-31T05:37:37.239268+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-06.png": {
+      "sha256": "887febe119453f0ee41b7dcbc0a12c7bcbe72ba1f3c950c2a5300f6656936bb4",
+      "captured_utc": "2026-12-31T05:37:40.776228+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-07.png": {
+      "sha256": "a10c30c9b89fdde5cc265c024cdf9d44b576141b461aedb4e7f26f7421c88276",
+      "captured_utc": "2026-12-31T05:37:44.627497+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-08.png": {
+      "sha256": "3781f8c30d0eddad0e94e742bca90d1520085b671ec1def3b27d1627fe6883c3",
+      "captured_utc": "2026-12-31T05:37:48.028390+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-09.png": {
+      "sha256": "4373906e4c552e06fe80d4ce574293da2eb5fb830c5003adaafeb7161d6613e1",
+      "captured_utc": "2026-12-31T05:37:59.282923+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-10.png": {
+      "sha256": "2daf41849491636aa241c36238f41bcdfc9fa8401909d31067dc739d5aef35e7",
+      "captured_utc": "2026-12-31T05:38:03.360900+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-11.png": {
+      "sha256": "f1968f35e064ed0a7dfde17451987d54e5ea28b97ee28af618ff31b46c4a04b5",
+      "captured_utc": "2026-12-31T05:38:06.896031+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-12.png": {
+      "sha256": "8a6f2244d7459343ce1350492278917f3e3bec42c05c397348c02d6424fa4427",
+      "captured_utc": "2026-12-31T05:38:10.664305+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-14.png": {
+      "sha256": "bdac3d1e2f4b0e7ae6b471e5be608f14dc76b7b866176dfb1794bfa0734db595",
+      "captured_utc": "2026-12-31T05:38:17.644548+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-28.png": {
+      "sha256": "4df4f1ac396081a125eb60ad1db2128f9885770e200fb7afbd2cc85210bbea79",
+      "captured_utc": "2026-12-31T05:39:27.947292+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-16.png": {
+      "sha256": "436ffbba7cfec1954b0274edd125e5d8605d5db3403947281933892fb1f1c328",
+      "captured_utc": "2026-12-31T05:38:25.859091+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-17.png": {
+      "sha256": "8b65ccf7a1372bf6254aac43c51a4793f26593d28d75fddae4e40a40ab1fc6cb",
+      "captured_utc": "2026-12-31T05:38:29.241335+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-18.png": {
+      "sha256": "db30fc2904342ed87d5e5cc2f5fd8596eb6dea373b977e8dabc31c7169cb36d0",
+      "captured_utc": "2026-12-31T05:38:35.859431+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-19.png": {
+      "sha256": "9deb8034b6bb9644aef235a4722333f72f2eb92121330cb724d30a21c320c65b",
+      "captured_utc": "2026-12-31T05:38:39.012507+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-20.png": {
+      "sha256": "49cf2b120f17217144215fb381912d7c75cf51143c1c3469dca7472380aad8eb",
+      "captured_utc": "2026-12-31T05:38:42.264145+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-21.png": {
+      "sha256": "9ef51ab36e37e39a4ad0cc88ce91f50ed0729c513ed8236cfff4cfbb431ef0d4",
+      "captured_utc": "2026-12-31T05:38:45.783895+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-22.png": {
+      "sha256": "4f59435effdd29f40328c526ace85085d82a27e37e86dd0ed0ec2279f9dd4643",
+      "captured_utc": "2026-12-31T05:38:48.915314+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-24.png": {
+      "sha256": "5997b6c6af9824df480e04562b632c870fb9486fa0884633f2d6ea4836a70117",
+      "captured_utc": "2026-12-31T05:39:05.265823+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-25.png": {
+      "sha256": "71dc001a99e29ef1d38519c4a76b8f78f4c37dce87e7387f6a7541b4f626f85f",
+      "captured_utc": "2026-12-31T05:39:09.505609+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-23.png": {
+      "sha256": "98c091dc24b8f6fb9e7e5f670c71099deb1718f813b7c47788205a9ae95ebae6",
+      "captured_utc": "2026-12-31T05:38:52.796666+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-32.png": {
+      "sha256": "01e4f6e7a27bb7f8817a2ada67d333bdfca441a7d8e35978472d535eb7e2a708",
+      "captured_utc": "2026-12-31T05:40:08.027722+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-27.png": {
+      "sha256": "03db7c33e82804484b17afdb7c8d2072431e6ca0b8a711dd5629b59ae2ddee85",
+      "captured_utc": "2026-12-31T05:39:23.656176+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-26.png": {
+      "sha256": "9382f2e7738f2dcc809e7295bd2b131ad91f30f591efc2d7ca6c406eecc7cc81",
+      "captured_utc": "2026-12-31T05:39:13.547792+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-33.png": {
+      "sha256": "25255bb0d8e3b2bd9cfc7bb742b3adcc908fa3de74d1ffeee5629d800ad95674",
+      "captured_utc": "2026-12-31T05:40:12.018272+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    }
+  },
+  "sections": [
+    {
+      "page": 1,
+      "anchor": "start",
+      "title": "Flight logs",
+      "video_seconds": [
+        0,
+        4,
+        13,
+        21,
+        30,
+        38,
+        45
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#action-write-logs",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#log-viewer",
+        "https://ethos-doc.frsky-rc.com/frsky-suite/operation/#log-viewer"
+      ],
+      "figures": [
+        "assets/x20rs-15.png",
+        "assets/x20rs-31.png"
+      ]
+    },
+    {
+      "page": 2,
+      "anchor": "map",
+      "title": "What can a log tell you?",
+      "video_seconds": [
+        617,
+        4,
+        13,
+        21,
+        30,
+        38,
+        617
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#channels",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#stickspotssliders",
+        "https://ethos-doc.frsky-rc.com/model-setup/telemetry/#sensors-tab"
+      ],
+      "figures": [
+        "assets/x20rs-03.png",
+        "assets/x20rs-13.png"
+      ]
+    },
+    {
+      "page": 3,
+      "anchor": "clock",
+      "title": "Give each session a reliable clock",
+      "video_seconds": [
+        45,
+        50,
+        52,
+        58,
+        65,
+        75,
+        76,
+        86
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/system-setup/date-and-time/#date",
+        "https://ethos-doc.frsky-rc.com/system-setup/date-and-time/#time",
+        "https://ethos-doc.frsky-rc.com/system-setup/date-and-time/#time-zone",
+        "https://ethos-doc.frsky-rc.com/system-setup/date-and-time/#adjust-rtc-speed",
+        "https://ethos-doc.frsky-rc.com/system-setup/date-and-time/#auto-adjust-from-gps"
+      ],
+      "figures": [
+        "assets/x20rs-01.png",
+        "assets/x20rs-02.png"
+      ]
+    },
+    {
+      "page": 4,
+      "anchor": "name",
+      "title": "Read the whole filename",
+      "video_seconds": [
+        86,
+        89,
+        94,
+        103,
+        362,
+        369,
+        379,
+        383,
+        387,
+        396,
+        721
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/system-setup/file-manager/#logs",
+        "https://ethos-doc.frsky-rc.com/system-setup/date-and-time/#date",
+        "https://ethos-doc.frsky-rc.com/system-setup/date-and-time/#time"
+      ],
+      "figures": [
+        "assets/x20rs-29.png",
+        "assets/x20rs-30.png"
+      ]
+    },
+    {
+      "page": 5,
+      "anchor": "sensors",
+      "title": "Check what the model can see",
+      "video_seconds": [
+        103,
+        105,
+        111,
+        119,
+        125,
+        131,
+        137,
+        148
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/telemetry/#sensors-tab",
+        "https://ethos-doc.frsky-rc.com/model-setup/telemetry/#discover-new-sensors",
+        "https://ethos-doc.frsky-rc.com/model-setup/telemetry/#stop-discovery"
+      ],
+      "figures": [
+        "assets/x20rs-04.png",
+        "assets/x20rs-05.png"
+      ]
+    },
+    {
+      "page": 6,
+      "anchor": "gates",
+      "title": "Check the individual sensor",
+      "video_seconds": [
+        137,
+        148,
+        287,
+        296
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/telemetry/#write-logs",
+        "https://ethos-doc.frsky-rc.com/model-setup/telemetry/#consumption-sensor",
+        "https://ethos-doc.frsky-rc.com/model-setup/telemetry/#write-logs_3",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#action-write-logs"
+      ],
+      "figures": [
+        "assets/x20rs-06.png",
+        "assets/x20rs-07.png"
+      ]
+    },
+    {
+      "page": 7,
+      "anchor": "create",
+      "title": "Create one model logger",
+      "video_seconds": [
+        186,
+        190,
+        157,
+        158,
+        165,
+        172,
+        178,
+        186,
+        190
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#special-functions",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#sf-common-parameters",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#action-write-logs"
+      ],
+      "figures": [
+        "assets/x20rs-08.png",
+        "assets/x20rs-09.png"
+      ]
+    },
+    {
+      "page": 8,
+      "anchor": "switch",
+      "title": "Define the start and stop rule",
+      "video_seconds": [
+        190,
+        198,
+        204,
+        212,
+        223
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#state",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#active-condition",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#global"
+      ],
+      "figures": [
+        "assets/x20rs-10.png",
+        "assets/x20rs-11.png"
+      ]
+    },
+    {
+      "page": 9,
+      "anchor": "boundaries",
+      "title": "Decide what must be in the file",
+      "video_seconds": [
+        198,
+        204,
+        212,
+        223,
+        231,
+        239,
+        246,
+        252
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#active-condition",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#global"
+      ],
+      "figures": [
+        "assets/x20rs-12.png",
+        "assets/x20rs-14.png"
+      ]
+    },
+    {
+      "page": 10,
+      "anchor": "rate",
+      "title": "Select the interval and columns",
+      "video_seconds": [
+        252,
+        258,
+        261,
+        270,
+        278,
+        287,
+        296
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#write-interval",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#stickspotssliders",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#switches",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#logic-switches",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#channels"
+      ],
+      "figures": [
+        "assets/x20rs-13.png",
+        "assets/x20rs-28.png"
+      ]
+    },
+    {
+      "page": 11,
+      "anchor": "run",
+      "title": "Make a short, recognizable event",
+      "video_seconds": [
+        305,
+        313,
+        319,
+        330,
+        338
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#action-write-logs",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#active-condition",
+        "https://ethos-doc.frsky-rc.com/system-setup/file-manager/#logs"
+      ],
+      "figures": [
+        "assets/x20rs-15.png",
+        "assets/x20rs-16.png"
+      ]
+    },
+    {
+      "page": 12,
+      "anchor": "files",
+      "title": "Find the right CSV",
+      "video_seconds": [
+        338,
+        340,
+        346,
+        352,
+        362,
+        369,
+        379,
+        383,
+        387
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/system-setup/file-manager/#file-manager",
+        "https://ethos-doc.frsky-rc.com/system-setup/file-manager/#logs",
+        "https://ethos-doc.frsky-rc.com/system-setup/file-manager/#file-manager-sort-options",
+        "https://ethos-doc.frsky-rc.com/system-setup/general/#storage-location-x18-and-x20-prorrs"
+      ],
+      "figures": [
+        "assets/x20rs-17.png",
+        "assets/x20rs-18.png"
+      ]
+    },
+    {
+      "page": 13,
+      "anchor": "open",
+      "title": "Open the recording",
+      "video_seconds": [
+        387,
+        396,
+        407,
+        419
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/system-setup/file-manager/#logs",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#log-viewer"
+      ],
+      "figures": [
+        "assets/x20rs-19.png",
+        "assets/x20rs-20.png"
+      ]
+    },
+    {
+      "page": 14,
+      "anchor": "trace",
+      "title": "Add a trace you can recognize",
+      "video_seconds": [
+        407,
+        419,
+        427,
+        434,
+        441,
+        448,
+        457,
+        464
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#log-viewer",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#write-interval"
+      ],
+      "figures": [
+        "assets/x20rs-21.png",
+        "assets/x20rs-22.png"
+      ]
+    },
+    {
+      "page": 15,
+      "anchor": "remove",
+      "title": "Remove a plotted series safely",
+      "video_seconds": [
+        434,
+        441,
+        448,
+        473,
+        482
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#log-viewer",
+        "https://ethos-doc.frsky-rc.com/system-setup/file-manager/#logs"
+      ],
+      "figures": [
+        "assets/x20rs-24.png",
+        "assets/x20rs-25.png"
+      ]
+    },
+    {
+      "page": 16,
+      "anchor": "signals",
+      "title": "Compare signals at the same instant",
+      "video_seconds": [
+        407,
+        419,
+        427,
+        473,
+        482,
+        488,
+        496,
+        503,
+        509,
+        518,
+        525,
+        533,
+        540
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#log-viewer",
+        "https://ethos-doc.frsky-rc.com/model-setup/telemetry/#sensors-tab",
+        "https://ethos-doc.frsky-rc.com/frsky-suite/operation/#display"
+      ],
+      "figures": [
+        "assets/x20rs-23.png",
+        "assets/x20rs-32.png"
+      ]
+    },
+    {
+      "page": 17,
+      "anchor": "second",
+      "title": "Repeat with Channels enabled",
+      "video_seconds": [
+        261,
+        270,
+        278,
+        287,
+        305,
+        330
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#action-write-logs",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#channels",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#logic-switches"
+      ],
+      "figures": [
+        "assets/x20rs-27.png",
+        "assets/x20rs-28.png"
+      ]
+    },
+    {
+      "page": 18,
+      "anchor": "cursor",
+      "title": "Locate the one-sample dip",
+      "video_seconds": [
+        457,
+        464,
+        688,
+        696,
+        705
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#log-viewer",
+        "https://ethos-doc.frsky-rc.com/frsky-suite/operation/#display"
+      ],
+      "figures": [
+        "assets/x20rs-31.png",
+        "assets/x20rs-32.png"
+      ]
+    },
+    {
+      "page": 19,
+      "anchor": "desktop",
+      "title": "Open the same log in Suite",
+      "video_seconds": [
+        525,
+        533,
+        540,
+        545,
+        547,
+        555,
+        562,
+        577,
+        582,
+        592,
+        599,
+        609,
+        617,
+        622,
+        629,
+        637,
+        642,
+        649,
+        656
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/system-setup/general/#usb-mode-preselection",
+        "https://ethos-doc.frsky-rc.com/system-setup/general/#ethos-suite",
+        "https://ethos-doc.frsky-rc.com/frsky-suite/operation/#log-viewer",
+        "https://ethos-doc.frsky-rc.com/frsky-suite/operation/#select-csv-file"
+      ],
+      "figures": [
+        "assets/x20rs-17.png",
+        "assets/x20rs-30.png"
+      ]
+    },
+    {
+      "page": 20,
+      "anchor": "select",
+      "title": "Choose fields with a purpose",
+      "video_seconds": [
+        617,
+        622,
+        656,
+        660,
+        667,
+        679,
+        682,
+        688,
+        696,
+        705,
+        732
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/frsky-suite/operation/#select-csv-file",
+        "https://ethos-doc.frsky-rc.com/frsky-suite/operation/#channels",
+        "https://ethos-doc.frsky-rc.com/frsky-suite/operation/#display"
+      ],
+      "figures": []
+    },
+    {
+      "page": 21,
+      "anchor": "window",
+      "title": "Narrow the plot to two seconds",
+      "video_seconds": [
+        688,
+        696,
+        705,
+        713,
+        721,
+        732,
+        741,
+        750,
+        758
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/frsky-suite/operation/#display",
+        "https://ethos-doc.frsky-rc.com/frsky-suite/operation/#refresh-data"
+      ],
+      "figures": []
+    },
+    {
+      "page": 22,
+      "anchor": "exercise",
+      "title": "Which sample is the event?",
+      "video_seconds": [
+        713,
+        721,
+        741,
+        758,
+        766,
+        774,
+        782
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/frsky-suite/operation/#channels",
+        "https://ethos-doc.frsky-rc.com/frsky-suite/operation/#display",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#channels"
+      ],
+      "figures": []
+    },
+    {
+      "page": 23,
+      "anchor": "context",
+      "title": "Use controls as time markers",
+      "video_seconds": [
+        758,
+        766,
+        774,
+        782,
+        790,
+        796,
+        805,
+        814,
+        822,
+        831
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#stickspotssliders",
+        "https://ethos-doc.frsky-rc.com/frsky-suite/operation/#channels",
+        "https://ethos-doc.frsky-rc.com/frsky-suite/operation/#display"
+      ],
+      "figures": [
+        "assets/x20rs-22.png",
+        "assets/x20rs-31.png"
+      ]
+    },
+    {
+      "page": 24,
+      "anchor": "keep",
+      "title": "Keep a copy before cleanup",
+      "video_seconds": [
+        892,
+        841,
+        851,
+        862,
+        869,
+        871,
+        878,
+        887,
+        896,
+        903
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/frsky-suite/operation/#eject-drives",
+        "https://ethos-doc.frsky-rc.com/system-setup/general/#storage-location-x18-and-x20-prorrs",
+        "https://ethos-doc.frsky-rc.com/system-setup/file-manager/#file-manager-menu",
+        "https://ethos-doc.frsky-rc.com/system-setup/file-manager/#logs"
+      ],
+      "figures": [
+        "assets/x20rs-26.png",
+        "assets/x20rs-33.png"
+      ]
+    },
+    {
+      "page": 25,
+      "anchor": "sheet",
+      "title": "Read a CSV without losing time",
+      "video_seconds": [
+        903,
+        907,
+        913,
+        921,
+        928,
+        936,
+        945,
+        952,
+        989
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#action-write-logs",
+        "https://ethos-doc.frsky-rc.com/frsky-suite/operation/#select-csv-file",
+        "https://ethos-doc.frsky-rc.com/frsky-suite/operation/#channels"
+      ],
+      "figures": []
+    },
+    {
+      "page": 26,
+      "anchor": "sign",
+      "title": "Check the sign before interpreting a change",
+      "video_seconds": [
+        945,
+        952,
+        961,
+        971,
+        982,
+        989,
+        996
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#stickspotssliders",
+        "https://ethos-doc.frsky-rc.com/frsky-suite/operation/#display"
+      ],
+      "figures": []
+    },
+    {
+      "page": 27,
+      "anchor": "diagnose",
+      "title": "When the graph surprises you",
+      "video_seconds": [
+        30,
+        148,
+        239,
+        246,
+        464,
+        525,
+        831,
+        996,
+        1004,
+        1013
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#active-condition",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#write-interval",
+        "https://ethos-doc.frsky-rc.com/model-setup/telemetry/#write-logs",
+        "https://ethos-doc.frsky-rc.com/system-setup/file-manager/#logs",
+        "https://ethos-doc.frsky-rc.com/frsky-suite/operation/#display"
+      ],
+      "figures": []
+    },
+    {
+      "page": 28,
+      "anchor": "sources",
+      "title": "Video index and evidence",
+      "video_seconds": [
+        0,
+        50,
+        89,
+        105,
+        157,
+        258,
+        340,
+        545,
+        869,
+        907,
+        1004,
+        1013
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#action-write-logs",
+        "https://ethos-doc.frsky-rc.com/system-setup/file-manager/#logs",
+        "https://ethos-doc.frsky-rc.com/frsky-suite/operation/#log-viewer"
+      ],
+      "figures": []
+    }
+  ],
+  "review_notes": [
+    {
+      "page": 5,
+      "section": "sensors",
+      "anchor": "discovery",
+      "label": "Unverified",
+      "topic": "Live discovery",
+      "detail": "Only the menu was inspected here. No receivers were bound or discovered and no wireless measurements were made.",
+      "video_seconds": [
+        131,
+        137
+      ]
+    },
+    {
+      "page": 6,
+      "section": "gates",
+      "anchor": "defaults",
+      "label": "Unverified",
+      "topic": "Other sensors",
+      "detail": "Default inclusion and the effect on live telemetry columns have not been tested for every sensor or firmware version.",
+      "video_seconds": [
+        148,
+        287,
+        296
+      ]
+    },
+    {
+      "page": 9,
+      "section": "boundaries",
+      "anchor": "cut",
+      "label": "Unverified",
+      "topic": "Switch wording",
+      "detail": "The start and stop wording near 03:32 can be read two ways. Verify the condition and indicator in a safe practice model. No mapping is implied for another aircraft.",
+      "video_seconds": [
+        204,
+        212
+      ]
+    },
+    {
+      "page": 12,
+      "section": "files",
+      "anchor": "order",
+      "label": "Unverified",
+      "topic": "Sort persistence",
+      "detail": "The sort dialog and the two-file view were captured on separate visits. Persistence of the selected order was not established.",
+      "video_seconds": [
+        352,
+        369
+      ]
+    },
+    {
+      "page": 14,
+      "section": "trace",
+      "anchor": "zoom",
+      "label": "Unverified",
+      "topic": "Physical controls",
+      "detail": "The DISP and page-key shortcuts come from the manual. Their operation on a physical radio was not tested.",
+      "video_seconds": [
+        457,
+        464
+      ]
+    },
+    {
+      "page": 16,
+      "section": "signals",
+      "anchor": "rf",
+      "label": "Unverified",
+      "topic": "RF performance",
+      "detail": "The figures are approximate readings from a staged example. No acceptance threshold, range result or diagnosis follows from them. Neither practice CSV contains these radio-link measurements.",
+      "video_seconds": [
+        419,
+        427,
+        496,
+        503,
+        518
+      ]
+    },
+    {
+      "page": 18,
+      "section": "cursor",
+      "anchor": "tenms",
+      "label": "Unverified",
+      "topic": "Ten-millisecond difference",
+      "detail": "The isolated viewer and CSV disagree on the displayed time at the dip. The cause has not been established. A fixed correction would be unjustified.",
+      "video_seconds": [
+        464,
+        696
+      ]
+    },
+    {
+      "page": 19,
+      "section": "desktop",
+      "anchor": "usb",
+      "label": "Unverified",
+      "topic": "USB storage",
+      "detail": "The USB dialogue and drive enumeration were observed in the video only. This check did not connect a transmitter.",
+      "video_seconds": [
+        577,
+        582,
+        592
+      ]
+    },
+    {
+      "page": 21,
+      "section": "window",
+      "anchor": "magnitude",
+      "label": "Unverified",
+      "topic": "Exact stick endpoint",
+      "detail": "The caption near 12:30 is unclear. Here 1,024 is the observed magnitude in one file. Units and limits must be read from the actual source.",
+      "video_seconds": [
+        741,
+        750,
+        758
+      ]
+    },
+    {
+      "page": 23,
+      "section": "context",
+      "anchor": "overlay",
+      "label": "Unverified",
+      "topic": "Overlay and diagnosis",
+      "detail": "The presenter mentions earlier video overlays. No synchronized video, physical movement or cause of a reception problem was verified here.",
+      "video_seconds": [
+        766,
+        774,
+        814,
+        822
+      ]
+    },
+    {
+      "page": 24,
+      "section": "keep",
+      "anchor": "cleanup",
+      "label": "Unverified",
+      "topic": "Clean logs availability",
+      "detail": "The video shows the warning. The same command was absent from the simulator menu we inspected. Its availability on other editions and the result of confirming it are unverified.",
+      "video_seconds": [
+        887,
+        892,
+        896
+      ]
+    },
+    {
+      "page": 26,
+      "section": "sign",
+      "anchor": "airborne",
+      "label": "Unverified",
+      "topic": "Flight boundary",
+      "detail": "A throttle change can be a useful time marker. These rows alone do not establish the exact instant of takeoff, actual movement or a fault.",
+      "video_seconds": [
+        961,
+        971,
+        982
+      ]
+    },
+    {
+      "page": 28,
+      "section": "sources",
+      "anchor": "scope",
+      "label": "Review limit",
+      "topic": "Review scope",
+      "detail": "Unverified labels identify remaining limits. The narration was not independently transcribed and visual review was sampled. No physical radio or flight test was performed.",
+      "video_seconds": [
+        1013
+      ]
+    }
+  ],
+  "simulator": {
+    "product": "FrSky Suite 2.0.2",
+    "radio": "X20RS",
+    "release": "ETHOS 26.2.2 EU",
+    "profile": "Isolated New model practice copy. Local SF1, SB down, 250 ms. Calculated sensor log toggle set off. Channels off for A and on for B.",
+    "capture": "Native display PNG via Suite screenshot, unmodified",
+    "limits": "Desktop simulation only. No real radio, telemetry discovery, USB, RF, power system, servo or flight tests. Capture times are host file writes. No log cleanup was performed."
+  },
+  "observations": {
+    "session": {
+      "A": {
+        "simulator_file": "New-model-2026-12-30-21-38-10.csv",
+        "source_sha256": "3b025a16e35f9c3c7ef159ac0cfdc1b7157ac00eda61e8bab045089cffc38d9f",
+        "records": 17,
+        "named_fields": 24,
+        "channels": 0,
+        "first": "21:38:10.800",
+        "last": "21:38:15.000",
+        "gap_ms": [
+          250,
+          260.0,
+          270
+        ]
+      },
+      "B": {
+        "simulator_file": "New-model-2026-12-30-21-39-18.csv",
+        "source_sha256": "341bb000258ca863642b91b3632c6242717c7d13b33cc1a2b782d05d85bc721f",
+        "records": 34,
+        "named_fields": 88,
+        "channels": 64,
+        "first": "21:39:18.030",
+        "last": "21:39:26.690",
+        "gap_ms": [
+          260,
+          260,
+          270
+        ]
+      }
+    },
+    "plot_cursor_B": "21:39:22.460",
+    "sample_B": "21:39:22.470",
+    "difference_ms": 10,
+    "scope": "Two desktop recordings, selected columns. Gaps are min, median and max. No original device files distributed.",
+    "desktop": {
+      "product": "FrSky Suite 2.0.2 stable, Windows",
+      "file": "Run B, original simulated CSV",
+      "action": "Open under Tools → Log viewer. Keep TxBat and Aileron selected and inspect the dip.",
+      "time": "21:39:22.470",
+      "Aileron": -1024.0,
+      "TxBat_V": 7.5,
+      "mean_Aileron_displayed": -30.1,
+      "scope": "Direct local UI observation, no USB device. The corresponding X20RS viewer shows 21:39:22.460."
+    }
+  }
+}

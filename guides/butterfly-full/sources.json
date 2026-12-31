@@ -1,0 +1,925 @@
+{
+  "title": "Adding Spoilers to Flaps (Butterfly mix)",
+  "video": "https://www.youtube.com/watch?v=LFZJFldGAvI",
+  "chapters": [
+    0,
+    175,
+    270,
+    372,
+    503,
+    679,
+    839
+  ],
+  "frames": {
+    "13": "SPOILERS home on X20 Pro",
+    "337": "Curve2 editor in transition",
+    "365": "Three numbered rows and ascending graph",
+    "556": "Always on, Repurpose, T6, 0.5",
+    "736": "Curve above Weight, CH1 visible. Slow outside view.",
+    "784": "Outputs overview"
+  },
+  "manuals": {
+    "https://ethos-doc.frsky-rc.com/model-setup/mixes/": {
+      "modified": "Tue, 29 Dec 2026 10:17:29 GMT",
+      "sha256": "1b7c8fdee61776122c94a401bd3f380247c09da4b17dfdba40ff24974f570745"
+    },
+    "https://ethos-doc.frsky-rc.com/model-setup/channels/": {
+      "modified": "Tue, 29 Dec 2026 10:17:29 GMT",
+      "sha256": "9bf59314ac510b9582dbb3ab0798c058e5ddb2a31dd40dd12771d94f5a942f5d"
+    },
+    "https://ethos-doc.frsky-rc.com/model-setup/curves/": {
+      "modified": "Tue, 29 Dec 2026 10:17:33 GMT",
+      "sha256": "30ff5ca278be01a3c2644d7fe9ba43e04c489f4a1078d0e0dc4140afc9f99d9a"
+    },
+    "https://ethos-doc.frsky-rc.com/model-setup/variables-vars/": {
+      "modified": "Tue, 29 Dec 2026 10:17:29 GMT",
+      "sha256": "a7296f8d0b50a230c8f01cc5e4b9267019628d6e9dd4af4d7d6061ce9e882cfe"
+    },
+    "https://ethos-doc.frsky-rc.com/model-setup/trims/": {
+      "modified": "Tue, 29 Dec 2026 10:17:33 GMT",
+      "sha256": "cd0a497626a9ba0d651bbf5fb095c2c863c1206bc52eebe379a42a4cf556b339"
+    },
+    "https://ethos-doc.frsky-rc.com/user-interface-and-navigation/editing-controls/": {
+      "modified": "Tue, 29 Dec 2026 10:17:13 GMT",
+      "sha256": "46d6b142f71c2ee31cf940552e774703af1ba6690f4a27a520d8967063749946"
+    }
+  },
+  "simulator": "ETHOS 26.2.2 EU, X20RS simulator. Independent practice sessions with a copy of a synthetic model. No hardware verification.",
+  "pages": [
+    {
+      "page": 1,
+      "chapter": "Introduction",
+      "chapter_start": 0,
+      "topic": "Adding spoilers to flaps",
+      "start": 0,
+      "end_exclusive": 33,
+      "cues": [
+        0,
+        5,
+        14,
+        24
+      ],
+      "video": "https://www.youtube.com/watch?v=LFZJFldGAvI&t=0s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#butterfly",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#free-mix"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-01A.png",
+          "sha256": "ee574ad544ec3f159f51ee419f682f9e672da628d180c67b4f8e7af71b279ed7",
+          "observation": "The home screen identifies our practice model and active mode."
+        },
+        {
+          "file": "assets/x20rs-01B.png",
+          "sha256": "feb601a0d23075fead81aba8b80e2f88ccc3e408e2459ddd9c52b27c24203578",
+          "observation": "The Model menu separates Mixes from Channels."
+        }
+      ],
+      "scope": "The illustrated screens are from multiple practice sessions. No single finished model or flight test is implied.",
+      "lesson": [
+        "Keep roll control while adding a shared upward movement to the two ailerons. FrSky calls this butterfly or crow.",
+        "Begin with a disposable copy",
+        "Open Model → Mixes on a simulator with working flaps and two separate aileron channels. Keep the original model untouched. This exercise uses an isolated copy of a previous flap lesson, with no transmitter or receiver connected.",
+        "Read pages 2–13 for a fixed curve. Continue through pages 14–19 for optional trim adjustment. Both routes finish with the timing check on pages 20–22."
+      ]
+    },
+    {
+      "page": 2,
+      "chapter": "Introduction",
+      "chapter_start": 0,
+      "topic": "Decide what half flap should mean",
+      "start": 33,
+      "end_exclusive": 117,
+      "cues": [
+        33,
+        40,
+        63,
+        71,
+        76,
+        84,
+        92,
+        101,
+        110
+      ],
+      "video": "https://www.youtube.com/watch?v=LFZJFldGAvI&t=33s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#butterfly",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#channel-preview"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-02A.png",
+          "sha256": "cd39c9f3f8ab6aec6c13bd1a2b16c55864211b20a11d83b632578640bff3bc13",
+          "observation": "The existing middle position shows −30.0% on the two flap channels."
+        },
+        {
+          "file": "assets/x20rs-02B.png",
+          "sha256": "95627044bf1e58ffac33ac24f20434f64b1672b54dd425dc4cd793d63a32814a",
+          "observation": "At the other end the flap readings settle at −79.9%. Both ailerons still read zero."
+        }
+      ],
+      "scope": "Unverified — the presenter discusses wing reflex and the order in which wing sections stall. No aerodynamic conclusion follows from these displays.",
+      "lesson": [
+        "At 01:24 the presenter discusses the wing profile. He uses half the spoiler amount at half flap. Another option is to keep the spoilers inactive until full flap.",
+        "Write down three requested states",
+        "Start with the switch up, centered and down. For each position record the existing flap reading and the extra aileron movement you want. The flap readings shown here belong only to the copied model.",
+        "A half setting describes a switch position. The actual number on a flap channel depends on its own curve. Use a separate curve to decide how much the spoilers contribute."
+      ]
+    },
+    {
+      "page": 3,
+      "chapter": "Introduction",
+      "chapter_start": 0,
+      "topic": "Read the mix you already have",
+      "start": 117,
+      "end_exclusive": 155,
+      "cues": [
+        117,
+        125,
+        134,
+        141,
+        147
+      ],
+      "video": "https://www.youtube.com/watch?v=LFZJFldGAvI&t=117s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#source",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#mixes-libraries"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-03A.png",
+          "sha256": "0978b78d95b562b6f19fe69543c381be9d1b52f742516b7773ac237e745c4b0c",
+          "observation": "Ailerons already uses channels 1 and 5. FLAPS uses 6 and 7."
+        },
+        {
+          "file": "assets/x20rs-03B.png",
+          "sha256": "39c315b6810f859463f63e6a8cf33f2f508c646fc172fec3843dd1a1329a86ef",
+          "observation": "Highlight FLAPS to see the current source and preview."
+        }
+      ],
+      "scope": "At 02:21 the presenter prefers a slider for personal use. The worked switch example gives three easy comparison points.",
+      "lesson": [
+        "The library includes Butterfly. This lesson follows the presenter’s alternative of adding a Free mix alongside an existing flap mix.",
+        "Identify the shared control",
+        "Select FLAPS twice and choose Edit. Note the source and the order of its actions. The video uses the three positions of SB. If the existing model uses a slider, the same source must be identified before comparing curves.",
+        "Moving the flap switch should already change the flap channel readings. If it does not, stop here and diagnose the original mix before adding another contribution."
+      ]
+    },
+    {
+      "page": 4,
+      "chapter": "Introduction",
+      "chapter_start": 0,
+      "topic": "Record the flap reference",
+      "start": 155,
+      "end_exclusive": 175,
+      "cues": [
+        155,
+        160,
+        167
+      ],
+      "video": "https://www.youtube.com/watch?v=LFZJFldGAvI&t=155s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#source",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#actions"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-04A.png",
+          "sha256": "3c75873c757cf59b6aa18b370929fe171386a8741efe72cbc0a2767931511f3f",
+          "observation": "Edit opens the selected FLAPS row. Clone would create a separate copy."
+        },
+        {
+          "file": "assets/x20rs-04B.png",
+          "sha256": "05990412f968bdbd99daf1e677dca5192cb0267ae6e44cdb542b69f45b2ac979",
+          "observation": "The source shows SB. Slow is already above the FLP LIMIT curve."
+        }
+      ],
+      "scope": "Do not edit the original flap curve when you intend to change only the spoilers.",
+      "lesson": [
+        "Read the original settings without changing them. You will need the timing in the last chapter.",
+        "Check the names as well as the numbers",
+        "In this copy SB at the upper position reads −100%. The Operation field reads Add. Slow shows two seconds in each direction. Write down your own values and return to Mixes.",
+        "The new mix will share the switch but use its own curve. Reusing FLP LIMIT would couple two adjustments that the lesson needs to keep separate."
+      ]
+    },
+    {
+      "page": 5,
+      "chapter": "Create a mix",
+      "chapter_start": 175,
+      "topic": "Add a separate Free mix",
+      "start": 175,
+      "end_exclusive": 205,
+      "cues": [
+        176,
+        183,
+        192,
+        197
+      ],
+      "video": "https://www.youtube.com/watch?v=LFZJFldGAvI&t=175s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#add-mix",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#addition"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-05A.png",
+          "sha256": "bd83c49d89fc4341712e06b8a02b2e85447853b4a998c9ed5c9f8e7e6aab5f14",
+          "observation": "Free mix is at the upper left. Butterfly is a separate library choice."
+        },
+        {
+          "file": "assets/x20rs-05B.png",
+          "sha256": "53a8fb19c66f429b5f849c8b66d033a307e296b9a6479069353638edbdcf666b",
+          "observation": "Add after asks where the new row belongs."
+        }
+      ],
+      "scope": "Do not also insert the Butterfly preset. That would add another path to investigate.",
+      "lesson": [
+        "Open the plus sign on the Mixes page. Choose Free mix for the custom route.",
+        "Keep related rows easy to find",
+        "The video places the new row after Ailerons. We used Last position to keep the original rows together. Both are easy to recognize once you check the source and destinations.",
+        "For additive contributions the manual describes the sum as independent of their row order. That rule does not apply to the order of actions inside one mix. We will revisit that distinction under Slow."
+      ]
+    },
+    {
+      "page": 6,
+      "chapter": "Create a mix",
+      "chapter_start": 175,
+      "topic": "Name the row and pick its source",
+      "start": 205,
+      "end_exclusive": 222,
+      "cues": [
+        205,
+        214
+      ],
+      "video": "https://www.youtube.com/watch?v=LFZJFldGAvI&t=205s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#name_1",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#source"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-06A.png",
+          "sha256": "58028773347d7f1d6ea58e62591acd197fc551d6ae794d2a6657f69430630baa",
+          "observation": "The Name field is above Active condition and Flight modes."
+        },
+        {
+          "file": "assets/x20rs-06B.png",
+          "sha256": "6ac044cfddd0d39136e6f5281bff5dd8299cc0f9b9db880958fd8966e6946d96",
+          "observation": "The first column selects a category. Choose Switches for SB."
+        }
+      ],
+      "scope": "If the new row never changes, check Source separately from Active condition.",
+      "lesson": [
+        "The presenter names the mix SPOILERS. The practice captures retain the default name Free mix.",
+        "Give the row a recognizable name",
+        "Use the pencil beside Name and enter SPOILERS. Open Source and choose the category for the control you recorded. For a switch, choose its continuous switch value here so that the curve can distinguish all three positions.",
+        "Check that the mix is available in the intended modes. The example keeps the action available throughout and uses the source value to vary its contribution."
+      ]
+    },
+    {
+      "page": 7,
+      "chapter": "Create a mix",
+      "chapter_start": 175,
+      "topic": "Confirm SB before assigning outputs",
+      "start": 222,
+      "end_exclusive": 227,
+      "cues": [
+        222
+      ],
+      "video": "https://www.youtube.com/watch?v=LFZJFldGAvI&t=222s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#source-categories",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#operation"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-07A.png",
+          "sha256": "84b899ffeae40d850bf434d4af3fc9aa2010c60d9297429f266e4ea45e7ca6cd",
+          "observation": "Moving virtual SB brought up the SB member in Switches."
+        },
+        {
+          "file": "assets/x20rs-07B.png",
+          "sha256": "e993e492c666fb6e7671487ee1f3a489c1877de2cd3bf2f0bf115f7e797e1786",
+          "observation": "With SB at the other end, Source reads 100% and the preview is diagonal."
+        }
+      ],
+      "scope": "The initial diagonal does not describe the final spoiler contribution.",
+      "lesson": [
+        "A source is the value being read. An output is a destination for the result.",
+        "Check both ends",
+        "Move the virtual control and watch the source field. Check its sign at each end. Return to the middle for the next steps. A diagonal preview means the input still passes through without the limiting curve.",
+        "A switch movement can highlight a candidate in the picker. Confirm the selected name in the editor after closing the picker. If another switch appears, reopen Source and select the intended member."
+      ]
+    },
+    {
+      "page": 8,
+      "chapter": "Create a mix",
+      "chapter_start": 175,
+      "topic": "Give the mix two destinations",
+      "start": 227,
+      "end_exclusive": 243,
+      "cues": [
+        227,
+        233
+      ],
+      "video": "https://www.youtube.com/watch?v=LFZJFldGAvI&t=227s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#channels-count_2",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#output"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-08A.png",
+          "sha256": "76438f0ef030008e4c4df5518e2513cd3d6bfdc8c8a52dd99e37d576bc0fdea0",
+          "observation": "Changing Outputs count to 2 makes space for two independent destinations."
+        },
+        {
+          "file": "assets/x20rs-08B.png",
+          "sha256": "9a0b379b73fdfec136d16f7f258d8196c4023e3a5a64f93fcd629871543c1635",
+          "observation": "Both destination fields are empty here. The count alone does not route the mix."
+        }
+      ],
+      "scope": "The Reverse switch above each slot belongs to that contribution. Leave direction decisions until the comparison on page 13.",
+      "lesson": [
+        "Scroll down past the action rows. The video calls this Channel count. The X20RS here says Outputs count.",
+        "Distinguish the count from a channel number",
+        "Select Outputs count, increase it to two and finish editing. Scroll again until Output 1 and Output 2 are both visible. The number two means there are two slots. It does not assign channel two.",
+        "In our captures the curve was created before the slots were filled. Follow the captions in either order, then confirm both the curve and destinations before checking the result."
+      ]
+    },
+    {
+      "page": 9,
+      "chapter": "Create a mix",
+      "chapter_start": 175,
+      "topic": "Match the two aileron names",
+      "start": 243,
+      "end_exclusive": 269,
+      "cues": [
+        243,
+        254,
+        263
+      ],
+      "video": "https://www.youtube.com/watch?v=LFZJFldGAvI&t=243s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#output",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#view-per-channel-option-mixes-grouping"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-09A.png",
+          "sha256": "6c8944032ed3e1b0bc128545d240aac23cd6ddc8c87b73ad81fe4c04749d65c0",
+          "observation": "CH1 is labeled Aileron left in this model."
+        },
+        {
+          "file": "assets/x20rs-09B.png",
+          "sha256": "02b13a5f2c30724fb527b19f8f44addbb9bcec1b697813e6592e6d36ad1cbfb8",
+          "observation": "Scrolling the second picker reveals CH5, Aileron right."
+        }
+      ],
+      "scope": "Channel names help identify a route. They cannot prove a physical connection.",
+      "lesson": [
+        "Use the channels already assigned to the ordinary Ailerons mix. The two flap channels are a different pair.",
+        "Check the first and second slots",
+        "Choose the left aileron for Output 1 and the right aileron for Output 2 in this practice copy. The presenter also uses 1 and 5. Other models can have different assignments.",
+        "Back out to the mix list. Check the pair against Ailerons. If the new row says None, the count was set but no channel was selected. Open Edit again and inspect each destination."
+      ]
+    },
+    {
+      "page": 10,
+      "chapter": "Add a curve",
+      "chapter_start": 270,
+      "topic": "Create a dedicated curve action",
+      "start": 269,
+      "end_exclusive": 301,
+      "cues": [
+        269,
+        280,
+        289
+      ],
+      "video": "https://www.youtube.com/watch?v=LFZJFldGAvI&t=269s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#actions",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#curve_2"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-10A.png",
+          "sha256": "2cbbc73452115382c9a140c8aa003c767c6896bf8d54e8eff8591bd224930863",
+          "observation": "The new action initially opened as Weight in our session."
+        },
+        {
+          "file": "assets/x20rs-10B.png",
+          "sha256": "83b0cd4b26cc0d631e725c0dda56dd3bbbb4f9be8b56a1b12f5d3f1a77245a00",
+          "observation": "The Action selector offers Curve, Weight, Differential, Offset and Slow."
+        }
+      ],
+      "scope": "The caption around 04:40 refers to an action. A new action inside a mix is different from a new mix in the library.",
+      "lesson": [
+        "Select Add a new action in the Free mix. Check which action was created before changing its parameters.",
+        "Change the new action to Curve",
+        "Keep the existing Weight row. Change the additional action to Curve. If you returned to the list with two Weight rows, select the added row again, choose Edit and change its Action field.",
+        "Leave its condition Always on for this example. A separate curve lets the switch positions contribute different amounts without changing ordinary roll control."
+      ]
+    },
+    {
+      "page": 11,
+      "chapter": "Add a curve",
+      "chapter_start": 270,
+      "topic": "Create SPOILER LIMITS",
+      "start": 301,
+      "end_exclusive": 327,
+      "cues": [
+        301,
+        314,
+        323
+      ],
+      "video": "https://www.youtube.com/watch?v=LFZJFldGAvI&t=301s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/curves/#custom",
+        "https://ethos-doc.frsky-rc.com/model-setup/curves/#easy-mode-on"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-11A.png",
+          "sha256": "b78bf2a195893df0cf708ef122f76969df802aac4719ecf5a8cee6149a207884",
+          "observation": "FLP LIMIT belongs to the original flaps. Choose Add a new curve instead."
+        },
+        {
+          "file": "assets/x20rs-11B.png",
+          "sha256": "a903448e854d8aa67cd1728312639f2f323e22000c70207c71df49a4c312a32d",
+          "observation": "Choose Custom in the Type list for editable points."
+        }
+      ],
+      "scope": "Check the title before editing. A change to an existing shared curve could affect other rows.",
+      "lesson": [
+        "Open the curve selector inside the new action. Add a new curve and set its type to Custom.",
+        "Keep the two curves independent",
+        "The presenter names the new curve SPOILER LIMITS. The screenshots use Curve2. Enter the descriptive name in the Name field if you are following the video.",
+        "A new Custom curve initially has five points in this simulator. Easy mode fixes the horizontal positions. Leave smoothing off for a clear visual comparison of straight segments."
+      ]
+    },
+    {
+      "page": 12,
+      "chapter": "Add a curve",
+      "chapter_start": 270,
+      "topic": "Map three positions to three Y values",
+      "start": 327,
+      "end_exclusive": 372,
+      "cues": [
+        327,
+        335,
+        341,
+        350,
+        358,
+        365
+      ],
+      "video": "https://www.youtube.com/watch?v=LFZJFldGAvI&t=327s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/curves/#points-count",
+        "https://ethos-doc.frsky-rc.com/model-setup/curves/#points"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-12A.png",
+          "sha256": "7f504e7f1d3252566ae108672bd0b4a60f43739af45c860563943951ae78a0bf",
+          "observation": "Five points appear when Custom is first selected."
+        },
+        {
+          "file": "assets/x20rs-12B.png",
+          "sha256": "6e5122187e2cab4b35787981fee254ba589b75a763dce4b8ae6edc0887cbc190",
+          "observation": "Three points remain on the zero line after the change."
+        }
+      ],
+      "scope": "Unverified — the video frame at 06:05 confirms three rows. We did not reproduce its exact nonzero values.",
+      "lesson": [
+        "Set Points count to 3. Use the left, middle and right points to represent the three switch readings.",
+        "Build a fixed profile",
+        "For the video orientation leave point 1 at zero. Set point 2 to the partial contribution and point 3 to the full contribution. Edit the Y column. The X positions remain fixed at −100, 0 and +100 in Easy mode.",
+        "For a paper example, Y values of 0, 10 and 20 give a half contribution in the middle. A full-only example uses 0, 0 and 20. These are arithmetic examples. The presenter also calls his amounts arbitrary."
+      ]
+    },
+    {
+      "page": 13,
+      "chapter": "Check each aileron",
+      "chapter_start": 372,
+      "topic": "Separate roll from collective movement",
+      "start": 372,
+      "end_exclusive": 503,
+      "cues": [
+        372,
+        382,
+        390,
+        398,
+        404,
+        411,
+        419,
+        427,
+        432,
+        440,
+        449,
+        462,
+        471,
+        476,
+        485,
+        490,
+        499
+      ],
+      "video": "https://www.youtube.com/watch?v=LFZJFldGAvI&t=372s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#reverse",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#direction"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-13A.png",
+          "sha256": "638948b0751abced0508c905d5e962f9a2febf2f487ea185e1dc39157e87a2e1",
+          "observation": "Two Reverse controls are visible, one above each destination."
+        },
+        {
+          "file": "assets/x20rs-13B.png",
+          "sha256": "f8f01035abb0b3bc01f82813d10700686cfbba640492bdf77f29ee30a8c43b14",
+          "observation": "Ailerons and the new Free mix share 1 and 5. Only the added row reads SB."
+        }
+      ],
+      "scope": "Unverified — the simulator confirms the routing and local Reverse controls. No surface motion, travel clearance or correct physical sign was tested.",
+      "lesson": [
+        "Compare ordinary aileron movement with the extra movement contributed by the switch. They answer different questions.",
+        "Check the contribution in isolation",
+        "With the switch up the added amount should be zero. With the stick centered compare the middle and full positions. In the video ordinary roll moves the surfaces oppositely, while the added spoiler command raises both.",
+        "At 07:29 the presenter sets the middle point to zero for full-only use. At 07:56 he corrects the affected output inside SPOILERS. Changing a channel direction would also affect other contributions."
+      ]
+    },
+    {
+      "page": 14,
+      "chapter": "Adjust with a trim",
+      "chapter_start": 503,
+      "topic": "Choose fixed points or a variable",
+      "start": 503,
+      "end_exclusive": 521,
+      "cues": [
+        510
+      ],
+      "video": "https://www.youtube.com/watch?v=LFZJFldGAvI&t=503s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/variables-vars/#adding-vars",
+        "https://ethos-doc.frsky-rc.com/model-setup/curves/#curve-point-change-in-flight"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-14A.png",
+          "sha256": "7256c71921a846dd1ff3d37cff955948150512ce92e9f00aaa73195e4b78057f",
+          "observation": "Vars and Curves are separate tiles on the next Model page."
+        },
+        {
+          "file": "assets/x20rs-14B.png",
+          "sha256": "1c297e856fd4f3018e62cc63e575a81556836788b34064c4eb24cb0e0f0026cf",
+          "observation": "An empty Vars page offers a central plus sign."
+        }
+      ],
+      "scope": "A straight two-point line cannot independently preserve zero at half and a nonzero value at full.",
+      "lesson": [
+        "Keep the three-point solution if you want independent middle and full values. The optional variable changes the shape of that choice.",
+        "Start the alternative on a copy",
+        "Preserve the fixed curve before changing its point count. Open Model → Vars and add a variable. Call it SPOILER as in the video. In these screens it retains the temporary name Var1.",
+        "The variable will supply one endpoint of a two-point curve. Changing one value will then move both the full reading and the interpolated middle reading."
+      ]
+    },
+    {
+      "page": 15,
+      "chapter": "Adjust with a trim",
+      "chapter_start": 503,
+      "topic": "Add an action to the variable",
+      "start": 521,
+      "end_exclusive": 538,
+      "cues": [
+        521,
+        529
+      ],
+      "video": "https://www.youtube.com/watch?v=LFZJFldGAvI&t=521s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/variables-vars/#actions",
+        "https://ethos-doc.frsky-rc.com/model-setup/variables-vars/#range"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-15A.png",
+          "sha256": "e914c441564c18e9ac34fb630e0516f7f8b64f047af4d6f914ed823df9cbc7b7",
+          "observation": "The upper section contains Name, Comment and Range."
+        },
+        {
+          "file": "assets/x20rs-15B.png",
+          "sha256": "f3255bc11126d69e66845d586e5ab2292219485496b2a81476cfc5ef204d5716",
+          "observation": "Scroll below Values to find Add a new action."
+        }
+      ],
+      "scope": "A numeric addition and a repurposed trim use different controls. Check the function name before continuing.",
+      "lesson": [
+        "The Values and Actions sections have separate add buttons. Choose the one under Actions.",
+        "Find the right row",
+        "Notice the current Value at the top and the allowed Range below it. The displayed range belongs to this example. Determine suitable limits separately before using a model outside the simulator.",
+        "Select Add a new action. Our first row offered Add(+). Open the function picker and scroll down to Repurpose. Choose Always on for the condition if you want the same behavior throughout this practice session."
+      ]
+    },
+    {
+      "page": 16,
+      "chapter": "Adjust with a trim",
+      "chapter_start": 503,
+      "topic": "Assign the spare trim deliberately",
+      "start": 538,
+      "end_exclusive": 560,
+      "cues": [
+        538,
+        548,
+        553
+      ],
+      "video": "https://www.youtube.com/watch?v=LFZJFldGAvI&t=538s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/variables-vars/#repurposed-trim",
+        "https://ethos-doc.frsky-rc.com/model-setup/variables-vars/#actions"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-16A.png",
+          "sha256": "c5f3501ba4b0af9a3efb3bd10d452159d2ed8bbb8f9bf999d56c3deb720e8152",
+          "observation": "Repurpose is below Max in the scrolled function picker."
+        },
+        {
+          "file": "assets/x20rs-16B.png",
+          "sha256": "a552bb3ff77d3460a580b8ad53c212b4c69eb033a403d2ce510c18d7551280ae",
+          "observation": "Selecting Repurpose initially showed Trim Rudder and 1.0 here."
+        }
+      ],
+      "scope": "Do not leave Trim Rudder selected by accident. If T6 is unavailable, keep the fixed curve exercise.",
+      "lesson": [
+        "The source frame at 09:16 shows Always on, Repurpose, T6 and a 0.5 step. Check every field.",
+        "Replace the initial selection",
+        "Open the trim selector and scroll to T6. Confirm the selected trim is available for this purpose. Choose the step field and reduce it to 0.5. The example uses half a percentage point per increment.",
+        "Repurpose operates while its condition holds. With Always on, the original trim function is unavailable throughout that condition. The video uses a spare trim to avoid changing a primary control."
+      ]
+    },
+    {
+      "page": 17,
+      "chapter": "Adjust with a trim",
+      "chapter_start": 503,
+      "topic": "Check what T6 will control",
+      "start": 560,
+      "end_exclusive": 588,
+      "cues": [
+        560,
+        575
+      ],
+      "video": "https://www.youtube.com/watch?v=LFZJFldGAvI&t=560s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/variables-vars/#repurposed-trim",
+        "https://ethos-doc.frsky-rc.com/model-setup/trims/#move-trims-to-subtrims"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-17A.png",
+          "sha256": "3e8b2f94c93ffdca90886bde0e43adbed0199cbc69871fe75d0f32569ecf9a07",
+          "observation": "The picker identifies T6 separately from the four primary trims."
+        },
+        {
+          "file": "assets/x20rs-17B.png",
+          "sha256": "bda9bbda2d1beafba662c7f6ad7b4113f1c6352b52a5d3fcbdf926868b7b4390",
+          "observation": "This virtual action shows Always on, Repurpose, T6 and 0.5."
+        }
+      ],
+      "scope": "Unverified — transfer exclusion and actual T6 increments were not demonstrated in our simulator. A virtual trim input attempt failed.",
+      "lesson": [
+        "The presenter explains why the trim is reassigned before linking it to the curve.",
+        "Understand the transfer caveat",
+        "At 09:20 the presenter says the repurposed trim is excluded from the normal move-trims-to-subtrims workflow. The manual describes trim transfer and condition-dependent repurposing separately.",
+        "Record the variable value before any trim maintenance. Do not run a transfer to test this on a live model. The figure confirms the action settings only."
+      ]
+    },
+    {
+      "page": 18,
+      "chapter": "Adjust with a trim",
+      "chapter_start": 503,
+      "topic": "Change the second point to a source",
+      "start": 588,
+      "end_exclusive": 623,
+      "cues": [
+        588,
+        592,
+        600,
+        606,
+        614
+      ],
+      "video": "https://www.youtube.com/watch?v=LFZJFldGAvI&t=588s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/user-interface-and-navigation/editing-controls/#value-options",
+        "https://ethos-doc.frsky-rc.com/model-setup/curves/#curve-point-change-in-flight"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-18A.png",
+          "sha256": "cb8c51279c9679c61ec3f4ffe788071c751644222428173e3a1223fb90bd5545",
+          "observation": "With two points the middle no longer has its own row."
+        },
+        {
+          "file": "assets/x20rs-18B.png",
+          "sha256": "4e42b9cda656f699c34b7ac6e60e49eece9fb75e5d8a57bed043c0e8d1b1f2fe",
+          "observation": "Holding the second Y value opens Point2 Y. Choose Use a source."
+        }
+      ],
+      "scope": "The second simulator session used a separate blank Curve2 to verify the source picker without changing the original FLP LIMIT.",
+      "lesson": [
+        "Reopen SPOILER LIMITS through the Curve action. For the variable route only, switch to two points.",
+        "Select the correct coordinate",
+        "Keep the first Y value at zero. Find the menu mark on the second Y field. Long-press that field, or use the value options described in the manual. Select Use a source and reopen the field to choose a member.",
+        "If the title identifies a different point or coordinate, close the menu and try again. Changing the wrong field can shift the starting value instead of the endpoint."
+      ]
+    },
+    {
+      "page": 19,
+      "chapter": "Adjust with a trim",
+      "chapter_start": 503,
+      "topic": "Link Var1 and predict the midpoint",
+      "start": 623,
+      "end_exclusive": 675,
+      "cues": [
+        623,
+        628,
+        636,
+        645,
+        652,
+        659,
+        662,
+        670
+      ],
+      "video": "https://www.youtube.com/watch?v=LFZJFldGAvI&t=623s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/curves/#curve-point-change-in-flight",
+        "https://ethos-doc.frsky-rc.com/model-setup/variables-vars/#value"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-19A.png",
+          "sha256": "5c75bfa2fa54f96f27ce18846a8bfc523e99eb804bd68ba836eb02e48d1efb65",
+          "observation": "Var1 is available in the member column."
+        },
+        {
+          "file": "assets/x20rs-19B.png",
+          "sha256": "4ff1aad48f1339150f767602bfc55a77f034ad66b182a841c0f13b92f1b78d87",
+          "observation": "Point 2 now shows Var1. The trace is flat while the variable is zero."
+        }
+      ],
+      "scope": "Unverified — the visual link was confirmed. Dynamic response to T6 and the full mix with that linked curve were not tested together.",
+      "lesson": [
+        "Select Vars in the category column and choose the variable you created. Confirm its name in the second Y row.",
+        "Read the graph before testing",
+        "For a straight line from zero to V, the switch positions contribute zero, V ÷ 2 and V. With V at zero the entire line stays flat. Changing V therefore changes the middle and full contributions together.",
+        "At 10:36 the presenter returns to the mix and inspects both outputs. Check the source name first if the graph remains flat. A zero variable can produce a valid flat graph."
+      ]
+    },
+    {
+      "page": 20,
+      "chapter": "Match the flap timing",
+      "chapter_start": 679,
+      "topic": "Match the flap timing",
+      "start": 675,
+      "end_exclusive": 707,
+      "cues": [
+        675,
+        683,
+        693
+      ],
+      "video": "https://www.youtube.com/watch?v=LFZJFldGAvI&t=675s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#slow",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#reordering-free-mix-actions"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-20A.png",
+          "sha256": "d26b672747654932b4cd79353fbc538383be0314f62fdba4c5dac2f7cf6fbb0d",
+          "observation": "The reference flap action shows 2.0 seconds up and down."
+        },
+        {
+          "file": "assets/x20rs-20B.png",
+          "sha256": "dbbc3cc3c932013e44608bbe9dfa1fdf7a41c500a022d2aa1370781b7650dcb3",
+          "observation": "The action menu offers Move as well as Edit and Add."
+        }
+      ],
+      "scope": "The manual defines the time per 100 percentage points when Slow is first. A full −100 to +100 input spans two such intervals.",
+      "lesson": [
+        "Return to the existing flap row and read both time fields. Then add a Slow action to the spoiler mix.",
+        "Compare both directions",
+        "Select Add a new action in SPOILERS and change its type to Slow. Match the original Slow up and Slow down fields separately. The video uses two seconds in each direction.",
+        "Move Slow ahead of Curve and put Weight after Curve. Compare the complete order to FLAPS. Equal time fields can give different results if the input reaches Slow after scaling."
+      ]
+    },
+    {
+      "page": 21,
+      "chapter": "Match the flap timing",
+      "chapter_start": 679,
+      "topic": "Check the order before comparing bars",
+      "start": 707,
+      "end_exclusive": 768,
+      "cues": [
+        707,
+        715,
+        722,
+        729,
+        736,
+        748,
+        757
+      ],
+      "video": "https://www.youtube.com/watch?v=LFZJFldGAvI&t=707s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#reordering-free-mix-actions",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#slow"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-21A.png",
+          "sha256": "cd9b180d34e812c742850fe3a55cb31d1d96962551a8a84e418301bf7b5556bb",
+          "observation": "The reference FLAPS row has Slow, Curve and Weight in that order."
+        },
+        {
+          "file": "assets/x20rs-21B.png",
+          "sha256": "b2964a9ea15e0dc8d4fffd84c0e1fe10bd361e286b5317e47b37b761b46c3903",
+          "observation": "This intermediate Free mix has Weight before Curve. It still needs reordering and Slow."
+        }
+      ],
+      "scope": "Unverified — the video describes matched motion. We inspected the reference order but did not time two completed paths.",
+      "lesson": [
+        "The presenter recommends Slow → Curve → Weight for both paths. Verify the sequence before interpreting the output display.",
+        "Why the same number can look different",
+        "The manual gives a useful timing check. With Slow first at two seconds and Weight at 50%, a full input sweep takes four seconds. Placing Weight first reduces the change seen by Slow and the example takes two seconds.",
+        "At 12:16 the video shows Curve above Weight and the first destination. The upper row is outside that frame. The complete order comes from the captions and manual."
+      ]
+    },
+    {
+      "page": 22,
+      "chapter": "Match the flap timing",
+      "chapter_start": 679,
+      "topic": "Read Channels and isolate a mismatch",
+      "start": 768,
+      "end_exclusive": 839,
+      "cues": [
+        768,
+        774,
+        781,
+        794,
+        803,
+        811,
+        818,
+        826,
+        834
+      ],
+      "video": "https://www.youtube.com/watch?v=LFZJFldGAvI&t=768s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#channel-preview",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#view-per-channel-option-mixes-grouping"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-22A.png",
+          "sha256": "e21d67a1099250692192b672efd4e9a858be18eeb3dea42da8a832c4600feba2",
+          "observation": "The baseline shows the two flap channels and both aileron channels before adding spoilers."
+        },
+        {
+          "file": "assets/x20rs-22B.png",
+          "sha256": "4720fc5e5b294736dae222f3bf2b44b8699e99a53d65f7828773f3f4cd167ae2",
+          "observation": "In the new action the selected curve appears beside Edit. Check this link if there is no contribution."
+        }
+      ],
+      "scope": "The baseline includes existing trim and mode settings. Compare changes within one row rather than expecting every channel to read zero.",
+      "lesson": [
+        "The X20 Pro video shows Outputs at 13:04. In this X20RS build open Model → Channels for the corresponding preview.",
+        "Trace one symptom at a time",
+        "No change anywhere? Check SB and the active condition. A flat preview? Check the Y values or Var1. Only one side responds? Inspect Outputs count and both assigned names. Wrong direction only with spoilers? Review the local Reverse fields.",
+        "For different transition times compare both Slow values and the action order. For unexpected middle movement decide whether you intended an independent third point or the halfway value of a straight line."
+      ]
+    },
+    {
+      "page": 23,
+      "chapter": "Closing remarks",
+      "chapter_start": 839,
+      "topic": "Video index and verification limits",
+      "start": 839,
+      "end_exclusive": 858,
+      "cues": [
+        841,
+        849,
+        854
+      ],
+      "video": "https://www.youtube.com/watch?v=LFZJFldGAvI&t=839s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#butterfly"
+      ],
+      "displays": [],
+      "scope": "Unverified — keep the practice profile separate from operational models. See the coverage table for the exact evidence behind each page.",
+      "lesson": [
+        "FrSky RC · Adding Spoilers to Flaps (Butterfly mix) · 14:18 · 14 January 2026",
+        "Choose a chapter",
+        "All 105 English caption cues from 00:00 through 14:14 were reviewed. The closing remarks invite questions. The captioned email was unclear and is omitted.",
+        "The source frames were sampled. No independent audio review, hardware test or flight validation was performed. The offline edition contains only original text and simulator displays."
+      ]
+    }
+  ]
+}

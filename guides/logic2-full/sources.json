@@ -1,0 +1,989 @@
+{
+  "title": "Logic Switches Part 2 Demo Builds - FrSky EthOS Instructional Series",
+  "video": "https://www.youtube.com/watch?v=wMA0JGpzqi4",
+  "chapters": [
+    [
+      0,
+      "Introduction",
+      4
+    ],
+    [
+      24,
+      "Chapter guide",
+      1
+    ],
+    [
+      40,
+      "Brake callout / demo",
+      9
+    ],
+    [
+      108,
+      "Brake callout / build",
+      34
+    ],
+    [
+      361,
+      "Airspeed / demo",
+      16
+    ],
+    [
+      482,
+      "Airspeed / build",
+      131
+    ],
+    [
+      1500,
+      "Throttle haptics / demo",
+      5
+    ],
+    [
+      1536,
+      "Throttle haptics / build",
+      48
+    ],
+    [
+      1919,
+      "Gyro gain / demo",
+      5
+    ],
+    [
+      1964,
+      "Gyro gain / build",
+      44
+    ],
+    [
+      2332,
+      "Remote switch / demo",
+      14
+    ],
+    [
+      2436,
+      "Remote switch / build",
+      69
+    ],
+    [
+      2981,
+      "Close",
+      3
+    ]
+  ],
+  "frames": {
+    "220": "Right slider > -85%, active delay 4.0, inactive 0.0",
+    "619": "Airspeed > 15 mph",
+    "1163": "CUR AIRSPEED SW, Edge SH down before time edit",
+    "1719": "LS2 approximate -50%, inactive delay edit",
+    "2090": "POT SENSE absolute change, Pot1, 100 ms, threshold not yet set",
+    "2939": "Status widget source NFC SW and RECEIVER ON label"
+  },
+  "manuals": {
+    "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/": {
+      "modified": "Tue, 29 Dec 2026 10:17:33 GMT",
+      "sha256": "a937c0792b411578e7a3fe0f8fcf67454a363196c313065538babc3110cfe77b"
+    },
+    "https://ethos-doc.frsky-rc.com/model-setup/special-functions/": {
+      "modified": "Tue, 29 Dec 2026 10:17:13 GMT",
+      "sha256": "9c1944b817e0067896c563ea3b983081a3a27956caf950060c9e5f1c910a704a"
+    },
+    "https://ethos-doc.frsky-rc.com/model-setup/telemetry/": {
+      "modified": "Tue, 29 Dec 2026 10:17:33 GMT",
+      "sha256": "9cb96a1cd2064be62aa45ccc5b77efa15e347d136de848a4944e7d2505f26668"
+    },
+    "https://ethos-doc.frsky-rc.com/user-interface-and-navigation/editing-controls/": {
+      "modified": "Tue, 29 Dec 2026 10:17:13 GMT",
+      "sha256": "46d6b142f71c2ee31cf940552e774703af1ba6690f4a27a520d8967063749946"
+    },
+    "https://ethos-doc.frsky-rc.com/configure-screens/standard-widgets/": {
+      "modified": "Tue, 29 Dec 2026 10:17:30 GMT",
+      "sha256": "81b9bb39d1059bbeb0868a4310a1c08754a3f9726b1bf431b6e02713b2a00afc"
+    },
+    "https://ethos-doc.frsky-rc.com/model-setup/channels/": {
+      "modified": "Tue, 29 Dec 2026 10:17:29 GMT",
+      "sha256": "9bf59314ac510b9582dbb3ab0798c058e5ddb2a31dd40dd12771d94f5a942f5d"
+    },
+    "https://ethos-doc.frsky-rc.com/model-setup/edit-model/": {
+      "modified": "Tue, 29 Dec 2026 10:17:33 GMT",
+      "sha256": "ae4be9c4fd10b3867718a429fa76069538ec4eb118b2b38e26b9977a2ce59756"
+    }
+  },
+  "simulator": "ETHOS 26.2.2 EU, X20RS simulator. Independent practice sessions with a copy of a synthetic model. No hardware verification.",
+  "pages": [
+    {
+      "page": 1,
+      "chapter": "Introduction",
+      "chapter_start": 0,
+      "topic": "Logic switches in ETHOS",
+      "start": 0,
+      "end_exclusive": 40,
+      "internal_chapters": [
+        24
+      ],
+      "video": "https://www.youtube.com/watch?v=wMA0JGpzqi4&t=0s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#logic-switches",
+        "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#adding-logic-switches",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#special-functions"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-01A.png",
+          "sha256": "d6442c51609bdb5dde89ff3fc64a050a1a740f1db4e1dce149442e2348bbfd84",
+          "observation": "Find Logic switches in Model."
+        },
+        {
+          "file": "assets/x20rs-01B.png",
+          "sha256": "28a78576f8bad3c396c0c7bc7902e1cc5d732f56a87b772628e711c2a961b90a",
+          "observation": "Use + to add the first condition."
+        }
+      ],
+      "scope": "Unverified — English captions and selected frames support this guide. No independent speech check, physical radio or live telemetry test.",
+      "lesson": [
+        "Five examples from FrSky RC’s Logic Switches Part 2 Demo Builds. Start with a blank practice model and leave all outputs disconnected.",
+        "Separate the question from the response",
+        "A logic switch answers a yes-or-no question. A special function decides what to do with that answer. At 00:24 the presenter introduces separate builds. Switch numbers start over, so use names to identify each condition.",
+        "These X20RS screens show individual fields in a practice model. Read each caption before copying a value. The video uses different sources. Select Index to jump to a particular build."
+      ]
+    },
+    {
+      "page": 2,
+      "chapter": "Brake callout / demo",
+      "chapter_start": 40,
+      "topic": "When should a brake alert start?",
+      "start": 40,
+      "end_exclusive": 146,
+      "internal_chapters": [
+        108
+      ],
+      "video": "https://www.youtube.com/watch?v=wMA0JGpzqi4&t=40s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#name",
+        "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#function",
+        "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#a-x_2"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-02A.png",
+          "sha256": "8fe91d8bafbcdd1eb73daa565d1285a108489f1ec21458317efb8ae07e628c02",
+          "observation": "The initial comparison uses Rudder."
+        },
+        {
+          "file": "assets/x20rs-02B.png",
+          "sha256": "5cbf05e27b8bbd34a8e6c4804250f93d5ebf872b2d383a0527c51cf91a02ba2e",
+          "observation": "Open Function to change the comparison."
+        }
+      ],
+      "scope": "The example assumes release at −100% and an increasing reading. A reversed slider changes the comparison you need.",
+      "lesson": [
+        "A slider can stop anywhere along its travel. Decide both how far it must move and how long it must stay there.",
+        "Ignore brief applications",
+        "The presenter wants a reminder during sustained use without hearing it for every brief touch while taxiing. The usual example waits eight seconds. The shorter demonstration waits four.",
+        "At 01:48 add a switch named Brake SW. Move the slider in the source picker or select it by name. First observe its released value and the direction in which the reading changes."
+      ]
+    },
+    {
+      "page": 3,
+      "chapter": "Brake callout / build",
+      "chapter_start": 108,
+      "topic": "Set the brake threshold",
+      "start": 146,
+      "end_exclusive": 217,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=wMA0JGpzqi4&t=146s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#a-x_2",
+        "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#delay-before-active",
+        "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#delay-before-inactive"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-03A.png",
+          "sha256": "a1a0d5dbfefe3c56adb48f655cd082fec43084f46fa06da1281e92efc4196c6d",
+          "observation": "Greater-than selected before choosing a source."
+        },
+        {
+          "file": "assets/x20rs-03B.png",
+          "sha256": "1fcbf77a60ae77cc0c93a0b1fc2e8550c70dbbdd84e669310a2e7d8681ddeae3",
+          "observation": "S1 above zero is our substitute test."
+        }
+      ],
+      "scope": "The video frame at 03:40 confirms the slider, −85% and both delays. The S1 screen illustrates the field layout only.",
+      "lesson": [
+        "Select A > X. A follows the control and X marks the boundary where the wait begins.",
+        "Read the comparison aloud",
+        "At 03:07 the example asks whether the right slider is above −85%. At −100% the answer is no. At −80% it is yes. Exactly −85% does not pass a strict greater-than test.",
+        "At 03:25 open Delay before active. Enter 4.0 s for the demonstration. Leave Delay before inactive at 0.0 s so release clears the alert without an extra hold."
+      ]
+    },
+    {
+      "page": 4,
+      "chapter": "Brake callout / build",
+      "chapter_start": 108,
+      "topic": "Check the wait before adding sound",
+      "start": 217,
+      "end_exclusive": 275,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=wMA0JGpzqi4&t=217s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#delay-before-active",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#active-condition",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#action-play-audio"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-04A.png",
+          "sha256": "8c06ad0b88461dc3975606e400825ab9b06a129b13ee5750883aa46431a4d7bd",
+          "observation": "The active delay reads 4.0 s."
+        },
+        {
+          "file": "assets/x20rs-04B.png",
+          "sha256": "d912658e643b8a6aaf3dadc1b68718f56c069943322c59a182f2b323ca1067df",
+          "observation": "Return to the summary to check the rule."
+        }
+      ],
+      "scope": "Unverified — The simulator shows the settings. The timing observations come from the lesson.",
+      "lesson": [
+        "Watch the logic indicator first. A false reading before the wait finishes is expected.",
+        "Try a short input and a sustained one",
+        "Cross the threshold briefly, then release. Next keep the control above the boundary for the full wait. At 03:44 the video shows activation after the hold. At 03:51 release clears it.",
+        "At 03:58 open Model › Special functions and select +. Choose Play audio and use Brake SW as Active condition. Selecting the slider directly would bypass the delay."
+      ]
+    },
+    {
+      "page": 5,
+      "chapter": "Brake callout / build",
+      "chapter_start": 108,
+      "topic": "Choose a repeating reminder",
+      "start": 275,
+      "end_exclusive": 361,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=wMA0JGpzqi4&t=275s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#state",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#repeat",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#sequence",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#play-file"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-05A.png",
+          "sha256": "5b802d2bf05d4475bc4341ab92b3f9eb977ae49cc277db2fe90043da48268312",
+          "observation": "Repeat starts at Once. Add a sequence line."
+        },
+        {
+          "file": "assets/x20rs-05B.png",
+          "sha256": "4f0a3bc986794ab6ecd740f01cd7f2ca19bcb1ef11eaa75f5022154e70d931ec",
+          "observation": "Play file needs a selected recording."
+        }
+      ],
+      "scope": "Unverified — Voice-pack contents and actual playback vary. Audio actions remained disabled in our simulator.",
+      "lesson": [
+        "Set the interval between reminders separately from the initial wait.",
+        "Give the alert a single meaning",
+        "In the build, change Repeat to five seconds. At 05:01 add Play file to Sequence and select a short brake-on announcement. There is no separate release announcement in this example.",
+        "For a local test check the active condition before enabling State. Around 05:23–05:41 compare first activation, the next reminder and release. If it speaks immediately, check for Always on or the raw slider."
+      ]
+    },
+    {
+      "page": 6,
+      "chapter": "Airspeed / demo",
+      "chapter_start": 361,
+      "topic": "Three ways to ask for airspeed",
+      "start": 361,
+      "end_exclusive": 482,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=wMA0JGpzqi4&t=361s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#play-value",
+        "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#logic-switches-use-with-telemetry"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-06A.png",
+          "sha256": "44d99d0fa588a6103a9f4ba9bc58f1bff0f4f961b5c5893bc84befa125e92c96",
+          "observation": "The source menu groups readings by category."
+        },
+        {
+          "file": "assets/x20rs-06B.png",
+          "sha256": "276c0d69539c4b04053490b6c2eadb6a8eded6ab54145655b2571a20edf2ad24",
+          "observation": "Play value includes a Unit option."
+        }
+      ],
+      "scope": "Unverified — Demonstration numbers are simulated. They establish no safe operating speed or sensor accuracy.",
+      "lesson": [
+        "One demonstration knob stands in for a changing speed. The same reading feeds an automatic announcement and two manual requests.",
+        "Listen for which value was requested",
+        "At 06:33 a tap requests the maximum, 102 in this run. At 06:45 holding and releasing requests the current reading, then 44. At 06:54 the automatic example needs gear down, flaps deployed and sufficient speed.",
+        "The demo repeats about every three seconds and stops below 15 mph. At 07:42 the presenter contrasts airspeed with GPS ground speed. A direct headwind can make ground speed lower even at steady airspeed."
+      ]
+    },
+    {
+      "page": 7,
+      "chapter": "Airspeed / build",
+      "chapter_start": 482,
+      "topic": "Identify the reading and its unit",
+      "start": 482,
+      "end_exclusive": 606,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=wMA0JGpzqi4&t=482s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/telemetry/#discover-new-sensors",
+        "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#a-x_2",
+        "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#logic-switches-use-with-telemetry"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-07A.png",
+          "sha256": "36ca5cb06edf436db48602f278c757dfe82a56686310136316fc78288b57d67c",
+          "observation": "Analog inputs are local controls."
+        },
+        {
+          "file": "assets/x20rs-07B.png",
+          "sha256": "1b3d718b9ef7575413e5e3216d456606891af3d9cfdddea260e6420f4abbd3ea",
+          "observation": "Active condition chooses when an action runs."
+        }
+      ],
+      "scope": "Unverified — No sensor was attached. The pictures distinguish control selection from action gating and do not show discovery.",
+      "lesson": [
+        "Start with the correct telemetry source. A plausible number alone cannot distinguish ground speed from airspeed.",
+        "Check the source before setting a threshold",
+        "The lesson starts with simulated telemetry. For an actual sensor, check Telemetry › Discover new sensors, identify the intended airspeed entry and inspect its unit. Do not substitute a similarly named GPS field.",
+        "At 09:55 create an A > X comparison using the airspeed reading. Name it for the question it answers, such as Above speed. Keep the action separate until this one comparison makes sense."
+      ]
+    },
+    {
+      "page": 8,
+      "chapter": "Airspeed / build",
+      "chapter_start": 482,
+      "topic": "Resolve the 15 or 50 discrepancy",
+      "start": 606,
+      "end_exclusive": 667,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=wMA0JGpzqi4&t=606s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#delay-before-active",
+        "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#delay-before-inactive",
+        "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#and"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-08A.png",
+          "sha256": "e3d39cbdc9b657e63f6876d683fe5c5d78355b39fcd593d92e9103096f445495",
+          "observation": "The delay editor starts at zero."
+        },
+        {
+          "file": "assets/x20rs-08B.png",
+          "sha256": "9fd8ae3f4d0e99214cd1aac4f03f587e19c4f668acf47aa9da7b450f4b4412a3",
+          "observation": "AND combines the conditions on the next page."
+        }
+      ],
+      "scope": "Unverified — The precise suggested filter interval is unclear. The four-second brake delay belongs to a different exercise.",
+      "lesson": [
+        "At 10:19 the source video displays Airspeed > 15 mph. The English captions give 50 in this passage.",
+        "Use the displayed example",
+        "The 15 mph field agrees with the earlier stopping demonstration. Use 15 only to reproduce the simulated comparison. If your source shows a different unit, resolve that difference first.",
+        "From 10:20 the presenter discusses filtering brief excursions. Delay before active postpones a new true state. Delay before inactive keeps an existing true state through a short dip."
+      ]
+    },
+    {
+      "page": 9,
+      "chapter": "Airspeed / build",
+      "chapter_start": 482,
+      "topic": "Require gear and flaps together",
+      "start": 667,
+      "end_exclusive": 759,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=wMA0JGpzqi4&t=667s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#and",
+        "https://ethos-doc.frsky-rc.com/user-interface-and-navigation/editing-controls/#invert"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-09A.png",
+          "sha256": "66aa38a68840e171de99cb93feb314d6e838a147e4f4417f04d600b1fb772a14",
+          "observation": "Inspect the individual switch positions."
+        },
+        {
+          "file": "assets/x20rs-09B.png",
+          "sha256": "cbd6f0788b84f46e8078a2aa05e670e1a6628a6b4a8c8198d4809a3274df56fc",
+          "observation": "Before inversion both practice positions point up."
+        }
+      ],
+      "scope": "The practice positions SA and SB only illustrate the logic. Confirm which positions your model actually uses.",
+      "lesson": [
+        "Add a second logic switch. Choose AND and select the position representing gear down as the first condition.",
+        "Include two deployed positions",
+        "At 11:52 the presenter wants either partial or full flap deployment. On a three-position switch with up assigned to retracted, select the retracted position and invert that one input.",
+        "Hold the selected field or open its options menu and choose Invert. The middle and down positions now satisfy this term. Inverting the entire AND function would reverse the meaning of the complete test."
+      ]
+    },
+    {
+      "page": 10,
+      "chapter": "Airspeed / build",
+      "chapter_start": 482,
+      "topic": "Give low speed a veto",
+      "start": 759,
+      "end_exclusive": 844,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=wMA0JGpzqi4&t=759s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#and",
+        "https://ethos-doc.frsky-rc.com/user-interface-and-navigation/editing-controls/#invert",
+        "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#delay-before-inactive"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-10A.png",
+          "sha256": "a1abb98c7f18e7b71ac2feb5d3c511a85559bafaca9f24b84c4ddcc7e37e335b",
+          "observation": "Invert is checked for the selected input."
+        },
+        {
+          "file": "assets/x20rs-10B.png",
+          "sha256": "54e43af55ed4baacc44756f85e8925dd0870539c7e762a719f6bb0a4c8ff8d06",
+          "observation": "The summary reads SA↑ AND !SB↑ AND LS1."
+        }
+      ],
+      "scope": "The summary confirms three inputs and one inversion. It cannot verify physical gear or flap position.",
+      "lesson": [
+        "Add a third condition to AND. Choose Logic switches and select the earlier speed comparison.",
+        "Test one false input at a time",
+        "At 13:11–13:20 the first logic switch becomes a member of the second. Read !SB↑ as “SB is anywhere except up.” LS1 represents the speed test in the lesson and S1 above zero in the exercise.",
+        "At 13:37 keep both position tests true and lower the simulated reading. The combined result should clear after any inactive delay. Restore the reading and try each position independently."
+      ]
+    },
+    {
+      "page": 11,
+      "chapter": "Airspeed / build",
+      "chapter_start": 482,
+      "topic": "Read the live value automatically",
+      "start": 844,
+      "end_exclusive": 973,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=wMA0JGpzqi4&t=844s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#action-play-audio",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#repeat",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#play-value"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-11A.png",
+          "sha256": "6434e8e4c10fb6b68a20d3b753f816fbfecdad678e56527e3590e903f956b1af",
+          "observation": "Choose Play audio from the action list."
+        },
+        {
+          "file": "assets/x20rs-11B.png",
+          "sha256": "dc552a5aad47040ec6c9a6657062d6436e225898afba719ad760b958ba0de66b",
+          "observation": "Choose Play value in the sequence editor."
+        }
+      ],
+      "scope": "Unverified — No sound was played. The repeat interval is independent of any delay in the speed comparison.",
+      "lesson": [
+        "In Special functions add Play audio. Assign the combined AND switch to Active condition before enabling it.",
+        "Use the same reading in both places",
+        "The build sets Repeat to four seconds, compared with three in the opening demonstration. At 14:52 add a sequence line, choose Play value and select the same live telemetry airspeed source.",
+        "At 15:47 Unit can be turned off to shorten repeated announcements. Keep it on while identifying the reading. If a single good speed reading starts announcements regardless of switch position, check which logic row gates the action."
+      ]
+    },
+    {
+      "page": 12,
+      "chapter": "Airspeed / build",
+      "chapter_start": 482,
+      "topic": "Make a tap request the maximum",
+      "start": 973,
+      "end_exclusive": 1125,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=wMA0JGpzqi4&t=973s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#edge",
+        "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#pulse-option"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-12A.png",
+          "sha256": "049eb45173d40be0f211cd7e3721671cc96eff997f5a509e1a3b9d41ae8eeb84",
+          "observation": "Find Edge among the available functions."
+        },
+        {
+          "file": "assets/x20rs-12B.png",
+          "sha256": "c1b03840adc36fbebc9cd7095608a9e6ef7a52f9c16df85bb83f8671e8bc837e",
+          "observation": "The trigger picker offers SH↓."
+        }
+      ],
+      "scope": "Unverified — The picker confirms SH↓. The completed short window and exact boundary behavior were not measured in this session.",
+      "lesson": [
+        "Create a new Edge switch named Max Airspeed. Choose the pressed position of the momentary control as Trigger ON condition.",
+        "Set the short window",
+        "Set During from 0.0 to 0.4 seconds for the quick request. Press and release promptly. A longer hold should fail this short window. Edge produces a brief event for a one-time action.",
+        "During describes the input gesture. Duration describes the resulting pulse. Increasing Duration is not how to distinguish a long hold from a tap."
+      ]
+    },
+    {
+      "page": 13,
+      "chapter": "Airspeed / build",
+      "chapter_start": 482,
+      "topic": "Ask for current speed on release",
+      "start": 1125,
+      "end_exclusive": 1307,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=wMA0JGpzqi4&t=1125s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#during-00s_3",
+        "https://ethos-doc.frsky-rc.com/user-interface-and-navigation/editing-controls/#sensor-options",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#play-value"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-13A.png",
+          "sha256": "e6953a0ed261f77c607ffac4214fa4760bee028b1108ad70508244c2cf453187",
+          "observation": "The initial During range ends in dashes."
+        },
+        {
+          "file": "assets/x20rs-13B.png",
+          "sha256": "ec7e5db45852043504c5886593926d7505a3ae93ba390ddc16a68b44d4bfe51c",
+          "observation": "The lower bound is 0.5 s on a practice input."
+        }
+      ],
+      "scope": "Unverified — Try clearly short and clearly long gestures. Do not assume a request between 0.4 and 0.5 seconds.",
+      "lesson": [
+        "Create a second Edge using the same pressed position. Give it a different name, such as Current Airspeed.",
+        "Wait for the falling edge",
+        "At 19:23 the video still shows the starting 0.0 to --- range. Change the first field to 0.5 s and keep --- in the second. The request occurs on release after a sufficient hold.",
+        "At 20:24 create a Play audio action for Max Airspeed. Choose Play value and the telemetry source. Hold the Source field and select its Max option. Leave Repeat at Once."
+      ]
+    },
+    {
+      "page": 14,
+      "chapter": "Airspeed / build",
+      "chapter_start": 482,
+      "topic": "Keep current and maximum separate",
+      "start": 1307,
+      "end_exclusive": 1500,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=wMA0JGpzqi4&t=1307s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/configure-screens/standard-widgets/#value",
+        "https://ethos-doc.frsky-rc.com/user-interface-and-navigation/editing-controls/#sensor-options",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#active-condition"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-14A.png",
+          "sha256": "aeff977d78037dc6796371a2295b6b41993fda3c7d91fc2c41009d2a11135243",
+          "observation": "Logic switches appear as selectable members."
+        },
+        {
+          "file": "assets/x20rs-14B.png",
+          "sha256": "671ebb7547f8d013bc3ec44f00db584a4e3b11fd72e406e1c49efb0625a0601c",
+          "observation": "Verify the condition while State is disabled."
+        }
+      ],
+      "scope": "Unverified — These examples do not establish when a physical sensor’s maximum resets.",
+      "lesson": [
+        "Add a second one-time audio action gated by Current Airspeed. Select the live reading without the Max modifier.",
+        "Compare the two readings on screen",
+        "At 22:43 the presenter replaces a Timer 3 home slot with a Value widget. Select the same live source or its maximum variant. Use an unmistakable label for each.",
+        "At 23:50 silence the automatic action. Raise the simulated value and lower it again. A tap should recall the peak, while a hold and release should report the newer reading. The video illustrates a peak of 102 and later readings of 21 and 39."
+      ]
+    },
+    {
+      "page": 15,
+      "chapter": "Throttle haptics / demo",
+      "chapter_start": 1500,
+      "topic": "Recognize two stick positions",
+      "start": 1500,
+      "end_exclusive": 1678,
+      "internal_chapters": [
+        1536
+      ],
+      "video": "https://www.youtube.com/watch?v=wMA0JGpzqi4&t=1500s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#a-x",
+        "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#a-x_1",
+        "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#delay-before-inactive"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-15A.png",
+          "sha256": "cd3539bcb39debb5c2c070411de842bb8f1355c0174475603bb55756fb010860",
+          "observation": "Throttle is compared with approximately zero."
+        },
+        {
+          "file": "assets/x20rs-15B.png",
+          "sha256": "414e8d0d75298ae222c0b3e7e6c086da43c1c0559ffb85f26197218bff870be3",
+          "observation": "Delay before inactive is 0.4 s."
+        }
+      ],
+      "scope": "Unverified — These fractions describe input travel. They do not measure thrust or motor output.",
+      "lesson": [
+        "The demonstration uses two short vibrations near halfway and one longer vibration near one quarter. Work only with a disconnected simulator.",
+        "Find halfway on a signed scale",
+        "At 25:36 start a logic switch using A ~ X and select Throttle. On a −100% to +100% input scale the middle is 0%. Approximate equality allows a small neighborhood around the chosen value.",
+        "At 27:00 set Delay before inactive to 0.4 s. Briefly leaving and returning to the neighborhood can then keep one event active instead of starting several alerts."
+      ]
+    },
+    {
+      "page": 16,
+      "chapter": "Throttle haptics / build",
+      "chapter_start": 1536,
+      "topic": "Add the quarter-travel marker",
+      "start": 1678,
+      "end_exclusive": 1850,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=wMA0JGpzqi4&t=1678s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#a-x",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#action-haptic",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#pattern"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-16A.png",
+          "sha256": "58a449d34344db09e823b453c0fef7c93e6d12a0bd45d8bc251f9142857845f3",
+          "observation": "The second target is approximately −50%."
+        },
+        {
+          "file": "assets/x20rs-16B.png",
+          "sha256": "1494f4d85407627561f05d1440c450b50d8a8cfa69ba8225bb9dc366bac3b56c",
+          "observation": "The Haptic editor has a separate condition."
+        }
+      ],
+      "scope": "A delay before inactive extends the condition after leaving the range. It does not require a dwell before the first cue.",
+      "lesson": [
+        "A quarter of the 200-point span is 50 points above −100%. The second comparison therefore uses −50%.",
+        "Give each marker its own response",
+        "Keep the same 0.4 s inactive delay. The lesson’s 28:39 frame shows the lower comparison during delay editing. Name the rows Half and Quarter so they remain easy to find.",
+        "At 29:12 add a Haptic special function. Select Half as its active condition. Use a single occurrence for each new entry into the range and choose two short marks in Pattern."
+      ]
+    },
+    {
+      "page": 17,
+      "chapter": "Throttle haptics / build",
+      "chapter_start": 1536,
+      "topic": "Distinguish the two patterns",
+      "start": 1850,
+      "end_exclusive": 1919,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=wMA0JGpzqi4&t=1850s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#pattern",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#strength",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#select-haptic-motors"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-17A.png",
+          "sha256": "2ce42f3fcd67df228bea41d79d435288d6993e69297589f4ba519bc215ae4081",
+          "observation": "Two short marks identify the first pattern."
+        },
+        {
+          "file": "assets/x20rs-17B.png",
+          "sha256": "5e6a858a2d92a37782061b39b823247fdeb0dcb20ce3b9615b7b72a9b75dc3f4",
+          "observation": "The simulator offers All, Left and Right."
+        }
+      ],
+      "scope": "Unverified — Menu availability depends on the radio. No physical vibration, motor selection or strength was tested.",
+      "lesson": [
+        "Add another Haptic action for Quarter. Choose one long mark so the two positions feel different.",
+        "Check the mapping in both directions",
+        "Review each condition alongside its pattern. The first pairs Half with two dots. The second pairs Quarter with a dash. The presenter also discusses motor selection and strength in the first action.",
+        "For an isolated interface check, watch the two logic rows change separately as the input crosses the marks. If a cue repeats near one mark, check the inactive delay and Repeat before widening the comparison."
+      ]
+    },
+    {
+      "page": 18,
+      "chapter": "Gyro gain / demo",
+      "chapter_start": 1919,
+      "topic": "Report a value after movement",
+      "start": 1919,
+      "end_exclusive": 2090,
+      "internal_chapters": [
+        1964
+      ],
+      "video": "https://www.youtube.com/watch?v=wMA0JGpzqi4&t=1919s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#x",
+        "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#x_1",
+        "https://ethos-doc.frsky-rc.com/configure-screens/standard-widgets/#value"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-18A.png",
+          "sha256": "82fc7d13231eadd945fc6298bb5243e101a7623891b27abdf9558abb61ae5e6b",
+          "observation": "Choose the absolute change comparison."
+        },
+        {
+          "file": "assets/x20rs-18B.png",
+          "sha256": "993c1f7a7dcae1528e18a0f15c923beb0daa9d8dcb7c207a435a17b865ec96c1",
+          "observation": "S1 is the practice motion source."
+        }
+      ],
+      "scope": "CH13 is a property of the example model. The lesson here concerns reading a display only.",
+      "lesson": [
+        "The gain example waits for the knob to settle. It then announces the displayed channel value once.",
+        "Detect either direction",
+        "At 32:44 the presenter identifies the existing gain display on CH13. At 33:37 create POT SENSE and select the knob as A. Use absolute change greater than X so decreasing and increasing readings both count.",
+        "A signed difference treats the directions differently. Absolute change asks only how far the reading moved between checks. This first switch represents motion, so it is too early to request the final reading."
+      ]
+    },
+    {
+      "page": 19,
+      "chapter": "Gyro gain / build",
+      "chapter_start": 1964,
+      "topic": "Turn motion into a stop event",
+      "start": 2090,
+      "end_exclusive": 2244,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=wMA0JGpzqi4&t=2090s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#x_1",
+        "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#delay-before-inactive",
+        "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#during-00s_2"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-19A.png",
+          "sha256": "de5757997a6d10e5f1226b2e3b7428328aa61ec84a2bc5888b6aa3ad1ff0f795",
+          "observation": "S1 with 2% and a 100 ms check interval."
+        },
+        {
+          "file": "assets/x20rs-19B.png",
+          "sha256": "d8807c9318973ed2902371018840e83dce4de2e511c12cd05a56cf7391c8ed2e",
+          "observation": "Edge points to LS1 in this separate field test."
+        }
+      ],
+      "scope": "The practice Edge shows 0.5 s from the earlier exercise. Change it to 0.0 s for this example and select the actual motion row.",
+      "lesson": [
+        "At 34:50 the video shows Pot1 with a 100 ms check interval before the threshold is set. The later example uses 2%.",
+        "Bridge short pauses",
+        "Set Delay before inactive on POT SENSE to 0.4 s. A pause shorter than that can leave the motion flag true. Very slow movement may never exceed the change threshold between checks.",
+        "At 35:47 create a second switch using Edge. Choose POT SENSE as the trigger and set During to 0.0 s through ---. Its falling edge occurs when the motion flag finally clears. Check the lower field carefully in the practice image."
+      ]
+    },
+    {
+      "page": 20,
+      "chapter": "Gyro gain / build",
+      "chapter_start": 1964,
+      "topic": "Read the displayed channel",
+      "start": 2244,
+      "end_exclusive": 2332,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=wMA0JGpzqi4&t=2244s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#play-value",
+        "https://ethos-doc.frsky-rc.com/configure-screens/standard-widgets/#value",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#channel-preview"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-20A.png",
+          "sha256": "6db408e82a2c5df746b7a0b6c13abc5c334e38ad86d7b0c00be7a3c8bbade2e2",
+          "observation": "Locate CH13 in the channel picker."
+        },
+        {
+          "file": "assets/x20rs-20B.png",
+          "sha256": "4312da8fdba0d4ca8c7d1276cf56ecdf5f90a1b07e8745d3d77758122c712c16",
+          "observation": "Play value now references CH13."
+        }
+      ],
+      "scope": "Unverified — The channel selector was checked. No gain calibration, channel scaling or spoken number was independently tested.",
+      "lesson": [
+        "Use the second switch to gate a one-time Play audio action. In Sequence choose Play value, then Channels and the displayed channel.",
+        "Compare like with like",
+        "The knob tells the logic when movement occurs. The example channel supplies the number to announce because its displayed range is 0 to 100, while the raw knob spans −100 to +100.",
+        "At 38:21 move the simulated knob, pause and compare the announcement with the widget. A negative announcement when the widget is positive suggests the raw control was selected instead of the displayed channel."
+      ]
+    },
+    {
+      "page": 21,
+      "chapter": "Remote switch / demo",
+      "chapter_start": 2332,
+      "topic": "Understand a latched indicator",
+      "start": 2332,
+      "end_exclusive": 2490,
+      "internal_chapters": [
+        2436
+      ],
+      "video": "https://www.youtube.com/watch?v=wMA0JGpzqi4&t=2332s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/edit-model/#momentary",
+        "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#and"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-21A.png",
+          "sha256": "d57a22c721cbf398fd1a636e2ef73dcf6b87476f3ffd83d548026beaa7f366d1",
+          "observation": "Function switches have their own category."
+        },
+        {
+          "file": "assets/x20rs-21B.png",
+          "sha256": "cb0c5a337e0ac0ed3f7a3835db4a44c96735e28a6d3aff9e601274ace41ccc51",
+          "observation": "A new AND needs two distinct selections."
+        }
+      ],
+      "scope": "Unverified — Neither physical power switching nor device compatibility was tested. Do not use this exercise to control a live system.",
+      "lesson": [
+        "The final example uses a remote power request. Keep this exercise on screen with no connected receiver, power device or output assignment.",
+        "Distinguish request from feedback",
+        "The presenter warns that an unintended change could remove power. A stored request cannot prove that a receiver is energized. Use a neutral label such as Request ON for a practice display.",
+        "At 40:36 the lesson starts with a pre-existing NFC row on CH16. Leave that row unconnected. At 40:58 the presenter identifies FS3 and FS6 as momentary controls under Edit model."
+      ]
+    },
+    {
+      "page": 22,
+      "chapter": "Remote switch / build",
+      "chapter_start": 2436,
+      "topic": "Require a deliberate gesture",
+      "start": 2490,
+      "end_exclusive": 2576,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=wMA0JGpzqi4&t=2490s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#and",
+        "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#delay-before-active",
+        "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#sticky"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-22A.png",
+          "sha256": "2a89106fae596ebaa0602ab5854b839015a773d529d1dc213489dd0ef44aa83b",
+          "observation": "This earlier AND has three terms. Start a fresh row."
+        },
+        {
+          "file": "assets/x20rs-22B.png",
+          "sha256": "ce0c650bf20fc5e80ede3c487419934246d282aa15ce202571a6dbd740a2e91d",
+          "observation": "Sticky provides separate ON and OFF triggers."
+        }
+      ],
+      "scope": "Unverified — The practice AND image illustrates how to count terms. The two-button timing was not exercised.",
+      "lesson": [
+        "Use AND for the two momentary inputs. In the video both must remain pressed together for one second.",
+        "Keep the gesture separate from memory",
+        "For the demonstration the new AND contains only FS3 and FS6. Set its Delay before active to 1.0 s. Releasing either input before that point should interrupt the wait.",
+        "At 42:56 add Sticky. The AND row asks whether the gesture is valid now. Sticky stores a state after the gesture ends. Name the two rows distinctly so you can see which one is still true."
+      ]
+    },
+    {
+      "page": 23,
+      "chapter": "Remote switch / build",
+      "chapter_start": 2436,
+      "topic": "Toggle once per new gesture",
+      "start": 2576,
+      "end_exclusive": 2676,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=wMA0JGpzqi4&t=2576s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#sticky",
+        "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#toggle-function"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-23A.png",
+          "sha256": "a47b4d7f4bc65957c55291c5885198b27b8492d07c11114f92108b8b80f2374b",
+          "observation": "Only the ON trigger has been assigned."
+        },
+        {
+          "file": "assets/x20rs-23B.png",
+          "sha256": "b518cbb96f8ea617e7c8106d3dc909dcdacb1a0bfd94b2cc226e39dba1273ad2",
+          "observation": "Both trigger fields now reference LS2."
+        }
+      ],
+      "scope": "Unverified — Startup, reset and persistence were not independently tested. A displayed latch is only a local state.",
+      "lesson": [
+        "Select the same qualifying switch for both Sticky trigger fields. Check the two fields individually before leaving the editor.",
+        "Read the stored state",
+        "The manual describes one toggle when both trigger inputs change from false to true together. Release the gesture fully before attempting a second change. Holding the same true condition does not provide another rising transition.",
+        "In the practice model LS2 is a substitute condition. In the lesson both fields use the dedicated two-button AND. The presenter discusses an off state at startup. Check the displayed state each time the model opens."
+      ]
+    },
+    {
+      "page": 24,
+      "chapter": "Remote switch / build",
+      "chapter_start": 2436,
+      "topic": "Name both states clearly",
+      "start": 2676,
+      "end_exclusive": 2858,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=wMA0JGpzqi4&t=2676s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#action-play-audio",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#play-file",
+        "https://ethos-doc.frsky-rc.com/user-interface-and-navigation/editing-controls/#invert"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-24A.png",
+          "sha256": "0d59c3aff25132d30edbbb534fa168aa9f60c90536503c8f238757edac021c2b",
+          "observation": "Choose the stored switch from Logic switches."
+        },
+        {
+          "file": "assets/x20rs-24B.png",
+          "sha256": "18b28fb2bba9ff65a23dd9f556ce29ae80e115baa1e4701d2432af5a4092132e",
+          "observation": "LS6 is selected and State remains disabled."
+        }
+      ],
+      "scope": "Unverified — The video uses custom recordings. Neither file availability nor the initial announcement was checked.",
+      "lesson": [
+        "The lesson uses separate audio files for each state. The second action tests the inverse of the stored switch.",
+        "Make the two conditions complementary",
+        "Create two Play audio entries with Repeat set to Once. For the first choose the stored switch and a request-on file. For the other invert that condition and choose a distinct request-off file. Check that the inversion applies only to the second action.",
+        "At 46:52 the presenter references the stored switch in an existing mix. This guide leaves the output unassigned. At 47:38 the lesson moves to a home-screen indicator."
+      ]
+    },
+    {
+      "page": 25,
+      "chapter": "Remote switch / build",
+      "chapter_start": 2436,
+      "topic": "Display the local request",
+      "start": 2858,
+      "end_exclusive": 2981,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=wMA0JGpzqi4&t=2858s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#sticky",
+        "https://ethos-doc.frsky-rc.com/configure-screens/standard-widgets/#value"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-25A.png",
+          "sha256": "be40ddd8d1e8007f047feaa3cdad46ff02bcad0eca5a02370eabe75cb5241b88",
+          "observation": "Locate the stored row in the logic list."
+        },
+        {
+          "file": "assets/x20rs-25B.png",
+          "sha256": "c73d623c95b8890ed4440f9fab95389323a3fa1e545b61caba2fbe8974cc9cb5",
+          "observation": "The practice action list is separate from the widget."
+        }
+      ],
+      "scope": "Unverified — The Lua widget was not installed or tested. No on-screen wording confirms actual receiver power.",
+      "lesson": [
+        "The presenter replaces the Timer 3 slot with a third-party Lua Status widget and selects the stored NFC SW as its source.",
+        "Label the source honestly",
+        "At 48:59 the editor shows NFC SW and a user-entered RECEIVER ON label. The example uses separate active and inactive text, green and red backgrounds, XL text and a hidden title. Prefer Request ON and Request OFF to avoid implying feedback.",
+        "If the widget is missing, inspect the Sticky row directly. Check the source before changing the labels. Selecting the momentary AND would display the gesture only while it remains active."
+      ]
+    },
+    {
+      "page": 26,
+      "chapter": "Close",
+      "chapter_start": 2981,
+      "topic": "Video index and evidence",
+      "start": 2981,
+      "end_exclusive": 3004,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=wMA0JGpzqi4&t=2981s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#logic-switches",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#special-functions"
+      ],
+      "displays": [],
+      "scope": "Unverified — No continuous visual review, independent audio check, physical equipment test or flight validation.",
+      "lesson": [
+        "FrSky RC · Logic Switches Part 2 Demo Builds - FrSky EthOS Instructional Series · wMA0JGpzqi4. Each example includes its demonstration and build.",
+        "How to use this guide",
+        "The closing section points back to Part 1. Video links open the original lesson. Manual links describe ETHOS fields. The chapter guide begins at 00:24. coverage.csv maps the English caption review to these pages.",
+        "The 383 caption starts include the closing cue at 49:59. Six selected video frames are logged in sources.json. All 50 illustrations are separate X20RS simulator captures. The last time uses the catalog boundary."
+      ]
+    }
+  ]
+}
