@@ -1,0 +1,96 @@
+{
+  "title": "PGC display glossary",
+  "type": "Terminology overview",
+  "scope": "Display glossary only. The review screened 244 caption start times and excerpts by topic across 17 chapters. It did not verify the transcript sentence by sentence. Three frames were sampled. No independent audio, simulator or hardware check.",
+  "video": {
+    "publisher": "FrSky RC",
+    "title": "Pilot Gear Controller (PGC) Full Setup - FrSky ETHOS Instructional Series",
+    "url": "https://www.youtube.com/watch?v=EP74E7UJeqs",
+    "published": "2025-07-07T17:39:26-07:00"
+  },
+  "observations": [
+    {
+      "time": "00:04",
+      "type": "Frame",
+      "summary": "The title is only partly visible.",
+      "url": "https://www.youtube.com/watch?v=EP74E7UJeqs&t=4s",
+      "reference": "https://www.frsky-rc.com/wp-content/uploads/Downloads/Amanual/Pilot%20Gear%20Controller%20(PGC)%20Manual.pdf#page=1"
+    },
+    {
+      "time": "05:35",
+      "type": "Frame",
+      "summary": "Four labels on the controller display",
+      "url": "https://www.youtube.com/watch?v=EP74E7UJeqs&t=335s",
+      "reference": "https://www.frsky-rc.com/wp-content/uploads/Downloads/Amanual/Pilot%20Gear%20Controller%20(PGC)%20Manual.pdf#page=1"
+    },
+    {
+      "time": "15:27",
+      "type": "Chapter",
+      "summary": "Doors and landing gear",
+      "url": "https://www.youtube.com/watch?v=EP74E7UJeqs&t=927s",
+      "reference": "https://www.frsky-rc.com/wp-content/uploads/Downloads/Amanual/Pilot%20Gear%20Controller%20(PGC)%20Manual.pdf#page=1"
+    },
+    {
+      "time": "25:24",
+      "type": "Chapter",
+      "summary": "First braking topic",
+      "url": "https://www.youtube.com/watch?v=EP74E7UJeqs&t=1524s",
+      "reference": "https://www.frsky-rc.com/wp-content/uploads/Downloads/Amanual/Pilot%20Gear%20Controller%20(PGC)%20Manual.pdf#page=1"
+    },
+    {
+      "time": "26:11",
+      "type": "Chapter",
+      "summary": "Second braking topic",
+      "url": "https://www.youtube.com/watch?v=EP74E7UJeqs&t=1571s",
+      "reference": "https://www.frsky-rc.com/wp-content/uploads/Downloads/Amanual/Pilot%20Gear%20Controller%20(PGC)%20Manual.pdf#page=1"
+    },
+    {
+      "time": "28:41",
+      "type": "Chapter",
+      "summary": "Ground steering",
+      "url": "https://www.youtube.com/watch?v=EP74E7UJeqs&t=1721s",
+      "reference": "https://www.frsky-rc.com/wp-content/uploads/Downloads/Amanual/Pilot%20Gear%20Controller%20(PGC)%20Manual.pdf#page=1"
+    },
+    {
+      "time": "31:17",
+      "type": "Frame",
+      "summary": "The firmware field and the manual illustrations",
+      "url": "https://www.youtube.com/watch?v=EP74E7UJeqs&t=1877s",
+      "reference": "https://www.frsky-rc.com/wp-content/uploads/Downloads/Amanual/Pilot%20Gear%20Controller%20(PGC)%20Manual.pdf#page=8"
+    }
+  ],
+  "references": [
+    {
+      "label": "PGC manual p. 1",
+      "url": "https://www.frsky-rc.com/wp-content/uploads/Downloads/Amanual/Pilot%20Gear%20Controller%20(PGC)%20Manual.pdf#page=1",
+      "sha256": "5baa076c99bc508740408dc48f12ade90dbd568c7ffa764f244c4a04d1170db8"
+    },
+    {
+      "label": "PGC manual p. 8",
+      "url": "https://www.frsky-rc.com/wp-content/uploads/Downloads/Amanual/Pilot%20Gear%20Controller%20(PGC)%20Manual.pdf#page=8",
+      "sha256": "5baa076c99bc508740408dc48f12ade90dbd568c7ffa764f244c4a04d1170db8"
+    }
+  ],
+  "illustrations": [
+    {
+      "path": "assets/ethos.png",
+      "source": "FrSky PGC p.8 section banner",
+      "sha256": "6ec2070477c333da714a0cc5c00e2f52af7d55c8b3a7f43760d07c19effcf8b3"
+    },
+    {
+      "path": "assets/library.png",
+      "source": "FrSky PGC p.8 Suite library",
+      "sha256": "9982ab349975cf91993ebd3ecb322b101cd71cdcf3588b503248296a2ead306b"
+    },
+    {
+      "path": "assets/script.png",
+      "source": "FrSky PGC p.8 PGC card",
+      "sha256": "6d27b8bc8001688131b51250cde5d72f3b278813214835b1e00988b4bd53f82a"
+    },
+    {
+      "path": "assets/title.png",
+      "source": "FrSky PGC Manual 1.7 p.1 heading",
+      "sha256": "a59635b49321a27f72e7e5fd6974cf1c4f44eca7a8a1725263da8f67c9325840"
+    }
+  ]
+}

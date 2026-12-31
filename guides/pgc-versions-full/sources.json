@@ -1,0 +1,97 @@
+{
+  "title": "PGC firmware and Lua versions",
+  "type": "Terminology overview",
+  "scope": "Version overview only. The review classified 56 English caption entries across six chapters and sampled four frames. The two X20RS illustrations are reused. No independent audio check, new simulation or hardware test.",
+  "video": {
+    "publisher": "FrSky RC",
+    "title": "The PGC Firmware Update - FrSky EthOS Tutorial Series",
+    "url": "https://www.youtube.com/watch?v=wzHffj2JXWM",
+    "published": "2025-07-14T14:15:27-07:00"
+  },
+  "observations": [
+    {
+      "time": "01:04",
+      "type": "Frame",
+      "summary": "Package names and the controller",
+      "url": "https://www.youtube.com/watch?v=wzHffj2JXWM&t=64s",
+      "reference": "https://www.frsky-rc.com/pgc/"
+    },
+    {
+      "time": "03:40",
+      "type": "Frame",
+      "summary": "The Lua library and script status",
+      "url": "https://www.youtube.com/watch?v=wzHffj2JXWM&t=220s",
+      "reference": "https://ethos-doc.frsky-rc.com/frsky-suite/operation/#lua-library"
+    },
+    {
+      "time": "04:24",
+      "type": "Frame",
+      "summary": "Radio storage and system information",
+      "url": "https://www.youtube.com/watch?v=wzHffj2JXWM&t=264s",
+      "reference": "https://ethos-doc.frsky-rc.com/system-setup/file-manager/#firmware"
+    },
+    {
+      "time": "06:52",
+      "type": "Caption",
+      "summary": "The presenter reports 1.4. The closing image cannot confirm the digits.",
+      "url": "https://www.youtube.com/watch?v=wzHffj2JXWM&t=412s",
+      "reference": "https://www.frsky-rc.com/pgc/"
+    },
+    {
+      "time": "06:57",
+      "type": "Frame",
+      "summary": "The controller label and the reported result",
+      "url": "https://www.youtube.com/watch?v=wzHffj2JXWM&t=417s",
+      "reference": "https://www.frsky-rc.com/wp-content/uploads/Downloads/Amanual/Pilot%20Gear%20Controller%20(PGC)%20Manual.pdf#page=1"
+    }
+  ],
+  "references": [
+    {
+      "label": "PGC manual p. 1",
+      "url": "https://www.frsky-rc.com/wp-content/uploads/Downloads/Amanual/Pilot%20Gear%20Controller%20(PGC)%20Manual.pdf#page=1",
+      "sha256": "5baa076c99bc508740408dc48f12ade90dbd568c7ffa764f244c4a04d1170db8"
+    },
+    {
+      "label": "Lua library",
+      "url": "https://ethos-doc.frsky-rc.com/frsky-suite/operation/#lua-library",
+      "sha256": "217635261f6fcaa860292623c4650acb42012ba38857e041328ad823ec3c00d6"
+    },
+    {
+      "label": "Product download table",
+      "url": "https://www.frsky-rc.com/pgc/",
+      "sha256": "2c9f68617e6343a3d64bb46d8191482b172019abca35ff3828e49b2d9a390562"
+    },
+    {
+      "label": "File manager",
+      "url": "https://ethos-doc.frsky-rc.com/system-setup/file-manager/#file-manager",
+      "sha256": "5e7c0df9aa3cfdbe5ee0e1399430cd32b67cfe7826fc8b0dce34e4bf42de6a72"
+    },
+    {
+      "label": "Firmware folder",
+      "url": "https://ethos-doc.frsky-rc.com/system-setup/file-manager/#firmware",
+      "sha256": "5e7c0df9aa3cfdbe5ee0e1399430cd32b67cfe7826fc8b0dce34e4bf42de6a72"
+    },
+    {
+      "label": "Radio version",
+      "url": "https://ethos-doc.frsky-rc.com/system-setup/info/#firmware-version",
+      "sha256": "12162cef2c5723565553d6aa37fb33aa64490f6048967d5b93ae2034d145fca0"
+    },
+    {
+      "label": "PGC manual p. 8",
+      "url": "https://www.frsky-rc.com/wp-content/uploads/Downloads/Amanual/Pilot%20Gear%20Controller%20(PGC)%20Manual.pdf#page=8",
+      "sha256": "5baa076c99bc508740408dc48f12ade90dbd568c7ffa764f244c4a04d1170db8"
+    }
+  ],
+  "illustrations": [
+    {
+      "path": "assets/view-1.png",
+      "source": "Prior isolated X20RS EU capture, guide 5, figure 12A (ETHOS 26.2.2 EU simulator, reused)",
+      "sha256": "8b65ccf7a1372bf6254aac43c51a4793f26593d28d75fddae4e40a40ab1fc6cb"
+    },
+    {
+      "path": "assets/view-2.png",
+      "source": "Prior isolated X20RS EU capture, guide 23, figure 03B (ETHOS 26.2.2 EU simulator, reused)",
+      "sha256": "b71554425f3c261ba354d757f44754ce6c94c9ec34cf32c150be28599d8454ca"
+    }
+  ]
+}
