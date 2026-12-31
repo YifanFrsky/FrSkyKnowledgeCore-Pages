@@ -1,0 +1,135 @@
+{
+  "title": "Choose your CNC metal tray",
+  "scope": "The assembly guide uses five description markers and eight frame samples. The store lists model names and styles. Hardware labels and quantities come from the recording. No captions, separate tray manual, physical fit test or torque specification.",
+  "video": {
+    "title": "FrSky | Assemble CNC Metal Tray for TANDEM X18 & X20 Series Radios",
+    "url": "https://www.youtube.com/watch?v=TgeBAVkh-Vk",
+    "publisher": "FrSky RC",
+    "published": "2023-02-13T21:56:44-08:00"
+  },
+  "illustrations": [
+    {
+      "path": "assets/photo2.jpg",
+      "source": "https://frskyna.com/cdn/shop/files/tray_for_x20_s.webp?v=1767942237&width=1445",
+      "credit": "FrSky North America",
+      "description": "X20 / X20S tray. FrSky North America.",
+      "sha256": "8743faa3935f9c320169fcce659d0e87918c293c13e05610afc78a5cf1792b7a",
+      "original_sha256": "99bf04359f35e8834f1156dcd9d31c831d092614e6e770dd8b3243f33411b57e"
+    },
+    {
+      "path": "assets/photo3.png",
+      "source": "https://frskyna.com/cdn/shop/files/x18-series-tray_1.webp?v=1767942237&width=1445",
+      "credit": "FrSky North America",
+      "description": "X18 series tray. FrSky North America.",
+      "sha256": "dc701139cbd59c1d2d0b9c7b7160f1c7821944393d6b70fbf91deff95244cd20",
+      "original_sha256": "838cfa48a74453acf094168e41cddfcfdd7500d103c2659f4b4df8f7dada95bc"
+    },
+    {
+      "path": "assets/photo5.jpg",
+      "source": "https://frskyna.com/cdn/shop/files/frsky_cnc_metal_tray.webp?v=1767942237&width=1445",
+      "credit": "FrSky North America",
+      "description": "Front view with the optional strap. FrSky North America.",
+      "sha256": "c2a4e66e6df7e1b0522ed36fdef5b3d7bec941ee48dea9977e12eb243da38260",
+      "original_sha256": "fbedcd5ef1b83969fb2ac3382d66b6733ad4656816e1839a20c608238de284e5"
+    },
+    {
+      "path": "assets/photo6.jpg",
+      "source": "https://frskyna.com/cdn/shop/files/frsky_cnc_metal_tray_1.webp?v=1767942237&width=1445",
+      "credit": "FrSky North America",
+      "description": "Side view of the tray beneath the radio. FrSky North America.",
+      "sha256": "7545ae8a7bf8daab71631c7b5ad2fff6d306098dcc5829044498a50de9373ef3",
+      "original_sha256": "dd446405aec03a1f84f58ccd12964e310ae53b98da1e00789a52a72cd5c7b306"
+    }
+  ],
+  "listing": {
+    "https://frskyna.com/products/04100243frsky-cnc-metal-tray-for-tandem-x20-series-with-optional-transmitter-shoulder-strap": {
+      "heading": "FrSky North America / Style and Item Name",
+      "styles": {
+        "04100243": "X20, X20S",
+        "04100259": "X18 series (item name lists X18, X18S, X18R, X18RS)",
+        "05051108": "Shoulder strap only"
+      }
+    }
+  },
+  "observations": [
+    {
+      "time": "00:04",
+      "evidence": "Sampled frame",
+      "summary": "Perforated arms and metal frame in hand.",
+      "url": "https://www.youtube.com/watch?v=TgeBAVkh-Vk&t=4s"
+    },
+    {
+      "time": "00:10",
+      "evidence": "Description",
+      "summary": "Identify A, B and C",
+      "url": "https://www.youtube.com/watch?v=TgeBAVkh-Vk&t=10s"
+    },
+    {
+      "time": "00:11",
+      "evidence": "Sampled frame",
+      "summary": "Diagram locates A on the base, B on a narrow rail and C on a broad pad.",
+      "url": "https://www.youtube.com/watch?v=TgeBAVkh-Vk&t=11s"
+    },
+    {
+      "time": "00:14",
+      "evidence": "Description",
+      "summary": "Connect B to A",
+      "url": "https://www.youtube.com/watch?v=TgeBAVkh-Vk&t=14s"
+    },
+    {
+      "time": "00:16",
+      "evidence": "Sampled frame",
+      "summary": "Driver at the rail. Overlay gives six M2 x 6 screws.",
+      "url": "https://www.youtube.com/watch?v=TgeBAVkh-Vk&t=16s"
+    },
+    {
+      "time": "00:25",
+      "evidence": "Description",
+      "summary": "Connect C to A",
+      "url": "https://www.youtube.com/watch?v=TgeBAVkh-Vk&t=25s"
+    },
+    {
+      "time": "00:27",
+      "evidence": "Sampled frame",
+      "summary": "Ribs beneath the pad. Overlay gives four ST2 x 7 screws.",
+      "url": "https://www.youtube.com/watch?v=TgeBAVkh-Vk&t=27s"
+    },
+    {
+      "time": "00:31",
+      "evidence": "Description",
+      "summary": "Seat the radio and retighten",
+      "url": "https://www.youtube.com/watch?v=TgeBAVkh-Vk&t=31s"
+    },
+    {
+      "time": "00:33",
+      "evidence": "Sampled frame",
+      "summary": "Metal base with center clip. Overlay calls for clearance.",
+      "url": "https://www.youtube.com/watch?v=TgeBAVkh-Vk&t=33s"
+    },
+    {
+      "time": "00:39",
+      "evidence": "Sampled frame",
+      "summary": "X18 marking visible above the black center clip.",
+      "url": "https://www.youtube.com/watch?v=TgeBAVkh-Vk&t=39s"
+    },
+    {
+      "time": "00:42",
+      "evidence": "Description",
+      "summary": "Secure the expansion tubes",
+      "url": "https://www.youtube.com/watch?v=TgeBAVkh-Vk&t=42s"
+    },
+    {
+      "time": "00:44",
+      "evidence": "Sampled frame",
+      "summary": "Rear driver and expansion tube callout.",
+      "url": "https://www.youtube.com/watch?v=TgeBAVkh-Vk&t=44s"
+    },
+    {
+      "time": "00:50",
+      "evidence": "Sampled frame",
+      "summary": "Front view of the seated radio and arms.",
+      "url": "https://www.youtube.com/watch?v=TgeBAVkh-Vk&t=50s"
+    }
+  ],
+  "assembly": "In the demonstrated kit the overlays show six M2 x 6 screws for the rail pair and four ST2 x 7 screws for the pad pair. No load rating, turn count or torque is established."
+}

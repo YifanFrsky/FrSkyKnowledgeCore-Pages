@@ -1,0 +1,318 @@
+{
+  "title": "ETHOS 1.6.0 · The Update Process",
+  "type": "Historical guide",
+  "scope": "Historical guide to the January 2025 video. Reviewers examined condensed context for 284 caption starts and selected full entries in 12 chapters. Seven frames were sampled. Two earlier simulator images illustrate navigation. No installation, recovery or hardware test.",
+  "video": {
+    "publisher": "FrSky RC",
+    "title": "1.6.0 The Update Process - FrSky ETHOS Tutorial Series",
+    "url": "https://www.youtube.com/watch?v=KmZrxfvo-OI",
+    "published": "2025-01-07T16:23:22-08:00"
+  },
+  "observations": [
+    {
+      "time": "00:00",
+      "type": "Video",
+      "summary": "Video introduction",
+      "url": "https://www.youtube.com/watch?v=KmZrxfvo-OI&t=0s",
+      "reference": "https://ethos.frsky-rc.com/"
+    },
+    {
+      "time": "00:51",
+      "type": "Caption context",
+      "summary": "ETHOS 1.6.0 · The Update Process",
+      "url": "https://www.youtube.com/watch?v=KmZrxfvo-OI&t=51s",
+      "reference": "https://ethos-doc.frsky-rc.com/frsky-suite/operation/#update-suite"
+    },
+    {
+      "time": "01:30",
+      "type": "Caption context",
+      "summary": "Where the desktop update ends",
+      "url": "https://www.youtube.com/watch?v=KmZrxfvo-OI&t=90s",
+      "reference": "https://ethos-doc.frsky-rc.com/frsky-suite/operation/#connected"
+    },
+    {
+      "time": "01:57",
+      "type": "Caption context",
+      "summary": "ETHOS 1.6.0 · The Update Process",
+      "url": "https://www.youtube.com/watch?v=KmZrxfvo-OI&t=117s",
+      "reference": "https://ethos-doc.frsky-rc.com/frsky-suite/operation/#update-suite"
+    },
+    {
+      "time": "02:11",
+      "type": "Frame",
+      "summary": "The desktop release and the radio release",
+      "url": "https://www.youtube.com/watch?v=KmZrxfvo-OI&t=131s",
+      "reference": "https://ethos-doc.frsky-rc.com/frsky-suite/operation/#version"
+    },
+    {
+      "time": "02:45",
+      "type": "Caption context",
+      "summary": "Where the desktop update ends",
+      "url": "https://www.youtube.com/watch?v=KmZrxfvo-OI&t=165s",
+      "reference": "https://ethos-doc.frsky-rc.com/frsky-suite/operation/#connected"
+    },
+    {
+      "time": "03:38",
+      "type": "Caption context",
+      "summary": "Where the desktop update ends",
+      "url": "https://www.youtube.com/watch?v=KmZrxfvo-OI&t=218s",
+      "reference": "https://ethos-doc.frsky-rc.com/frsky-suite/operation/#connected"
+    },
+    {
+      "time": "05:32",
+      "type": "Caption context",
+      "summary": "Where the desktop update ends",
+      "url": "https://www.youtube.com/watch?v=KmZrxfvo-OI&t=332s",
+      "reference": "https://ethos-doc.frsky-rc.com/frsky-suite/operation/#connected"
+    },
+    {
+      "time": "06:12",
+      "type": "Caption context",
+      "summary": "Where the desktop update ends",
+      "url": "https://www.youtube.com/watch?v=KmZrxfvo-OI&t=372s",
+      "reference": "https://ethos-doc.frsky-rc.com/frsky-suite/operation/#connected"
+    },
+    {
+      "time": "06:52",
+      "type": "Caption context",
+      "summary": "Where the desktop update ends",
+      "url": "https://www.youtube.com/watch?v=KmZrxfvo-OI&t=412s",
+      "reference": "https://ethos-doc.frsky-rc.com/frsky-suite/operation/#connected"
+    },
+    {
+      "time": "07:14",
+      "type": "Frame",
+      "summary": "Separate component labels",
+      "url": "https://www.youtube.com/watch?v=KmZrxfvo-OI&t=434s",
+      "reference": "https://ethos-doc.frsky-rc.com/frsky-suite/operation/#connected"
+    },
+    {
+      "time": "07:58",
+      "type": "Caption context",
+      "summary": "What a backup can recover",
+      "url": "https://www.youtube.com/watch?v=KmZrxfvo-OI&t=478s",
+      "reference": "https://ethos-doc.frsky-rc.com/frsky-suite/operation/#start-backup"
+    },
+    {
+      "time": "08:48",
+      "type": "Frame",
+      "summary": "Selected data and firmware limits",
+      "url": "https://www.youtube.com/watch?v=KmZrxfvo-OI&t=528s",
+      "reference": "https://ethos-doc.frsky-rc.com/frsky-suite/operation/#start-backup"
+    },
+    {
+      "time": "08:56",
+      "type": "Caption context",
+      "summary": "What a backup can recover",
+      "url": "https://www.youtube.com/watch?v=KmZrxfvo-OI&t=536s",
+      "reference": "https://ethos-doc.frsky-rc.com/frsky-suite/operation/#start-backup"
+    },
+    {
+      "time": "10:13",
+      "type": "Caption context",
+      "summary": "What a backup can recover",
+      "url": "https://www.youtube.com/watch?v=KmZrxfvo-OI&t=613s",
+      "reference": "https://ethos-doc.frsky-rc.com/frsky-suite/operation/#start-backup"
+    },
+    {
+      "time": "11:02",
+      "type": "Caption context",
+      "summary": "What a backup can recover",
+      "url": "https://www.youtube.com/watch?v=KmZrxfvo-OI&t=662s",
+      "reference": "https://ethos-doc.frsky-rc.com/frsky-suite/operation/#start-backup"
+    },
+    {
+      "time": "11:17",
+      "type": "Frame",
+      "summary": "ETHOS 1.6.0 offered, English audio selected",
+      "url": "https://www.youtube.com/watch?v=KmZrxfvo-OI&t=677s",
+      "reference": "https://ethos-doc.frsky-rc.com/frsky-suite/operation/#selecting-the-update-options"
+    },
+    {
+      "time": "11:26",
+      "type": "Caption context",
+      "summary": "Why current versions can differ",
+      "url": "https://www.youtube.com/watch?v=KmZrxfvo-OI&t=686s",
+      "reference": "https://ethos-doc.frsky-rc.com/frsky-suite/operation/#eject-drives"
+    },
+    {
+      "time": "11:56",
+      "type": "Caption context",
+      "summary": "Why current versions can differ",
+      "url": "https://www.youtube.com/watch?v=KmZrxfvo-OI&t=716s",
+      "reference": "https://ethos-doc.frsky-rc.com/frsky-suite/operation/#eject-drives"
+    },
+    {
+      "time": "12:05",
+      "type": "Frame",
+      "summary": "Firmware marked current alongside bootloader 1.5.9 and English audio 1.5.18. Pointer overlaps firmware.",
+      "url": "https://www.youtube.com/watch?v=KmZrxfvo-OI&t=725s",
+      "reference": "https://ethos-doc.frsky-rc.com/frsky-suite/operation/#connected"
+    },
+    {
+      "time": "12:30",
+      "type": "Caption context",
+      "summary": "Why current versions can differ",
+      "url": "https://www.youtube.com/watch?v=KmZrxfvo-OI&t=750s",
+      "reference": "https://ethos-doc.frsky-rc.com/frsky-suite/operation/#eject-drives"
+    },
+    {
+      "time": "14:47",
+      "type": "Frame",
+      "summary": "Radio Info and the status tags",
+      "url": "https://www.youtube.com/watch?v=KmZrxfvo-OI&t=887s",
+      "reference": "https://ethos-doc.frsky-rc.com/system-setup/info/#firmware-version"
+    },
+    {
+      "time": "15:49",
+      "type": "Caption context",
+      "summary": "Is it listed, saved or installed?",
+      "url": "https://www.youtube.com/watch?v=KmZrxfvo-OI&t=949s",
+      "reference": "https://ethos-doc.frsky-rc.com/frsky-suite/operation/#lua-library"
+    },
+    {
+      "time": "16:35",
+      "type": "Frame",
+      "summary": "Script catalogs and download records",
+      "url": "https://www.youtube.com/watch?v=KmZrxfvo-OI&t=995s",
+      "reference": "https://ethos-doc.frsky-rc.com/frsky-suite/operation/#lua-library"
+    },
+    {
+      "time": "17:13",
+      "type": "Caption context",
+      "summary": "Is it listed, saved or installed?",
+      "url": "https://www.youtube.com/watch?v=KmZrxfvo-OI&t=1033s",
+      "reference": "https://ethos-doc.frsky-rc.com/frsky-suite/operation/#lua-library"
+    },
+    {
+      "time": "19:03",
+      "type": "Caption context",
+      "summary": "Is it listed, saved or installed?",
+      "url": "https://www.youtube.com/watch?v=KmZrxfvo-OI&t=1143s",
+      "reference": "https://ethos-doc.frsky-rc.com/frsky-suite/operation/#lua-library"
+    },
+    {
+      "time": "25:01",
+      "type": "Caption context",
+      "summary": "Is it listed, saved or installed?",
+      "url": "https://www.youtube.com/watch?v=KmZrxfvo-OI&t=1501s",
+      "reference": "https://ethos-doc.frsky-rc.com/frsky-suite/operation/#lua-library"
+    },
+    {
+      "time": "28:52",
+      "type": "Caption context",
+      "summary": "Is it listed, saved or installed?",
+      "url": "https://www.youtube.com/watch?v=KmZrxfvo-OI&t=1732s",
+      "reference": "https://ethos-doc.frsky-rc.com/frsky-suite/operation/#lua-library"
+    },
+    {
+      "time": "30:07",
+      "type": "Caption context",
+      "summary": "Is it listed, saved or installed?",
+      "url": "https://www.youtube.com/watch?v=KmZrxfvo-OI&t=1807s",
+      "reference": "https://ethos-doc.frsky-rc.com/frsky-suite/operation/#lua-library"
+    },
+    {
+      "time": "34:02",
+      "type": "Caption context",
+      "summary": "Is it listed, saved or installed?",
+      "url": "https://www.youtube.com/watch?v=KmZrxfvo-OI&t=2042s",
+      "reference": "https://ethos-doc.frsky-rc.com/frsky-suite/operation/#lua-library"
+    }
+  ],
+  "references": [
+    {
+      "label": "ETHOS portal",
+      "url": "https://ethos.frsky-rc.com/"
+    },
+    {
+      "label": "Suite updates",
+      "url": "https://ethos-doc.frsky-rc.com/frsky-suite/operation/#update-suite",
+      "sha256": "217635261f6fcaa860292623c4650acb42012ba38857e041328ad823ec3c00d6"
+    },
+    {
+      "label": "Server",
+      "url": "https://ethos-doc.frsky-rc.com/frsky-suite/operation/#server-location",
+      "sha256": "217635261f6fcaa860292623c4650acb42012ba38857e041328ad823ec3c00d6"
+    },
+    {
+      "label": "Version",
+      "url": "https://ethos-doc.frsky-rc.com/frsky-suite/operation/#version",
+      "sha256": "217635261f6fcaa860292623c4650acb42012ba38857e041328ad823ec3c00d6"
+    },
+    {
+      "label": "Radio status",
+      "url": "https://ethos-doc.frsky-rc.com/frsky-suite/operation/#connected",
+      "sha256": "217635261f6fcaa860292623c4650acb42012ba38857e041328ad823ec3c00d6"
+    },
+    {
+      "label": "Backup",
+      "url": "https://ethos-doc.frsky-rc.com/frsky-suite/operation/#start-backup",
+      "sha256": "217635261f6fcaa860292623c4650acb42012ba38857e041328ad823ec3c00d6"
+    },
+    {
+      "label": "Conversion warning",
+      "url": "https://ethos-doc.frsky-rc.com/frsky-suite/operation/#performing-the-updates",
+      "sha256": "217635261f6fcaa860292623c4650acb42012ba38857e041328ad823ec3c00d6"
+    },
+    {
+      "label": "Update options",
+      "url": "https://ethos-doc.frsky-rc.com/frsky-suite/operation/#selecting-the-update-options",
+      "sha256": "217635261f6fcaa860292623c4650acb42012ba38857e041328ad823ec3c00d6"
+    },
+    {
+      "label": "Eject drives",
+      "url": "https://ethos-doc.frsky-rc.com/frsky-suite/operation/#eject-drives",
+      "sha256": "217635261f6fcaa860292623c4650acb42012ba38857e041328ad823ec3c00d6"
+    },
+    {
+      "label": "Lua library",
+      "url": "https://ethos-doc.frsky-rc.com/frsky-suite/operation/#lua-library",
+      "sha256": "217635261f6fcaa860292623c4650acb42012ba38857e041328ad823ec3c00d6"
+    },
+    {
+      "label": "Recovery limits",
+      "url": "https://ethos-doc.frsky-rc.com/frsky-suite/operation/#warning",
+      "sha256": "217635261f6fcaa860292623c4650acb42012ba38857e041328ad823ec3c00d6"
+    },
+    {
+      "label": "Radio version",
+      "url": "https://ethos-doc.frsky-rc.com/system-setup/info/#firmware-version",
+      "sha256": "12162cef2c5723565553d6aa37fb33aa64490f6048967d5b93ae2034d145fca0"
+    },
+    {
+      "label": "Firmware folder",
+      "url": "https://ethos-doc.frsky-rc.com/system-setup/file-manager/#firmware",
+      "sha256": "5e7c0df9aa3cfdbe5ee0e1399430cd32b67cfe7826fc8b0dce34e4bf42de6a72"
+    },
+    {
+      "label": "USB mode",
+      "url": "https://ethos-doc.frsky-rc.com/system-setup/general/#usb-mode-preselection",
+      "sha256": "c42ece7b724bd904d7f0516c103a29a4a8798aa030ee651007aaf8ec425aae1d"
+    },
+    {
+      "label": "ETHOS 1.6.0",
+      "url": "https://github.com/FrSkyRC/ETHOS-Feedback-Community/releases/tag/1.6.0",
+      "published_utc": "2024-12-19T23:07:14Z",
+      "release_id": 191763349
+    },
+    {
+      "label": "ETHOS Suite 1.6.0",
+      "url": "https://github.com/FrSkyRC/ETHOS-Feedback-Community/releases/tag/suite1.6.0",
+      "published_utc": "2024-12-20T08:14:03Z",
+      "release_id": 191807788
+    }
+  ],
+  "illustrations": [
+    {
+      "path": "assets/view-1.png",
+      "source": "Earlier X20RS EU 26.2.2 capture reused in the PGC versions overview, guide 29",
+      "sha256": "8b65ccf7a1372bf6254aac43c51a4793f26593d28d75fddae4e40a40ab1fc6cb"
+    },
+    {
+      "path": "assets/view-2.png",
+      "source": "Earlier X20RS EU 26.2.2 capture reused in the PGC versions overview, guide 29",
+      "sha256": "b71554425f3c261ba354d757f44754ce6c94c9ec34cf32c150be28599d8454ca"
+    }
+  ]
+}

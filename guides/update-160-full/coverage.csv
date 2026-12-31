@@ -1,0 +1,31 @@
+Time,Evidence,Topic,Video,Reference
+00:00,Video,Video introduction,https://www.youtube.com/watch?v=KmZrxfvo-OI&t=0s,https://ethos.frsky-rc.com/
+00:51,Caption context,ETHOS 1.6.0 · The Update Process,https://www.youtube.com/watch?v=KmZrxfvo-OI&t=51s,https://ethos-doc.frsky-rc.com/frsky-suite/operation/#update-suite
+01:30,Caption context,Where the desktop update ends,https://www.youtube.com/watch?v=KmZrxfvo-OI&t=90s,https://ethos-doc.frsky-rc.com/frsky-suite/operation/#connected
+01:57,Caption context,ETHOS 1.6.0 · The Update Process,https://www.youtube.com/watch?v=KmZrxfvo-OI&t=117s,https://ethos-doc.frsky-rc.com/frsky-suite/operation/#update-suite
+02:11,Frame,The desktop release and the radio release,https://www.youtube.com/watch?v=KmZrxfvo-OI&t=131s,https://ethos-doc.frsky-rc.com/frsky-suite/operation/#version
+02:45,Caption context,Where the desktop update ends,https://www.youtube.com/watch?v=KmZrxfvo-OI&t=165s,https://ethos-doc.frsky-rc.com/frsky-suite/operation/#connected
+03:38,Caption context,Where the desktop update ends,https://www.youtube.com/watch?v=KmZrxfvo-OI&t=218s,https://ethos-doc.frsky-rc.com/frsky-suite/operation/#connected
+05:32,Caption context,Where the desktop update ends,https://www.youtube.com/watch?v=KmZrxfvo-OI&t=332s,https://ethos-doc.frsky-rc.com/frsky-suite/operation/#connected
+06:12,Caption context,Where the desktop update ends,https://www.youtube.com/watch?v=KmZrxfvo-OI&t=372s,https://ethos-doc.frsky-rc.com/frsky-suite/operation/#connected
+06:52,Caption context,Where the desktop update ends,https://www.youtube.com/watch?v=KmZrxfvo-OI&t=412s,https://ethos-doc.frsky-rc.com/frsky-suite/operation/#connected
+07:14,Frame,Separate component labels,https://www.youtube.com/watch?v=KmZrxfvo-OI&t=434s,https://ethos-doc.frsky-rc.com/frsky-suite/operation/#connected
+07:58,Caption context,What a backup can recover,https://www.youtube.com/watch?v=KmZrxfvo-OI&t=478s,https://ethos-doc.frsky-rc.com/frsky-suite/operation/#start-backup
+08:48,Frame,Selected data and firmware limits,https://www.youtube.com/watch?v=KmZrxfvo-OI&t=528s,https://ethos-doc.frsky-rc.com/frsky-suite/operation/#start-backup
+08:56,Caption context,What a backup can recover,https://www.youtube.com/watch?v=KmZrxfvo-OI&t=536s,https://ethos-doc.frsky-rc.com/frsky-suite/operation/#start-backup
+10:13,Caption context,What a backup can recover,https://www.youtube.com/watch?v=KmZrxfvo-OI&t=613s,https://ethos-doc.frsky-rc.com/frsky-suite/operation/#start-backup
+11:02,Caption context,What a backup can recover,https://www.youtube.com/watch?v=KmZrxfvo-OI&t=662s,https://ethos-doc.frsky-rc.com/frsky-suite/operation/#start-backup
+11:17,Frame,"ETHOS 1.6.0 offered, English audio selected",https://www.youtube.com/watch?v=KmZrxfvo-OI&t=677s,https://ethos-doc.frsky-rc.com/frsky-suite/operation/#selecting-the-update-options
+11:26,Caption context,Why current versions can differ,https://www.youtube.com/watch?v=KmZrxfvo-OI&t=686s,https://ethos-doc.frsky-rc.com/frsky-suite/operation/#eject-drives
+11:56,Caption context,Why current versions can differ,https://www.youtube.com/watch?v=KmZrxfvo-OI&t=716s,https://ethos-doc.frsky-rc.com/frsky-suite/operation/#eject-drives
+12:05,Frame,Firmware marked current alongside bootloader 1.5.9 and English audio 1.5.18. Pointer overlaps firmware.,https://www.youtube.com/watch?v=KmZrxfvo-OI&t=725s,https://ethos-doc.frsky-rc.com/frsky-suite/operation/#connected
+12:30,Caption context,Why current versions can differ,https://www.youtube.com/watch?v=KmZrxfvo-OI&t=750s,https://ethos-doc.frsky-rc.com/frsky-suite/operation/#eject-drives
+14:47,Frame,Radio Info and the status tags,https://www.youtube.com/watch?v=KmZrxfvo-OI&t=887s,https://ethos-doc.frsky-rc.com/system-setup/info/#firmware-version
+15:49,Caption context,"Is it listed, saved or installed?",https://www.youtube.com/watch?v=KmZrxfvo-OI&t=949s,https://ethos-doc.frsky-rc.com/frsky-suite/operation/#lua-library
+16:35,Frame,Script catalogs and download records,https://www.youtube.com/watch?v=KmZrxfvo-OI&t=995s,https://ethos-doc.frsky-rc.com/frsky-suite/operation/#lua-library
+17:13,Caption context,"Is it listed, saved or installed?",https://www.youtube.com/watch?v=KmZrxfvo-OI&t=1033s,https://ethos-doc.frsky-rc.com/frsky-suite/operation/#lua-library
+19:03,Caption context,"Is it listed, saved or installed?",https://www.youtube.com/watch?v=KmZrxfvo-OI&t=1143s,https://ethos-doc.frsky-rc.com/frsky-suite/operation/#lua-library
+25:01,Caption context,"Is it listed, saved or installed?",https://www.youtube.com/watch?v=KmZrxfvo-OI&t=1501s,https://ethos-doc.frsky-rc.com/frsky-suite/operation/#lua-library
+28:52,Caption context,"Is it listed, saved or installed?",https://www.youtube.com/watch?v=KmZrxfvo-OI&t=1732s,https://ethos-doc.frsky-rc.com/frsky-suite/operation/#lua-library
+30:07,Caption context,"Is it listed, saved or installed?",https://www.youtube.com/watch?v=KmZrxfvo-OI&t=1807s,https://ethos-doc.frsky-rc.com/frsky-suite/operation/#lua-library
+34:02,Caption context,"Is it listed, saved or installed?",https://www.youtube.com/watch?v=KmZrxfvo-OI&t=2042s,https://ethos-doc.frsky-rc.com/frsky-suite/operation/#lua-library

@@ -1,0 +1,101 @@
+{
+  "title": "Wireless PARA in ETHOS",
+  "type": "Terminology overview",
+  "scope": "Historical terminology only. Reviewers classified 23 captions in four chapters and the opening, with five frame samples. Two earlier simulator illustrations. No hardware, connection, performance or current compatibility check.",
+  "video": {
+    "publisher": "FrSky RC",
+    "title": "FrSky | How to use Wireless PARA Trainer Function on ETHOS radios",
+    "url": "https://www.youtube.com/watch?v=s3q8dvd1hfo",
+    "published": "2022-08-09T23:12:04-07:00"
+  },
+  "observations": [
+    {
+      "time": "00:07",
+      "type": "Frame",
+      "summary": "X20 and version label",
+      "url": "https://www.youtube.com/watch?v=s3q8dvd1hfo&t=7s",
+      "reference": "https://ethos-doc.frsky-rc.com/system-setup/info/#firmware-version"
+    },
+    {
+      "time": "00:33",
+      "type": "Frame",
+      "summary": "Wireless and the two speed labels",
+      "url": "https://www.youtube.com/watch?v=s3q8dvd1hfo&t=33s",
+      "reference": "https://ethos-doc.frsky-rc.com/model-setup/trainer/#bluetooth"
+    },
+    {
+      "time": "00:42",
+      "type": "Frame",
+      "summary": "Partial view of the list",
+      "url": "https://www.youtube.com/watch?v=s3q8dvd1hfo&t=42s",
+      "reference": "https://ethos-doc.frsky-rc.com/model-setup/trainer/#bluetooth"
+    },
+    {
+      "time": "00:51",
+      "type": "Frame",
+      "summary": "Normal Speed and High Speed",
+      "url": "https://www.youtube.com/watch?v=s3q8dvd1hfo&t=51s",
+      "reference": "https://ethos-doc.frsky-rc.com/model-setup/trainer/#bluetooth"
+    },
+    {
+      "time": "01:04",
+      "type": "Frame",
+      "summary": "Trainer roles and radio identity",
+      "url": "https://www.youtube.com/watch?v=s3q8dvd1hfo&t=64s",
+      "reference": "https://ethos-doc.frsky-rc.com/model-setup/trainer/#trainer"
+    },
+    {
+      "time": "01:31",
+      "type": "Caption",
+      "summary": "Identifier terminology",
+      "url": "https://www.youtube.com/watch?v=s3q8dvd1hfo&t=91s",
+      "reference": "https://ethos-doc.frsky-rc.com/model-setup/trainer/#local-address"
+    },
+    {
+      "time": "01:43",
+      "type": "Caption",
+      "summary": "Reported message only",
+      "url": "https://www.youtube.com/watch?v=s3q8dvd1hfo&t=103s",
+      "reference": "https://ethos-doc.frsky-rc.com/model-setup/trainer/#device"
+    }
+  ],
+  "references": [
+    {
+      "label": "Firmware version",
+      "url": "https://ethos-doc.frsky-rc.com/system-setup/info/#firmware-version",
+      "sha256": "12162cef2c5723565553d6aa37fb33aa64490f6048967d5b93ae2034d145fca0"
+    },
+    {
+      "label": "Trainer roles",
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/trainer/#trainer",
+      "sha256": "2e8766ce1ad2a9ef0ddd4f2f524f60640d426988da579df46371dafafca8f581"
+    },
+    {
+      "label": "Bluetooth",
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/trainer/#bluetooth",
+      "sha256": "2e8766ce1ad2a9ef0ddd4f2f524f60640d426988da579df46371dafafca8f581"
+    },
+    {
+      "label": "Local address",
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/trainer/#local-address",
+      "sha256": "2e8766ce1ad2a9ef0ddd4f2f524f60640d426988da579df46371dafafca8f581"
+    },
+    {
+      "label": "Device",
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/trainer/#device",
+      "sha256": "2e8766ce1ad2a9ef0ddd4f2f524f60640d426988da579df46371dafafca8f581"
+    }
+  ],
+  "illustrations": [
+    {
+      "path": "assets/trainer.png",
+      "source": "Earlier X20RS EU 26.2.2 simulator capture from guide 38",
+      "sha256": "9e34da8514bef26198a21599ab26508b55b72afbc004fd4c683966e53057db64"
+    },
+    {
+      "path": "assets/view-2.png",
+      "source": "Earlier X20RS EU 26.2.2 simulator capture from guide 30",
+      "sha256": "b71554425f3c261ba354d757f44754ce6c94c9ec34cf32c150be28599d8454ca"
+    }
+  ]
+}
