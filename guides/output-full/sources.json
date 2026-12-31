@@ -1,0 +1,607 @@
+{
+  "title": "Output - Min, Max and Center - FrSky EthOS Instructional Series",
+  "video": "https://www.youtube.com/watch?v=HcId-nLLUVk",
+  "chapters": [
+    [
+      0,
+      "Introduction",
+      6
+    ],
+    [
+      38,
+      "Channels vs. Mixes",
+      12
+    ],
+    [
+      136,
+      "Min and Max",
+      21
+    ],
+    [
+      295,
+      "The Centers",
+      19
+    ],
+    [
+      455,
+      "Order of Adjustments",
+      4
+    ],
+    [
+      487,
+      "Thanks and Goodbye",
+      2
+    ]
+  ],
+  "frames": {
+    "58": "Prior review, Channel above Mixes",
+    "383": "X20 Pro CH1 Normal, Min -92.9%, Max 98.8%, Center/Subtrim 0%, PWM center 1500 us"
+  },
+  "player_end": "08:24 catalog",
+  "manuals": {
+    "https://ethos-doc.frsky-rc.com/model-setup/channels/": {
+      "modified": "Tue, 29 Dec 2026 10:17:29 GMT",
+      "sha256": "9bf59314ac510b9582dbb3ab0798c058e5ddb2a31dd40dd12771d94f5a942f5d"
+    },
+    "https://ethos-doc.frsky-rc.com/model-setup/trims/": {
+      "modified": "Tue, 29 Dec 2026 10:17:33 GMT",
+      "sha256": "cd0a497626a9ba0d651bbf5fb095c2c863c1206bc52eebe379a42a4cf556b339"
+    }
+  },
+  "simulator": "X20RS EU 26.2.2, isolated in-memory practice model. No physical verification.",
+  "pages": [
+    {
+      "page": 1,
+      "chapter": "Introduction",
+      "chapter_start": 0,
+      "topic": "Output limits and center",
+      "start": 0,
+      "end_exclusive": 38,
+      "additional_video_points": [
+        36
+      ],
+      "video": "https://www.youtube.com/watch?v=HcId-nLLUVk&t=0s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#channels",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#channels-setup"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-01A.png",
+          "sha256": "a7bf991abb08070c0e5a32ba80135967d3b2511d29ec05093bbe1409e7dad471",
+          "observation": "On this X20RS, open Model and select Channels at lower left."
+        },
+        {
+          "file": "assets/x20rs-01B.png",
+          "sha256": "e21d67a1099250692192b672efd4e9a858be18eeb3dea42da8a832c4600feba2",
+          "observation": "Find CH1 Aileron left. The model also has a separate right aileron on CH5."
+        }
+      ],
+      "scope": "Unverified - All illustrations show simulator readouts. No receiver, linkage, servo or control surface was connected.",
+      "lesson": [
+        "A channel can show 0% while its displayed pulse changes. Learn to read both numbers before adjusting a model.",
+        "Start with an isolated model",
+        "The video calls this menu Outputs. ETHOS 26.2.2 on the X20RS labels it Channels. Choose a practice model with no connected equipment. Record the original settings so you can compare one change at a time.",
+        "This guide follows the video’s teaching order. For an actual installation, start with mechanical alignment and centering. Page 15 summarizes the order of work."
+      ]
+    },
+    {
+      "page": 2,
+      "chapter": "Channels vs. Mixes",
+      "chapter_start": 38,
+      "topic": "Read both bars",
+      "start": 38,
+      "end_exclusive": 83,
+      "additional_video_points": [
+        58,
+        74
+      ],
+      "video": "https://www.youtube.com/watch?v=HcId-nLLUVk&t=38s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#channel-preview"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-02A.png",
+          "sha256": "c795f9dccee6fb878026181fc1523dbb5080aec910db4ba89661fed1c2eb24c6",
+          "observation": "CH1 shows −50% on both bars. CH5 shows +50%."
+        },
+        {
+          "file": "assets/x20rs-02B.png",
+          "sha256": "09c65f2f7201538dd2e8c5a99f2018c5ea923257f1aaf6ef37a2fdd3b4178127",
+          "observation": "With the input reversed, CH1 shows +50% and CH5 shows −50%."
+        }
+      ],
+      "scope": "Use the channel name as well as the number. CH1 and CH5 are assignments in this practice model.",
+      "lesson": [
+        "Move the simulated aileron control a little each way. Watch CH1 throughout the movement.",
+        "Follow the signal into the channel",
+        "The green Mixes row combines all mixes feeding this channel. For example, an aileron mix and a flap contribution could both affect it. The upper Output row shows the result after channel processing.",
+        "At 00:58 the video shows Channel above Mixes. Here the top label is Output. Read the labels first because colors can vary by theme."
+      ]
+    },
+    {
+      "page": 3,
+      "chapter": "Channels vs. Mixes",
+      "chapter_start": 38,
+      "topic": "Isolate a direction change",
+      "start": 83,
+      "end_exclusive": 115,
+      "additional_video_points": [
+        98
+      ],
+      "video": "https://www.youtube.com/watch?v=HcId-nLLUVk&t=83s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#direction",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#channel-preview"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-03A.png",
+          "sha256": "61641d022cf954aff90d5b2414fff80360146fc5427a7a1c4226a00419d9ecc7",
+          "observation": "Normal gives −50% Output for −50% Mixes."
+        },
+        {
+          "file": "assets/x20rs-03B.png",
+          "sha256": "1dbf1345368bf1742722e396c2dc355d4f58cdcbc86df3f3c1025a0dd95714ed",
+          "observation": "Reverse gives +50% Output for the same −50% Mixes."
+        }
+      ],
+      "scope": "Unverified - The sign change was observed on screen. Physical direction depends on the installation.",
+      "lesson": [
+        "Open CH1. Hold the same input and change only Direction. Compare the signs in the two rows.",
+        "Look for the double arrow",
+        "The reverse indicator appears on the upper bar. The combined mix remains negative. Move the stick the other way to check the response on both sides, then restore Normal for the next exercise.",
+        "If the green value itself is unexpected, review the inputs and mixes first. If only the upper bar differs, check Direction, travel limits and center settings."
+      ]
+    },
+    {
+      "page": 4,
+      "chapter": "Channels vs. Mixes",
+      "chapter_start": 38,
+      "topic": "Identify the active end",
+      "start": 115,
+      "end_exclusive": 136,
+      "additional_video_points": [
+        126
+      ],
+      "video": "https://www.youtube.com/watch?v=HcId-nLLUVk&t=115s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#setup-aid",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#direction"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-04A.png",
+          "sha256": "12dedda4bec761ad51b2cf3cae57352965d8a38469c501fd29cc01fcea43e611",
+          "observation": "At −100% Output the Minimum number is bold."
+        },
+        {
+          "file": "assets/x20rs-04B.png",
+          "sha256": "58b6b28d0d6543760b7ff7fdda59a9d3608173592141bc722e32851d058d5811",
+          "observation": "At +100% Output the Maximum number is bold."
+        }
+      ],
+      "scope": "The screenshots use a simulator with no hardware. A full command can exceed the safe mechanical travel of a real installation.",
+      "lesson": [
+        "The presenter reduces one end to about 78% to illustrate a one-sided change. First establish a reference with both limits at 100% in magnitude.",
+        "Use the bold number as a guide",
+        "Move away from neutral and watch which value becomes bold. Return through neutral and try the opposite direction. Minimum controls the negative output side and Maximum controls the positive side.",
+        "After reversing a channel, check the bold field again. ETHOS keeps the stored limits in their respective fields. A given stick direction can now lead to the other end."
+      ]
+    },
+    {
+      "page": 5,
+      "chapter": "Min and Max",
+      "chapter_start": 136,
+      "topic": "Set one limit at a time",
+      "start": 136,
+      "end_exclusive": 177,
+      "additional_video_points": [
+        150,
+        171
+      ],
+      "video": "https://www.youtube.com/watch?v=HcId-nLLUVk&t=136s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#minmax",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#channel-preview"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-05A.png",
+          "sha256": "8ae0d110bcd91c477d78be190d971aea3cdbe884fc2ddd3b1363a29d3c2b1223",
+          "observation": "Tap Maximum. The step selector at the bottom shows 10.0%."
+        },
+        {
+          "file": "assets/x20rs-05B.png",
+          "sha256": "3a36397e210b89fcdb324c5620dd9c5a96035903df3fc2c7aa4f3790fcc848ca",
+          "observation": "One decrease sets Maximum to 90%. Mixes remains at 100%."
+        }
+      ],
+      "scope": "The simulator numbers are comparison examples. Do not copy them into a live model.",
+      "lesson": [
+        "Channel limits define available travel. Use the mixes for selectable rates. In this exercise we reduce the positive end while leaving Minimum alone.",
+        "Compare the preview",
+        "In the isolated model, select Maximum and use the step arrows to choose 10%. Press minus once. The upper bar now ends at +90% while the lower bar reaches +100%. Minimum is still −100%.",
+        "The gray region beyond the upper bar reflects the limit. On a model, choose travel from the manufacturer’s guidance and actual clearance. The large step here makes the change easy to see."
+      ]
+    },
+    {
+      "page": 6,
+      "chapter": "Min and Max",
+      "chapter_start": 136,
+      "topic": "Check clearance in each direction",
+      "start": 177,
+      "end_exclusive": 223,
+      "additional_video_points": [
+        197
+      ],
+      "video": "https://www.youtube.com/watch?v=HcId-nLLUVk&t=177s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#minmax",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#setup-aid"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-06A.png",
+          "sha256": "41e7726e69c26e643240a0de54c1e068aeda3366cbb60f5f23820e4bc67460c9",
+          "observation": "Minimum starts at −100%. Maximum is already +90%."
+        },
+        {
+          "file": "assets/x20rs-06B.png",
+          "sha256": "8018fc6dc302d845c8597e747d37534fe882b65a7ebdf333de311235cf19c225",
+          "observation": "Moving Minimum toward zero gives −80% at a full negative mix."
+        }
+      ],
+      "scope": "Unverified - The display cannot detect a collision, binding or servo load.",
+      "lesson": [
+        "The video describes two possible restrictions. A linkage can bind near full travel, or an arm can touch one side of a slot.",
+        "Reduce the magnitude of a negative limit",
+        "Select Minimum and move the value toward zero. For this practice example, two increases of ten percentage points take −100% to −80%. The resulting lower pulse readout is 1091 µs.",
+        "For real equipment, disable propulsion and follow the model’s bench procedures. Check for interference in both directions. Stop before contact or strain. If necessary, correct the linkage before continuing."
+      ]
+    },
+    {
+      "page": 7,
+      "chapter": "Min and Max",
+      "chapter_start": 136,
+      "topic": "Check the middle of each side",
+      "start": 223,
+      "end_exclusive": 254,
+      "additional_video_points": [
+        231,
+        238
+      ],
+      "video": "https://www.youtube.com/watch?v=HcId-nLLUVk&t=223s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#minmax",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#setup-aid"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-07A.png",
+          "sha256": "d89e747f1542b28f7da38534d51445430aa831ea418eb344ed50031e5a5b97a9",
+          "observation": "At −50% Mixes, Output reads −40%."
+        },
+        {
+          "file": "assets/x20rs-07B.png",
+          "sha256": "c0d16850ef093beef216004fc14384076e1229d9b5f6cf456e97a94d65ac7462",
+          "observation": "At +50% Mixes, Output reads +45%."
+        }
+      ],
+      "scope": "This comparison uses Normal direction with zero subtrim. The two input readings are Mixes percentages.",
+      "lesson": [
+        "An endpoint change also affects intermediate travel. Hold the mix halfway toward each end and compare the output.",
+        "Predict the result",
+        "In this linear example the negative side covers 80 points from zero and the positive side covers 90. Halfway gives 40 or 45 points respectively. These readings show how reducing the limit scales the response.",
+        "The presenter points out the bold endpoint at 03:51. Check it before editing. A curve, offset or another active mix can change the relationship between stick movement and the displayed mix."
+      ]
+    },
+    {
+      "page": 8,
+      "chapter": "Min and Max",
+      "chapter_start": 136,
+      "topic": "Measure the surface separately",
+      "start": 254,
+      "end_exclusive": 295,
+      "additional_video_points": [
+        262,
+        281
+      ],
+      "video": "https://www.youtube.com/watch?v=HcId-nLLUVk&t=254s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#direction",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#minmax"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-08A.png",
+          "sha256": "10d7220b896a2d26efcd6f94c697dc9eba59b6d0a4d81e4a063a79d169fb2990",
+          "observation": "Normal maps +100% Mixes to +90% Output."
+        },
+        {
+          "file": "assets/x20rs-08B.png",
+          "sha256": "8af75e5de38aa0b11e7e4d0a5adcf7ecec9da952941e53f854184ce55dd9e54f",
+          "observation": "Reverse maps the same mix to −80%. The stored limits stay in place."
+        }
+      ],
+      "scope": "Unverified - No physical travel was measured. Equal screen values alone cannot establish symmetry.",
+      "lesson": [
+        "Compare the two limits with a fixed mix input. Then consider what you would need to measure at the model.",
+        "Equal percentages cannot establish equal throw",
+        "Restore Normal. In the video the presenter measures both directions with a ruler. For a model that calls for equal throw, use the same point on the surface and the same neutral reference each time. Follow the specified throws if they differ.",
+        "At 06:23 the video shows −92.9% and +98.8%. Our −80% and +90% pair makes the difference easy to read. Neither pair is a universal target."
+      ]
+    },
+    {
+      "page": 9,
+      "chapter": "The Centers",
+      "chapter_start": 295,
+      "topic": "Find the two center controls",
+      "start": 295,
+      "end_exclusive": 342,
+      "additional_video_points": [
+        311,
+        333
+      ],
+      "video": "https://www.youtube.com/watch?v=HcId-nLLUVk&t=295s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#centersubtrim",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#pwm-center"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-09A.png",
+          "sha256": "7cb09f26ebd9d26579cc6f7a6fc2f1d70f10d6b6734055f36a73c76193e9ca14",
+          "observation": "The initial channel editor shows Center/Subtrim below Maximum."
+        },
+        {
+          "file": "assets/x20rs-09B.png",
+          "sha256": "07fa2ec181c298981fb401b584b9cc363b3d535425a45e9e27225855983ab2e4",
+          "observation": "After the limit edits, neutral is still 0% and PWM center is 1500 µs."
+        }
+      ],
+      "scope": "The screenshots show different stages of the exercise. The second screen retains the reduced limits.",
+      "lesson": [
+        "Return the simulated input to neutral. Scroll inside the channel editor until Center/Subtrim and PWM center appear together.",
+        "Keep the units separate",
+        "Center/Subtrim uses a percentage. PWM center uses microseconds. Record both settings and the pulse at the upper right. This lets you tell which reference moved after a change.",
+        "The presenter first aligns the servo arms and pushrods mechanically. His example uses a right angle at neutral. Follow the geometry specified for your own model."
+      ]
+    },
+    {
+      "page": 10,
+      "chapter": "The Centers",
+      "chapter_start": 295,
+      "topic": "Shift neutral with subtrim",
+      "start": 342,
+      "end_exclusive": 358,
+      "additional_video_points": [
+        351
+      ],
+      "video": "https://www.youtube.com/watch?v=HcId-nLLUVk&t=342s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#centersubtrim",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#warning_1"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-10A.png",
+          "sha256": "ed4223fc4d1f1aa5e2207a070e69aaf021b33eb403c64cb6052ba14b13c20e8e",
+          "observation": "The selected field starts at 0.0% with a 1.0% step."
+        },
+        {
+          "file": "assets/x20rs-10B.png",
+          "sha256": "16494ce91e3d00c89f3ecbba28e7be8c3a10f40751b7ae6ab4e822f4f10340be",
+          "observation": "At +5.0% subtrim, Output reads +5.0% and the pulse reads 1525 µs."
+        }
+      ],
+      "scope": "The 5% offset is deliberately visible for this comparison. It is not a recommended trim amount.",
+      "lesson": [
+        "Leave PWM center at 1500 µs. Keep Mixes at zero and adjust only Center/Subtrim.",
+        "Observe the change at rest",
+        "In the simulator use five positive steps. The green value remains zero, while the upper value moves positive. Check the field labeled PWM center separately. Its setting has stayed at 1500 µs.",
+        "The ETHOS manual warns that large subtrim offsets can create unequal response on the two sides. Correct mechanical alignment first and reserve subtrim for small corrections."
+      ]
+    },
+    {
+      "page": 11,
+      "chapter": "The Centers",
+      "chapter_start": 295,
+      "topic": "Recheck the endpoints",
+      "start": 358,
+      "end_exclusive": 376,
+      "additional_video_points": [
+        368
+      ],
+      "video": "https://www.youtube.com/watch?v=HcId-nLLUVk&t=358s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#centersubtrim",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#minmax"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-11A.png",
+          "sha256": "aac9dd4fa9fd30b896c57c18dc6f0dd9eae6194adf99227704ca856591cf7ced",
+          "observation": "At −100% Mixes the output reaches −80.0% and 1091 µs."
+        },
+        {
+          "file": "assets/x20rs-11B.png",
+          "sha256": "add3ff45ddcc0f2b0d7b4ffc68b9f44f54c623eac401d990e58db6b149b7aa40",
+          "observation": "At +100% Mixes the screen reads +89.9% and 1960 µs."
+        }
+      ],
+      "scope": "Unverified - The cause of the small positive-end difference was not established. The readouts are reproduced as observed.",
+      "lesson": [
+        "With +5% subtrim still applied, compare the two full simulated mix values with the original −80% and +90% limits.",
+        "Account for the displayed difference",
+        "The manual describes fixed endpoints with Center/Subtrim. In this session the positive readout was 0.1 percentage point below the earlier +90.0%, while the negative readout matched. The stored Maximum still reads 90.0%.",
+        "Return the input to neutral and restore Center/Subtrim to 0% before the PWM comparison. This isolates the next change."
+      ]
+    },
+    {
+      "page": 12,
+      "chapter": "The Centers",
+      "chapter_start": 295,
+      "topic": "Shift the PWM reference",
+      "start": 376,
+      "end_exclusive": 412,
+      "additional_video_points": [
+        383,
+        401
+      ],
+      "video": "https://www.youtube.com/watch?v=HcId-nLLUVk&t=376s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#pwm-center",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#channel-preview"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-12A.png",
+          "sha256": "13463ac06815c5f483fac2be56cdd38ad6b8e44646296a073dc4469a12f6cb75",
+          "observation": "With subtrim restored to zero, PWM center starts at 1500 µs."
+        },
+        {
+          "file": "assets/x20rs-12B.png",
+          "sha256": "a3a5620bd9676579b916d08e7aba4884c64c4cf810d54ca7cf7d7768219c7802",
+          "observation": "Increasing PWM center to 1510 µs leaves both percentages at zero."
+        }
+      ],
+      "scope": "Unverified - These are displayed pulse values. No electrical pulse or mechanical position was measured.",
+      "lesson": [
+        "PWM center shifts the pulse range, including both ends. Compare the numeric pulse field even when the percentage bar looks unchanged.",
+        "Read the number above the bars",
+        "Select PWM center, use a 10 µs step and increase once in the simulator. The top-right pulse changes by 10 µs. The percentage preview stays centered. This is why the percentage bar alone can miss a PWM adjustment.",
+        "At 06:23 the X20 Pro video shows PWM center selected at 1500 µs with Center/Subtrim at 0%. Our 1510 µs setting is a separate software comparison."
+      ]
+    },
+    {
+      "page": 13,
+      "chapter": "The Centers",
+      "chapter_start": 295,
+      "topic": "Verify both ends again",
+      "start": 412,
+      "end_exclusive": 435,
+      "additional_video_points": [
+        427
+      ],
+      "video": "https://www.youtube.com/watch?v=HcId-nLLUVk&t=412s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#pwm-center",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#minmax"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-13A.png",
+          "sha256": "1eedea9c4e05fcd61fdfbc2a0fc986db353495aa474068b9fb5df971c59593e2",
+          "observation": "Minimum still gives −80%. The pulse now reads 1101 µs."
+        },
+        {
+          "file": "assets/x20rs-13B.png",
+          "sha256": "46a95fe97bbed01bc1f64269f7697a6e83bf519c8bb2ff45487b28e5b8c588a5",
+          "observation": "Maximum still gives +90%. The pulse now reads 1971 µs."
+        }
+      ],
+      "scope": "Unverified - Physical endpoints and paired-surface alignment need direct inspection.",
+      "lesson": [
+        "After shifting PWM center, repeat the endpoint checks. Keep the channel direction and limit fields unchanged.",
+        "Compare like with like",
+        "Before the PWM change, with zero subtrim, the pulse readings were 1091 and 1961 µs. Both increased by 10 µs. The output percentages are unchanged even though the pulse range moved.",
+        "The video returns to clearance and measured throw after centering. On an actual model, recheck both ends after any change to the neutral reference. A previous clearance check may no longer apply."
+      ]
+    },
+    {
+      "page": 14,
+      "chapter": "The Centers",
+      "chapter_start": 295,
+      "topic": "Move one trim to subtrim",
+      "start": 435,
+      "end_exclusive": 455,
+      "additional_video_points": [
+        451
+      ],
+      "video": "https://www.youtube.com/watch?v=HcId-nLLUVk&t=435s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/trims/#move-trim-to-subtrim",
+        "https://ethos-doc.frsky-rc.com/model-setup/trims/#move-trims-to-subtrims"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-14A.png",
+          "sha256": "b46f39eac353ec5840566e3f7e65ae12ee779750765afef30c7960cb575a47aa",
+          "observation": "Before transfer CH2 shows +2.5% for both Output and Mixes, with 1513 µs."
+        },
+        {
+          "file": "assets/x20rs-14B.png",
+          "sha256": "adf996ab425288a878c02c7e1ac01a89c9ac277c5c56e4d338d01cfad0d0d85a",
+          "observation": "In Move trims to subtrims, only Trim Elevator is checked."
+        }
+      ],
+      "scope": "The practice elevator uses custom trim behavior. Recheck all affected flight modes after a transfer.",
+      "lesson": [
+        "For this separate exercise we used CH2 Elevators, which already had a trim contribution. Record the active flight mode and the original readings first.",
+        "Review the selection before confirming",
+        "Open Model → Trims. Expand Trim Elevator, scroll to Move trim to subtrim and inspect the dialog. The individual command preselects its own trim. The master command can select all trims. Confirm only the intended selection in a practice copy.",
+        "The presenter uses an aileron example. We chose the existing elevator trim so the result would be visible. Page 15 shows the result in Channels."
+      ]
+    },
+    {
+      "page": 15,
+      "chapter": "Order of Adjustments",
+      "chapter_start": 455,
+      "topic": "Review the setup order",
+      "start": 455,
+      "end_exclusive": 487,
+      "additional_video_points": [
+        480
+      ],
+      "video": "https://www.youtube.com/watch?v=HcId-nLLUVk&t=455s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#pwm-center",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#centersubtrim",
+        "https://ethos-doc.frsky-rc.com/model-setup/trims/#move-trim-to-subtrim"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-15A.png",
+          "sha256": "93aa412e245f9cf5dfe453ee1570f4f75a56688bec186035288256f6587b0cb8",
+          "observation": "CH2 now shows 0% Mixes and +2.5% Output at 1513 µs."
+        },
+        {
+          "file": "assets/x20rs-15B.png",
+          "sha256": "9daa624ffb674e75ba11ccd281f9ea010f0843d46df07d54737e758efa6172ea",
+          "observation": "CH2 Center/Subtrim now reads +2.5%."
+        }
+      ],
+      "scope": "Unverified - We checked the active mode only. Identical behavior in every flight mode or on actual equipment was not established.",
+      "lesson": [
+        "The transfer changed where the elevator correction appears. The selected mode retained the same final output.",
+        "Start with geometry and finish with small corrections",
+        "First align the linkage and arms mechanically. If needed, use PWM center for fine initial alignment. Next set both travel limits, check clearance and measure the required throw. Then use small subtrim corrections as needed.",
+        "After moving a trim, compare the mix, final output and center fields with your recorded values. Check every affected mode and both endpoints before relying on the change."
+      ]
+    },
+    {
+      "page": 16,
+      "chapter": "Thanks and Goodbye",
+      "chapter_start": 487,
+      "topic": "Video and manual index",
+      "start": 487,
+      "end_exclusive": 504,
+      "additional_video_points": [],
+      "video": "https://www.youtube.com/watch?v=HcId-nLLUVk&t=487s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#channels",
+        "https://ethos-doc.frsky-rc.com/model-setup/trims/#move-trim-to-subtrim"
+      ],
+      "displays": [],
+      "scope": "Unverified - The video firmware, continuous footage, independent narration and physical installation were not verified.",
+      "lesson": [
+        "FrSky RC closes with an invitation for questions. The links below open each original chapter and the corresponding guide pages.",
+        "Scope of the evidence",
+        "The review covers 64 English caption entries. A prior frame check at 00:58 identified the two bars. At 06:23 the X20 Pro screen shows the endpoint and center fields. The illustrations come from an independent X20RS EU simulator session.",
+        "The offline folder includes the PDF, page coverage, caption timestamps and screenshot hashes. Internet access is required for the video and ETHOS manual."
+      ]
+    }
+  ]
+}
