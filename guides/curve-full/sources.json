@@ -1,0 +1,933 @@
+{
+  "edition": 3,
+  "language": "en",
+  "title": "The throttle curve",
+  "video": {
+    "id": "5VQJaPcrJds",
+    "url": "https://www.youtube.com/watch?v=5VQJaPcrJds",
+    "title": "The Throttle Curve - FrSky EthOS Instructional Series",
+    "radio": "X14RS",
+    "video_firmware": null,
+    "duration_catalog_seconds": 485,
+    "player_duration_label": "8:04",
+    "review_utc_date": "2026-12-31",
+    "language": "en",
+    "guide_review": "Reviewed all 63 visible English caption cues across six chapters in the YouTube transcript panel. Original concise notes only. Sampled visuals, no independent audio or full continuous viewing.",
+    "chapter_starts_seconds": [
+      0,
+      67,
+      139,
+      240,
+      266,
+      329
+    ],
+    "samples": [
+      71,
+      75,
+      79,
+      85,
+      117,
+      214,
+      240,
+      266,
+      272,
+      298,
+      315,
+      319,
+      326,
+      333,
+      340,
+      352,
+      354,
+      356,
+      359,
+      367,
+      374,
+      381,
+      382,
+      394,
+      400,
+      408,
+      416,
+      428,
+      439,
+      450
+    ],
+    "observations": [
+      {
+        "seconds": [
+          71,
+          75,
+          79
+        ],
+        "note": "Model, Mixes, Throttle edit menu and Curve dropdown."
+      },
+      {
+        "seconds": [
+          85,
+          117
+        ],
+        "note": "X14RS badge. Custom with five points on a level line. Name field reads THRT CV."
+      },
+      {
+        "seconds": [
+          214,
+          240
+        ],
+        "note": "Five equal input/output pairs. The quarter position highlights row 2."
+      },
+      {
+        "seconds": [
+          266,
+          272,
+          298
+        ],
+        "note": "The input marker is aligned to a point while Y changes. The revised shape is illustrative."
+      },
+      {
+        "seconds": [
+          315,
+          319,
+          326
+        ],
+        "note": "Smooth appears in the five-point editor. The bend becomes rounded."
+      },
+      {
+        "seconds": [
+          333,
+          340
+        ],
+        "note": "Points count selector, then a ten-point graph."
+      },
+      {
+        "seconds": [
+          352,
+          354,
+          356,
+          359,
+          367,
+          374
+        ],
+        "note": "The presenter discusses a reference input. The sampled frames do not demonstrate a completed alternate input assignment."
+      },
+      {
+        "seconds": [
+          381,
+          382,
+          394,
+          400,
+          408,
+          416,
+          428
+        ],
+        "note": "Selection follows different table rows. The ten-point grid straddles zero at X = −11% and +11%. The input, magnet and lock controls appear below the graph."
+      },
+      {
+        "seconds": [
+          439,
+          450
+        ],
+        "note": "Ten rows before returning to five. No physical response measured."
+      },
+      {
+        "seconds": [
+          231,
+          248,
+          263,
+          278
+        ],
+        "note": "The demonstration moves from idle to intermediate stick positions."
+      },
+      {
+        "seconds": [
+          293,
+          303,
+          313,
+          318,
+          338
+        ],
+        "note": "A deliberately pronounced bend leads into Smooth, then the point count changes on that shaped example."
+      },
+      {
+        "seconds": [
+          373,
+          378,
+          383,
+          393,
+          398,
+          408,
+          428,
+          453
+        ],
+        "note": "Magnet, point selection and encoder workflow. The closing graph shows five points with Smooth on."
+      },
+      {
+        "seconds": [
+          119
+        ],
+        "note": "The initial five-point Custom curve lies along the center line."
+      },
+      {
+        "seconds": [
+          275,
+          283,
+          287
+        ],
+        "note": "The three-quarter explanation begins before selection reaches P4. At 4:43 and 4:47 row 4 is selected with X +50% and Y +42.3%."
+      },
+      {
+        "seconds": [
+          337,
+          345,
+          370
+        ],
+        "note": "The point-count list is open, followed by the ten-point curve with Smooth and Easy mode on."
+      },
+      {
+        "seconds": [
+          408,
+          420
+        ],
+        "note": "The visible selection changes on the ten-point table."
+      }
+    ],
+    "recheck_samples": [
+      78,
+      83,
+      123,
+      178,
+      213,
+      231,
+      248,
+      263,
+      278,
+      293,
+      303,
+      313,
+      318,
+      338,
+      348,
+      373,
+      378,
+      383,
+      393,
+      398,
+      408,
+      428,
+      453,
+      473
+    ],
+    "related_setup_url": "https://www.youtube.com/watch?v=gCRktCih7tY",
+    "related_setup_scope": "Linked in the video description. Context only.",
+    "caption_count": 63,
+    "last_caption_s": 475,
+    "final_review_samples": [
+      119,
+      275,
+      283,
+      287,
+      337,
+      345,
+      370,
+      408,
+      420
+    ]
+  },
+  "manual": {
+    "curves": {
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/curves/",
+      "sha256": "30ff5ca278be01a3c2644d7fe9ba43e04c489f4a1078d0e0dc4140afc9f99d9a",
+      "modified": "Tue, 29 Dec 2026 10:17:33 GMT",
+      "checked_utc": "2026-12-31T03:37:02.323239+00:00",
+      "anchors": [
+        "curves",
+        "custom",
+        "points-count",
+        "easy-mode-on",
+        "easy-mode-off",
+        "points",
+        "offset",
+        "smooth",
+        "menu-buttons"
+      ]
+    },
+    "mixes": {
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/mixes/",
+      "sha256": "1b7c8fdee61776122c94a401bd3f380247c09da4b17dfdba40ff24974f570745",
+      "modified": "Tue, 29 Dec 2026 10:17:13 GMT",
+      "checked_utc": "2026-12-31T03:37:02.476801+00:00",
+      "anchors": [
+        "high-level-control-path-overview",
+        "throttle-mix",
+        "curve",
+        "curve_1"
+      ]
+    }
+  },
+  "simulator": {
+    "radio": "X20RS",
+    "suite": "2.0.2",
+    "ethos": "26.2.2",
+    "region": "EU",
+    "profile": "New model, isolated desktop simulator",
+    "scope": "Display and virtual controls only. No transmitter, receiver, RF link or physical outputs tested.",
+    "capture_method": "FrSky Suite Display screenshots, 800 × 480 PNG. UTC from file timestamps. Earlier Curve2 reference retained with original timestamp."
+  },
+  "frames": [
+    {
+      "src": "assets/model.png",
+      "sha256": "9a90102b240fd119a9f9709f016f27a6ea4b8a99f8be84e5e811ec00b719ee44",
+      "utc": "2026-12-31T04:05:46+00:00",
+      "caption": "On the first Model page, tap Mixes at the top right.",
+      "section": "model"
+    },
+    {
+      "src": "assets/mixes.png",
+      "sha256": "200004523774b1da8db120daaafba88242a6642c68cedab85098d5b4a378d326",
+      "utc": "2026-12-31T04:05:50+00:00",
+      "caption": "Find Throttle by name. Channel 3 belongs to this example model.",
+      "section": "model"
+    },
+    {
+      "src": "assets/selected.png",
+      "sha256": "bca0201555680b6b392586192a98ea3e3143d47e0f3284ff2db0a04f87cbda25",
+      "utc": "2026-12-31T04:05:53+00:00",
+      "caption": "The orange selection and the preview identify the mix. The initial trace is straight.",
+      "section": "model"
+    },
+    {
+      "src": "assets/edit.png",
+      "sha256": "f4f9b416aad89e583e34bd6b01dceadf874926d5d7cc57fc5e97e1fd5fe7e840",
+      "utc": "2026-12-31T04:05:57+00:00",
+      "caption": "Edit opens this mix. The plus button above the list creates a different mix.",
+      "section": "model"
+    },
+    {
+      "src": "assets/empty-field.png",
+      "sha256": "e33d6f8aaadc1cbcf1517a52de0822d1cd9d109f9fc9bbb3096ea50a78d16f03",
+      "utc": "2026-12-31T04:06:00+00:00",
+      "caption": "The dashes beside Curve show that no named curve is selected here.",
+      "section": "editor"
+    },
+    {
+      "src": "assets/dropdown.png",
+      "sha256": "c9ca7b64e0dd172f89880c7bc975e8991208133aea32eea2e693af8d8d14aa90",
+      "utc": "2026-12-31T04:06:05+00:00",
+      "caption": "Open the arrow or press ENTER on Curve. Choose + Add a new curve.",
+      "section": "editor"
+    },
+    {
+      "src": "assets/new.png",
+      "sha256": "a14434720abc6761fe1039da951c8927e9301b88856ca3ad105ff17aa501ff37",
+      "utc": "2026-12-31T04:06:08+00:00",
+      "caption": "The new editor says Curve1 at the top. Both Name and Type start empty.",
+      "section": "editor"
+    },
+    {
+      "src": "assets/name.png",
+      "sha256": "d152e717271cb9aa50d7a957a69bf29121157d9b1d18fba5f79ff950d845e50f",
+      "utc": "2026-12-31T04:06:18+00:00",
+      "caption": "Enter THRT CV, including the space, then use ENTER at the bottom right.",
+      "section": "editor"
+    },
+    {
+      "src": "assets/type.png",
+      "sha256": "5bd3da00425d2bb4edc2e6ebb0211dda1829437c09c823589d669ec5ce88afcf",
+      "utc": "2026-12-31T04:06:22+00:00",
+      "caption": "Choose Custom to enter individual point values. Expo and Function are separate choices.",
+      "section": "baseline"
+    },
+    {
+      "src": "assets/custom.png",
+      "sha256": "7b3a97492e2c9fed2612b209618b43e36c9f9630c0c83089856e9035e5e590fa",
+      "utc": "2026-12-31T04:06:25+00:00",
+      "caption": "Start with Smooth off, Easy mode on, Offset 0.0% and Points count set to 5.",
+      "section": "baseline"
+    },
+    {
+      "src": "assets/flat.png",
+      "sha256": "7e252bd9eac76b16b935758f6a8a30aa875d0465845d4a817b6cf3e20bbd62d2",
+      "utc": "2026-12-31T04:06:30+00:00",
+      "caption": "Five different X values all return the same Y. A center-only check would miss this.",
+      "section": "baseline"
+    },
+    {
+      "src": "assets/point-one.png",
+      "sha256": "96fd50e33a05a38eedecd70832e37d0691b28073c6c4b7c4cb121677425b763b",
+      "utc": "2026-12-31T04:06:38+00:00",
+      "caption": "P1 at 2:46. Tap the first Y. Use the step selector and minus to reach −100.0%.",
+      "section": "ramp"
+    },
+    {
+      "src": "assets/point-two.png",
+      "sha256": "6481ccad6c452adbec23ec1e93ec3eab4a2337d5f10542b843e46217dfe5b7ec",
+      "utc": "2026-12-31T04:06:40+00:00",
+      "caption": "P2 at 3:04. Set −50.0%. Leave P3 at 0.0%. The right side still lies flat.",
+      "section": "ramp"
+    },
+    {
+      "src": "assets/point-four.png",
+      "sha256": "3705941732448c55b0bdb491329cd7b2591096d9b57801886c6935bb7eec6c24",
+      "utc": "2026-12-31T04:06:47+00:00",
+      "caption": "P4 at 3:09. Set +50.0%. The line falls again on the right because P5 is still zero.",
+      "section": "ramp"
+    },
+    {
+      "src": "assets/ramp.png",
+      "sha256": "ee30aac908bece88b07b8d82c8e4d7fffee367c9d9b9d49b6a00b18afa624dba",
+      "utc": "2026-12-31T04:06:49+00:00",
+      "caption": "P5 at 3:24. Set +100.0%. The last segment now continues up to the top corner.",
+      "section": "ramp"
+    },
+    {
+      "src": "assets/linked.png",
+      "sha256": "239c98d31cd83f97f0ac226396289a3299f8f0f829cb6c4bbd4a8df2221372a7",
+      "utc": "2026-12-31T04:06:52+00:00",
+      "caption": "The Curve field now reads THRT CV. Use Edit beside it to reopen Curve1.",
+      "section": "link"
+    },
+    {
+      "src": "assets/diagonal.png",
+      "caption": "Separate comparison only. This earlier unassigned Curve2 has a diagonal too. Look for the missing joystick icon.",
+      "utc": "2026-12-31T03:40:49.178054+00:00",
+      "sha256": "521c8905e4f93924dd6ce50684396705c3e8565a15f6228825e4868cd3fe1261",
+      "section": "link"
+    },
+    {
+      "src": "assets/quarter-before.png",
+      "sha256": "195a121e954e8b8c95b1affada272a0b3a8d0ee9ed9cbb2e984ccdd517e5d9bb",
+      "utc": "2026-12-31T04:07:00+00:00",
+      "caption": "At 25% travel the diagonal reads X = −50.0% and Y = −50.0%.",
+      "section": "quarter"
+    },
+    {
+      "src": "assets/quarter-after.png",
+      "sha256": "43ca12a0d54a298582d9d873e272f173c92b82395e9c414362bfa968619ea198",
+      "utc": "2026-12-31T04:07:05+00:00",
+      "caption": "The same X now reads Y = −70.0%. The selected second dot moved down by 20 percentage points.",
+      "section": "quarter"
+    },
+    {
+      "src": "assets/half-before.png",
+      "sha256": "e49aba23510370802c949d411c77ce40e7c5e517dbbd58f876d3363bc4653809",
+      "utc": "2026-12-31T04:07:06+00:00",
+      "caption": "At X = 0%, P3 still returns zero. The orange highlight remains on P2.",
+      "section": "upper"
+    },
+    {
+      "src": "assets/half-after.png",
+      "sha256": "67bb482eb5c6fdf1aa1d5bd156900f517f79461c7f309ecc6ab6e97806bfc35d",
+      "utc": "2026-12-31T04:07:10+00:00",
+      "caption": "Imagine the middle feels low. Select P3 and raise Y from 0% to +10%.",
+      "section": "upper"
+    },
+    {
+      "src": "assets/upper-before.png",
+      "sha256": "d887182a4ec93619f0012773b7bff7c8a7966b73ef81aa95080b5cf8ab8e853e",
+      "utc": "2026-12-31T04:07:11+00:00",
+      "caption": "P4 is at X = +50%. The marker here is slightly past it at +52%. P3 is still selected.",
+      "section": "upper"
+    },
+    {
+      "src": "assets/upper-after.png",
+      "sha256": "1b3eb07c3fd6cff9159524032444ddb6bf0be74604cf0ef156f7ad960be020e4",
+      "utc": "2026-12-31T04:07:12+00:00",
+      "caption": "For a high-response example, P4 now reads +30%. The nearby marker reads +32.7% at X = +52%.",
+      "section": "upper"
+    },
+    {
+      "src": "assets/smooth-off.png",
+      "sha256": "470255233ad7781a60cf4959969a46e5cbd6286bb858560c87dd2f505bf817f7",
+      "utc": "2026-12-31T04:07:26+00:00",
+      "caption": "Smooth off. The joins are straight segments. At X = −36.0%, the cursor reads Y = −47.7%.",
+      "section": "smooth"
+    },
+    {
+      "src": "assets/smooth-on.png",
+      "sha256": "b820baffb51266f42c801f23e604d55714dbb25c99edff8dd66ed40caa345212",
+      "utc": "2026-12-31T04:07:26+00:00",
+      "caption": "Smooth on. At the same X, Y now reads −49.6%. The trace bends through the dots.",
+      "section": "smooth"
+    },
+    {
+      "src": "assets/before-table.png",
+      "sha256": "af07e13f5dbe3da9f40e895a6ddc2a2eb570a2b1f7f1447ed71d73f574a7cd40",
+      "utc": "2026-12-31T04:07:17+00:00",
+      "caption": "Before smoothing, the five Y values are −100, −70, +10, +30 and +100%.",
+      "section": "smooth"
+    },
+    {
+      "src": "assets/after-table.png",
+      "sha256": "1c9cb0d5b2625bdc5e6d6a370839b003c8fa6a8657dea370eb73e2a17fb9217d",
+      "utc": "2026-12-31T04:07:27+00:00",
+      "caption": "After smoothing, all five entries are unchanged. The readout between points moved by −1.9 percentage points.",
+      "section": "smooth"
+    },
+    {
+      "src": "assets/count-five.png",
+      "sha256": "8302635f5b478b46d46ef73b95296f489a80942fa7fd2c19b67ae319122422f2",
+      "utc": "2026-12-31T04:07:18+00:00",
+      "caption": "Start at 5 points. Open the list and scroll upward through the larger counts.",
+      "section": "spacing"
+    },
+    {
+      "src": "assets/count-ten.png",
+      "sha256": "a1d7c64a2b0945b12141e2b3d3e7dc49d4133238c22730bddf459302a795af5b",
+      "utc": "2026-12-31T04:07:41+00:00",
+      "caption": "Select 10 points. The curve will have nine intervals across the same horizontal range.",
+      "section": "spacing"
+    },
+    {
+      "src": "assets/ten-start.png",
+      "sha256": "7cac97d445c672d7aa39c1b863afc606c9a2665cd9d62b71db995a471a241eb0",
+      "utc": "2026-12-31T04:07:41+00:00",
+      "caption": "First five rows. The trace is still shaped and P5 is now at X = −11%.",
+      "section": "samples"
+    },
+    {
+      "src": "assets/ten-end.png",
+      "sha256": "47cd379c6e85185e7ba40c9afcc1024169793847a6c9753818fca5a82b0ea61d",
+      "utc": "2026-12-31T04:07:42+00:00",
+      "caption": "Scroll down to see the last five. P6 begins the positive half and P10 is the right endpoint.",
+      "section": "samples"
+    },
+    {
+      "src": "assets/auto.png",
+      "sha256": "cb61c05b23acf8897b419c071949e623951790e6695449285b13e417f781c5ff",
+      "utc": "2026-12-31T04:07:46+00:00",
+      "caption": "Tap the joystick to enable Auto analog input. The white outline distinguishes the active option.",
+      "section": "reference"
+    },
+    {
+      "src": "assets/pot-right.png",
+      "sha256": "d63cbb9ad8a5d95a1b56c3502dda3551f6450cbb05a1638ad86b2713725414b5",
+      "utc": "2026-12-31T04:07:58+00:00",
+      "caption": "Move the virtual rotary pot first. The cursor moved to X = +74.0% with Y = +60.4%.",
+      "section": "reference"
+    },
+    {
+      "src": "assets/pot-left.png",
+      "sha256": "949152be645209d4ce38cc1f1cf7e78c7129c62e311210cf5c973ec51c52703e",
+      "utc": "2026-12-31T04:08:03+00:00",
+      "caption": "Turn the same pot back. At X = −22.0% the graph reads Y = −23.8%.",
+      "section": "reference"
+    },
+    {
+      "src": "assets/mix-reference.png",
+      "sha256": "5741c302f130ccc6742fbe0e7c0011868853b49a42bedeef29a39d6c4c768618",
+      "utc": "2026-12-31T04:08:03+00:00",
+      "caption": "Tap the joystick again. The cursor returns to the mix input at X = −36.0%.",
+      "section": "reference"
+    },
+    {
+      "src": "assets/magnet.png",
+      "sha256": "a516471932a12d71890d46d47ae2c5688a363b6346cb3c8c0ef02dd9a6a15c78",
+      "utc": "2026-12-31T04:08:08+00:00",
+      "caption": "Select the middle icon under the graph. Move focus into the points as the video shows.",
+      "section": "controls"
+    },
+    {
+      "src": "assets/stale-row.png",
+      "sha256": "222c08494ccf4e2a6eee3697fab814d7803b6b37c60b19e6e941f896f4fd046b",
+      "utc": "2026-12-31T04:08:43+00:00",
+      "caption": "A useful warning from the first pass. X is −36%, but P8 at +56% is still selected. Stop and check focus.",
+      "section": "controls"
+    },
+    {
+      "src": "assets/follow-low.png",
+      "sha256": "12b3b863a0ad550efc353f11b92d03c53236c86c91ee140c4d8d5c6ec52a7a12",
+      "utc": "2026-12-31T04:10:42+00:00",
+      "caption": "Repeat test. At X = −50%, the editor chooses P3 at −56%. The cursor reads −68.3%, while P3 stores −74.9%.",
+      "section": "controls"
+    },
+    {
+      "src": "assets/follow-high.png",
+      "sha256": "a9d06ab8082bbe93fedaf43ed7680109abc678aab65c75f64dc2b5f0c1c49ee0",
+      "utc": "2026-12-31T04:10:43+00:00",
+      "caption": "Move only the input. At X = +52%, P8 at +56% becomes the selected row. Its stored Y is +36.8%.",
+      "section": "controls"
+    },
+    {
+      "src": "assets/focus-cell.png",
+      "sha256": "b5861cd761a78c6f0ee1a53e9c3080e5a06de40ae5c115f895b72711556d3221",
+      "utc": "2026-12-31T04:09:41+00:00",
+      "caption": "First pass, magnet off. Select P4 manually. Its X is −33% and its stored Y is −44.3%.",
+      "section": "encoder"
+    },
+    {
+      "src": "assets/open-cell.png",
+      "sha256": "87edff8034433937d481906323ef147b1808ebf63511638f979ab7be8268ef3a",
+      "utc": "2026-12-31T04:09:42+00:00",
+      "caption": "Press ENTER. The darker inset and 1.0% step bar show that the cell is being edited.",
+      "section": "encoder"
+    },
+    {
+      "src": "assets/confirm-cell.png",
+      "sha256": "5eebdf7d2720c3f7b60bd6ff710d28342ca5ff92e319b3f45406c005a23211e7",
+      "utc": "2026-12-31T04:09:49+00:00",
+      "caption": "The row now stores −43.3%. The step bar is gone. One step changed the cell by one percentage point.",
+      "section": "encoder"
+    },
+    {
+      "src": "assets/restore-cell.png",
+      "sha256": "ce2730bb390c0f6eea11cb72086833b50c3b1e4190d039ffbe4ce3ff2c23739a",
+      "utc": "2026-12-31T04:09:55+00:00",
+      "caption": "Reopen the same row, reverse that step and confirm. P4 again reads −44.3% for the round-trip test.",
+      "section": "encoder"
+    },
+    {
+      "src": "assets/hold.png",
+      "sha256": "2f33c548f5633f803a8e228035303b1ef63eeb56974f35ba8c78d77c7d996ea3",
+      "utc": "2026-12-31T04:09:56+00:00",
+      "caption": "After Lock was enabled, the readout stayed at X = −36.0% and Y = −49.0% as the virtual stick moved.",
+      "section": "hold"
+    },
+    {
+      "src": "assets/release.png",
+      "sha256": "29d431369f20f42a534ffac699785c21ab8aa59c9defc7bdcde033fb2caab98a",
+      "utc": "2026-12-31T04:09:57+00:00",
+      "caption": "Tap the padlock again to release it. The cursor now shows X = +52.0% and Y = +32.2%.",
+      "section": "hold"
+    },
+    {
+      "src": "assets/return-menu.png",
+      "sha256": "f2765d7710c40225c4575b4c16a5ff9d1108a93a78a408fd8d5d1b6d1db328ae",
+      "utc": "2026-12-31T04:10:05+00:00",
+      "caption": "Scroll back to 5 points. The temporary one-step test on P4 was already reversed.",
+      "section": "return"
+    },
+    {
+      "src": "assets/return-values.png",
+      "sha256": "73e1b1ff712ab9301f6dfda530054c5ba8a9d88fb149c6c92be86d8173804be4",
+      "utc": "2026-12-31T04:10:07+00:00",
+      "caption": "Read the new five-point table. Both endpoints match the original but all three middle heights changed.",
+      "section": "return"
+    },
+    {
+      "src": "assets/final-mix.png",
+      "sha256": "bf51733775b7cab78b71806f83ecdabb3ebcc3daab164d38ba937f37ae6041ad",
+      "utc": "2026-12-31T04:10:29+00:00",
+      "caption": "Back in Throttle, the input remains Throttle and THRT CV is still assigned. The preview is now curved.",
+      "section": "return"
+    },
+    {
+      "src": "assets/final-five.png",
+      "sha256": "7cf1f5b30ae742722752c3b07f34a98d8af33d17f964f8077f9ab3099b54f13c",
+      "utc": "2026-12-31T04:10:30+00:00",
+      "caption": "Reopen Edit. The Name field, Custom type, enabled Smooth switch and 5 points confirm the final state.",
+      "section": "return"
+    },
+    {
+      "src": "assets/five-center.png",
+      "sha256": "1cf59585046beb5839d9ccb98ee3ae71e82e57e818eb92b08fcbbf22bfbd4848",
+      "utc": "2026-12-31T04:10:23+00:00",
+      "caption": "Five points, magnet on and graph tapped. At X = 0%, the selected P3 and the cursor both read +8.5%.",
+      "section": "follow"
+    },
+    {
+      "src": "assets/five-quarter.png",
+      "sha256": "707235b09453607a7eb3cd345c98a5c53a1cc45900ed2f23ba21503f255a3364",
+      "utc": "2026-12-31T04:10:28+00:00",
+      "caption": "Move to X = −50%. The highlight follows to P2. Its value agrees with the cursor at −69.1%.",
+      "section": "follow"
+    },
+    {
+      "src": "assets/repeat-edit.png",
+      "sha256": "23a116aa64a2e0461292174c2c931024f7f764f9cafe6978bff44fd2314a4ab8",
+      "utc": "2026-12-31T04:10:48+00:00",
+      "caption": "At X = +52%, ENTER opens the selected P8 value of +36.8%. The input itself is still short of +56%.",
+      "section": "follow"
+    },
+    {
+      "src": "assets/repeat-next.png",
+      "sha256": "e640082b0154923703ccb793212c7c325cf84ca6e626f19095ee3abead9242b5",
+      "utc": "2026-12-31T04:10:53+00:00",
+      "caption": "Press ENTER to close the bar. Move the input to −36%. The selection now follows to P4 at −33%.",
+      "section": "follow"
+    }
+  ],
+  "practice": "One synthetic airplane model, one Throttle mix linked to THRT CV (Curve1). First pass through five, ten and five points. A second ten-point pass checks the magnet after resampling. The unassigned Curve2 comparison is a separate earlier capture. Only the straight reference coordinates come from the lesson. All subsequent numerical edits are independent simulator examples.",
+  "diagrams": "Original coordinate illustrations only. No video frames, official manual illustrations or radio emulation.",
+  "measurements": {
+    "units": "Percent of signed curve scale. Differences in percentage points. Synthetic display observations only.",
+    "x5": [
+      -100,
+      -50,
+      0,
+      50,
+      100
+    ],
+    "initial_y": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ramp_y": [
+      -100,
+      -50,
+      0,
+      50,
+      100
+    ],
+    "edited_y": [
+      -100,
+      -70,
+      10,
+      30,
+      100
+    ],
+    "smooth_comparison": {
+      "x": -36,
+      "off_y": -47.7,
+      "on_y": -49.6
+    },
+    "x10_display": [
+      -100,
+      -78,
+      -56,
+      -33,
+      -11,
+      11,
+      33,
+      56,
+      78,
+      100
+    ],
+    "y10_display": [
+      -100,
+      -89.5,
+      -75.9,
+      -44.3,
+      -4.7,
+      17.4,
+      21.8,
+      35.9,
+      66.4,
+      100
+    ],
+    "row4_test": [
+      -44.3,
+      -43.3,
+      -44.3
+    ],
+    "returned_y": [
+      -100,
+      -69.1,
+      8.5,
+      30.8,
+      100
+    ],
+    "magnet_repeat": [
+      {
+        "cursor_x": -50,
+        "row": 3,
+        "row_x": -56
+      },
+      {
+        "cursor_x": 52,
+        "row": 8,
+        "row_x": 56
+      },
+      {
+        "cursor_x": -36,
+        "row": 4,
+        "row_x": -33
+      }
+    ]
+  },
+  "coverage": [
+    {
+      "seconds": 4,
+      "section": "start",
+      "page": 1,
+      "topic": "Response and linkage",
+      "scope": "explained",
+      "review": "The opening graph distinguishes a constant midpoint from a ramp. The linkage example explains why the response can feel uneven and when a correction is unnecessary."
+    },
+    {
+      "seconds": 55,
+      "section": "start",
+      "page": 1,
+      "topic": "Related setup lesson",
+      "scope": "explained",
+      "review": "The first page links the separate lesson from the original description. No physical setup procedure is assumed in this simulator exercise."
+    },
+    {
+      "seconds": 67,
+      "section": "model",
+      "page": 2,
+      "topic": "Existing Throttle mix",
+      "scope": "explained",
+      "review": "Pages 2–3 show Model, Mixes, Throttle and Edit in sequence. The same mix shows THRT CV on pages 6 and 17."
+    },
+    {
+      "seconds": 84,
+      "section": "editor",
+      "page": 3,
+      "topic": "Dropdown, name and Custom type",
+      "scope": "explained",
+      "review": "Pages 3–4 show the dropdown, the add command, the keyboard and the Custom menu."
+    },
+    {
+      "seconds": 113,
+      "section": "baseline",
+      "page": 4,
+      "topic": "Five centered points",
+      "scope": "explained",
+      "review": "The entire table is visible. A zero command can represent a midpoint in the example. No idle position is inferred."
+    },
+    {
+      "seconds": 139,
+      "section": "baseline",
+      "page": 4,
+      "topic": "Fixed X and editable Y",
+      "scope": "explained",
+      "review": "Easy mode, Offset and the separate X and Y columns are explained and illustrated in the same editor."
+    },
+    {
+      "seconds": 166,
+      "section": "ramp",
+      "page": 5,
+      "topic": "Straight reference",
+      "scope": "explained",
+      "review": "All four changes, the untouched center and the five pairs are visible. A separate unassigned example on page 6 identifies the missing joystick button."
+    },
+    {
+      "seconds": 217,
+      "section": "input",
+      "page": 7,
+      "topic": "Response example and its limits",
+      "scope": "explained",
+      "review": "Page 7 describes the presenter’s assumption about idle. The simulator check uses only a numerical graph. The browser includes an optional edited overlay."
+    },
+    {
+      "seconds": 240,
+      "section": "quarter",
+      "page": 8,
+      "topic": "Quarter and half travel",
+      "scope": "explained",
+      "review": "Pages 8–9 separate the high, low and unchanged cases. Each simulated change has before and after captures."
+    },
+    {
+      "seconds": 266,
+      "section": "upper",
+      "page": 9,
+      "topic": "Alignment and three quarters",
+      "scope": "explained",
+      "review": "At 4:35 the presenter discusses three quarters. At 4:43 and 4:47 row 4 is selected at X +50%, Y +42.3%. Page 9 labels the separate X20RS example."
+    },
+    {
+      "seconds": 287,
+      "section": "smooth",
+      "page": 10,
+      "topic": "Exaggerated bend and Smooth",
+      "scope": "explained",
+      "review": "Page 10 shows Smooth off and on at X = −36% and both complete tables. The cursor changes from −47.7% to −49.6% while all five node heights stay fixed."
+    },
+    {
+      "seconds": 329,
+      "section": "spacing",
+      "page": 11,
+      "topic": "Point count and interpolation",
+      "scope": "explained",
+      "review": "Pages 11–12 show the menu, the new spacing and all ten displayed X/Y pairs in the X20RS exercise. Page 12 flags the unspecified interpolation formula."
+    },
+    {
+      "seconds": 345,
+      "section": "reference",
+      "page": 13,
+      "topic": "Reference source",
+      "scope": "explained",
+      "review": "Page 13 illustrates the reference input with a virtual pot in Suite. The mix input is checked separately on page 17."
+    },
+    {
+      "seconds": 374,
+      "section": "controls",
+      "page": 14,
+      "topic": "Magnet and focus",
+      "scope": "explained",
+      "review": "Pages 14 and 18 show a stale highlight and a successful repeat after tapping the graph. The white cursor can still miss the selected X."
+    },
+    {
+      "seconds": 399,
+      "section": "encoder",
+      "page": 15,
+      "topic": "Enter, adjust, confirm, move on",
+      "scope": "explained",
+      "review": "Page 15 shows entry, the one-step test, confirmation and reversal. The follow-up on page 18 shows the next selection after closing the numeric editor."
+    },
+    {
+      "seconds": 428,
+      "section": "checks",
+      "page": 19,
+      "topic": "Sound and RPM",
+      "scope": "explained",
+      "review": "Sound and RPM are discussed as possible clues. None of the display checks measure physical response. Page 19 flags the unmeasured relationship between curve output and RPM."
+    },
+    {
+      "seconds": 443,
+      "section": "return",
+      "page": 17,
+      "topic": "Five first and return to five",
+      "scope": "explained",
+      "review": "The first round trip ends with Smooth on. Page 17 compares every row. The repeat on page 18 is a separate check of the magnet on that resampled curve."
+    },
+    {
+      "seconds": 456,
+      "section": "sources",
+      "page": 20,
+      "topic": "Questions and sign-off",
+      "scope": "closing",
+      "review": "The closing invitation is summarized without personal contact details."
+    }
+  ],
+  "sections": [
+    "start",
+    "model",
+    "editor",
+    "baseline",
+    "ramp",
+    "link",
+    "input",
+    "quarter",
+    "upper",
+    "smooth",
+    "spacing",
+    "samples",
+    "reference",
+    "controls",
+    "encoder",
+    "hold",
+    "return",
+    "follow",
+    "checks",
+    "sources"
+  ],
+  "review_notes": [
+    {
+      "page": 12,
+      "section": "samples",
+      "anchor": "interpolation-method",
+      "label": "Unverified",
+      "topic": "Interpolation method",
+      "video_seconds": [
+        330,
+        338
+      ],
+      "detail": "The video describes interpolation when the point count changes. The X20RS table shows the resulting values. The cited manual does not specify the formula, and these readings alone cannot identify the algorithm."
+    },
+    {
+      "page": 19,
+      "section": "checks",
+      "anchor": "engine-response",
+      "label": "Unverified",
+      "topic": "Curve output and engine speed",
+      "video_seconds": [
+        428
+      ],
+      "detail": "A command of Y = 0% is halfway along the signed scale. It does not establish half of maximum RPM or thrust. Linkage and carburetor response vary. Neither the lesson nor our simulator check provides a measured conversion from curve output to engine speed."
+    }
+  ]
+}

@@ -1,0 +1,748 @@
+{
+  "title": "Five timers in ETHOS",
+  "language": "en",
+  "video": {
+    "title": "The Timer - FrSky EthOS Instructional Series",
+    "id": "j5_wix9xw4I",
+    "url": "https://www.youtube.com/watch?v=j5_wix9xw4I",
+    "publisher": "FrSky RC",
+    "date": "2026-03-18",
+    "cue_count": 215,
+    "last_caption_s": 1679,
+    "duration_s": 1873,
+    "review": "All available English text, sampled pictures, no independent narration check",
+    "frame_notes": {
+      "633": "Timer 2 selected on Home.",
+      "642": "Timer edit open.",
+      "697": "Throttle Timer, Down, start 05:00, value 04:58, Throttle active, Default stop.",
+      "704": "Same event and blank proportional source, value 04:54.",
+      "1328": "A = X, SH, 100%, delay 0.1 s",
+      "1390": "Reset is LAP TRIGGER.",
+      "1475": "Log widget and live lap widget.",
+      "1617": "Switch Options includes Invert and Edge.",
+      "1621": "Options includes Edge",
+      "1655": "Basic Down and Flight Time have moved off reset.",
+      "1679": "Closing view of the three timers.",
+      "1693": "Black sample",
+      "1737": "Black sample",
+      "1850": "Black sample"
+    },
+    "chapter_starts_seconds": [
+      0,
+      26,
+      223,
+      361,
+      427,
+      619,
+      722,
+      784,
+      998,
+      1532,
+      1668
+    ]
+  },
+  "manuals": {
+    "model-setup/timers": {
+      "modified": "Tue, 29 Dec 2026 10:17:29 GMT",
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/timers/",
+      "sha256": "a4d7e941afd79ccc8024bea97ed072e26efa3a54e8304599443f25b80018afc1",
+      "anchors": [
+        "https://ethos-doc.frsky-rc.com/model-setup/timers/#timers",
+        "https://ethos-doc.frsky-rc.com/model-setup/timers/#name",
+        "https://ethos-doc.frsky-rc.com/model-setup/timers/#reset",
+        "https://ethos-doc.frsky-rc.com/model-setup/timers/#start-value",
+        "https://ethos-doc.frsky-rc.com/model-setup/timers/#start-condition",
+        "https://ethos-doc.frsky-rc.com/model-setup/timers/#stop-condition",
+        "https://ethos-doc.frsky-rc.com/model-setup/timers/#voice",
+        "https://ethos-doc.frsky-rc.com/model-setup/timers/#audio-actions",
+        "https://ethos-doc.frsky-rc.com/model-setup/timers/#start",
+        "https://ethos-doc.frsky-rc.com/model-setup/timers/#step",
+        "https://ethos-doc.frsky-rc.com/model-setup/timers/#haptic",
+        "https://ethos-doc.frsky-rc.com/model-setup/timers/#proportional-timing-source",
+        "https://ethos-doc.frsky-rc.com/model-setup/timers/#count-up-timer",
+        "https://ethos-doc.frsky-rc.com/model-setup/timers/#alarm-value",
+        "https://ethos-doc.frsky-rc.com/model-setup/timers/#persistent",
+        "https://ethos-doc.frsky-rc.com/model-setup/timers/#reset_1"
+      ]
+    },
+    "model-setup/logic-switches": {
+      "modified": "Tue, 29 Dec 2026 10:17:33 GMT",
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/",
+      "sha256": "a937c0792b411578e7a3fe0f8fcf67454a363196c313065538babc3110cfe77b",
+      "anchors": [
+        "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#a-x_1",
+        "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#delay-before-active",
+        "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#edge"
+      ]
+    },
+    "model-setup/special-functions": {
+      "modified": "Tue, 29 Dec 2026 10:17:13 GMT",
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/special-functions/",
+      "sha256": "9c1944b817e0067896c563ea3b983081a3a27956caf950060c9e5f1c910a704a",
+      "anchors": [
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#active-condition",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#action-reset",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#reset",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#global",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#repeat",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#action-play-audio",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#sequence",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#play-value"
+      ]
+    },
+    "configure-screens/standard-widgets": {
+      "modified": "Tue, 29 Dec 2026 10:17:30 GMT",
+      "url": "https://ethos-doc.frsky-rc.com/configure-screens/standard-widgets/",
+      "sha256": "81b9bb39d1059bbeb0868a4310a1c08754a3f9726b1bf431b6e02713b2a00afc",
+      "anchors": [
+        "https://ethos-doc.frsky-rc.com/configure-screens/standard-widgets/#timer-logs",
+        "https://ethos-doc.frsky-rc.com/configure-screens/standard-widgets/#value"
+      ]
+    },
+    "user-interface-and-navigation/editing-controls": {
+      "modified": "Tue, 29 Dec 2026 10:17:13 GMT",
+      "url": "https://ethos-doc.frsky-rc.com/user-interface-and-navigation/editing-controls/",
+      "sha256": "46d6b142f71c2ee31cf940552e774703af1ba6690f4a27a520d8967063749946",
+      "anchors": [
+        "https://ethos-doc.frsky-rc.com/user-interface-and-navigation/editing-controls/#edge"
+      ]
+    }
+  },
+  "simulator": {
+    "product": "FrSky Suite 2.0.2",
+    "radio": "X20RS",
+    "release": "ETHOS 26.2.2 EU",
+    "profile": "Isolated New model practice copy",
+    "capture": "Native display PNG via Suite screenshot, unmodified",
+    "limits": "Menu and display checks only. The throttle event, Edge pulse and speech timing are outside the simulator results. No hardware."
+  },
+  "frames": {
+    "assets/x20rs-49.png": {
+      "sha256": "ee5c2c312bbb5a5363aae8e3dc6b7c844c5dabfb827b13de6d874379002876f9",
+      "captured_utc": "2026-12-31T03:42:33.489287+00:00"
+    },
+    "assets/x20rs-50.png": {
+      "sha256": "d177fe4174da0fb6729f3ee03ec418f1b1b0451eb75ddda75b672a799e6b0bdc",
+      "captured_utc": "2026-12-31T03:42:37.196165+00:00"
+    },
+    "assets/x20rs-02.png": {
+      "sha256": "691c664d4b61688c86ba2a7a2bca0b59ccd8607554ddc0b37479e6d99c789be1",
+      "captured_utc": "2026-12-31T03:34:46.360810+00:00"
+    },
+    "assets/x20rs-03.png": {
+      "sha256": "a8fe9f01ef44081e8c4b9ec68ea0d40acfe596f7941d2c1c209ddda8d7ce79c0",
+      "captured_utc": "2026-12-31T03:36:35.596159+00:00"
+    },
+    "assets/x20rs-23.png": {
+      "sha256": "69acbc28de449b1a44a9677c5e5955cd03ffd32f2a78b15df411be949b99f330",
+      "captured_utc": "2026-12-31T03:39:16.787062+00:00"
+    },
+    "assets/x20rs-24.png": {
+      "sha256": "a7be1a70b1abc6fcc6034eeee8e3a36578a3b36e980769967e5272ea3a3fd7d2",
+      "captured_utc": "2026-12-31T03:39:21.441068+00:00"
+    },
+    "assets/x20rs-25.png": {
+      "sha256": "9bf962660e948b8ca7c70b444782a25c56c1b032b35f0477568e45a2a2c03a3d",
+      "captured_utc": "2026-12-31T03:39:25.190038+00:00"
+    },
+    "assets/x20rs-26.png": {
+      "sha256": "141fe0f4be4168bb186ec2e1506def3121155f76c46a6c5565e89aa7eba7aa3d",
+      "captured_utc": "2026-12-31T03:39:29.586380+00:00"
+    },
+    "assets/x20rs-05.png": {
+      "sha256": "d6c4a32c1b9d450a2891ddce35cd5cee25cef65ba6b30279b048c98adeefb65e",
+      "captured_utc": "2026-12-31T03:36:59.478386+00:00"
+    },
+    "assets/x20rs-06.png": {
+      "sha256": "7a1d91721338bdf0f65a4223ad052121f93af86da197f1bcd724bf0364517d2b",
+      "captured_utc": "2026-12-31T03:37:02.875391+00:00"
+    },
+    "assets/x20rs-08.png": {
+      "sha256": "497aabc91781cb1e18318b8a5160f157219d8fc700ac76618322bc8507e3fae2",
+      "captured_utc": "2026-12-31T03:37:12.981914+00:00"
+    },
+    "assets/x20rs-10.png": {
+      "sha256": "2a7f210be536b9dc3382f52dfaa00cb6b4aae5e559b1ad3b4a2b6d462d073da7",
+      "captured_utc": "2026-12-31T03:37:18.108958+00:00"
+    },
+    "assets/x20rs-11.png": {
+      "sha256": "5607f15879539a577225ffb20a4938760cf07c037f0a34a30b558825155a963e",
+      "captured_utc": "2026-12-31T03:37:31.205833+00:00"
+    },
+    "assets/x20rs-12.png": {
+      "sha256": "30690a6e36b267a34ade55ed6d5f974d71f3ada340f02c921c191db7e8b7e87e",
+      "captured_utc": "2026-12-31T03:37:55.268667+00:00"
+    },
+    "assets/x20rs-13.png": {
+      "sha256": "1cde35e2a6b6793f1a9dd65ab0ec2c43121f0df666e32bb07d14b9e5c050a95c",
+      "captured_utc": "2026-12-31T03:38:14.855748+00:00"
+    },
+    "assets/x20rs-14.png": {
+      "sha256": "1a3e5e14450759fb037feeccdbcb971afd8aba812c6cfa2484b164dd49e5ee8c",
+      "captured_utc": "2026-12-31T03:38:18.821653+00:00"
+    },
+    "assets/x20rs-15.png": {
+      "sha256": "7cde1867f2690136fdcaa80c61a50b7a91a42d3a27e2207f8d8d5ce29fc965e4",
+      "captured_utc": "2026-12-31T03:38:20.095128+00:00"
+    },
+    "assets/x20rs-19.png": {
+      "sha256": "fe1b3b7a9536f05cee94b657c1b3ed2036593faa476a4e14931d5d33322a37c1",
+      "captured_utc": "2026-12-31T03:38:42.639564+00:00"
+    },
+    "assets/x20rs-16.png": {
+      "sha256": "3dce507f5f64622f622240ed6f4b5cb7bc28bc7559e30dc3673027024dca7855",
+      "captured_utc": "2026-12-31T03:38:27.826654+00:00"
+    },
+    "assets/x20rs-17.png": {
+      "sha256": "2f142ef4f88d0e163a46356dc7d499f73abf201e4a3ad63074e3363f57c99f84",
+      "captured_utc": "2026-12-31T03:38:31.283597+00:00"
+    },
+    "assets/x20rs-21.png": {
+      "sha256": "27ce2e39181bfa08c9bca3e7b08f267af479185642ce8e3a5822457b68f7a500",
+      "captured_utc": "2026-12-31T03:39:01.024777+00:00"
+    },
+    "assets/x20rs-22.png": {
+      "sha256": "1fd51ce3792100d9e305747340a0a6880cad13c9df836333b7b96819cb81fe3b",
+      "captured_utc": "2026-12-31T03:39:08.342605+00:00"
+    },
+    "assets/x20rs-40.png": {
+      "sha256": "6eb03b31191b766182287a0bf65088e4ea89dd4529bb076b7d73cb00fdfdf22c",
+      "captured_utc": "2026-12-31T03:41:43.312877+00:00"
+    },
+    "assets/x20rs-46.png": {
+      "sha256": "fe30fe16984b00e6800f8296d8ef74fc08cb3bad9c190e3288e8427657012d2d",
+      "captured_utc": "2026-12-31T03:42:16.478231+00:00"
+    },
+    "assets/x20rs-38.png": {
+      "sha256": "b9d9210577fede6cd4c3dd97000fbb92eb047a18a37092ebaa9d8a9530024d8f",
+      "captured_utc": "2026-12-31T03:41:38.559643+00:00"
+    },
+    "assets/x20rs-43.png": {
+      "sha256": "c8897874be6830fe641d99dbaea74074859d8736082c9627b975e868c1596c77",
+      "captured_utc": "2026-12-31T03:42:03.600235+00:00"
+    },
+    "assets/x20rs-44.png": {
+      "sha256": "0c45c30399037f02751a192abe8a11d4069ef2d23f7f21e5f4b542e29a0d89c0",
+      "captured_utc": "2026-12-31T03:42:07.303082+00:00"
+    },
+    "assets/x20rs-29.png": {
+      "sha256": "931ca8f2c5011ec46f49e3a84bb9074283800be986911bde68b7413a3559f5c2",
+      "captured_utc": "2026-12-31T03:39:49.333358+00:00"
+    },
+    "assets/x20rs-31.png": {
+      "sha256": "999e78b05a5c0f5fb8c21c64b04879859391b19a1aa1f56b0638898c7e88609c",
+      "captured_utc": "2026-12-31T03:40:12.891110+00:00"
+    },
+    "assets/x20rs-37.png": {
+      "sha256": "38dd25f3dbc60696e349acc481db63996e931c7e45896cb6669d04dc4503021e",
+      "captured_utc": "2026-12-31T03:41:32.430551+00:00"
+    },
+    "assets/x20rs-52.png": {
+      "sha256": "e87e8e74efc727a0bffdb8f2eef92e1a482b115bdbb4f751e72e5a43cf9ef5d5",
+      "captured_utc": "2026-12-31T03:43:01.532816+00:00"
+    },
+    "assets/x20rs-54.png": {
+      "sha256": "c19d6d64d8d87c829f3964d92caa95b598325b8fb877bd11dd3fa5f1dd875198",
+      "captured_utc": "2026-12-31T03:43:18.771948+00:00"
+    },
+    "assets/x20rs-55.png": {
+      "sha256": "d19bf47316f94430dfd9eb032f1a0f784d693436a3b05c6898acfa0a2cd455e1",
+      "captured_utc": "2026-12-31T03:43:19.537134+00:00"
+    },
+    "assets/x20rs-27.png": {
+      "sha256": "b60b2308f47f97e46c6b844ef097d1f10015c93f3dfab1699fc5b691d87cadd7",
+      "captured_utc": "2026-12-31T03:39:37.708223+00:00"
+    },
+    "assets/x20rs-28.png": {
+      "sha256": "f7a08e8f00798a74c412774fde8d117f9d52e2e5dd095eebca81ba564d68bd36",
+      "captured_utc": "2026-12-31T03:39:38.424654+00:00"
+    },
+    "assets/x20rs-07.png": {
+      "sha256": "e8d155133828701bd78e471d983bcfeb35c96d94173bcbc5e6092e0dd8bb9025",
+      "captured_utc": "2026-12-31T03:37:06.794631+00:00"
+    },
+    "assets/x20rs-45.png": {
+      "sha256": "1d89bbc97799cce0b2ed0f3e7345f4b4adbdb49a1259b79d9aec0ea0e4d548c6",
+      "captured_utc": "2026-12-31T03:42:15.680676+00:00"
+    }
+  },
+  "sections": [
+    {
+      "page": 1,
+      "anchor": "start",
+      "title": "Five timers in ETHOS",
+      "video_seconds": [
+        0,
+        26,
+        50,
+        74,
+        91,
+        149
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/timers/#timers",
+        "https://ethos-doc.frsky-rc.com/configure-screens/standard-widgets/#timer-logs"
+      ],
+      "figures": [
+        "assets/x20rs-49.png",
+        "assets/x20rs-50.png"
+      ]
+    },
+    {
+      "page": 2,
+      "anchor": "prepare",
+      "title": "Find the timer editor",
+      "video_seconds": [
+        199,
+        222,
+        365,
+        626
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/timers/#timers",
+        "https://ethos-doc.frsky-rc.com/model-setup/timers/#name"
+      ],
+      "figures": [
+        "assets/x20rs-02.png",
+        "assets/x20rs-03.png"
+      ]
+    },
+    {
+      "page": 3,
+      "anchor": "reset",
+      "title": "Make one reset for all timers",
+      "video_seconds": [
+        230,
+        277,
+        285
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#active-condition",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#action-reset",
+        "https://ethos-doc.frsky-rc.com/model-setup/timers/#reset"
+      ],
+      "figures": [
+        "assets/x20rs-23.png",
+        "assets/x20rs-24.png"
+      ]
+    },
+    {
+      "page": 4,
+      "anchor": "scope",
+      "title": "Choose the target and scope",
+      "video_seconds": [
+        285,
+        303,
+        318,
+        346
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#reset",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#global"
+      ],
+      "figures": [
+        "assets/x20rs-25.png",
+        "assets/x20rs-26.png"
+      ]
+    },
+    {
+      "page": 5,
+      "anchor": "down",
+      "title": "Set a five-minute countdown",
+      "video_seconds": [
+        29,
+        365,
+        392,
+        408
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/timers/#start-value",
+        "https://ethos-doc.frsky-rc.com/model-setup/timers/#start-condition",
+        "https://ethos-doc.frsky-rc.com/model-setup/timers/#stop-condition"
+      ],
+      "figures": [
+        "assets/x20rs-05.png",
+        "assets/x20rs-06.png"
+      ]
+    },
+    {
+      "page": 6,
+      "anchor": "audio",
+      "title": "Pick the type of reminder",
+      "video_seconds": [
+        428,
+        438,
+        476,
+        498
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/timers/#voice",
+        "https://ethos-doc.frsky-rc.com/model-setup/timers/#audio-actions",
+        "https://ethos-doc.frsky-rc.com/model-setup/timers/#start"
+      ],
+      "figures": [
+        "assets/x20rs-08.png",
+        "assets/x20rs-10.png"
+      ]
+    },
+    {
+      "page": 7,
+      "anchor": "schedule",
+      "title": "Build the three-stage countdown",
+      "video_seconds": [
+        476,
+        512,
+        530,
+        546,
+        562,
+        599
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/timers/#step",
+        "https://ethos-doc.frsky-rc.com/model-setup/timers/#haptic"
+      ],
+      "figures": [
+        "assets/x20rs-11.png",
+        "assets/x20rs-12.png"
+      ]
+    },
+    {
+      "page": 8,
+      "anchor": "throttle",
+      "title": "Start from a throttle event",
+      "video_seconds": [
+        50,
+        619,
+        633,
+        642,
+        672,
+        697,
+        704
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/timers/#start-condition",
+        "https://ethos-doc.frsky-rc.com/model-setup/timers/#stop-condition",
+        "https://ethos-doc.frsky-rc.com/model-setup/timers/#proportional-timing-source"
+      ],
+      "figures": [
+        "assets/x20rs-13.png",
+        "assets/x20rs-14.png"
+      ]
+    },
+    {
+      "page": 9,
+      "anchor": "up",
+      "title": "Count the time you use",
+      "video_seconds": [
+        74,
+        728,
+        749
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/timers/#count-up-timer",
+        "https://ethos-doc.frsky-rc.com/model-setup/timers/#alarm-value",
+        "https://ethos-doc.frsky-rc.com/model-setup/timers/#persistent"
+      ],
+      "figures": [
+        "assets/x20rs-15.png",
+        "assets/x20rs-19.png"
+      ]
+    },
+    {
+      "page": 10,
+      "anchor": "proportional",
+      "title": "Let the source change the rate",
+      "video_seconds": [
+        91,
+        790,
+        833,
+        857,
+        867
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/timers/#proportional-timing-source",
+        "https://ethos-doc.frsky-rc.com/model-setup/timers/#start-condition"
+      ],
+      "figures": [
+        "assets/x20rs-16.png",
+        "assets/x20rs-17.png"
+      ]
+    },
+    {
+      "page": 11,
+      "anchor": "comparison",
+      "title": "Compare two rates with one switch",
+      "video_seconds": [
+        126,
+        943,
+        956,
+        984
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/timers/#proportional-timing-source",
+        "https://ethos-doc.frsky-rc.com/model-setup/timers/#step"
+      ],
+      "figures": [
+        "assets/x20rs-21.png",
+        "assets/x20rs-22.png"
+      ]
+    },
+    {
+      "page": 12,
+      "anchor": "display",
+      "title": "Put a fourth timer on screen",
+      "video_seconds": [
+        599,
+        626,
+        889,
+        924,
+        943
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/configure-screens/standard-widgets/#value",
+        "https://ethos-doc.frsky-rc.com/model-setup/timers/#timers"
+      ],
+      "figures": [
+        "assets/x20rs-40.png",
+        "assets/x20rs-46.png"
+      ]
+    },
+    {
+      "page": 13,
+      "anchor": "lap",
+      "title": "Give one timer its own reset",
+      "video_seconds": [
+        149,
+        1000,
+        1057,
+        1095,
+        1175
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/timers/#reset_1",
+        "https://ethos-doc.frsky-rc.com/configure-screens/standard-widgets/#timer-logs"
+      ],
+      "figures": [
+        "assets/x20rs-38.png",
+        "assets/x20rs-43.png"
+      ]
+    },
+    {
+      "page": 14,
+      "anchor": "logs",
+      "title": "Read the last lap and the live lap",
+      "video_seconds": [
+        1095,
+        1131,
+        1169,
+        1190,
+        1216,
+        1224,
+        1251,
+        1506
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/configure-screens/standard-widgets/#timer-logs",
+        "https://ethos-doc.frsky-rc.com/configure-screens/standard-widgets/#value"
+      ],
+      "figures": [
+        "assets/x20rs-44.png",
+        "assets/x20rs-50.png"
+      ]
+    },
+    {
+      "page": 15,
+      "anchor": "delay",
+      "title": "Delay the reset by one tenth",
+      "video_seconds": [
+        1259,
+        1283,
+        1291,
+        1328,
+        1337
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#a-x_1",
+        "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#delay-before-active"
+      ],
+      "figures": [
+        "assets/x20rs-29.png",
+        "assets/x20rs-31.png"
+      ]
+    },
+    {
+      "page": 16,
+      "anchor": "route",
+      "title": "Separate the press from the reset",
+      "video_seconds": [
+        1365,
+        1390,
+        1400,
+        1440
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/timers/#reset",
+        "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#delay-before-active",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#repeat"
+      ],
+      "figures": [
+        "assets/x20rs-37.png",
+        "assets/x20rs-52.png"
+      ]
+    },
+    {
+      "page": 17,
+      "anchor": "speak",
+      "title": "Read the lap value once",
+      "video_seconds": [
+        1400,
+        1440,
+        1453,
+        1475,
+        1484
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#action-play-audio",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#sequence",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#play-value"
+      ],
+      "figures": [
+        "assets/x20rs-54.png",
+        "assets/x20rs-55.png"
+      ]
+    },
+    {
+      "page": 18,
+      "anchor": "edge",
+      "title": "Make a held switch reset once",
+      "video_seconds": [
+        1537,
+        1566,
+        1581,
+        1601,
+        1621,
+        1645,
+        1655
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/user-interface-and-navigation/editing-controls/#edge",
+        "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#edge",
+        "https://ethos-doc.frsky-rc.com/model-setup/timers/#reset"
+      ],
+      "figures": [
+        "assets/x20rs-27.png",
+        "assets/x20rs-28.png"
+      ]
+    },
+    {
+      "page": 19,
+      "anchor": "checks",
+      "title": "Trace a timer that looks wrong",
+      "video_seconds": [
+        610,
+        1175,
+        1506,
+        1655
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/timers/#persistent",
+        "https://ethos-doc.frsky-rc.com/model-setup/timers/#stop-condition",
+        "https://ethos-doc.frsky-rc.com/configure-screens/standard-widgets/#timer-logs"
+      ],
+      "figures": [
+        "assets/x20rs-07.png",
+        "assets/x20rs-45.png"
+      ]
+    },
+    {
+      "page": 20,
+      "anchor": "sources",
+      "title": "Follow the original lesson",
+      "video_seconds": [
+        0,
+        26,
+        223,
+        361,
+        427,
+        619,
+        722,
+        784,
+        998,
+        1532,
+        1668,
+        1328,
+        1621,
+        1679
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/timers/#timers",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#reset",
+        "https://ethos-doc.frsky-rc.com/configure-screens/standard-widgets/#timer-logs",
+        "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#a-x_1",
+        "https://ethos-doc.frsky-rc.com/user-interface-and-navigation/editing-controls/#edge"
+      ],
+      "figures": []
+    }
+  ],
+  "review_notes": [
+    {
+      "page": 8,
+      "section": "throttle",
+      "anchor": "throttle-event-check",
+      "label": "Unverified",
+      "topic": "Throttle active in a blank model",
+      "video_seconds": [
+        697,
+        704
+      ],
+      "detail": "The video shows Timer2 counting down. In our blank X20RS profile, Timer2 stayed at 05:00 even near full virtual stick travel. We confirmed the event selection. The reason the timer stayed at its starting value is unknown. Page 11 tests the rate with a separate switch."
+    },
+    {
+      "page": 14,
+      "section": "logs",
+      "anchor": "log-capacity",
+      "label": "Unverified",
+      "topic": "Timer Logs capacity",
+      "video_seconds": [
+        1190,
+        1216,
+        1224
+      ],
+      "detail": "The presenter mentions about 12 visible entries in a small widget and up to 60 in a larger view. These counts describe screen layouts. The cited manual gives no maximum number of stored laps."
+    },
+    {
+      "page": 17,
+      "section": "speak",
+      "anchor": "speech-timing",
+      "label": "Unverified",
+      "topic": "Spoken and logged lap times",
+      "video_seconds": [
+        1475
+      ],
+      "detail": "At 24:35 the presenter reports hearing six seconds for a lap logged as seven. He suggests rounding. The cause is unknown. The X20RS check covered the routing fields only. We did not measure when the voice request samples Timer5 relative to the delayed reset."
+    },
+    {
+      "page": 18,
+      "section": "edge",
+      "anchor": "edge-pulse",
+      "label": "Unverified",
+      "topic": "Edge reset in the X20RS simulator",
+      "video_seconds": [
+        1621,
+        1655
+      ],
+      "detail": "The manual describes a one-time action on a transition, and the video shows the timers running again. Figures 18A and 18B cover plain SD↓ only. We did not reproduce the Edge pulse or measure its duration in Suite. The separate Logic switches → Edge function has its own timing settings."
+    },
+    {
+      "page": 20,
+      "section": "sources",
+      "anchor": "timer-end",
+      "label": "Review limit",
+      "topic": "After the last caption",
+      "video_seconds": [
+        1679
+      ],
+      "detail": "The final caption starts at 27:59. The player runs to 31:13. Samples at 28:13, 28:57 and 30:50 showed black frames. We did not check the full interval for additional content."
+    }
+  ]
+}
