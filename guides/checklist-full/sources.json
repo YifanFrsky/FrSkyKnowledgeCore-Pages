@@ -1,0 +1,518 @@
+{
+  "title": "Checklist Warning - FrSky EthOS Instructional Series",
+  "video": "https://www.youtube.com/watch?v=Oc86EeFHPAU",
+  "chapters": [
+    [
+      0,
+      "Understanding the checklist",
+      20
+    ],
+    [
+      145,
+      "Configuring basic settings",
+      9
+    ],
+    [
+      216,
+      "Setting up switch positions",
+      10
+    ],
+    [
+      306,
+      "Function switch management",
+      7
+    ],
+    [
+      362,
+      "Pots, sliders and conclusion",
+      21
+    ]
+  ],
+  "frames": {
+    "268": "Prior review, switch replacement Yes and No prompt",
+    "452": "X20 Pro Pot1 ~ -62%, Pot2 No check, Pot3 > 95%, Slider left No check, Slider right > 95%"
+  },
+  "player_end": "08:54",
+  "manuals": {
+    "https://ethos-doc.frsky-rc.com/model-setup/checklist/": {
+      "modified": "Tue, 29 Dec 2026 10:17:33 GMT",
+      "sha256": "26490804147050329ce02590381e44d8c7532dab7dd434e93250614d77dc7342"
+    }
+  },
+  "simulator": "X20RS EU 26.2.2, isolated in-memory practice model. No physical verification.",
+  "pages": [
+    {
+      "page": 1,
+      "chapter": "Understanding the checklist",
+      "chapter_start": 0,
+      "topic": "Read a checklist warning",
+      "start": 0,
+      "end_exclusive": 72,
+      "additional_video_points": [
+        20,
+        41
+      ],
+      "video": "https://www.youtube.com/watch?v=Oc86EeFHPAU&t=0s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/checklist/#checklist"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-01A.png",
+          "sha256": "28c2554577f2a5c6fb78d1e52a8baa2a9facb39be0b95fe192828dc1c7a7de98",
+          "observation": "The practice model reports “Throttle is not idle.” The red mark points down."
+        },
+        {
+          "file": "assets/x20rs-01B.png",
+          "sha256": "48683db62e3374716460c50ced95c2ea51a01ea2ea442c8c7ebbcf3571e65e95",
+          "observation": "The model name appears at the top left of the home screen."
+        }
+      ],
+      "scope": "Unverified - This startup screen came from an isolated X20RS EU simulator. No RF behavior or spoken alerts were tested.",
+      "lesson": [
+        "When ETHOS opens a model, a warning can tell you which controls differ from that model’s expected starting positions.",
+        "Start with the model name",
+        "Keep the aircraft unpowered. Read the model name and each warning before moving anything. In the video, lowering the throttle clears that item. The remaining switch and failsafe messages need separate attention.",
+        "ETHOS can run these checks at power-up and on model selection. OK or RTN can skip checks. Dismissing the dialog leaves the cause unresolved. Treat the radio as capable of transmitting."
+      ]
+    },
+    {
+      "page": 2,
+      "chapter": "Understanding the checklist",
+      "chapter_start": 0,
+      "topic": "Find the model’s checklist",
+      "start": 72,
+      "end_exclusive": 145,
+      "additional_video_points": [
+        88,
+        125
+      ],
+      "video": "https://www.youtube.com/watch?v=Oc86EeFHPAU&t=72s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/checklist/#checklist",
+        "https://ethos-doc.frsky-rc.com/model-setup/checklist/#switches-check"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-02A.png",
+          "sha256": "df01c5c31d2e2771892c68b49134ef582554981f4586366316c495514cb26e73",
+          "observation": "The aircraft icon opens Model. Check Model select if the name is unfamiliar."
+        },
+        {
+          "file": "assets/x20rs-02B.png",
+          "sha256": "7a69faf6bb175eacf789ec8724aeeae71e61423656af5ce13fce25bb2c33ea66",
+          "observation": "Swipe to the second Model page and open Checklist."
+        }
+      ],
+      "scope": "The menu path is demonstrated at 02:31. The positioning examples belong to the presenter’s model.",
+      "lesson": [
+        "A position that suits one model can be wrong for another. Write down the intended starting state for each assigned control.",
+        "Decide what needs a reminder",
+        "The presenter checks a gain knob, a third pot and the right slider. He also returns SA through SD to the requested positions. The radio diagram helps locate each control. Follow the actual assignment on your model.",
+        "For practice, use an isolated model with no connected equipment. If a warning surprises you, first verify the model and control labels. Avoid recording a new set of positions just to silence a warning."
+      ]
+    },
+    {
+      "page": 3,
+      "chapter": "Configuring basic settings",
+      "chapter_start": 145,
+      "topic": "Read the throttle comparison",
+      "start": 145,
+      "end_exclusive": 192,
+      "additional_video_points": [
+        151,
+        168
+      ],
+      "video": "https://www.youtube.com/watch?v=Oc86EeFHPAU&t=145s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/checklist/#throttle-check"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-03A.png",
+          "sha256": "8c5f90200e1875bc489e42b8a2ca8e243dbbbe011c879d2da658842768f33362",
+          "observation": "The practice model requires Throttle below −95%. Failsafe is on."
+        },
+        {
+          "file": "assets/x20rs-03B.png",
+          "sha256": "86fd977474f6dcf01396eae0776182ef8f73864b9b00c842ffcbdc790ff72f57",
+          "observation": "Tap the operator to see No check, less than, approximately equal and greater than."
+        }
+      ],
+      "scope": "Keep the idle check appropriate to the model. The comparison is a warning criterion and cannot establish safe motor behavior.",
+      "lesson": [
+        "The Throttle row has two parts. The first field chooses a comparison. The second gives the percentage to compare against.",
+        "Read the row as a sentence",
+        "With < −95%, a reading of −100% is below the threshold. A centered reading of 0% fails this comparison. Exactly −95% is not less than −95%. Use the displayed sign as well as the number.",
+        "The video mentions a zero reference for another setup. A near-center check uses an appropriate comparison such as ~. Simply changing the number to zero while retaining < would accept negative readings."
+      ]
+    },
+    {
+      "page": 4,
+      "chapter": "Configuring basic settings",
+      "chapter_start": 145,
+      "topic": "Keep the failsafe reminder on",
+      "start": 192,
+      "end_exclusive": 216,
+      "additional_video_points": [
+        197
+      ],
+      "video": "https://www.youtube.com/watch?v=Oc86EeFHPAU&t=192s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/checklist/#failsafe-check",
+        "https://ethos-doc.frsky-rc.com/model-setup/checklist/#checklist"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-04A.png",
+          "sha256": "f1707d54c5f8dac4efa6a82eb1b258cdfe54396fc0b9db32ee96a9591d18857d",
+          "observation": "The highlighted number edits the throttle threshold only."
+        },
+        {
+          "file": "assets/x20rs-04B.png",
+          "sha256": "a64b383d4657b0ae380276b3a6f51e9e484985bf5a7fd45990d7e1ecbaf8f397",
+          "observation": "Failsafe stays on when the Switches section opens."
+        }
+      ],
+      "scope": "Unverified - No receiver was connected. Receiver configuration and signal-loss behavior were outside this UI check.",
+      "lesson": [
+        "The Failsafe row warns when the selected model lacks a failsafe setting. The manual recommends leaving this check enabled.",
+        "Resolve the underlying warning",
+        "If the warning says failsafe has never been set, verify the model and consult the instructions for the exact radio and receiver. Changing the checklist toggle only affects the reminder.",
+        "In the practice session we left Failsafe on. Expand Switches below it to inspect the next group. A missing warning alone cannot establish how a receiver will behave during a signal loss."
+      ]
+    },
+    {
+      "page": 5,
+      "chapter": "Setting up switch positions",
+      "chapter_start": 216,
+      "topic": "Choose switch positions",
+      "start": 216,
+      "end_exclusive": 279,
+      "additional_video_points": [
+        232,
+        268
+      ],
+      "video": "https://www.youtube.com/watch?v=Oc86EeFHPAU&t=216s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/checklist/#switches-check"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-05A.png",
+          "sha256": "2f871b12935cf83c87331a62ad8ade8bc9ddb6b0cb9959fbf78e2d85596add72",
+          "observation": "SA offers Up, Middle, Down and No check."
+        },
+        {
+          "file": "assets/x20rs-05B.png",
+          "sha256": "cf430e0e6e466a355e287299b66a1d2849dcba7709816c2bb9b4ed0af6a62434",
+          "observation": "Load all switch positions asks before replacing stored checks."
+        }
+      ],
+      "scope": "A switch position cannot confirm the physical position of anything on the aircraft.",
+      "lesson": [
+        "Expand Switches and inspect each expected position. The video starts with all switches up. Your model may need a mixture of positions.",
+        "Edit one row or capture a group",
+        "For one change, open the switch row and choose its expected position. For a group, first put every included switch in its intended position. Review the current checklist before pressing Load all switch positions.",
+        "Read the prompt. Choose No if the controls are not ready. Choose Yes only when you intend to replace the included checks. The video shows this prompt at 04:28."
+      ]
+    },
+    {
+      "page": 6,
+      "chapter": "Setting up switch positions",
+      "chapter_start": 216,
+      "topic": "What survives a bulk load?",
+      "start": 279,
+      "end_exclusive": 306,
+      "additional_video_points": [
+        290
+      ],
+      "video": "https://www.youtube.com/watch?v=Oc86EeFHPAU&t=279s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/checklist/#switches-check"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-06A.png",
+          "sha256": "23c714a041660613676ae747e321946d247245003dd5fda423a4e294df000d1f",
+          "observation": "Before loading, SA is No check and SB is Down."
+        },
+        {
+          "file": "assets/x20rs-06B.png",
+          "sha256": "ad6d7105f055315ff8ea96138a0a527a7fadea156ecb32d38f3581fda7429361",
+          "observation": "After confirmation, SA stays No check and SB changes to Up."
+        }
+      ],
+      "scope": "Observed in the same X20RS 26.2.2 session. The screenshot pair records the immediate result only.",
+      "lesson": [
+        "The presenter excludes SA after loading. We reversed that order in the simulator to check how an existing exclusion behaves.",
+        "Compare the two rows",
+        "The confirmation uses broad wording. The manual explicitly excludes rows marked No check. In this session the simulated SB input was up, so loading replaced its Down target. The SA exclusion survived.",
+        "To restore checking for an excluded switch, choose its intended position in the row. Review every included row after a bulk load, especially any control that was moved during setup."
+      ]
+    },
+    {
+      "page": 7,
+      "chapter": "Function switch management",
+      "chapter_start": 306,
+      "topic": "Inspect function switches separately",
+      "start": 306,
+      "end_exclusive": 339,
+      "additional_video_points": [
+        321
+      ],
+      "video": "https://www.youtube.com/watch?v=Oc86EeFHPAU&t=306s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/checklist/#function-switches-check"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-07A.png",
+          "sha256": "b6bd50dd10b2768d3891dd0faaeacf8e7cf59c4227218b7198575e0b7be38f2b",
+          "observation": "Load all function switch positions belongs to this group."
+        },
+        {
+          "file": "assets/x20rs-07B.png",
+          "sha256": "7b18e49e1ff0680c2f5517cbbf86f517ca51c74fe090b2c838981220e1a0a147",
+          "observation": "FS1 through FS6 currently show No check."
+        }
+      ],
+      "scope": "Unverified - These screens show the checklist rows. Button modes and return behavior were not physically tested.",
+      "lesson": [
+        "Scroll below the ordinary switches. Expand Function switches to see the individual FS entries and their own load command.",
+        "Consider how the buttons behave",
+        "The presenter’s momentary buttons return to off when released. Requiring a held button at every startup would make a poor reminder for that setup. Other arrangements can retain a selected state while in use.",
+        "The video also discusses six-position, paired three-position and individual two-position arrangements. Identify the configured mode before deciding which state to request."
+      ]
+    },
+    {
+      "page": 8,
+      "chapter": "Function switch management",
+      "chapter_start": 306,
+      "topic": "Choose a meaningful state",
+      "start": 339,
+      "end_exclusive": 362,
+      "additional_video_points": [
+        347
+      ],
+      "video": "https://www.youtube.com/watch?v=Oc86EeFHPAU&t=339s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/checklist/#function-switches-check",
+        "https://ethos-doc.frsky-rc.com/model-setup/checklist/#switches-check"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-08A.png",
+          "sha256": "4203fc298f74d85e5851dd8bdc02bb0b0a7649d7d9854c18cc01f2c3cdd772a5",
+          "observation": "FS1 offers No check, ON and OFF."
+        },
+        {
+          "file": "assets/x20rs-08B.png",
+          "sha256": "27fce4c4d9d9d73926d29c1da4e510278e2bcf1f15d6e142ea178997db27d271",
+          "observation": "The ordinary SH switch instead offers Up and Down alongside No check."
+        }
+      ],
+      "scope": "Unverified - Persistence across radio restarts and the function-switch bulk operation were not tested.",
+      "lesson": [
+        "If a function needs a specific starting state, open its row and inspect the available choices.",
+        "Match the menu to the control",
+        "The presenter gives an example of a maintained FS1 that should be on. For that example choose ON. For a momentary button with no required startup state, the presenter leaves the row at No check.",
+        "The manual says the group load skips excluded function switches. Verify the individual entries after capture. Do not assume every button restores a previous state at power-up."
+      ]
+    },
+    {
+      "page": 9,
+      "chapter": "Pots, sliders and conclusion",
+      "chapter_start": 362,
+      "topic": "Read the analog rows",
+      "start": 362,
+      "end_exclusive": 394,
+      "additional_video_points": [
+        373,
+        385
+      ],
+      "video": "https://www.youtube.com/watch?v=Oc86EeFHPAU&t=362s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/checklist/#pots-sliders-check"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-09A.png",
+          "sha256": "8fdfd9f9cd8a099481261c8e302f7e29ca510f1d5b7001f3da9ce97a9fdd6e75",
+          "observation": "The X20RS practice model starts with all five analog rows excluded."
+        },
+        {
+          "file": "assets/x20rs-09B.png",
+          "sha256": "6cae4198f99e904c1009d0d1cea89104dc7bb7bac861532422977876ab4b9193",
+          "observation": "The S1 menu offers <, ~ and > in addition to No check."
+        }
+      ],
+      "scope": "Unverified - The exact tolerance of ~ was not measured. The example does not establish identical hardware assignments.",
+      "lesson": [
+        "Expand Pots / Sliders. Each row combines a control name, a comparison and a percentage. A gray number next to No check is inactive.",
+        "Translate the video labels",
+        "At 07:32 the X20 Pro screen reads Pot1, Pot2 and Pot3. Our X20RS screen reads S1, S2 and S3. We used the matching row numbers to illustrate the comparisons. Check the physical assignments on your radio.",
+        "Choose ~ when the target is a neighborhood around one value. Choose < or > for a one-sided limit. A displayed percentage has meaning only together with its operator."
+      ]
+    },
+    {
+      "page": 10,
+      "chapter": "Pots, sliders and conclusion",
+      "chapter_start": 362,
+      "topic": "Set a target near −62%",
+      "start": 394,
+      "end_exclusive": 406,
+      "additional_video_points": [],
+      "video": "https://www.youtube.com/watch?v=Oc86EeFHPAU&t=394s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/checklist/#pots-sliders-check"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-10A.png",
+          "sha256": "4d15a5c5b528505e30497d2c5308f8bfa8491147a8f0425a2e755092f87ef181",
+          "observation": "Select ~ and tap the number. The editor starts at 0% in this example."
+        },
+        {
+          "file": "assets/x20rs-10B.png",
+          "sha256": "58e5597938581af9991ead6e8720b310b7cb11cd95d80429ccef3ae66f596b2a",
+          "observation": "S1 now shows ~ −62%. S2 remains excluded."
+        }
+      ],
+      "scope": "The other rows in these intermediate screenshots are unfinished. The completed example appears on page 13.",
+      "lesson": [
+        "The presenter wants the first knob near a remembered value. He leaves the second pot unchecked.",
+        "Enter the signed percentage",
+        "Use the step arrows and minus or plus keys. In this session six decreases of 10% followed by two decreases of 1% took the target from 0% to −62%. Close the editor and read the entire row again.",
+        "The presenter uses this as a reminder for his gain knob. The number belongs to that model. Changing a checklist target changes the expected starting position only."
+      ]
+    },
+    {
+      "page": 11,
+      "chapter": "Pots, sliders and conclusion",
+      "chapter_start": 362,
+      "topic": "Require a value above 95%",
+      "start": 406,
+      "end_exclusive": 443,
+      "additional_video_points": [
+        415,
+        426
+      ],
+      "video": "https://www.youtube.com/watch?v=Oc86EeFHPAU&t=406s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/checklist/#pots-sliders-check"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-11A.png",
+          "sha256": "8ff003ec815c8d26988a9f1797e4b18441a7f9900c53bd5eb341631291f603b1",
+          "observation": "S3 now reads > 95%. Slider left still has a temporary practice check."
+        },
+        {
+          "file": "assets/x20rs-11B.png",
+          "sha256": "038b87c17e8e59b9b15a23cee315cffab8c16e1f6b9c4ecf6d2e473a8477a7cd",
+          "observation": "Slider left is excluded. Slider right is selected for editing."
+        }
+      ],
+      "scope": "Unverified - The simulator reproduced the comparisons. Audible warnings and physical assignments require separate checks.",
+      "lesson": [
+        "The video uses a high-end check for the third pot and the right slider. Both rows use greater than.",
+        "Check the sign before the number",
+        "For the video example, choose > on S3 and enter 95%. Set Slider left to No check. Choose > for Slider right and enter 95% there too. A value of 96% meets this comparison. Exactly 95% does not.",
+        "The presenter associates the third pot with brakes and the right slider with volume. A high slider reading cannot guarantee that the voice files, audio settings or speaker will produce a warning."
+      ]
+    },
+    {
+      "page": 12,
+      "chapter": "Pots, sliders and conclusion",
+      "chapter_start": 362,
+      "topic": "Capture the current positions",
+      "start": 443,
+      "end_exclusive": 472,
+      "additional_video_points": [
+        452
+      ],
+      "video": "https://www.youtube.com/watch?v=Oc86EeFHPAU&t=443s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/checklist/#pots-sliders-check"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-12A.png",
+          "sha256": "6930165ab393bc486ff86343a4c625df2921d848339489ced79d8cc7958ce9ee",
+          "observation": "The confirmation warns that the current positions will replace stored checks."
+        },
+        {
+          "file": "assets/x20rs-12B.png",
+          "sha256": "ab0da14876863c6196ac763795682cf0def6b1530520baa419f5c16841889aa3",
+          "observation": "In a separate practice capture, S1 was active near zero. The other rows stayed excluded."
+        }
+      ],
+      "scope": "Unverified - The simulator capture used centered inputs. Automatic operator selection at other positions was not tested.",
+      "lesson": [
+        "As an alternative to manual entry, identify the rows you want to include and position the controls before choosing Load all pot positions.",
+        "Review each operator afterward",
+        "If the controls are ready, confirm the load. The manual says No check rows are excluded. Reopen any row you want to add and set a comparison explicitly. Inspect both the sign and the target on every active row.",
+        "The practice capture shown here preceded manual entry. Loading again with centered inputs could replace deliberate targets. If you already entered the intended values, go straight to review."
+      ]
+    },
+    {
+      "page": 13,
+      "chapter": "Pots, sliders and conclusion",
+      "chapter_start": 362,
+      "topic": "Reopen and review the model",
+      "start": 472,
+      "end_exclusive": 513,
+      "additional_video_points": [
+        481,
+        503
+      ],
+      "video": "https://www.youtube.com/watch?v=Oc86EeFHPAU&t=472s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/checklist/#checklist",
+        "https://ethos-doc.frsky-rc.com/model-setup/checklist/#pots-sliders-check"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-13A.png",
+          "sha256": "ad290894a573ca792b0d6f491384f0156f8ee1b5ede8efa2f06d6a2c274b4aee",
+          "observation": "Before leaving, S1 is near −62%. S3 and Slider right must exceed 95%."
+        },
+        {
+          "file": "assets/x20rs-13B.png",
+          "sha256": "76656d0c5d92ef20030354f04375590a557c9550faf0d15b15aae11d7648e8bb",
+          "observation": "After reopening Checklist, all three active comparisons remain. S2 and Slider left are excluded."
+        }
+      ],
+      "scope": "Unverified - Reopening the menu was checked. A complete restart and a model change with these edited values were not tested.",
+      "lesson": [
+        "Compare your final list with your written starting positions. Here the simulator reproduces the active checks visible in the video at 07:32.",
+        "Check one reminder at a time",
+        "In an isolated practice model, put one checked control outside its expected position and reload the model. Read the warning, correct that control and check that its item clears. Repeat for the other included controls.",
+        "For a model you rarely use, review its name, assignments and starting positions again before relying on the reminders. Investigate missing or unexpected warnings before proceeding."
+      ]
+    },
+    {
+      "page": 14,
+      "chapter": "Pots, sliders and conclusion",
+      "chapter_start": 362,
+      "topic": "Video and manual index",
+      "start": 513,
+      "end_exclusive": 534,
+      "additional_video_points": [],
+      "video": "https://www.youtube.com/watch?v=Oc86EeFHPAU&t=513s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/checklist/#checklist",
+        "https://ethos-doc.frsky-rc.com/model-setup/checklist/#failsafe-check"
+      ],
+      "displays": [],
+      "scope": "Unverified - Video firmware, continuous footage, independent audio and physical radio behavior were not verified.",
+      "lesson": [
+        "The presenter closes with an invitation for questions. Use the chapter links below to compare the original radio with the simulator examples.",
+        "Scope of this guide",
+        "All 67 English caption entries were reviewed. The existing 04:28 observation documents the switch prompt. The 07:32 frame shows the X20 Pro analog rows. The illustrations are from an independent X20RS EU session.",
+        "The downloadable coverage tables link each topic and caption start to the guide. The offline copy includes the screenshots and PDF. The original video and ETHOS manual require an internet connection."
+      ]
+    }
+  ]
+}

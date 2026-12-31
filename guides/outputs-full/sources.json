@@ -1,0 +1,959 @@
+{
+  "title": "The Outputs Menu: A Comprehensive Guide",
+  "video": "https://www.youtube.com/watch?v=kjwwY_dqasQ",
+  "guide_sections": [
+    [
+      0,
+      "Introduction",
+      4
+    ],
+    [
+      26,
+      "Processing order",
+      16
+    ],
+    [
+      155,
+      "Channel vs Mixes",
+      11
+    ],
+    [
+      239,
+      "Troubleshooting",
+      9
+    ],
+    [
+      314,
+      "Status icons",
+      12
+    ],
+    [
+      404,
+      "Direction",
+      4
+    ],
+    [
+      435,
+      "Minimum and Maximum",
+      6
+    ],
+    [
+      490,
+      "Mechanical limits",
+      11
+    ],
+    [
+      583,
+      "Scaling",
+      9
+    ],
+    [
+      655,
+      "SBUS warning",
+      16
+    ],
+    [
+      784,
+      "Center/Subtrim",
+      16
+    ],
+    [
+      906,
+      "PWM center",
+      16
+    ],
+    [
+      1026,
+      "Curve",
+      11
+    ],
+    [
+      1112,
+      "Balance curve",
+      15
+    ],
+    [
+      1232,
+      "Choose channels",
+      11
+    ],
+    [
+      1323,
+      "Point count",
+      6
+    ],
+    [
+      1374,
+      "Input and snap",
+      5
+    ],
+    [
+      1412,
+      "Compare points",
+      14
+    ],
+    [
+      1518,
+      "Smooth and review",
+      8
+    ],
+    [
+      1576,
+      "Slow",
+      3
+    ],
+    [
+      1598,
+      "Swap channels",
+      3
+    ],
+    [
+      1624,
+      "Reset settings",
+      8
+    ],
+    [
+      1674,
+      "Summary",
+      6
+    ],
+    [
+      1722,
+      "Close",
+      2
+    ]
+  ],
+  "frames": {
+    "322": "Channel 21%, Mixes 0% (partial crop)",
+    "661": "SBUS redundancy confirmation with No highlighted",
+    "859": "CH1 minimum -93%, maximum 92.8%, subtrim zero, PWM 1500 us",
+    "1339": "CH2 and CH6 Elevators, 21 points, Smooth off",
+    "1404": "CH2 and CH6 balance graphs",
+    "1622": "Swap channels CH2 with destination empty"
+  },
+  "video_chapter_starts": [
+    0,
+    26,
+    155,
+    239,
+    404,
+    435,
+    784,
+    906,
+    1026,
+    1112,
+    1576,
+    1598,
+    1674,
+    1722
+  ],
+  "manuals": {
+    "https://ethos-doc.frsky-rc.com/model-setup/channels/": {
+      "modified": "Tue, 29 Dec 2026 10:17:29 GMT",
+      "sha256": "9bf59314ac510b9582dbb3ab0798c058e5ddb2a31dd40dd12771d94f5a942f5d"
+    },
+    "https://ethos-doc.frsky-rc.com/model-setup/mixes/": {
+      "modified": "Tue, 29 Dec 2026 10:17:29 GMT",
+      "sha256": "1b7c8fdee61776122c94a401bd3f380247c09da4b17dfdba40ff24974f570745"
+    },
+    "https://ethos-doc.frsky-rc.com/system-setup/hardware/": {
+      "modified": "Tue, 29 Dec 2026 10:17:13 GMT",
+      "sha256": "0f3efccff3573b90ac0c597aa2e3183f0d8ef2ecdf5814680888041b2c0261ba"
+    },
+    "https://ethos-doc.frsky-rc.com/user-interface-and-navigation/editing-controls/": {
+      "modified": "Tue, 29 Dec 2026 10:17:13 GMT",
+      "sha256": "46d6b142f71c2ee31cf940552e774703af1ba6690f4a27a520d8967063749946"
+    }
+  },
+  "simulator": "X20RS EU 26.2.2, isolated in-memory practice model. No physical verification.",
+  "pages": [
+    {
+      "page": 1,
+      "chapter": "Introduction",
+      "chapter_start": 0,
+      "topic": "The Outputs menu in ETHOS",
+      "start": 0,
+      "end_exclusive": 26,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=kjwwY_dqasQ&t=0s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#channels",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#channels-setup",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#channel-preview"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-01A.png",
+          "sha256": "8bdd513fa3667805069c4ef82c0212dfe054f53612b43c9327aa5dd05cb00043",
+          "observation": "Find Channels below Model select."
+        },
+        {
+          "file": "assets/x20rs-01B.png",
+          "sha256": "e21d67a1099250692192b672efd4e9a858be18eeb3dea42da8a832c4600feba2",
+          "observation": "Each tile shows Output above Mixes."
+        }
+      ],
+      "scope": "Unverified — No physical linkage, receiver, servo or flight behavior was tested. The screen shows calculated values.",
+      "lesson": [
+        "The video calls this page Outputs. On the X20RS running ETHOS 26.2.2 open Model › Channels. Start with the two bars in each channel tile.",
+        "Follow the signal on screen",
+        "This guide follows the original FrSky RC lesson. Use a disposable simulator model without connected hardware. First compare the two readings, then decide whether a change belongs to a mix or to the whole channel.",
+        "Pages 7–12 explain limits and centering. Pages 14–19 cover the balance editor. Select Index for the original video times. The illustrations show independent field exercises. Values from one exercise may remain visible in another."
+      ]
+    },
+    {
+      "page": 2,
+      "chapter": "Processing order",
+      "chapter_start": 26,
+      "topic": "Choose the right place to edit",
+      "start": 26,
+      "end_exclusive": 155,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=kjwwY_dqasQ&t=26s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#high-level-control-path-overview",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#view-per-channel-option-mixes-grouping",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#channels"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-02A.png",
+          "sha256": "0978b78d95b562b6f19fe69543c381be9d1b52f742516b7773ac237e745c4b0c",
+          "observation": "Ailerons feeds CH1 and CH5 in this example."
+        },
+        {
+          "file": "assets/x20rs-02B.png",
+          "sha256": "e936594329aa5efd2c49e39f7080e333e03008aedc5eb588a0d825351e8a5a04",
+          "observation": "View per channel groups contributions by destination."
+        }
+      ],
+      "scope": "The practice model lists fewer functions than the video. Read the actual destinations in your Mixes table.",
+      "lesson": [
+        "ETHOS combines the mixes assigned to a channel before applying its output settings. Ask whether every contribution needs the change.",
+        "One channel can serve several functions",
+        "At 00:41 the presenter describes an aileron that also participates in spoilers, crow and rudder compensation. Establish the base channel direction first. If only the spoiler contribution goes the wrong way, inspect that mix. Reversing the channel changes all of them.",
+        "At 01:24 the same distinction applies to speed. Slowing the whole channel also slows the ordinary aileron response. Keep a spoiler-only timing change in its own mix. Use channel settings for shared limits, centering or corrections common to every contribution."
+      ]
+    },
+    {
+      "page": 3,
+      "chapter": "Channel vs Mixes",
+      "chapter_start": 155,
+      "topic": "Compare Channel and Mixes",
+      "start": 155,
+      "end_exclusive": 239,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=kjwwY_dqasQ&t=155s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#channel-preview",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#direction"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-03A.png",
+          "sha256": "b304a10506932ddc397b027f4fe396ecc10bb8a7511296da34b1a46ca8bf0acf",
+          "observation": "CH6 starts with both readings at −10%."
+        },
+        {
+          "file": "assets/x20rs-03B.png",
+          "sha256": "660eea313a93480986c0e6a71127598257f39b361c8db1cde2e0d2ea7a742016",
+          "observation": "Reverse changes Output to +10%. Mixes stays at −10%."
+        }
+      ],
+      "scope": "The upper reading is the transmitter’s calculated command. It cannot confirm what a receiver or linkage actually did.",
+      "lesson": [
+        "The lower Mixes bar summarizes the contributions. The upper bar, called Channel in the lesson and Output here, includes channel processing.",
+        "Use an input away from zero",
+        "At 02:56 the presenter identifies the two colored bars. Read the labels as well as the colors. A single mix can give matching readings. Several mixes can also combine into a matching pair.",
+        "At 03:39 the presenter reverses one channel. Our simulator reproduces the sign change using a flap channel. A centered zero would hide the effect because reversing zero still gives zero. Restore the original direction after comparing."
+      ]
+    },
+    {
+      "page": 4,
+      "chapter": "Troubleshooting",
+      "chapter_start": 239,
+      "topic": "Locate an unexpected reading",
+      "start": 239,
+      "end_exclusive": 314,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=kjwwY_dqasQ&t=239s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#view-per-channel-option-mixes-grouping",
+        "https://ethos-doc.frsky-rc.com/system-setup/hardware/#hardware-check",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#channel-preview"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-04A.png",
+          "sha256": "7a414edf26e1513f4dc8bcd2b7fc652bcd9fd114606bc1accbef54a20f813229",
+          "observation": "Expand a channel to inspect its active contributors."
+        },
+        {
+          "file": "assets/x20rs-04B.png",
+          "sha256": "7e02b36b48d8630a5fc4449bca31340003c61343584c61fdd848c7c37f55c7b7",
+          "observation": "CH2 shows the same 2.5% on both bars."
+        }
+      ],
+      "scope": "Unverified — These checks narrow the search. They cannot diagnose a disconnected device or establish a mechanical fault.",
+      "lesson": [
+        "Compare the two bars while changing one virtual control. Start with the lower bar and work toward the upper one.",
+        "Use the first unexpected value",
+        "If neither bar responds, verify the selected source, active conditions and channel assignment in Mixes. If necessary, inspect the input in System › Hardware › Hardware check. If Mixes responds and Output stays at zero, open that channel and inspect its limits and curve.",
+        "If both bars respond but differ, check direction, centering and timing before changing a mix. A difference may be deliberate. Correct bars with unexpected physical behavior leave the downstream equipment unresolved."
+      ]
+    },
+    {
+      "page": 5,
+      "chapter": "Status icons",
+      "chapter_start": 314,
+      "topic": "Decode the small status icons",
+      "start": 314,
+      "end_exclusive": 404,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=kjwwY_dqasQ&t=314s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#channel-preview",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#curve",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#slow-updown",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#review-edit-or-clear-balance-curve"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-05A.png",
+          "sha256": "62a1b43e24ce82da9c224d37dddd18810fa3c5346d4f7e4df40b952833356e36",
+          "observation": "CH1 carries clock and curve symbols."
+        },
+        {
+          "file": "assets/x20rs-05B.png",
+          "sha256": "95c8ac3602679ee27b86f94043c6351039f5d33da4950a3d15961cbb249d5600",
+          "observation": "CH6 and CH7 carry balance symbols. CH7 also has a clock."
+        }
+      ],
+      "scope": "A curve symbol can appear even with zero Expo. Never assume an icon alone explains a discrepancy.",
+      "lesson": [
+        "A clock identifies slowing, a curved line marks a curve and opposed arrows mark reversal. A balance symbol appears after a balance curve is created.",
+        "Separate several simultaneous changes",
+        "At 05:22 the cropped video preview reads 21% for Channel and 0% for Mixes. The presenter has deliberately changed several settings. An icon tells you where to look, but it cannot tell you the amount of a correction.",
+        "At 05:58 the presenter restores the example settings. In a practice copy, record the original direction, limits, center, curve and slow times. Restore one item at a time and watch which difference disappears."
+      ]
+    },
+    {
+      "page": 6,
+      "chapter": "Direction",
+      "chapter_start": 404,
+      "topic": "Name the channel and check direction",
+      "start": 404,
+      "end_exclusive": 435,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=kjwwY_dqasQ&t=404s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#name",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#direction",
+        "https://ethos-doc.frsky-rc.com/user-interface-and-navigation/editing-controls/#virtual-keyboard"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-06A.png",
+          "sha256": "d167760ab6363080ef667b546c021d52bbb3f68ee7b7f3bc65315788640bf937",
+          "observation": "The keyboard edits the CH1 label."
+        },
+        {
+          "file": "assets/x20rs-06B.png",
+          "sha256": "f75da0cd2f851a0e67ecbbf7a2dad2a24b6998a81178f516f236fb9f146d058c",
+          "observation": "Reverse adds opposed arrows to the preview."
+        }
+      ],
+      "scope": "Unverified — Direction and the icon were checked on screen. Physical left, right, up and down depend on the installation.",
+      "lesson": [
+        "Tap a channel tile. Check its number and name before touching Direction. Similar names can refer to opposite sides of the same model.",
+        "Distinguish the label from the assignment",
+        "Use descriptive names such as Aileron left and Aileron right. Renaming helps identify the row. To find where the control signal comes from, look at the channel assignments in Mixes.",
+        "Reverse changes the final channel direction for every contributing mix. The manual says the stored Minimum and Maximum do not exchange places. If the base response is already correct and one added function is wrong, return to that function."
+      ]
+    },
+    {
+      "page": 7,
+      "chapter": "Minimum and Maximum",
+      "chapter_start": 435,
+      "topic": "Read the two endpoint fields",
+      "start": 435,
+      "end_exclusive": 490,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=kjwwY_dqasQ&t=435s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#minmax",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#setup-aid",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#weight-rates"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-07A.png",
+          "sha256": "7cb09f26ebd9d26579cc6f7a6fc2f1d70f10d6b6734055f36a73c76193e9ca14",
+          "observation": "CH1 opens with −100% and +100%."
+        },
+        {
+          "file": "assets/x20rs-07B.png",
+          "sha256": "7b67a8c70b756bdd3741c48e41daf63591e86844a9cc85ade0ca3967ff41c2ef",
+          "observation": "Selecting Minimum opens the numeric controls."
+        }
+      ],
+      "scope": "Unverified — The still images show the selected field. They do not test the live bold indication across every control position.",
+      "lesson": [
+        "Minimum and Maximum bound the output. The video distinguishes these limits from selectable rates. Use the labels and signs to identify each side.",
+        "Find which side is active",
+        "At 07:34 the presenter moves the input slightly and watches the corresponding endpoint appear bold. The manual calls this a setup aid. Check the emphasized field before editing, particularly if the channel has been reversed.",
+        "Minimum governs the negative side and Maximum the positive side. A smaller magnitude reduces that side’s range. Match the original value when leaving the exercise. For selectable rates inspect the mix instead."
+      ]
+    },
+    {
+      "page": 8,
+      "chapter": "Mechanical limits",
+      "chapter_start": 490,
+      "topic": "Separate clearance from symmetry",
+      "start": 490,
+      "end_exclusive": 583,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=kjwwY_dqasQ&t=490s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#minmax",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#setup-aid"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-08A.png",
+          "sha256": "616c558c39f85d4ff05686ed3d9c9ae06abcaab14330155ef4e036d451b9525d",
+          "observation": "Only Minimum has changed to −97%."
+        },
+        {
+          "file": "assets/x20rs-08B.png",
+          "sha256": "8a81972d82573a8b700b6cdd088bb5b4d61581fa51be437ce619145f56e98ad0",
+          "observation": "Maximum now reads +99%. Each side is independent."
+        }
+      ],
+      "scope": "Unverified — The simulator percentages illustrate independent fields. They are not measured or recommended limits for a model.",
+      "lesson": [
+        "The presenter checks two different things. Can each side move without interference, and do the two surfaces travel comparable distances?",
+        "What percentages cannot tell you",
+        "At 08:19 the presenter discusses clearance at an opening around a horn and at the moving surface. A monitor cannot show contact, binding or the remaining clearance. Stop if movement is obstructed. Do not use force to find a limit.",
+        "At 09:18 the example compares corresponding deflections on the two sides. Different linkage geometry may require different displayed values for equal measured travel. Record the two sides separately before evaluating rates or other mix adjustments."
+      ]
+    },
+    {
+      "page": 9,
+      "chapter": "Scaling",
+      "chapter_start": 583,
+      "topic": "See how the limits scale a request",
+      "start": 583,
+      "end_exclusive": 655,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=kjwwY_dqasQ&t=583s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#minmax",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#channel-preview"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-09A.png",
+          "sha256": "d8a415051d556b6115d7f03d072a8dea3d6b19d69fb29619d7fc0d10c2d2e18b",
+          "observation": "Maximum is +80%. The negative reading is still −10%."
+        },
+        {
+          "file": "assets/x20rs-09B.png",
+          "sha256": "b0ef0332f7942db72925a330742d64925ec996a99e61d437c880cbe6b30d5f4a",
+          "observation": "With Minimum at −80%, Output becomes −8%."
+        }
+      ],
+      "scope": "The arithmetic assumes a simple linear response. Recheck for reversal, center offsets or curves before applying it elsewhere.",
+      "lesson": [
+        "The presenter uses unequal reductions to illustrate matching measured travel. A full mix request can remain at 100% while the final output is smaller.",
+        "Reproduce the arithmetic",
+        "In the isolated example, CH6 has a steady −10% mix. Reducing only the positive side leaves that request unchanged. Reducing the negative side to 80% of its original magnitude scales −10% to −8%.",
+        "At 10:15 the presenter compares the bars at full request. In a simple centered linear example a +100% request with an +80% maximum gives +80% output. The effect can be visible well before the endpoint, as B shows."
+      ]
+    },
+    {
+      "page": 10,
+      "chapter": "SBUS warning",
+      "chapter_start": 655,
+      "topic": "Recognize the redundancy warning",
+      "start": 655,
+      "end_exclusive": 784,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=kjwwY_dqasQ&t=655s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#warning",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#minmax"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-10A.png",
+          "sha256": "09018f161d13b90728f42e5ef4cafb1963f45fbcaa3070e4436cbf12e4a4842b",
+          "observation": "The simulator displays the same compatibility warning."
+        },
+        {
+          "file": "assets/x20rs-10B.png",
+          "sha256": "180aa8085834dbb96080039f8eb11f4c83f929dd24f56300a9a2a48ea75e1353",
+          "observation": "Choosing No leaves the field at 125%."
+        }
+      ],
+      "scope": "Unverified — We declined the warning in the simulator. No receiver arrangement, mechanical travel or extended range was tested.",
+      "lesson": [
+        "At 11:01 the video shows an SBUS redundancy compatibility warning. Treat it as a reason to stop and check the system documentation.",
+        "Distinguish the editor range from usable travel",
+        "The manual describes about ±125% as the movement limit for an SBUS redundancy system. The video checks both signs. The editor’s wider range, up to ±150%, does not establish support by any connected equipment.",
+        "At 12:12 the presenter describes the possibility of a displayed increase with no extra physical travel. An electronic limit and a mechanical obstruction can look similar on screen. Do not override a warning to investigate this with attached equipment."
+      ]
+    },
+    {
+      "page": 11,
+      "chapter": "Center/Subtrim",
+      "chapter_start": 784,
+      "topic": "Move neutral while keeping the ends",
+      "start": 784,
+      "end_exclusive": 906,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=kjwwY_dqasQ&t=784s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#centersubtrim",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#warning_1"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-11A.png",
+          "sha256": "3ffd04bd667fc0201a3953e16e77e1c350868178793237222fac5a2b99261934",
+          "observation": "A small +2% edit shifts Output while Mixes stays at zero."
+        },
+        {
+          "file": "assets/x20rs-11B.png",
+          "sha256": "39aa7b72a0cea86ee94b9d14c0675fa93a2d2742e22aba390e59e72b9996af90",
+          "observation": "Minimum and Maximum remain −97% and +99%."
+        }
+      ],
+      "scope": "The video and simulator use different endpoints. Only the simulator field readings were reproduced here.",
+      "lesson": [
+        "Center/Subtrim offsets the middle and retains the endpoint settings. At 14:19 the original CH1 screen shows −93.0%, +92.8%, zero subtrim and 1500 µs PWM center.",
+        "Why a large correction feels uneven",
+        "When neutral moves toward one endpoint, less range remains in that direction and more remains in the other. At 14:27 the presenter exaggerates the correction to make the difference obvious, then returns to zero.",
+        "Use the example to recognize unequal remaining travel. The manual warns against large subtrim offsets. If substantial correction seems necessary, review the starting geometry and the intended mix before changing further values."
+      ]
+    },
+    {
+      "page": 12,
+      "chapter": "PWM center",
+      "chapter_start": 906,
+      "topic": "Understand PWM center",
+      "start": 906,
+      "end_exclusive": 1026,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=kjwwY_dqasQ&t=906s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#pwm-center",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#centersubtrim"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-12A.png",
+          "sha256": "af53da232bb3727e8de0d949e110068fd46f1e974c0622de4cfeb0ca812d2f9f",
+          "observation": "PWM center is 1500 µs. The preview reads 1510 µs."
+        },
+        {
+          "file": "assets/x20rs-12B.png",
+          "sha256": "5415f14f0ed08a4a8beeab817b5cdb17065f87231390869c0f1530e26dec4469",
+          "observation": "At 1501 µs the preview reads 1511 µs. Output remains 2%."
+        }
+      ],
+      "scope": "Unverified — The numeric display was checked. No pulse was measured electrically and no actual arm angle was established.",
+      "lesson": [
+        "PWM center shifts the pulse range, including its limits. A percentage trace can look unchanged even when the pulse display moves.",
+        "Look at the units before comparing",
+        "The earlier +2% subtrim is still present. In this isolated edit, increasing the PWM center by one microsecond moves the pulse readout by one microsecond. Neither percentage changes. This explains the manual’s caution about relying on the percentage monitor.",
+        "At 16:21 the presenter discusses initial arm alignment near a right angle, reserving small later corrections for subtrim. Because PWM center moves the whole range, previous endpoint clearance needs fresh verification after a change."
+      ]
+    },
+    {
+      "page": 13,
+      "chapter": "Curve",
+      "chapter_start": 1026,
+      "topic": "Decide whether a curve belongs here",
+      "start": 1026,
+      "end_exclusive": 1112,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=kjwwY_dqasQ&t=1026s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#curve",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#curve"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-13A.png",
+          "sha256": "1efe9a85b4b87a7221abce4e1323c2992935b4025de89046dd44579bb9356ea2",
+          "observation": "Select an existing curve or add a new one."
+        },
+        {
+          "file": "assets/x20rs-13B.png",
+          "sha256": "5e326b0a9d55c14277f7d7e6bbee3d24d4c14a0a73b18f978abcb581351eba45",
+          "observation": "Selecting Expo at 0% already adds a curve icon."
+        }
+      ],
+      "scope": "Unverified — The selector and icon were reproduced. No physical nonlinearity was measured or corrected.",
+      "lesson": [
+        "The output Curve field offers Expo and custom curves. Use it only when every contribution to this channel should receive that shaping.",
+        "Consider a shared aileron channel",
+        "At 17:27 the presenter explains why a spoiler-specific limiting curve belongs in the spoiler mix. Putting it on the whole channel would also change the ordinary aileron contribution.",
+        "At 17:50 the lesson describes a possible channel-wide correction for non-linear linkage response. A curve on CH1 does not automatically correct CH5. Inspect each channel separately and check which other functions share it."
+      ]
+    },
+    {
+      "page": 14,
+      "chapter": "Balance curve",
+      "chapter_start": 1112,
+      "topic": "Decide whether balancing is needed",
+      "start": 1112,
+      "end_exclusive": 1232,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=kjwwY_dqasQ&t=1112s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#balance-curve",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#prerequisites",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#overview"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-14A.png",
+          "sha256": "73208d2984448bcd88b57405e539d8257afc3a5da0f762fb1b40eff1570738f1",
+          "observation": "Confirm the practice channel number and neutral settings."
+        },
+        {
+          "file": "assets/x20rs-14B.png",
+          "sha256": "c273cdb3ae5f762211107dfa69836afa37a86d504ce6f391b47964f276deb0df",
+          "observation": "Find Balance channels at the bottom of its editor."
+        }
+      ],
+      "scope": "Unverified — The practice channels are software examples. Device-specific centering and mechanical alignment were not tested.",
+      "lesson": [
+        "Balance curves provide small corrections at several points across travel. The presenter uses paired elevators. Our simulator has two FLAPS channels, CH7 and CH6.",
+        "Check the starting conditions",
+        "At 19:11 the presenter compares servo installation, arm alignment, horn locations and linkage lengths. Consistent geometry can remove the need for a balance curve. The lesson mentions servo-specific centering as an alternative without establishing compatibility.",
+        "The manual puts balancing last. Review direction, neutral, limits, subtrim, ordinary curves and slowing first. Compare corresponding positions throughout the range. Matching endpoints alone cannot establish matching intermediate positions."
+      ]
+    },
+    {
+      "page": 15,
+      "chapter": "Choose channels",
+      "chapter_start": 1232,
+      "topic": "Choose the channels in display order",
+      "start": 1232,
+      "end_exclusive": 1323,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=kjwwY_dqasQ&t=1232s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#how-to-use",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#multichannel-option"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-15A.png",
+          "sha256": "39f43a1befb6f3c80ee3ff6fc65e1b8e56cee00ebb5b62df878067e2affa2c0d",
+          "observation": "Scroll through Choose channels to find the intended pair."
+        },
+        {
+          "file": "assets/x20rs-15B.png",
+          "sha256": "d7fc330a930e972e00451ebb197aa72476557ac7e77a0f79363ccf13999cb4ea",
+          "observation": "Confirm both checks before accepting CH7 and CH6."
+        }
+      ],
+      "scope": "A highlighted row and a checked box have different meanings. Verify the checks and read each graph title after opening.",
+      "lesson": [
+        "At 20:41 the presenter describes two temporary visual pointers for comparing relative surface positions. The comparison is external to ETHOS. The graphs show corrections.",
+        "Follow the channel names",
+        "At 21:06 the presenter starts on CH2 and includes CH6. Both are elevators in that model. In ours CH6 is a flap. Open CH7, scroll down, select Balance channels, check CH6 alongside CH7 and confirm.",
+        "The initial channel is already selected. The order of selection determines the display order. The manual allows up to four channels. Each selected channel receives a balance curve. Use a disposable model for this exercise."
+      ]
+    },
+    {
+      "page": 16,
+      "chapter": "Point count",
+      "chapter_start": 1323,
+      "topic": "Set the number of points",
+      "start": 1323,
+      "end_exclusive": 1374,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=kjwwY_dqasQ&t=1323s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#how-to-use",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#menu-buttons"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-16A.png",
+          "sha256": "164ad31e4765f58874207b7c38637692a46f01f85b519890f2a148d9cb9b64f2",
+          "observation": "The pair opens with five points and Smooth off."
+        },
+        {
+          "file": "assets/x20rs-16B.png",
+          "sha256": "959205d5f0d9a4a46c254629f9dafa3148f3d997ac1793886cb6f2a815a53eca",
+          "observation": "The point selector reaches 21."
+        }
+      ],
+      "scope": "The maximum shown is an editor capability. A larger number of points does not guarantee better physical matching.",
+      "lesson": [
+        "Open the gear menu. Start with the existing point count and keep Smooth off while examining the individual corrections.",
+        "Choose enough points to describe the difference",
+        "At 22:19 the video shows 21 points for the two elevators. Select 21 and confirm to reproduce the denser graph. The larger count provides more locations for adjustment and more locations to inspect.",
+        "The presenter chooses CH6 as the reference and CH2 as the channel to adjust. This is a working convention. Identify the reference by its title, keep its curve unchanged and compare the other graph at the same horizontal position."
+      ]
+    },
+    {
+      "page": 17,
+      "chapter": "Input and snap",
+      "chapter_start": 1374,
+      "topic": "Use an input and find a point",
+      "start": 1374,
+      "end_exclusive": 1412,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=kjwwY_dqasQ&t=1374s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#menu-buttons"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-17A.png",
+          "sha256": "67afefc2dd90678ee8fe86fda1ad9ba453e7ec19f9d05e59e6f2313fedf07c9f",
+          "observation": "The joystick button is highlighted."
+        },
+        {
+          "file": "assets/x20rs-17B.png",
+          "sha256": "14f929991b34cd984b670ee90e2d0a58cec1934cc3ea76a7b476b23b503122eb",
+          "observation": "The magnet button is highlighted in this separate view."
+        }
+      ],
+      "scope": "Unverified — Icon states were captured separately. Simultaneous operation, analog pickup and live movement were not tested.",
+      "lesson": [
+        "The joystick icon enables Auto analog input. The first analog control moved can replace the normal horizontal input. The magnet helps select a nearby point.",
+        "Know what the control changes",
+        "At 23:09 the presenter uses a knob that can stay in position. The manual warns that this input can also affect the model itself. Keep all equipment disconnected. Check the selected value and the active icons before continuing.",
+        "At 23:18 the presenter introduces snapping. Align X with the desired point and verify the cursor. If the marker does not select the intended point, inspect the input position before turning the encoder."
+      ]
+    },
+    {
+      "page": 18,
+      "chapter": "Compare points",
+      "chapter_start": 1412,
+      "topic": "Compare the same point on both plots",
+      "start": 1412,
+      "end_exclusive": 1518,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=kjwwY_dqasQ&t=1412s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#overview",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#menu-buttons"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-18A.png",
+          "sha256": "915fe0144c522a1c3e88fa1cb84d0e1c1c85e1d477c01110ce74760cdb104245",
+          "observation": "CH7 is on the left and CH6 on the right in our 21-point view."
+        },
+        {
+          "file": "assets/x20rs-18B.png",
+          "sha256": "ed4eddab3dd32db6c7520f2a55811eb4f6efd6c666d3ba2969a6ad360098c23b",
+          "observation": "The outline indicates focus on the right plot."
+        }
+      ],
+      "scope": "Unverified — Both practice curves remain flat. The lesson’s corrections are illustrative and no physical matching was attempted.",
+      "lesson": [
+        "At 23:24 the original video shows separate CH2 and CH6 plots. The presenter keeps one as a reference and adjusts the other by small amounts.",
+        "Read X and Y separately",
+        "X locates the position being compared. Y is the correction at that position. At 23:48 the presenter selects a point, uses Enter and adjusts the correction. Confirm the intended plot before editing. Compare the next point, then examine the other side of center.",
+        "At 24:24 the lesson contrasts the fine ±10% balance scale with a conventional ±100% example. This narrower scale is visible in the simulator. A flat line means zero programmed correction, which says nothing about measured mechanical equality."
+      ]
+    },
+    {
+      "page": 19,
+      "chapter": "Smooth and review",
+      "chapter_start": 1518,
+      "topic": "Review between the points",
+      "start": 1518,
+      "end_exclusive": 1576,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=kjwwY_dqasQ&t=1518s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#review-edit-or-clear-balance-curve",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#menu-buttons"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-19A.png",
+          "sha256": "198b767b4b6e1bc6260068a90224bcca31b3f1ee0d042b9231f2891bc5a3f0cd",
+          "observation": "Smooth is on for the 21-point pair."
+        },
+        {
+          "file": "assets/x20rs-19B.png",
+          "sha256": "c26f3d5f368c928a3f496c2ee5583bd5fffc4d397c7c322a06306b499eab3f4c",
+          "observation": "The channel now shows a balance icon, Edit and Clear."
+        }
+      ],
+      "scope": "Unverified — The Smooth setting and saved editor were inspected. No paired clearing or physical interpolation test was performed.",
+      "lesson": [
+        "At 25:26 the presenter returns to the gear menu and enables Smooth. Recheck intermediate positions because changing interpolation can alter the path between edited points.",
+        "Check both members before clearing",
+        "At 25:39 the presenter describes moving slowly through the range after smoothing. Review the ends, center and intervals between points. If using Lock to inspect a position, remember that it holds inputs. Confirm it is released before resuming.",
+        "At 26:03 the lesson raises a cleanup issue. Each channel has its own curve. Inspect each member separately. Clearing an individual curve should never be treated as proof the entire group has been cleared."
+      ]
+    },
+    {
+      "page": 20,
+      "chapter": "Slow",
+      "chapter_start": 1576,
+      "topic": "Choose where to apply Slow",
+      "start": 1576,
+      "end_exclusive": 1598,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=kjwwY_dqasQ&t=1576s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#slow-updown",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#delay",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#slow"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-20A.png",
+          "sha256": "f3103fab5f570b933a1e6dcac0d24b087097f83ffbedbb2e5364d07b1eff2f46",
+          "observation": "CH1 shows Slow up at 1.0 s and a clock icon."
+        },
+        {
+          "file": "assets/x20rs-20B.png",
+          "sha256": "302c589d09056233dc425284ee7cccec15d6e31868b89abd77d0d31634fc4c54",
+          "observation": "CH7 shows Slow down at 1.0 s in a separate example."
+        }
+      ],
+      "scope": "Unverified — The fields were set in separate exercises. Physical movement time and actuator speed were not measured.",
+      "lesson": [
+        "Slow up and Slow down are independent. An output setting acts after all contributions to that channel have been combined.",
+        "Read the time scale correctly",
+        "The manual defines the time using travel from zero to +100%. A full negative-to-positive sweep covers twice that span. Avoid interpreting the field as a measured full-stroke time.",
+        "The presenter prefers mix-level slowing when only a particular function needs it. If the intention is a pause before activation, compare the separate logic-switch delay controls. A gradual change and a delayed start are different effects."
+      ]
+    },
+    {
+      "page": 21,
+      "chapter": "Swap channels",
+      "chapter_start": 1598,
+      "topic": "Preview a channel swap",
+      "start": 1598,
+      "end_exclusive": 1624,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=kjwwY_dqasQ&t=1598s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#swap-channels"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-21A.png",
+          "sha256": "d5da0fb9e3ae68caf63763dd1fada86df6f2b6937590f34d84d0f941b83baf6a",
+          "observation": "CH7 is prefilled from the channel we opened."
+        },
+        {
+          "file": "assets/x20rs-21B.png",
+          "sha256": "6a8dfe82138b8af6fa041c667f09a4ff5f613c6b51edd670b406a63d93793f86",
+          "observation": "Open the second picker to see possible destinations."
+        }
+      ],
+      "scope": "Unverified — We opened the destination list and canceled. We did not execute a swap or verify connector assignments.",
+      "lesson": [
+        "At 26:39 the presenter considers moving the CH2 assignment to CH7. At 27:02 the second field is still blank. The presenter cancels.",
+        "Read both entries before accepting",
+        "Open the channel editor and scroll to Swap channels. The first field identifies the current channel. The second identifies its exchange partner. Read both numbers and names, especially if either destination already has a mix.",
+        "The manual says confirmation applies the swap immediately and adjusts the associated mixes. For a review exercise select Cancel. Return to the channel grid and compare it with the original assignments."
+      ]
+    },
+    {
+      "page": 22,
+      "chapter": "Reset settings",
+      "chapter_start": 1624,
+      "topic": "Recognize a channel reset",
+      "start": 1624,
+      "end_exclusive": 1674,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=kjwwY_dqasQ&t=1624s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#reset-settings"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-22A.png",
+          "sha256": "43012092b2ef5622ae3ac2419e8a298479a86a14b92228f999a4f2c836cfa5b5",
+          "observation": "Reset settings sits beside Swap channels."
+        },
+        {
+          "file": "assets/x20rs-22B.png",
+          "sha256": "7f1b1b651327296e73c7c1c41c207e87f8333b91bdc6078953dce59de17876a1",
+          "observation": "The dialog asks for confirmation. Choose No to leave the exercise unchanged."
+        }
+      ],
+      "scope": "Unverified — We declined the prompt. The listed defaults reflect the lesson and were not verified after a reset.",
+      "lesson": [
+        "Reset settings clears the selected channel’s parameters. It is a broader operation than restoring a single number. Record the existing settings before opening it.",
+        "What the presenter expects to change",
+        "At 27:19 the lesson describes a blank name, Normal direction, −100% and +100% limits, zero subtrim and a 1500 µs PWM center. It also describes no ordinary or balance curve and zero slowing in both directions.",
+        "The manual confirms a channel-level reset with a confirmation dialog. If just one field needs correction, edit that field instead. Do not use Reset settings as an undo command for a previous swap."
+      ]
+    },
+    {
+      "page": 23,
+      "chapter": "Summary",
+      "chapter_start": 1674,
+      "topic": "Review one channel from top to bottom",
+      "start": 1674,
+      "end_exclusive": 1722,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=kjwwY_dqasQ&t=1674s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#channels",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#centersubtrim",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#pwm-center"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-23A.png",
+          "sha256": "e2f44e84aced0c8ff28eac6cd72b7a1f0fb29d63c7a8bfe264e7c13069661922",
+          "observation": "CH6 shows −8% output from a −10% mix."
+        },
+        {
+          "file": "assets/x20rs-23B.png",
+          "sha256": "653b77e95642140e7c6f146cba822d6e0de703d2af3a3c8cffac0c906a524b93",
+          "observation": "CH7’s individual balance graph still has a flat correction line."
+        }
+      ],
+      "scope": "These two screens come from different exercises. A flat balance graph does not rule out a limit, center or mix change elsewhere.",
+      "lesson": [
+        "At 27:54 the presenter returns to three questions. Which mixes share this channel? What limits apply? Which center setting changed?",
+        "Use the smallest relevant change",
+        "If one contribution is wrong, inspect that mix. If every contribution has the same unexpected behavior, check the channel. Compare the two bars and the pulse readout, then inspect direction, limits and center settings.",
+        "Subtrim changes neutral within existing endpoints. PWM center shifts the pulse range. Inspect ordinary curves, balance corrections and slow times before attributing an unexpected reading to hardware. Keep an untouched copy for comparison."
+      ]
+    },
+    {
+      "page": 24,
+      "chapter": "Close",
+      "chapter_start": 1722,
+      "topic": "Video index and evidence",
+      "start": 1722,
+      "end_exclusive": 1737,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=kjwwY_dqasQ&t=1722s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#channels",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#channel-preview"
+      ],
+      "displays": [],
+      "scope": "Unverified — No continuous visual review, independent speech check, live equipment test or flight validation.",
+      "lesson": [
+        "FrSky RC · The Outputs Menu: A Comprehensive Guide · kjwwY_dqasQ · March 4, 2026. Closing remarks start at 28:42.",
+        "How to follow the evidence",
+        "The 14 published chapters are divided into 24 reading sections. The coverage table accounts for 222 English caption starts through 28:52. Video links open the relevant passage.",
+        "The 46 illustrations are native X20RS simulator displays. Six original playback observations are recorded separately in sources.json. The monitor examples are software readings only."
+      ]
+    }
+  ]
+}
