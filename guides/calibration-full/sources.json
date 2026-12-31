@@ -1,0 +1,286 @@
+{
+  "title": "Calibrate your Sticks - FrSky Ethos Tutorial Series",
+  "video": "https://www.youtube.com/watch?v=P5pd3d8fZBc",
+  "chapters": [
+    [
+      0,
+      "Introduction",
+      13
+    ],
+    [
+      90,
+      "The Hardware Check Page",
+      4
+    ],
+    [
+      133,
+      "The Calibration Process",
+      22
+    ],
+    [
+      304,
+      "Thanks and Goodbye",
+      2
+    ]
+  ],
+  "frames": {
+    "160": "Earlier sampled frame, center sticks, pots and sliders before Next",
+    "224": "Earlier X20 Pro video review, arrows on left stick only among stick diagrams, Prev and Next"
+  },
+  "player_end": "05:20 catalog",
+  "manuals": {
+    "https://ethos-doc.frsky-rc.com/system-setup/hardware/": {
+      "modified": "Tue, 29 Dec 2026 10:17:13 GMT",
+      "sha256": "0f3efccff3573b90ac0c597aa2e3183f0d8ef2ecdf5814680888041b2c0261ba"
+    }
+  },
+  "simulator": "X20RS EU 26.2.2, isolated in-memory practice model. No physical verification.",
+  "pages": [
+    {
+      "page": 1,
+      "chapter": "Introduction",
+      "chapter_start": 0,
+      "topic": "Calibrate your sticks",
+      "start": 0,
+      "end_exclusive": 90,
+      "additional_video_points": [
+        12,
+        30,
+        51,
+        76,
+        88
+      ],
+      "video": "https://www.youtube.com/watch?v=P5pd3d8fZBc&t=0s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/system-setup/hardware/#analogs-calibration",
+        "https://ethos-doc.frsky-rc.com/system-setup/hardware/#hardware-check"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-01A.png",
+          "sha256": "cbf09d0c38c833c8bad84f5d7958a339e9eb25808c8c2f1b260fa3e60c809e4f",
+          "observation": "The gear near the bottom right opens System."
+        },
+        {
+          "file": "assets/x20rs-01B.png",
+          "sha256": "5381e7ea1b72b656fae5d2a0eed9ddca617cb132e04085f90265797c31d902b2",
+          "observation": "Choose Hardware in the second row, beside Sticks."
+        }
+      ],
+      "scope": "Unverified - Those symptoms alone cannot identify a calibration fault. No physical radio or model was connected.",
+      "lesson": [
+        "ETHOS uses analog calibration to learn the center and limits of each stick axis, rotary control and slider. Begin with the transmitter alone and the model powered off.",
+        "When to check",
+        "The ETHOS manual describes calibration at first startup and after replacing a gimbal, pot or slider. The presenter also checks around seasonal weather changes. Twice a year is his personal routine.",
+        "At 00:51 the presenter opens an aileron mix. A displaced center or an indicator that falls short of an edge is a reason to inspect the input. A mix can also reflect model settings."
+      ]
+    },
+    {
+      "page": 2,
+      "chapter": "The Hardware Check Page",
+      "chapter_start": 90,
+      "topic": "Check the input first",
+      "start": 90,
+      "end_exclusive": 133,
+      "additional_video_points": [
+        100,
+        116,
+        124
+      ],
+      "video": "https://www.youtube.com/watch?v=P5pd3d8fZBc&t=90s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/system-setup/hardware/#hardware-check",
+        "https://ethos-doc.frsky-rc.com/system-setup/hardware/#x20-prorrs"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-02A.png",
+          "sha256": "72d40febabe430dc13bf6fcf3b2c133300d4cdc4539893122f3733b9309176f0",
+          "observation": "The top row separates Hardware check, Analogs calibration and Gyro calibration."
+        },
+        {
+          "file": "assets/x20rs-02B.png",
+          "sha256": "16ae8e3946f31fbbd599270257b6f7be7a88bebdc512841c489f013d36efe9ab",
+          "observation": "Orange markers show the current virtual inputs on the X20RS."
+        }
+      ],
+      "scope": "Check your radio’s layout. The screenshots come from an isolated X20RS EU running ETHOS 26.2.2. Control layouts vary.",
+      "lesson": [
+        "Open System → Hardware → Hardware check. This view lets you inspect the controls before starting the calibration wizard.",
+        "Compare the control and the diagram",
+        "Move one control at a time and identify the matching indicator. Watch the two axes of each stick separately. Compare the marker with the actual midpoint and both ends. A spring-loaded axis should return to its resting position when released.",
+        "The presenter also shows buttons and switches and mentions a brightness assignment. Leave those settings alone. Only the variable controls belong in the analog wizard."
+      ]
+    },
+    {
+      "page": 3,
+      "chapter": "The Calibration Process",
+      "chapter_start": 133,
+      "topic": "Set the physical centers",
+      "start": 133,
+      "end_exclusive": 188,
+      "additional_video_points": [
+        142,
+        160,
+        173,
+        181
+      ],
+      "video": "https://www.youtube.com/watch?v=P5pd3d8fZBc&t=133s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/system-setup/hardware/#analogs-calibration",
+        "https://ethos-doc.frsky-rc.com/system-setup/hardware/#potssliders-settings"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-03A.png",
+          "sha256": "2c78db00ed3f8097e8ce08badb3c2990f69fd0fab9fd421ff9e00181b291bc45",
+          "observation": "Calibrate starts the wizard. Prev is unavailable at the start."
+        },
+        {
+          "file": "assets/x20rs-03B.png",
+          "sha256": "1d4a3dcd59b4375b44967d11149f2461483906084b411e444da384027a06ae8d",
+          "observation": "The center prompt names sticks, pots and sliders. Next advances to range capture."
+        }
+      ],
+      "scope": "Check every analog control before pressing Next. The simulator started with virtual inputs and cannot demonstrate a physical detent.",
+      "lesson": [
+        "Return to Hardware and open Analogs calibration. Select Calibrate to display the first instruction.",
+        "Use the controls as your reference",
+        "Center both axes of both sticks. Place a non-spring throttle axis as close to its physical midpoint as possible. Center every pot and slider, using the center detent where available. Leave switches alone.",
+        "At 02:40 the earlier video review shows the same center prompt. A previous calibration error can displace a marker. Use the diagram to check for overlooked controls after locating their physical centers."
+      ]
+    },
+    {
+      "page": 4,
+      "chapter": "The Calibration Process",
+      "chapter_start": 133,
+      "topic": "Read the direction arrows",
+      "start": 188,
+      "end_exclusive": 224,
+      "additional_video_points": [
+        195,
+        211,
+        219
+      ],
+      "video": "https://www.youtube.com/watch?v=P5pd3d8fZBc&t=188s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/system-setup/hardware/#analogs-calibration"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-04A.png",
+          "sha256": "142d7258df04edde14f7c4b0a9615c82e2f50090a5e466ec5bf7d834b3b9866d",
+          "observation": "Arrows appear around both stick diagrams and the other analog controls."
+        },
+        {
+          "file": "assets/x20rs-04B.png",
+          "sha256": "d414e3b47b6d353c5facc97d8919b68dc89c620ccb91ede26ed158805bbfe77c",
+          "observation": "The left marker moved right and its right-pointing arrow disappeared."
+        }
+      ],
+      "scope": "Unverified - The simulator reproduced the disappearing arrow. It cannot measure mechanical travel or the force needed to reach a stop.",
+      "lesson": [
+        "Choose Next. The presenter mentions touch and Enter. The prompt changes from centering to moving the controls through their full travel.",
+        "What an arrow tells you",
+        "Move each stick gently through up, down, left and right. Reach the normal end of each direction without forcing the stick. The indicator helps you keep track of which directions the software has seen.",
+        "At 03:31 the presenter explains that the arrow may disappear before the control reaches its endpoint. Continue gently to the normal limit even if the arrow has already gone."
+      ]
+    },
+    {
+      "page": 5,
+      "chapter": "The Calibration Process",
+      "chapter_start": 133,
+      "topic": "Account for every control",
+      "start": 224,
+      "end_exclusive": 259,
+      "additional_video_points": [
+        233,
+        241,
+        250
+      ],
+      "video": "https://www.youtube.com/watch?v=P5pd3d8fZBc&t=224s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/system-setup/hardware/#analogs-calibration",
+        "https://ethos-doc.frsky-rc.com/system-setup/hardware/#hardware-check"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-05A.png",
+          "sha256": "07708556812500fe18ffc8e9dc6d77e85e433c397e29139fddb3209d21f74e65",
+          "observation": "The left stick arrows have cleared. The right stick arrows remain."
+        },
+        {
+          "file": "assets/x20rs-05B.png",
+          "sha256": "4c5cfa3370b7838e7757537de133a9f3cd1dd435b47e72ee28499ba9ed7ff8cd",
+          "observation": "Both stick diagrams are clear. Other analog controls still show arrows."
+        }
+      ],
+      "scope": "Check for remaining arrows. In this simulator, Next could advance even with side-slider arrows still visible. We used Prev to return and finish the virtual inputs.",
+      "lesson": [
+        "Finish both stick diagrams, then check the rotary controls and sliders. Move each through both ends of its normal range.",
+        "Use the remaining arrows as a checklist",
+        "In the earlier 03:44 X20 Pro video frame the right stick is clear and the left still has arrows. Our X20RS session used the opposite order. Compare which directions remain on your own screen.",
+        "Check the smaller indicators near the top, the outer sides and the lower center. Move gently to each limit. Before advancing, recall whether every control actually reached both ends."
+      ]
+    },
+    {
+      "page": 6,
+      "chapter": "The Calibration Process",
+      "chapter_start": 133,
+      "topic": "Review before saving",
+      "start": 259,
+      "end_exclusive": 304,
+      "additional_video_points": [
+        268,
+        282,
+        294
+      ],
+      "video": "https://www.youtube.com/watch?v=P5pd3d8fZBc&t=259s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/system-setup/hardware/#analogs-calibration",
+        "https://ethos-doc.frsky-rc.com/system-setup/hardware/#hardware-check"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-06A.png",
+          "sha256": "0949da2f7d83cf45ed8917e541276b73e0fae780293dc2d16ff6a2822ef5be15",
+          "observation": "After revisiting the range step, all visible direction arrows have cleared."
+        },
+        {
+          "file": "assets/x20rs-06B.png",
+          "sha256": "6baccf6d223859edaa88e0f0ebe9d36a53a970479f007b35d04c444a7b47f277",
+          "observation": "The completion prompt offers Prev and Confirm. Confirm stores the settings."
+        }
+      ],
+      "scope": "Unverified - We stopped at Confirm. Storage, persistence after restart and physical accuracy were not tested.",
+      "lesson": [
+        "Once every direction has been covered, select Next. Read the final message carefully before deciding whether to store the result.",
+        "Completion and storage are separate",
+        "The presenter selects Confirm at 04:19. If a center or range was missed, return with Prev and review the inputs first. After saving on a radio, reopen Hardware check to compare the indicators with the controls.",
+        "The presenter recalls a model that needed considerable trim. The cause was never established. If a mismatch persists, record the affected control and its displayed behavior for further diagnosis."
+      ]
+    },
+    {
+      "page": 7,
+      "chapter": "Thanks and Goodbye",
+      "chapter_start": 304,
+      "topic": "Video index and evidence",
+      "start": 304,
+      "end_exclusive": 320,
+      "additional_video_points": [],
+      "video": "https://www.youtube.com/watch?v=P5pd3d8fZBc&t=304s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/system-setup/hardware/#hardware",
+        "https://ethos-doc.frsky-rc.com/system-setup/hardware/#analogs-calibration"
+      ],
+      "displays": [],
+      "scope": "Unverified - The video firmware and audio were not independently verified. All 12 screenshots show virtual inputs only.",
+      "lesson": [
+        "Calibrate your Sticks · FrSky Ethos Tutorial Series · P5pd3d8fZBc. Choose a timestamp to open the original FrSky RC chapter.",
+        "How to check the evidence",
+        "The four chapters include 41 English cues assigned by start time. The closing remarks invite questions. Earlier frame observations at 02:40 and 03:44 are listed separately from the simulator images.",
+        "The CSV files map cues and guide pages to the video. The file sources.json records the official ETHOS Hardware manual references and screenshot hashes. The ZIP contains no calibration file."
+      ]
+    }
+  ]
+}

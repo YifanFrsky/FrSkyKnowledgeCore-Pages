@@ -1,0 +1,369 @@
+{
+  "title": "Stabilizer Gain on a Switch - FrSky EthOS Instructional Series",
+  "video": "https://www.youtube.com/watch?v=4YDG27A5sxs",
+  "chapters": [
+    [
+      0,
+      "Switch or VAR",
+      4
+    ],
+    [
+      29,
+      "Existing mix",
+      4
+    ],
+    [
+      57,
+      "Constant source",
+      5
+    ],
+    [
+      96,
+      "Default weight",
+      3
+    ],
+    [
+      120,
+      "Conditional weights",
+      8
+    ],
+    [
+      172,
+      "Reading the summary",
+      8
+    ],
+    [
+      229,
+      "Closing remarks",
+      2
+    ]
+  ],
+  "chapter_basis": "Editorial segments by cue start, no chapter markers found",
+  "frames": {
+    "128": "Earlier sampled frame at 02:08 showed the Free mix Weight / Rates editor, an extra row and Add a new weight. No priority test."
+  },
+  "player_end": "04:04 catalog",
+  "manuals": {
+    "https://ethos-doc.frsky-rc.com/model-setup/mixes/": {
+      "modified": "Tue, 29 Dec 2026 10:17:29 GMT",
+      "sha256": "1b7c8fdee61776122c94a401bd3f380247c09da4b17dfdba40ff24974f570745"
+    }
+  },
+  "simulator": "X20RS EU 26.2.2, isolated in-memory practice model. No physical verification.",
+  "pages": [
+    {
+      "page": 1,
+      "chapter": "Switch or VAR",
+      "chapter_start": 0,
+      "topic": "Stabilizer gain on a switch",
+      "start": 0,
+      "end_exclusive": 29,
+      "additional_video_points": [
+        13,
+        20
+      ],
+      "video": "https://www.youtube.com/watch?v=4YDG27A5sxs&t=0s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#free-mix",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#weight-action"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-01A.png",
+          "sha256": "e0c881d5187b4116d52359b8c078f1a1975a9cc8289ae4c4a51ef1c62abd6807",
+          "observation": "From Model, open Mixes at the upper right."
+        },
+        {
+          "file": "assets/x20rs-01B.png",
+          "sha256": "0978b78d95b562b6f19fe69543c381be9d1b52f742516b7773ac237e745c4b0c",
+          "observation": "This practice model already uses SB for FLAPS."
+        }
+      ],
+      "scope": "Unverified - Video firmware, receiver behavior and suitable aircraft settings are unknown. This guide covers the editor only.",
+      "lesson": [
+        "Read a three-position switch example in the ETHOS Free mix editor. Follow along in a disposable model with no receiver connected.",
+        "What changes when you move a switch?",
+        "The presenter compares two ways to organize a few predetermined values. A VAR can collect settings in one place. The video keeps the choices in one Weight action inside a Free mix.",
+        "The isolated X20RS EU example leaves Output unassigned. Its existing SB assignment illustrates why you should check a switch’s other uses before interpreting a model file."
+      ]
+    },
+    {
+      "page": 2,
+      "chapter": "Existing mix",
+      "chapter_start": 29,
+      "topic": "Identify the original mix",
+      "start": 29,
+      "end_exclusive": 57,
+      "additional_video_points": [
+        36,
+        41,
+        49
+      ],
+      "video": "https://www.youtube.com/watch?v=4YDG27A5sxs&t=29s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#free-mix",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#curve_2"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-02A.png",
+          "sha256": "bd83c49d89fc4341712e06b8a02b2e85447853b4a998c9ed5c9f8e7e6aab5f14",
+          "observation": "The plus button opens Mixes library. Free mix is at top left."
+        },
+        {
+          "file": "assets/x20rs-02B.png",
+          "sha256": "58028773347d7f1d6ea58e62591acd197fc551d6ae794d2a6657f69430630baa",
+          "observation": "Our empty Free mix has a blank Source and one Weight action."
+        }
+      ],
+      "scope": "Check the action list before editing. Leave shared curves and unrelated model entries intact.",
+      "lesson": [
+        "The presenter opens Model → Mixes, selects Gain Adjust and chooses Edit. That name belongs to the example model.",
+        "Record what is already there",
+        "At 00:41 the video describes a curve spanning zero to 100 and a rotary control. At 00:49 the presenter removes that curve from the example before changing the input. A retained curve could change the displayed result.",
+        "Our practice file has no Gain Adjust entry. We used the plus button, chose Free mix and selected Last position. The new entry needs no curve removal."
+      ]
+    },
+    {
+      "page": 3,
+      "chapter": "Constant source",
+      "chapter_start": 57,
+      "topic": "Find Special → Maximum",
+      "start": 57,
+      "end_exclusive": 76,
+      "additional_video_points": [
+        67
+      ],
+      "video": "https://www.youtube.com/watch?v=4YDG27A5sxs&t=57s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#source",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#source-categories"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-03A.png",
+          "sha256": "018184864be972aee3ab35d56060ca57ed162f2011c68c9f20c2318230429e76",
+          "observation": "Special sits below System value in this build."
+        },
+        {
+          "file": "assets/x20rs-03B.png",
+          "sha256": "4023f27abe31d28561ceb8b2d5321b846cfe0e2efd58f7b0815f0e310e095f3a",
+          "observation": "The Member column offers Maximum, 0 and Minimum."
+        }
+      ],
+      "scope": "Check that Source reads Maximum. The receiver’s interpretation of a percentage lies outside this menu.",
+      "lesson": [
+        "Tap Source in the Free mix editor. Scroll the left Category column to the bottom and choose Special.",
+        "Separate the input from the selector",
+        "Choose Maximum and return to the editor. The input stays at the positive end of its range. Later, the switch decides which weight applies to that input.",
+        "If you chose Switches in the source picker, the switch itself would supply a changing input. Reopen the picker and check the member name against the video at 01:07."
+      ]
+    },
+    {
+      "page": 4,
+      "chapter": "Constant source",
+      "chapter_start": 57,
+      "topic": "Open the existing Weight action",
+      "start": 76,
+      "end_exclusive": 96,
+      "additional_video_points": [
+        89
+      ],
+      "video": "https://www.youtube.com/watch?v=4YDG27A5sxs&t=76s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#weight-action",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#offset"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-04A.png",
+          "sha256": "4c45a3f12ba79b77fc50005793b63e133385839c650f81cb8fa452b2ee2e42a6",
+          "observation": "Read the Source value separately from the Weight line below."
+        },
+        {
+          "file": "assets/x20rs-04B.png",
+          "sha256": "0ba1c263f36dfd030645daa4cdaa399da6ae4e48ac11f655cfc1341bbb290aa4",
+          "observation": "Select the Weight row and open its Action menu. Choose Edit."
+        }
+      ],
+      "scope": "Unverified - This is a software reading. The simulator did not send a signal to a stabilizer.",
+      "lesson": [
+        "The presenter points to the graph and the full-scale reading. In our editor Maximum appears beside 100%.",
+        "Follow the percentage through the mix",
+        "With an unchanged full-scale source, a single 100% weight and no other transformations, the simple mix also reads full scale. A curve, offset or another action can change that relationship.",
+        "Select the existing Always on Weight row and tap again if needed to open its menu. Choose Edit. The separate Add a new action button would insert another processing step."
+      ]
+    },
+    {
+      "page": 5,
+      "chapter": "Default weight",
+      "chapter_start": 96,
+      "topic": "Set the fallback row",
+      "start": 96,
+      "end_exclusive": 120,
+      "additional_video_points": [
+        104,
+        113
+      ],
+      "video": "https://www.youtube.com/watch?v=4YDG27A5sxs&t=96s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#weight-action",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#weight-rates"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-05A.png",
+          "sha256": "59b862753de9796498c968b0fb02cca2f8f451db9177c58041bd6cc6bb1ca500",
+          "observation": "The editor starts with one rate and Add a new weight."
+        },
+        {
+          "file": "assets/x20rs-05B.png",
+          "sha256": "f7ad8c010bf6540b4551d1086b6fa7e26a6dcabe92acee53d91b72337ddb249b",
+          "observation": "Selecting the number exposes the step size and minus and plus controls."
+        }
+      ],
+      "scope": "Check the first row before adding exceptions. None of the percentages in this guide are aircraft recommendations.",
+      "lesson": [
+        "Open Weight / Rates. The first value applies when no conditional weight matches. Tap the number to reveal its editing controls.",
+        "Why the video shows 40%",
+        "At 01:44 the presenter changes the first weight to 40%. With Maximum as the source in that simple example, the displayed value follows the weight. The source itself remains at 100%.",
+        "For the screenshots we reduced the starting number by one step to 99%. The following rows use 98% and 97% solely to make the three lines easy to distinguish."
+      ]
+    },
+    {
+      "page": 6,
+      "chapter": "Conditional weights",
+      "chapter_start": 120,
+      "topic": "Add a switch condition",
+      "start": 120,
+      "end_exclusive": 136,
+      "additional_video_points": [
+        126,
+        128
+      ],
+      "video": "https://www.youtube.com/watch?v=4YDG27A5sxs&t=120s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#weight-rates",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#weight-action"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-06A.png",
+          "sha256": "4e3d10c2c5b831100ecb9f724fe4a5d7db474fd1cef1374e03f64200b6d75c77",
+          "observation": "The new row starts with an empty condition and a numeric field."
+        },
+        {
+          "file": "assets/x20rs-06B.png",
+          "sha256": "d94e0f410ae5207e92b32f51c6ace5d037c56ea4f8f0b8ce1420b1fc7ff04669",
+          "observation": "Switch positions lists separate entries for each position of SB."
+        }
+      ],
+      "scope": "Unverified - The sampled frame does not establish priority between overlapping conditions. The example uses mutually exclusive positions.",
+      "lesson": [
+        "Within Weight / Rates, tap Add a new weight. Open the blank condition on the left of the new line.",
+        "Identify the middle position",
+        "Choose Switch positions, then SB with a horizontal dash for the middle position. Return to the row and select its number to edit that weight. Keep the first line available as the fallback.",
+        "At 02:08 an earlier review of the official video confirms the additional row and Add a new weight control. The specific switch positions come from the later narration."
+      ]
+    },
+    {
+      "page": 7,
+      "chapter": "Conditional weights",
+      "chapter_start": 120,
+      "topic": "Read both exceptions",
+      "start": 136,
+      "end_exclusive": 172,
+      "additional_video_points": [
+        144,
+        157,
+        164
+      ],
+      "video": "https://www.youtube.com/watch?v=4YDG27A5sxs&t=136s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#weight-rates",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#weight-action"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-07A.png",
+          "sha256": "7dabc616aa746f54a8420b6657721f99a458f66cd3ffda7b34170c52607b0e04",
+          "observation": "The middle-position row shows 98% in the practice editor."
+        },
+        {
+          "file": "assets/x20rs-07B.png",
+          "sha256": "27d55d70ae954c32c516d5c2dfc4eb83f264cb779c32241fec8a9a5f98a4fa32",
+          "observation": "The down-arrow row shows 97%. The top line remains 99%."
+        }
+      ],
+      "scope": "Check the labels even when two rows initially have the same number. New rows may still need editing.",
+      "lesson": [
+        "The presenter gives the first exception a weight, adds another row and chooses a second position. Use the same Add a new weight control.",
+        "Compare the labels with the video",
+        "The captions at 02:16 and 02:24 introduce 55% and 60%. The later explanation identifies SB middle and SB down respectively. The video’s first line stays at 40%.",
+        "Read each condition next to its number. If the same position appears twice, review both entries before drawing conclusions. The exercise does not rely on row order to resolve a conflict."
+      ]
+    },
+    {
+      "page": 8,
+      "chapter": "Reading the summary",
+      "chapter_start": 172,
+      "topic": "Read Otherwise in the summary",
+      "start": 172,
+      "end_exclusive": 229,
+      "additional_video_points": [
+        179,
+        187,
+        202,
+        218,
+        225
+      ],
+      "video": "https://www.youtube.com/watch?v=4YDG27A5sxs&t=172s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#source",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#weight-action",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#weight-rates"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-08A.png",
+          "sha256": "3b1bb6da6ef16e16d1e77a8a36943e80354152384a5fa7eb9352ae2a22ac914d",
+          "observation": "SB middle and down appear above Otherwise. Source remains Maximum."
+        },
+        {
+          "file": "assets/x20rs-08B.png",
+          "sha256": "75759b9ce4b9a590a120fb2de94e39ab0fcab16d052b3b0938fe164d89cb0054",
+          "observation": "Output shows dashes in red. This practice mix has no destination."
+        }
+      ],
+      "scope": "Unverified - We checked the saved editor summary within the session. No physical switching, receiver mapping, gain tuning or flight testing was performed.",
+      "lesson": [
+        "Return one level to Free mix. Read the conditions inside Weight together with Source above them.",
+        "Which value is left over?",
+        "At 02:52–03:07 the presenter maps middle to 55%, down to 60% and the remaining position to 40%. In the screenshot, Otherwise corresponds to the original 99% line. It covers up because the other two positions already have conditions.",
+        "At 03:22 the presenter revisits Maximum. It holds the input constant while the selected rate determines the displayed contribution of this simple action. Always on refers to the action as a whole."
+      ]
+    },
+    {
+      "page": 9,
+      "chapter": "Closing remarks",
+      "chapter_start": 229,
+      "topic": "Video index and evidence",
+      "start": 229,
+      "end_exclusive": 244,
+      "additional_video_points": [],
+      "video": "https://www.youtube.com/watch?v=4YDG27A5sxs&t=229s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#free-mix",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#weight-rates"
+      ],
+      "displays": [],
+      "scope": "Unverified - No independent audio review or hardware validation. All numeric examples are limited to interpreting the software display.",
+      "lesson": [
+        "Stabilizer Gain on a Switch · FrSky RC · 4YDG27A5sxs. These seven editorial segments follow the video timeline. Select a time to open the original.",
+        "Review scope",
+        "The English transcript ends with contact and closing remarks. All 34 cues are indexed by start time. The 02:08 observation comes from the earlier video review. The attached screenshots are independent X20RS captures.",
+        "See coverage.csv for page references, cue-checks.csv for timestamps and sources.json for the manual links and image hashes. The ZIP contains no model file."
+      ]
+    }
+  ]
+}

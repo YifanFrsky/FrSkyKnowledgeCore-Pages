@@ -1,0 +1,390 @@
+{
+  "title": "IRX4 Lite setup",
+  "video": "https://www.youtube.com/watch?v=XGm9crINDfk",
+  "guide_sections": [
+    [
+      0,
+      "Overview",
+      12
+    ],
+    [
+      79,
+      "Script folder",
+      18
+    ],
+    [
+      229,
+      "Storage",
+      17
+    ],
+    [
+      356,
+      "File check",
+      11
+    ],
+    [
+      440,
+      "Menu evidence",
+      20
+    ],
+    [
+      605,
+      "Channel labels",
+      12
+    ],
+    [
+      698,
+      "Firmware",
+      43
+    ],
+    [
+      1039,
+      "DSM Tools",
+      35
+    ],
+    [
+      1317,
+      "Sources",
+      3
+    ]
+  ],
+  "frames": {
+    "202": "Desktop folder name being entered",
+    "219": "multi folder, LUA File, 9 KB. Name outside sampled crop.",
+    "224": "multi folder highlighted on Desktop",
+    "459": "Type picker, only upper entries visible",
+    "467": "Multimodule selected, Spektrum and DSM2-1F visible",
+    "1285": "System second page, DSM Tools tile"
+  },
+  "video_chapter_starts": [
+    0,
+    79,
+    698,
+    1039,
+    1317
+  ],
+  "limits": "Historical interface only. Third-party links remain in the original video description. Initial duration 22:16, later 22:15. No audio verification, RF changes, third-party installation, protocol assessment or hardware validation.",
+  "manuals": {
+    "https://ethos-doc.frsky-rc.com/system-setup/file-manager/": {
+      "modified": "Tue, 29 Dec 2026 10:17:29 GMT",
+      "sha256": "5e7c0df9aa3cfdbe5ee0e1399430cd32b67cfe7826fc8b0dce34e4bf42de6a72"
+    },
+    "https://ethos-doc.frsky-rc.com/model-setup/rf-system/": {
+      "modified": "Tue, 29 Dec 2026 10:17:13 GMT",
+      "sha256": "d39e756617fcc17a76406c3bf3b67e5aed8b70f99953e0a154bd8a206337d549"
+    },
+    "https://ethos-doc.frsky-rc.com/system-setup/general/": {
+      "modified": "Tue, 29 Dec 2026 10:17:13 GMT",
+      "sha256": "c42ece7b724bd904d7f0516c103a29a4a8798aa030ee651007aaf8ec425aae1d"
+    },
+    "https://ethos-doc.frsky-rc.com/frsky-suite/operation/": {
+      "modified": "Tue, 29 Dec 2026 10:17:29 GMT",
+      "sha256": "217635261f6fcaa860292623c4650acb42012ba38857e041328ad823ec3c00d6"
+    },
+    "https://ethos-doc.frsky-rc.com/system-setup/info/": {
+      "modified": "Tue, 29 Dec 2026 10:17:29 GMT",
+      "sha256": "12162cef2c5723565553d6aa37fb33aa64490f6048967d5b93ae2034d145fca0"
+    },
+    "https://ethos-doc.frsky-rc.com/model-setup/channels/": {
+      "modified": "Tue, 29 Dec 2026 10:17:29 GMT",
+      "sha256": "9bf59314ac510b9582dbb3ab0798c058e5ddb2a31dd40dd12771d94f5a942f5d"
+    },
+    "https://ethos-doc.frsky-rc.com/model-setup/mixes/": {
+      "modified": "Tue, 29 Dec 2026 10:17:29 GMT",
+      "sha256": "1b7c8fdee61776122c94a401bd3f380247c09da4b17dfdba40ff24974f570745"
+    }
+  },
+  "simulator": "X20RS EU 26.2.2, isolated in-memory practice model. No physical verification.",
+  "pages": [
+    {
+      "page": 1,
+      "chapter": "Overview",
+      "chapter_start": 0,
+      "topic": "IRX4 Lite setup",
+      "start": 0,
+      "end_exclusive": 79,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=XGm9crINDfk&t=0s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/system-setup/file-manager/#scripts",
+        "https://ethos-doc.frsky-rc.com/model-setup/rf-system/#multimodule"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-01A.png",
+          "sha256": "a8e289ef2d9822d3d33a1d0e659c41e9ed54fd2fecd2f51f753684744b733cea",
+          "observation": "The practice profile opens on a timer screen. The model name alone says nothing about module detection."
+        },
+        {
+          "file": "assets/x20rs-01B.png",
+          "sha256": "1a349af93bc290bfdd6469cf172e573f4af5545c9dd1272b7e98bee5ea6e6cbe",
+          "observation": "System contains File manager and General. The airplane icon leads to Model."
+        }
+      ],
+      "scope": "Unverified — These are X20RS EU 26.2.2 simulator screens. The video does not establish current compatibility for any receiver or module revision.",
+      "lesson": [
+        "Where should a missing entry appear? FrSky’s October 2025 lesson covers three separate items. Identify which one you are looking for before changing files.",
+        "Separate the three items",
+        "The IRX4 Lite is a third-party multiprotocol module. A Lua script supplies the ETHOS interface. Firmware runs on the module itself. DSM Tools is a separate third-party application that can add a System tile.",
+        "The presenter refers support questions to the relevant developers. The manual documents the radio interface. Check the MULTI project for current protocol coverage and DSM Tools for its own release requirements."
+      ]
+    },
+    {
+      "page": 2,
+      "chapter": "Script folder",
+      "chapter_start": 79,
+      "topic": "Recognize the script folder",
+      "start": 79,
+      "end_exclusive": 229,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=XGm9crINDfk&t=79s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/system-setup/file-manager/#scripts-for-external-modules",
+        "https://ethos-doc.frsky-rc.com/system-setup/file-manager/#file-manager-menu"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-02A.png",
+          "sha256": "3d65b1f61b84c0f51a242320db4d8b1285baa6a03ce1e680561334272dc796f0",
+          "observation": "The three-dot menu at the radio root offers Create folder."
+        },
+        {
+          "file": "assets/x20rs-02B.png",
+          "sha256": "0f6c6396bd41832e91cfabd7c30d2f7e07ca21b63ab48cd942cab2b6c4e49637",
+          "observation": "The simulator shows the generic scripts folder name before confirmation."
+        }
+      ],
+      "scope": "Unverified — The filename was outside the sampled frame. No module script was downloaded, executed or installed.",
+      "lesson": [
+        "At 02:16 the video follows the ETHOS feedback community repository to the Lua module files. The folder name matters when comparing an existing installation.",
+        "Compare the folder levels",
+        "The ETHOS manual lists scripts/multi for the MULTI interface. At 03:39 the video shows a Lua file inside multi. At 03:44 the selected desktop folder is still a staging copy.",
+        "Look for a misplaced archive, an extra enclosing folder or an empty directory. Verify the exact filename against the maintainer’s release. The automatic captions distort the Lua extension."
+      ]
+    },
+    {
+      "page": 3,
+      "chapter": "Storage",
+      "chapter_start": 229,
+      "topic": "Identify the right storage volume",
+      "start": 229,
+      "end_exclusive": 356,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=XGm9crINDfk&t=229s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/system-setup/general/#ethos-suite",
+        "https://ethos-doc.frsky-rc.com/system-setup/general/#storage-location-x18-and-x20-prorrs",
+        "https://ethos-doc.frsky-rc.com/system-setup/file-manager/#file-manager"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-03A.png",
+          "sha256": "a0ceeafd7f088e59233f1d53cd660d5425440e42c1c84030e15839c937b4b4b6",
+          "observation": "System › General opens with display settings. Scroll to Storage location."
+        },
+        {
+          "file": "assets/x20rs-03B.png",
+          "sha256": "6662fb92bf08f86ee3213d6ed301b77f12059c54b36169aa243c97c72f03c524",
+          "observation": "Scripts points to Radio in this simulator. SD card is a separate choice."
+        }
+      ],
+      "scope": "Unverified — USB enumeration and drive letters depend on the host and release. No physical USB connection was made.",
+      "lesson": [
+        "The video selects ETHOS Suite when connecting over USB. A saved USB preference can explain why the selection prompt does not appear.",
+        "Match the setting to the drive",
+        "At 04:43 the presenter distinguishes the radio data volume from a separate flash volume. He recognizes the data volume by folders such as audio, bitmaps and models. Leave system storage alone.",
+        "On supported X20 variants, storage can be split between internal storage and an SD card. Check the Scripts row before assuming which volume ETHOS reads. From 26.1, system fonts and bitmaps are part of firmware."
+      ]
+    },
+    {
+      "page": 4,
+      "chapter": "File check",
+      "chapter_start": 356,
+      "topic": "Finish file access safely",
+      "start": 356,
+      "end_exclusive": 440,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=XGm9crINDfk&t=356s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/frsky-suite/operation/#eject-drives",
+        "https://ethos-doc.frsky-rc.com/system-setup/file-manager/#file-manager"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-04A.png",
+          "sha256": "adc629498f5e22488d7676aa31b63e9ee297e7a835a40d998a7b2187ca8f1edd",
+          "observation": "The practice radio root contains models, scripts and radio.bin."
+        },
+        {
+          "file": "assets/x20rs-04B.png",
+          "sha256": "e7bf758dcb6d95486075be44680365b0c8ca471eac3f02a82a6a4ef712a0c674",
+          "observation": "The scripts folder contains only a parent link. No package is installed."
+        }
+      ],
+      "scope": "Unverified — No physical installation, electrical fit or warning clearance was tested.",
+      "lesson": [
+        "The presenter ejects both mounted volumes before disconnecting. Wait for the host to report that removal is safe for every volume it mounted.",
+        "Check what is actually present",
+        "A folder name at the root establishes only that the directory exists. Open it to distinguish an empty folder from a package with its own files. Keep a record of the path if a tool is missing.",
+        "At 06:32 the captions report startup warnings. Resolve any warnings before proceeding. The subsequent physical fit discussion is outside this software guide. Do not force a module into a bay."
+      ]
+    },
+    {
+      "page": 5,
+      "chapter": "Menu evidence",
+      "chapter_start": 440,
+      "topic": "Where the module name appears",
+      "start": 440,
+      "end_exclusive": 605,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=XGm9crINDfk&t=440s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/rf-system/#rf-system",
+        "https://ethos-doc.frsky-rc.com/system-setup/info/#external-module",
+        "https://ethos-doc.frsky-rc.com/system-setup/info/#lua-script-errors"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-05A.png",
+          "sha256": "c3e8d1cbaf8949dcfc4de201741a1bf19cb7bbf1f419bb52aa0bc08141625da9",
+          "observation": "RF system is at the lower right of the first Model page."
+        },
+        {
+          "file": "assets/x20rs-05B.png",
+          "sha256": "086769e8d153aff2f628880956b5399e42cf7b1409fb1856fa666797da1d12e2",
+          "observation": "The simulator overview separates Internal module and External module. Neither section is expanded."
+        }
+      ],
+      "scope": "Unverified — External module settings stayed untouched. Protocol selection, automatic detection and binding were not tested. Hardware procedures are omitted.",
+      "lesson": [
+        "Open Model › RF system to identify the menu discussed in the lesson. The video’s module selection belongs to the model profile.",
+        "Read the evidence in sequence",
+        "At 07:39 the visible portion of the Type list does not establish whether Multimodule is present. At 07:47 the selected Type reads Multimodule. Spektrum and DSM2-1F appear below it. These are historical screen labels.",
+        "If the entry is absent, check the script location and any Lua errors first. The manual says System › Info omits multimodules. A missing listing there alone does not diagnose a fault. The presenter’s comments on Auto are anecdotal."
+      ]
+    },
+    {
+      "page": 6,
+      "chapter": "Channel labels",
+      "chapter_start": 605,
+      "topic": "Distinguish two channel lists",
+      "start": 605,
+      "end_exclusive": 698,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=XGm9crINDfk&t=605s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#channels",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#mixes"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-06A.png",
+          "sha256": "0978b78d95b562b6f19fe69543c381be9d1b52f742516b7773ac237e745c4b0c",
+          "observation": "Mixes shows the source and channel numbers for this practice model."
+        },
+        {
+          "file": "assets/x20rs-06B.png",
+          "sha256": "01db8d7d40cec8e3281b76d897f978b6c637f51915cc65e6317353d40f788eb3",
+          "observation": "Channels shows the radio’s calculated values. These bars contain no receiver feedback."
+        }
+      ],
+      "scope": "Unverified — No receiver, channel translation, wiring or live output behavior was checked. The screenshots are illustrative only.",
+      "lesson": [
+        "The video explains why a radio’s channel labels can differ from labels printed beside receiver connectors. Keep the two lists separate in a support report.",
+        "Record which side you are reading",
+        "At 10:05 the presenter describes translation between the radio’s order and a receiver’s order. This is conditional on the protocol and module software. A channel number in ETHOS alone cannot identify a physical connector.",
+        "For troubleshooting, record the displayed names and the published order for the exact receiver separately. If they differ, ask the relevant maintainer to confirm the mapping before relying on it."
+      ]
+    },
+    {
+      "page": 7,
+      "chapter": "Firmware",
+      "chapter_start": 698,
+      "topic": "Separate firmware from Lua",
+      "start": 698,
+      "end_exclusive": 1039,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=XGm9crINDfk&t=698s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/rf-system/#multimodule",
+        "https://ethos-doc.frsky-rc.com/system-setup/file-manager/#firmware",
+        "https://ethos-doc.frsky-rc.com/system-setup/file-manager/#file-manager-sort-options"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-07A.png",
+          "sha256": "75af37c0b061e75886240155721198ee48ec488a7c8a60850c827f8d6e3a01b9",
+          "observation": "File manager shows the small simulator data volume. No firmware package is present."
+        },
+        {
+          "file": "assets/x20rs-07B.png",
+          "sha256": "d74a4fd69a5119b61e006fd16b967c21c5ef5965fc0483cb3a910dc05392fa9c",
+          "observation": "The sort menu offers file name and last modification date. Neither proves compatibility."
+        }
+      ],
+      "scope": "Unverified — The firmware selector and update appear in the historical lesson only. No binary was downloaded, selected or flashed. No update outcome is certified.",
+      "lesson": [
+        "The presenter treats a firmware update as optional. An absent menu entry alone is insufficient reason to update a device.",
+        "Read the package description first",
+        "At 13:33 the project page has several variants and filters. At 14:34 the presenter distinguishes a firmware binary from a Lua archive. The hardware revision, supported release and package purpose must agree with current project documentation.",
+        "At 16:34 the video returns to File manager. The manual documents a separate external multimodule update action. If a package is ambiguous, stop and ask the maintainer. Sorting by date cannot identify the correct build."
+      ]
+    },
+    {
+      "page": 8,
+      "chapter": "DSM Tools",
+      "chapter_start": 1039,
+      "topic": "Find DSM Tools in System",
+      "start": 1039,
+      "end_exclusive": 1317,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=XGm9crINDfk&t=1039s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/system-setup/file-manager/#tools",
+        "https://ethos-doc.frsky-rc.com/system-setup/file-manager/#scripts",
+        "https://ethos-doc.frsky-rc.com/system-setup/info/#lua-script-errors"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-08A.png",
+          "sha256": "b3cbd77b7b9025af13c1b7490d96b21d71bcea8ba4166b4c05b18ee750d3e211",
+          "observation": "The first System page contains File manager. The dots indicate another page."
+        },
+        {
+          "file": "assets/x20rs-08B.png",
+          "sha256": "09fe51db7b3ed260e81839dcade49096c382be6738f7a358b64853d07e80b74b",
+          "observation": "This clean simulator shows only Info on the second page. DSM Tools is absent."
+        }
+      ],
+      "scope": "Unverified — No third-party application was installed. Receiver programming, tool compatibility and any receiver-dependent menu behavior were not evaluated.",
+      "lesson": [
+        "The video uses the ETHOS package of the DSM Tools project. Its files and menu entry are separate from the MULTI interface.",
+        "Compare the two System pages",
+        "The presenter discusses an archive around 19:15 and the extracted tool folder under scripts at 20:19. Compare the release’s ETHOS folder structure with the selected Scripts storage. A ZIP filename alone does not show that ETHOS loaded a tool.",
+        "At 21:25 the video clearly shows DSM Tools on the second System page. The presenter limits his demonstration to installation. If a tile is missing, record the release, folder structure and any Lua error for the developer."
+      ]
+    },
+    {
+      "page": 9,
+      "chapter": "Sources",
+      "chapter_start": 1317,
+      "topic": "Video index and evidence",
+      "start": 1317,
+      "end_exclusive": 1336,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=XGm9crINDfk&t=1317s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/system-setup/file-manager/#scripts-for-external-modules",
+        "https://ethos-doc.frsky-rc.com/system-setup/info/#external-module"
+      ],
+      "displays": [],
+      "scope": "Unverified — No continuous viewing, independent audio review, installation of third-party software, RF operation or hardware testing.",
+      "lesson": [
+        "The closing chapter contains acknowledgments. Use the links below to revisit the five chapters of FrSky RC’s IRX4 Lite setup.",
+        "Scope of this edition",
+        "The review mapped 171 English cue starts to nine intervals. Six visual samples cover folder naming, file type, the module menu and the DSM Tools tile. The initial player and catalog show 22:16. Later playback showed 22:15.",
+        "The 16 figures show generic ETHOS screens from an isolated simulator. See sources.json for frame observations and project links from the video description. The coverage table separates captions, examples and limitations."
+      ]
+    }
+  ]
+}

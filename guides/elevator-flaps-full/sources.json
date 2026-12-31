@@ -1,0 +1,485 @@
+{
+  "title": "The Elevator to Flaps Mix - FrSky EthOS Tutorial Series",
+  "video": "https://www.youtube.com/watch?v=Ix-9pCq5taY",
+  "guide_sections": [
+    [
+      0,
+      "Introduction",
+      18
+    ],
+    [
+      136,
+      "Prerequisites",
+      5
+    ],
+    [
+      186,
+      "Free mix",
+      5
+    ],
+    [
+      226,
+      "Source",
+      4
+    ],
+    [
+      260,
+      "Output",
+      7
+    ],
+    [
+      304,
+      "Reverse",
+      4
+    ],
+    [
+      347,
+      "Two outputs",
+      3
+    ],
+    [
+      366,
+      "Condition",
+      5
+    ],
+    [
+      412,
+      "Invert",
+      5
+    ],
+    [
+      448,
+      "Rates",
+      5
+    ],
+    [
+      492,
+      "Review",
+      5
+    ],
+    [
+      528,
+      "Sources",
+      3
+    ]
+  ],
+  "frames": {
+    "181": "Prior catalog visual check of Mixes columns only",
+    "253": "Sky only, inconclusive",
+    "426": "ELEV TO FLP, Elevator, Add, Weight 100%, Channels count 1",
+    "429": "Diagonal graph and selected switch field",
+    "432": "Same editor",
+    "436": "Graph no longer shows diagonal"
+  },
+  "video_chapter_starts": [
+    0,
+    136,
+    186,
+    304,
+    366,
+    448,
+    528
+  ],
+  "limits": "Description duplicates 03:06 for closing. Player chapter list places closing at 08:48. Later seeks remained near 07:06. Duration initially 9:12 and later 9:11. Samples only. No audio verification.",
+  "manuals": {
+    "https://ethos-doc.frsky-rc.com/model-setup/mixes/": {
+      "modified": "Tue, 29 Dec 2026 10:17:29 GMT",
+      "sha256": "1b7c8fdee61776122c94a401bd3f380247c09da4b17dfdba40ff24974f570745"
+    },
+    "https://ethos-doc.frsky-rc.com/model-setup/channels/": {
+      "modified": "Tue, 29 Dec 2026 10:17:29 GMT",
+      "sha256": "9bf59314ac510b9582dbb3ab0798c058e5ddb2a31dd40dd12771d94f5a942f5d"
+    }
+  },
+  "simulator": "X20RS EU 26.2.2, isolated in-memory practice model. No physical verification.",
+  "pages": [
+    {
+      "page": 1,
+      "chapter": "Introduction",
+      "chapter_start": 0,
+      "topic": "The Elevator to Flaps Mix",
+      "start": 0,
+      "end_exclusive": 136,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=Ix-9pCq5taY&t=0s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#free-mix",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#flap-to-elevator"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-01A.png",
+          "sha256": "3b981be37635361d5c8470f1680265aeb1633f511968ae232287b88491896b80",
+          "observation": "Open Model and locate Mixes at the top right."
+        },
+        {
+          "file": "assets/x20rs-01B.png",
+          "sha256": "0978b78d95b562b6f19fe69543c381be9d1b52f742516b7773ac237e745c4b0c",
+          "observation": "The practice model has separate Elevators and FLAPS rows."
+        }
+      ],
+      "scope": "Unverified — No flight behavior was tested. The aircraft-specific comparison at 00:59–01:19 is excluded from this civilian software walkthrough.",
+      "lesson": [
+        "In this sport model example, the elevator stick contributes to the flap channels alongside the existing flap control. Start with a disposable simulator model.",
+        "Read the name in input order",
+        "The presenter calls this arrangement snap flaps. His example pairs up elevator with down flap and vice versa. The similarly named Flaps → Ele preset takes the opposite input path.",
+        "The presenter describes a stronger pitch response and comments on upright and inverted handling. Those impressions concern his model. Keep the existing flap control intact while exploring the menus."
+      ]
+    },
+    {
+      "page": 2,
+      "chapter": "Prerequisites",
+      "chapter_start": 136,
+      "topic": "Check the existing flap setup",
+      "start": 136,
+      "end_exclusive": 186,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=Ix-9pCq5taY&t=136s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#flaps",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#slow",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#slow-updown"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-02A.png",
+          "sha256": "39c315b6810f859463f63e6a8cf33f2f508c646fc172fec3843dd1a1329a86ef",
+          "observation": "The selected FLAPS row identifies channels 6 and 7 and source SB."
+        },
+        {
+          "file": "assets/x20rs-02B.png",
+          "sha256": "3c75873c757cf59b6aa18b370929fe171386a8741efe72cbc0a2767931511f3f",
+          "observation": "Edit opens the existing entry for inspection."
+        }
+      ],
+      "scope": "Unverified — No physical travel or timing measurements. The practice FLAPS entry is a Free mix with a custom name.",
+      "lesson": [
+        "The video assumes the flaps can travel above neutral. Many models only allow travel from neutral downward.",
+        "Find where the delay lives",
+        "A graph cannot prove that a linkage has room to move. If the model documentation does not establish the required travel, stop at the simulator. The lesson assumes an existing flap setup.",
+        "The presenter places any deployment delay in the original flap mix. An output delay acts on the combined channel and can also slow the elevator contribution. The manual describes both locations."
+      ]
+    },
+    {
+      "page": 3,
+      "chapter": "Free mix",
+      "chapter_start": 186,
+      "topic": "Insert a Free mix",
+      "start": 186,
+      "end_exclusive": 226,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=Ix-9pCq5taY&t=186s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#free-mix",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#name_1",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#addition"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-03A.png",
+          "sha256": "bd83c49d89fc4341712e06b8a02b2e85447853b4a998c9ed5c9f8e7e6aab5f14",
+          "observation": "Free mix is the first tile in the library."
+        },
+        {
+          "file": "assets/x20rs-03B.png",
+          "sha256": "53a8fb19c66f429b5f849c8b66d033a307e296b9a6479069353638edbdcf666b",
+          "observation": "Add after lists Elevators as an insertion point."
+        }
+      ],
+      "scope": "The written description repeats 03:06 as a closing time. The chapter list and captions put mix creation here and closing at 08:48.",
+      "lesson": [
+        "In Model › Mixes, use the plus button and choose Free mix. The presenter inserts it immediately after Elevators.",
+        "Give the new entry a readable name",
+        "Choose Elevators in the placement list. This sets the row order. It does not assign the source or the destination. The video uses ELEV TO FLP, visible at 07:06.",
+        "The presenter initially leaves Active condition at Always on. The switch comes later. The simulator retains the generic name so you can identify the new entry by its position and source."
+      ]
+    },
+    {
+      "page": 4,
+      "chapter": "Source",
+      "chapter_start": 226,
+      "topic": "Choose the elevator stick",
+      "start": 226,
+      "end_exclusive": 260,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=Ix-9pCq5taY&t=226s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#source",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#addition"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-04A.png",
+          "sha256": "58a06a8998723036fe4dbb0f6e14dbf20a2995de93e0df2ae8516033140237b2",
+          "observation": "The Analogs list includes Elevator below Rudder."
+        },
+        {
+          "file": "assets/x20rs-04B.png",
+          "sha256": "0c4cc94f37e4f0ea9923034db15ad02dd0275350538f1635b747126d958b4360",
+          "observation": "Elevator is selected. Operation reads Add and the input shows 0%."
+        }
+      ],
+      "scope": "The diagonal line belongs to the mix graph. It cannot establish the final position of a flap.",
+      "lesson": [
+        "Open Source and select Analogs › Elevator. The source answers which control contributes to this mix.",
+        "Follow the signal through the editor",
+        "The video chooses the elevator stick directly. A channel named Elevators in the output list serves a different purpose. Confirm the source label before scrolling down.",
+        "With Add, the contribution joins other mixes on the same channel. The original flap switch can still provide its own command. At 07:06 the video shows Elevator and Add together."
+      ]
+    },
+    {
+      "page": 5,
+      "chapter": "Output",
+      "chapter_start": 260,
+      "topic": "Find the flap channel by name",
+      "start": 260,
+      "end_exclusive": 304,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=Ix-9pCq5taY&t=260s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#output",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#addition",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#slow-updown"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-05A.png",
+          "sha256": "f3a9f8ef3a280824ecd1c3b7fb512f113ee86817f6af42f8a3286fe2d140587d",
+          "observation": "Both CH6 and CH7 are labeled FLAPS."
+        },
+        {
+          "file": "assets/x20rs-05B.png",
+          "sha256": "edf1e3df74ae7fddb3c8cc9bf73f8d132ac783b2c777783068604dd4d4a7bafe",
+          "observation": "The first example selects CH6. The lower bar reports the channel result."
+        }
+      ],
+      "scope": "Unverified — The CH5 reference comes from captions. The sampled 04:13 frame showed sky and could not confirm the channel.",
+      "lesson": [
+        "Scroll to Output. The presenter uses CH5. In this practice model CH5 belongs to Ailerons, so copying that number would address the wrong control.",
+        "Compare the two contributions",
+        "The video uses the output screen to distinguish slow deployment from the elevator contribution. First identify which existing row feeds the flap channel. Then compare the new source with that same destination.",
+        "A centered elevator can coexist with a nonzero flap display. In this simulator the selected channel reads −10% with the elevator centered. Other contributions still matter."
+      ]
+    },
+    {
+      "page": 6,
+      "chapter": "Reverse",
+      "chapter_start": 304,
+      "topic": "Read Reverse in context",
+      "start": 304,
+      "end_exclusive": 347,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=Ix-9pCq5taY&t=304s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#reverse",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#output"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-06A.png",
+          "sha256": "8379290be4ae419f50f2b44fcf6f429f0fd5fc220eec24b729b3604b962e17e7",
+          "observation": "Reverse is on in this temporary simulator view."
+        },
+        {
+          "file": "assets/x20rs-06B.png",
+          "sha256": "4b3df1f79b6b15326d73b79448342952382874a58d431a7d0e361b0dce145e33",
+          "observation": "Reverse is back off. The separate Outputs count field is selected."
+        }
+      ],
+      "scope": "Unverified — The software toggle was observed and restored. The physical direction check is outside this guide.",
+      "lesson": [
+        "The presenter returns to the Free mix to discuss the direction of its contribution. Inspect the field in the mix editor.",
+        "Separate mix logic from servo setup",
+        "The manual distinguishes reversing one mix contribution from reversing a servo under Outputs. Changing the latter can affect other commands on the same channel.",
+        "The two screens show where to read the flag. Neither position is a recommendation. The presenter’s example direction cannot determine which sign belongs to another model."
+      ]
+    },
+    {
+      "page": 7,
+      "chapter": "Two outputs",
+      "chapter_start": 347,
+      "topic": "Account for both flap outputs",
+      "start": 347,
+      "end_exclusive": 366,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=Ix-9pCq5taY&t=347s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#channels-count_2",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#output",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#reverse"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-07A.png",
+          "sha256": "d4565f7ff9d0c1ca2128ff79a4b4f6dc61faf102edd9eac7f4b65b6efb40fdd9",
+          "observation": "Outputs count now reads 2. Output 1 is CH6."
+        },
+        {
+          "file": "assets/x20rs-07B.png",
+          "sha256": "d563cad62f9e726a97d61d7eb65df96cab53545ba93a7fabaa3f66268a712310",
+          "observation": "Output 2 is initially blank and has its own Reverse field."
+        }
+      ],
+      "scope": "Unverified — Both fields were inspected. No servo matching, direction or travel was verified.",
+      "lesson": [
+        "For a model with independent flap channels, the video describes increasing the count and identifying each destination separately.",
+        "A count does not complete the assignment",
+        "The sampled video editor says Channels count. The X20RS build shown here says Outputs count. Scroll until both output rows are visible. A blank row still needs a destination in the practice model.",
+        "In this example CH6 and CH7 carry the existing FLAPS label. Inspect each row independently. Matching channel names alone cannot establish matching mechanical movement."
+      ]
+    },
+    {
+      "page": 8,
+      "chapter": "Condition",
+      "chapter_start": 366,
+      "topic": "Choose when the mix applies",
+      "start": 366,
+      "end_exclusive": 412,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=Ix-9pCq5taY&t=366s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#active-condition_3"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-08A.png",
+          "sha256": "4b01133f11a59bf09bbd319c98d90f06e6eb605afc345ff94ef99a8f390e7f42",
+          "observation": "The initial mix condition is Always on."
+        },
+        {
+          "file": "assets/x20rs-08B.png",
+          "sha256": "9ab8dbcbbbc662e96b9e3593e266401f98416f3e12d4a487f670a7e68f7f97e0",
+          "observation": "Switch positions lists distinct up, middle and down members."
+        }
+      ],
+      "scope": "Unverified — Switch travel and the complete activation sequence were not tested.",
+      "lesson": [
+        "The video requests one inactive position and two active positions on a three-position switch.",
+        "Write down the intended states",
+        "The example calls for up to be inactive and both middle and down to be active. Selecting up directly produces the opposite condition. That intermediate selection explains the next step.",
+        "Check which switch is already assigned to the original flaps. Here SB is in use, so the simulator illustrates the menu with SA. The switch name is specific to the practice profile."
+      ]
+    },
+    {
+      "page": 9,
+      "chapter": "Invert",
+      "chapter_start": 412,
+      "topic": "Interpret the inverted condition",
+      "start": 412,
+      "end_exclusive": 448,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=Ix-9pCq5taY&t=412s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#active-condition_3",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#weight-action"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-09A.png",
+          "sha256": "15de50c323781ae45b0d3e1ead48cd13933c354a0be94d8c456b6747ec9ce7f2",
+          "observation": "SA up is selected before inversion. It represents only one position."
+        },
+        {
+          "file": "assets/x20rs-09B.png",
+          "sha256": "2945adcb281e44c00efaaa8107bb8dded7402a6d25b32266df55289f72ad2bf6",
+          "observation": "The highlighted Weight action has its own Always on label."
+        }
+      ],
+      "scope": "Unverified — The simulator shows the initial selection only. Inversion is described from the English cues. The small video switch symbol was not independently resolved.",
+      "lesson": [
+        "The video describes a long press on the selected switch condition and the Invert option. Read the condition again after the change.",
+        "Read the two conditions separately",
+        "Inverting up means every position except up. On a three-position switch this includes middle and down. The presenter’s graph changes between 07:09 and 07:16. The graph alone cannot identify a switch position.",
+        "The condition at the top applies to the whole mix. Always on beside Weight applies to that action within the mix. It does not cancel the condition above."
+      ]
+    },
+    {
+      "page": 10,
+      "chapter": "Rates",
+      "chapter_start": 448,
+      "topic": "Add optional rates inside Weight",
+      "start": 448,
+      "end_exclusive": 492,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=Ix-9pCq5taY&t=448s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#weight-action",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#actions"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-10A.png",
+          "sha256": "0e0401c2502091c51b8092fc53301ffd6cac50feb25d3ed9ba53d80faacbd1b9",
+          "observation": "The action menu includes Edit and Add."
+        },
+        {
+          "file": "assets/x20rs-10B.png",
+          "sha256": "6811f1d802359038dc1155b560499c2b87b7f1915b1f1e6eb6ff3c911a12d612",
+          "observation": "The existing Weight starts at 100% and offers Add a new weight."
+        }
+      ],
+      "scope": "Unverified — The video’s final percentages were not confirmed. The initial 100% is the editor default, not a model recommendation.",
+      "lesson": [
+        "Select the existing Weight action and choose Edit. This opens Weight / Rates. Use Add a new weight inside that editor.",
+        "Keep the rates in one action",
+        "The presenter describes reducing the contribution and then adding separate mid and low choices. The original weight serves as the fallback when neither extra condition applies.",
+        "The manual distinguishes an additional weight from an additional action. If you see two separate Weight actions in the main editor, return to the original action and check the structure."
+      ]
+    },
+    {
+      "page": 11,
+      "chapter": "Review",
+      "chapter_start": 492,
+      "topic": "Audit the finished list",
+      "start": 492,
+      "end_exclusive": 528,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=Ix-9pCq5taY&t=492s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#weight-action",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#output"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-11A.png",
+          "sha256": "1505d014ce7d16b02305563c544afbc8eb30ee45d9b536062be5713d594c9391",
+          "observation": "Two added rows still have blank conditions and identical values."
+        },
+        {
+          "file": "assets/x20rs-11B.png",
+          "sha256": "710fdafae406c8cc0d896fd3c9facf2895ea8f59364ea9943a3a3ab79cc483ee",
+          "observation": "Output 1 and Output 2 now show CH6 and CH7 separately."
+        }
+      ],
+      "scope": "Unverified — Both destinations were selected in memory. Distinct rates, physical symmetry and the video’s final output display were not reproduced.",
+      "lesson": [
+        "The presenter compares low, mid and high on his output screen. Check the conditions before interpreting any percentage.",
+        "Recognize unfinished rates",
+        "Three equal entries with two blank conditions do not demonstrate three different responses. In the example the extra weights need distinct conditions and values. Check the overall mix condition as well.",
+        "Review both assigned channels. The presenter assumes the original flaps already match. If their displayed behavior differs, record the source, condition, weights and each output for support."
+      ]
+    },
+    {
+      "page": 12,
+      "chapter": "Sources",
+      "chapter_start": 528,
+      "topic": "Video index and evidence",
+      "start": 528,
+      "end_exclusive": 552,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=Ix-9pCq5taY&t=528s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#free-mix",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#weight-action"
+      ],
+      "displays": [],
+      "scope": "Unverified — No uninterrupted viewing, independent speech check, physical equipment or flight testing. The practice model is not supplied.",
+      "lesson": [
+        "The final chapter contains closing remarks. Use these links to compare the seven official chapters with the simulator examples.",
+        "What was checked",
+        "The review mapped 69 English cue starts to 12 intervals. The clearest video samples were at 07:06, 07:09, 07:12 and 07:16. Later seeks stayed in that section. The player initially showed 09:12 and later 09:11. This guide uses the catalog end of 09:12.",
+        "All 22 illustrations are native X20RS EU simulator displays. The coverage table identifies the video intervals, manual references and limits of each page."
+      ]
+    }
+  ]
+}

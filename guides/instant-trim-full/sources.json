@@ -1,0 +1,537 @@
+{
+  "title": "Using Instant Trim with Flight Modes - FrSky EthOS Instructional Series",
+  "video": "https://www.youtube.com/watch?v=owHPLpcSbjc",
+  "chapters": [
+    [
+      0,
+      "Introduction to instant trim",
+      18
+    ],
+    [
+      139,
+      "Configuring function switches",
+      9
+    ],
+    [
+      213,
+      "Trimming in different modes",
+      10
+    ],
+    [
+      291,
+      "Moving trims to subtrims",
+      18
+    ],
+    [
+      436,
+      "Conclusion",
+      4
+    ]
+  ],
+  "frames": {
+    "342": "Prior visual review in FrSky RC research notes, Trims page and singular Move trim to subtrim visible. Selection scope unclear."
+  },
+  "player_end": "07:47 catalog",
+  "manuals": {
+    "https://ethos-doc.frsky-rc.com/model-setup/trims/": {
+      "modified": "Tue, 29 Dec 2026 10:17:33 GMT",
+      "sha256": "cd0a497626a9ba0d651bbf5fb095c2c863c1206bc52eebe379a42a4cf556b339"
+    },
+    "https://ethos-doc.frsky-rc.com/model-setup/flight-modes/": {
+      "modified": "Tue, 29 Dec 2026 10:17:29 GMT",
+      "sha256": "4b348d883e9a0ac9ab4f5e60b08693e1d0abcdc8a1be16502f80e3118964247c"
+    },
+    "https://ethos-doc.frsky-rc.com/model-setup/edit-model/": {
+      "modified": "Tue, 29 Dec 2026 10:17:33 GMT",
+      "sha256": "ae4be9c4fd10b3867718a429fa76069538ec4eb118b2b38e26b9977a2ce59756"
+    },
+    "https://ethos-doc.frsky-rc.com/model-setup/channels/": {
+      "modified": "Tue, 29 Dec 2026 10:17:29 GMT",
+      "sha256": "9bf59314ac510b9582dbb3ab0798c058e5ddb2a31dd40dd12771d94f5a942f5d"
+    }
+  },
+  "simulator": "X20RS EU 26.2.2, isolated in-memory practice model. No physical verification.",
+  "pages": [
+    {
+      "page": 1,
+      "chapter": "Introduction to instant trim",
+      "chapter_start": 0,
+      "topic": "Instant Trim with flight modes",
+      "start": 0,
+      "end_exclusive": 54,
+      "additional_video_points": [
+        21
+      ],
+      "video": "https://www.youtube.com/watch?v=owHPLpcSbjc&t=0s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/trims/#instant-trim",
+        "https://ethos-doc.frsky-rc.com/model-setup/trims/#move-trims-to-subtrims"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-01A.png",
+          "sha256": "d3610c74a7810cad21c4f81756b4729eef782b0a2e3104a8e62c8400e357dff2",
+          "observation": "Home shows the trim indicators around the edges."
+        },
+        {
+          "file": "assets/x20rs-01B.png",
+          "sha256": "2bee831d581801c943340d2507e51a3b33a7b43f551a9f6f1380f3fbcb0aaabe",
+          "observation": "Model groups Flight modes, Edit model, Trims and Channels."
+        }
+      ],
+      "scope": "Unverified - The video firmware is unknown. No physical response or flight performance was evaluated.",
+      "lesson": [
+        "Follow FrSky’s three-mode example on an isolated X20RS EU running ETHOS 26.2.2. Start with a disposable model copy.",
+        "Two operations with different purposes",
+        "Instant Trim adds current stick positions to the corresponding default trim values when its condition becomes active. It also supports cross trims. Moving trims to subtrims later changes where the correction is stored.",
+        "The presenter uses ordinary trim clicks for small changes and describes Instant Trim as an occasional shortcut. This guide follows the software screens with no connected aircraft."
+      ]
+    },
+    {
+      "page": 2,
+      "chapter": "Introduction to instant trim",
+      "chapter_start": 0,
+      "topic": "Map the three modes",
+      "start": 54,
+      "end_exclusive": 85,
+      "additional_video_points": [
+        69
+      ],
+      "video": "https://www.youtube.com/watch?v=owHPLpcSbjc&t=54s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/flight-modes/#flight-modes",
+        "https://ethos-doc.frsky-rc.com/model-setup/trims/#offset-another-trim"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-02A.png",
+          "sha256": "a142d426af5f1a366d40796471d8a87856543de9dfec33790ede37390a04755f",
+          "observation": "FM0 is the default. FM1 and FM2 have descriptive names."
+        },
+        {
+          "file": "assets/x20rs-02B.png",
+          "sha256": "de53bb6c9e9154456e276f9e2487b67f1222748724cfaf9048d0c12ecd4a0114",
+          "observation": "The elevator’s Custom table links two Offset rows to the base."
+        }
+      ],
+      "scope": "Check the names and active conditions in your own file. A named mode alone does not prove any flap movement.",
+      "lesson": [
+        "The presenter starts with existing mixes for ailerons, elevator, rudder and flaps. Open Model → Flight modes before changing Trims.",
+        "Read the relationships",
+        "The example uses flaps up, half and full. In our practice copy the base reads 2.5%, with 4.9% and 7.4% beside the additional rows. These are existing values. They were present before this demonstration.",
+        "In Model → Trims, locate Trim Elevator. Custom lets you specify how each condition relates to another. An Offset adds a correction to its reference."
+      ]
+    },
+    {
+      "page": 3,
+      "chapter": "Introduction to instant trim",
+      "chapter_start": 0,
+      "topic": "Decide which trims should vary",
+      "start": 85,
+      "end_exclusive": 139,
+      "additional_video_points": [
+        115,
+        137
+      ],
+      "video": "https://www.youtube.com/watch?v=owHPLpcSbjc&t=85s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/trims/#easy-mode",
+        "https://ethos-doc.frsky-rc.com/model-setup/trims/#independent-per-flight-mode",
+        "https://ethos-doc.frsky-rc.com/model-setup/trims/#custom"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-03A.png",
+          "sha256": "0315f058656d283fa4836922e841d45daf952af8b07af686b1acaadce31a4fb7",
+          "observation": "The Mode list includes Independent per FM and Custom."
+        },
+        {
+          "file": "assets/x20rs-03B.png",
+          "sha256": "abb1c58543ecbb34c49917721fa33fd0ae061a476625f8a20fc3e933df4ffed0",
+          "observation": "Rudder uses Easy mode here. Elevator begins below it."
+        }
+      ],
+      "scope": "Unverified - This walkthrough uses the existing Custom configuration. Independent per FM was visible but its behavior was not tested.",
+      "lesson": [
+        "Inspect Mode separately for each trim. The presenter uses Custom for elevator and mentions Independent per FM as another option.",
+        "Predict what a change will affect",
+        "Easy mode shares one value across modes. Independent per FM separates the values. With Custom, review each reference and offset before assuming a change affects only one mode.",
+        "The presenter prefers a button within easy reach. Identify an unused control and check its existing assignments. The video does not establish a universal switch number."
+      ]
+    },
+    {
+      "page": 4,
+      "chapter": "Configuring function switches",
+      "chapter_start": 139,
+      "topic": "Configure the function buttons",
+      "start": 139,
+      "end_exclusive": 161,
+      "additional_video_points": [],
+      "video": "https://www.youtube.com/watch?v=owHPLpcSbjc&t=139s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/edit-model/#function-switches",
+        "https://ethos-doc.frsky-rc.com/model-setup/flight-modes/#active-condition"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-04A.png",
+          "sha256": "29e0198be01c2d806b19f82b71660ee3cf07f4f2e05d2195a450e79c6b8eb6d7",
+          "observation": "The Airplane model opens at the top of Edit model."
+        },
+        {
+          "file": "assets/x20rs-04B.png",
+          "sha256": "98615046dde9ec7d6bfa693d6f30fdd07fc4cb3231718bb5e34dfcbe82e61318",
+          "observation": "Function switches starts at 6-Pos in this practice model."
+        }
+      ],
+      "scope": "Check every existing function-button dependency before changing this model-wide choice.",
+      "lesson": [
+        "Open Model → Edit model. Scroll until Function switches appears. Record the original group setting before making changes in a copy.",
+        "Check what the group controls",
+        "The video discusses one six-position group, two three-position groups and individual two-position or momentary buttons. Changing the group can affect other assignments that use those buttons.",
+        "The practice file has named flight modes and existing mixes. Its wizard field reads No flaps. Leave that field untouched. This lesson only uses the mode names and software values."
+      ]
+    },
+    {
+      "page": 5,
+      "chapter": "Configuring function switches",
+      "chapter_start": 139,
+      "topic": "Select Momentary",
+      "start": 161,
+      "end_exclusive": 184,
+      "additional_video_points": [
+        176
+      ],
+      "video": "https://www.youtube.com/watch?v=owHPLpcSbjc&t=161s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/edit-model/#function-switches",
+        "https://ethos-doc.frsky-rc.com/model-setup/trims/#instant-trim"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-05A.png",
+          "sha256": "d5c06e912e03bfa4893d331416cd4d2f1604d6bc599c16e6cbf2f47643a96224",
+          "observation": "Momentary appears at the bottom of the list."
+        },
+        {
+          "file": "assets/x20rs-05B.png",
+          "sha256": "9ad967b06859b754394dd7286b613216fb0c80c3068ddde7ad2d4bb08a21bff9",
+          "observation": "The highlighted field now reads Momentary."
+        }
+      ],
+      "scope": "Unverified - The setting changed in the simulator. Physical button travel and release were not checked.",
+      "lesson": [
+        "Tap the Function switches field. Choose Momentary for the presenter’s button method and read back the selection.",
+        "Why a momentary button?",
+        "Instant Trim acts on a transition to active. A momentary button gives the condition a clear release before another deliberate press. Holding it down is different from repeatedly activating it.",
+        "Return to Model and open Trims. Scroll beyond the individual trim sections and Cross trim. Locate Instant trim above the plural transfer command."
+      ]
+    },
+    {
+      "page": 6,
+      "chapter": "Configuring function switches",
+      "chapter_start": 139,
+      "topic": "Choose a trigger",
+      "start": 184,
+      "end_exclusive": 213,
+      "additional_video_points": [
+        192,
+        202
+      ],
+      "video": "https://www.youtube.com/watch?v=owHPLpcSbjc&t=184s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/trims/#instant-trim",
+        "https://ethos-doc.frsky-rc.com/model-setup/edit-model/#function-switches"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-06A.png",
+          "sha256": "831c900149b4db7afe0c3a993049e089c3ff8b0694fd8790167453757868c995",
+          "observation": "The category list includes Function switches."
+        },
+        {
+          "file": "assets/x20rs-06B.png",
+          "sha256": "a293cc07f693eb9951ffa99e982d51d3a165150f53f6de6593d772c0ab118787",
+          "observation": "FS1 through FS6 appear as members."
+        }
+      ],
+      "scope": "Unverified - The button number in the video was not established. The simulator check covered assignment only.",
+      "lesson": [
+        "Open Instant trim. Select Function switches and choose the intended member. Our example uses FS1.",
+        "Return to a main view",
+        "Read the selected member back in Trims. Exit the editor and return to a main view. At 03:12 the presenter explains why pressing the button in a menu has no effect. The ETHOS manual confirms this restriction.",
+        "If nothing happens, first check the current screen, group setting and member. Avoid repeated presses while troubleshooting. Disable the assignment when the trim session is over."
+      ]
+    },
+    {
+      "page": 7,
+      "chapter": "Trimming in different modes",
+      "chapter_start": 213,
+      "topic": "Start with the base mode",
+      "start": 213,
+      "end_exclusive": 248,
+      "additional_video_points": [
+        228,
+        236
+      ],
+      "video": "https://www.youtube.com/watch?v=owHPLpcSbjc&t=213s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/trims/#instant-trim",
+        "https://ethos-doc.frsky-rc.com/model-setup/flight-modes/#flight-modes"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-07A.png",
+          "sha256": "686d23d2dc5e1bbc2018006660cf8f046a898af0cfa718b559034df495b6ffc0",
+          "observation": "FS1 is assigned in the isolated copy."
+        },
+        {
+          "file": "assets/x20rs-07B.png",
+          "sha256": "b0edbde4bec58ea69f8de54cef8913381bca09fcfc629350a79bf3995962f4f2",
+          "observation": "Return to Home to leave the menus."
+        }
+      ],
+      "scope": "Unverified - No stick correction was captured in this session. Later transfer results use the pre-existing practice trims.",
+      "lesson": [
+        "In the video the presenter starts in the normal flaps-up mode. Confirm the actual active mode before interpreting the indicators.",
+        "What the demonstration captures",
+        "The presenter describes holding an aileron and elevator correction, activating Instant Trim once and then releasing the sticks. ETHOS adds the stick positions at activation to the corresponding trims. A second activation can add another correction.",
+        "Review all affected axes. The spoken directions in the example describe one demonstration. They are not settings to copy. Record the base values before comparing the other modes."
+      ]
+    },
+    {
+      "page": 8,
+      "chapter": "Trimming in different modes",
+      "chapter_start": 213,
+      "topic": "Compare half and full modes",
+      "start": 248,
+      "end_exclusive": 291,
+      "additional_video_points": [
+        263,
+        274
+      ],
+      "video": "https://www.youtube.com/watch?v=owHPLpcSbjc&t=248s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/flight-modes/#active-condition",
+        "https://ethos-doc.frsky-rc.com/model-setup/flight-modes/#fade-in-out",
+        "https://ethos-doc.frsky-rc.com/model-setup/trims/#easy-mode"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-08A.png",
+          "sha256": "da7bbf89e19eb62bdde608f9430e29d3cce44b1194c19642fd7eaf9f74e031d6",
+          "observation": "Selecting the FM1 row reveals SB middle and one-second fades."
+        },
+        {
+          "file": "assets/x20rs-08B.png",
+          "sha256": "8e75eda24f4e8b68ec12d60d1a1045293c785c795a74e166c819b6e8acc36db4",
+          "observation": "FM2 shows SB down. FM0 remains bold in both images."
+        }
+      ],
+      "scope": "Unverified - These screenshots show conditions. No physical switching or flight behavior was tested.",
+      "lesson": [
+        "The presenter next repeats the example for half flaps, then full flaps. Each stage has its own correction in the narration.",
+        "Highlighting a row only inspects it",
+        "Open Flight modes and inspect each active condition. The orange row shows the selection. Here FM0 remains the active reference. Allow any configured transition to finish before comparing readings.",
+        "Record the mode, elevator value and any shared trims for each case. With Easy mode on an axis, changing it in the second mode can also affect the first. Recheck the base after reviewing all three."
+      ]
+    },
+    {
+      "page": 9,
+      "chapter": "Moving trims to subtrims",
+      "chapter_start": 291,
+      "topic": "Find the right transfer command",
+      "start": 291,
+      "end_exclusive": 346,
+      "additional_video_points": [
+        313,
+        342
+      ],
+      "video": "https://www.youtube.com/watch?v=owHPLpcSbjc&t=291s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/trims/#move-trim-to-subtrim",
+        "https://ethos-doc.frsky-rc.com/model-setup/trims/#move-trims-to-subtrims"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-09A.png",
+          "sha256": "4e1ce93e077dc95a09ba777211facf087812f9916f1f3fb3abf891fb5e917666",
+          "observation": "Trim Throttle has its own singular transfer button."
+        },
+        {
+          "file": "assets/x20rs-09B.png",
+          "sha256": "0e9f636a9eb653fdce481745073ff0bc53d3146ecc845e9d5915d2af715a7453",
+          "observation": "Another singular command appears just above T5."
+        }
+      ],
+      "scope": "Unverified - The presenter describes retention after a restart. This session did not test power cycling.",
+      "lesson": [
+        "The presenter wants centered trim indicators so that accidental changes are easier to spot. Open Model → Trims and compare the repeated controls.",
+        "Read the final letter",
+        "The earlier video review at 05:42 confirms Move trim to subtrim. That command starts from an individual trim. ETHOS also allows other trims to be added. Read the selection dialog before confirming anything.",
+        "For the group operation shown from 05:46 onward, scroll to the bottom and look for Move trims to subtrims. Record the starting trim and channel values before proceeding."
+      ]
+    },
+    {
+      "page": 10,
+      "chapter": "Moving trims to subtrims",
+      "chapter_start": 291,
+      "topic": "Review the group selection",
+      "start": 346,
+      "end_exclusive": 370,
+      "additional_video_points": [
+        354
+      ],
+      "video": "https://www.youtube.com/watch?v=owHPLpcSbjc&t=346s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/trims/#move-trims-to-subtrims",
+        "https://ethos-doc.frsky-rc.com/model-setup/flight-modes/#flight-modes"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-10A.png",
+          "sha256": "39e2f33f63c0875e361f6205236ff942f7c89b05a6d0f2788419bf2cc775c8e8",
+          "observation": "The plural command sits at the bottom of Trims."
+        },
+        {
+          "file": "assets/x20rs-10B.png",
+          "sha256": "de7868775233b456c401c47a926784a6f063cfa7c5da4e485d730bfea6e94f91",
+          "observation": "The dialog shows selected and excluded trims before OK."
+        }
+      ],
+      "scope": "Check the active mode again before OK. In the video the base is flaps up. Another file may use a different condition.",
+      "lesson": [
+        "Find the plural command below Instant trim. Open it only in a saved practice copy with the intended base mode active.",
+        "Check each box",
+        "The visible checked entries here are Rudder, Elevator and Aileron. Throttle and T5 are clear. Review the full list on your version. The manual specifically suggests considering whether to exclude throttle.",
+        "The presenter describes moving everything together. The selection dialog determines what actually moves. Leave the dialog without committing if any item is unexpected."
+      ]
+    },
+    {
+      "page": 11,
+      "chapter": "Moving trims to subtrims",
+      "chapter_start": 291,
+      "topic": "Record the base before OK",
+      "start": 370,
+      "end_exclusive": 394,
+      "additional_video_points": [
+        386
+      ],
+      "video": "https://www.youtube.com/watch?v=owHPLpcSbjc&t=370s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/trims/#move-trims-to-subtrims",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#centersubtrim"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-11A.png",
+          "sha256": "e21d67a1099250692192b672efd4e9a858be18eeb3dea42da8a832c4600feba2",
+          "observation": "Before transfer, CH2 shows equal Output and Mixes values."
+        },
+        {
+          "file": "assets/x20rs-11B.png",
+          "sha256": "7e02b36b48d8630a5fc4449bca31340003c61343584c61fdd848c7c37f55c7b7",
+          "observation": "Elevators reads 1513 µs with Center/Subtrim at 0.0%."
+        }
+      ],
+      "scope": "Check that the channel name matches your record. The video examines an aileron instead.",
+      "lesson": [
+        "The presenter returns to the base mode before confirming. Use the same reference mode consistently if a transfer is repeated.",
+        "Keep a comparison record",
+        "In Model → Channels, open the channel by name. Our isolated copy uses CH2 for Elevators. Its Output and Mixes both read 2.5%. Record these alongside the Custom table on page 2.",
+        "Subtrim applies globally. ETHOS transfers the current mode’s selected trim to subtrim and adjusts affected trims in other modes. We confirmed the group dialog once in the isolated model with FM0 active."
+      ]
+    },
+    {
+      "page": 12,
+      "chapter": "Moving trims to subtrims",
+      "chapter_start": 291,
+      "topic": "Inspect the adjusted trim table",
+      "start": 394,
+      "end_exclusive": 403,
+      "additional_video_points": [],
+      "video": "https://www.youtube.com/watch?v=owHPLpcSbjc&t=394s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/trims/#move-trims-to-subtrims",
+        "https://ethos-doc.frsky-rc.com/model-setup/trims/#custom"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-12A.png",
+          "sha256": "ed5c8867469fb101cd954446e7697559219666514314e1c98c252eb06b247f0b",
+          "observation": "The elevator heading now reads 0%."
+        },
+        {
+          "file": "assets/x20rs-12B.png",
+          "sha256": "326f3c123c60a85bd0c487cd07a3e16c92de2a55620b801fdabbf340978ded9e",
+          "observation": "Custom shows 0.0%, 2.3% and 4.9% after transfer."
+        }
+      ],
+      "scope": "Unverified - Only the FM0 channel reading was checked before and after. No equivalent output check was performed in FM1 or FM2.",
+      "lesson": [
+        "After confirmation, reopen Trims. The base indicator can return to zero while the other modes retain different values.",
+        "Compare the two tables",
+        "The base changed from 2.5% to 0.0%. The FM1 and FM2 rows changed from 4.9% and 7.4% to 2.3% and 4.9%. These are displayed values from the same practice session.",
+        "The manual explains that ETHOS adjusts the other modes to account for the global shift. Compare actual channel readings for each mode before drawing conclusions from rounded trim numbers."
+      ]
+    },
+    {
+      "page": 13,
+      "chapter": "Moving trims to subtrims",
+      "chapter_start": 291,
+      "topic": "Find the stored correction",
+      "start": 403,
+      "end_exclusive": 436,
+      "additional_video_points": [
+        410,
+        426
+      ],
+      "video": "https://www.youtube.com/watch?v=owHPLpcSbjc&t=403s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#centersubtrim",
+        "https://ethos-doc.frsky-rc.com/model-setup/trims/#instant-trim"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-13A.png",
+          "sha256": "92bfef8e6633a5c1108849c6b930ba82d0031e70ff4a3b85d52ae8a7bf97b602",
+          "observation": "CH2 now shows 2.5% Output and 0.0% Mixes."
+        },
+        {
+          "file": "assets/x20rs-13B.png",
+          "sha256": "9daa624ffb674e75ba11ccd281f9ea010f0843d46df07d54737e758efa6172ea",
+          "observation": "Center/Subtrim reads 2.5%. The display still reads 1513 µs."
+        }
+      ],
+      "scope": "Unverified - Minus seven is caption evidence only. The simulator values describe software displays and do not establish servo travel.",
+      "lesson": [
+        "The presenter calls this view Outputs and describes an aileron center of minus seven. In this build open Model → Channels.",
+        "Compare like with like",
+        "For our elevator, Center/Subtrim changed from 0.0% to 2.5%. The displayed output stayed at 2.5% and 1513 µs. This explains why a centered trim indicator can coexist with a stored correction.",
+        "Check the other modes and shared axes separately. Remove the temporary Instant trim assignment after use. The isolated copy was discarded when the session ended."
+      ]
+    },
+    {
+      "page": 14,
+      "chapter": "Conclusion",
+      "chapter_start": 436,
+      "topic": "Video index and evidence",
+      "start": 436,
+      "end_exclusive": 467,
+      "additional_video_points": [],
+      "video": "https://www.youtube.com/watch?v=owHPLpcSbjc&t=436s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/trims/#instant-trim",
+        "https://ethos-doc.frsky-rc.com/model-setup/trims/#move-trims-to-subtrims"
+      ],
+      "displays": [],
+      "scope": "Unverified - No independent audio review, physical transmitter, actual Instant Trim activation or flight test. The closing safety claim was not assessed.",
+      "lesson": [
+        "Using Instant Trim with Flight Modes · FrSky RC · owHPLpcSbjc. Select a timestamp to open the corresponding chapter.",
+        "What was checked",
+        "All 59 English cues were reviewed. The CSV assigns each cue by start time, including those crossing chapter boundaries. The 05:42 visual note comes from an earlier review.",
+        "The independent X20RS session covered button configuration, trigger selection and one FM0 trim transfer. See sources.json for manual links, screenshot hashes and page notes."
+      ]
+    }
+  ]
+}
