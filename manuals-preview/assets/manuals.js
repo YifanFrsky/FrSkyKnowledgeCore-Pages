@@ -6,15 +6,15 @@ const readers=all("article.reader"),single=document.body.dataset.single, initial
 let active=null,term="",stamp=0;
 const normalize=t=>t.toLowerCase().normalize("NFKC").replace(/[^\p{L}\p{N}]+/gu,"");
 const spans=s=>s.split(/\s+/u).map(normalize).filter(Boolean);
-const records=readers.flatMap(article=>all(".chapter",article).map(ch=>{
+const records=readers.flatMap(article=>all(".chapter,.related",article).map(ch=>{
  const title=ch.dataset.title;
  const a=article.dataset;
  const tags=normalize(a.name+" "+a.code+" "+title);
- const textParts=all(".reading h3,.scope p,.scope tbody tr,.reading li,.body p,.note p,.warning p,.tbl caption,.tbl tr,figcaption,.review,.scopebar,.layer pre",ch).map(el=>{
-  const text=(el.matches("tr,.review")?[...el.children].map(c=>c.textContent).join(" · "):el.textContent).trim().replace(/\s+/g," ");
+ const textParts=all(".reading h3,.scope p,.scope tbody tr,.reading li,.body p,.note p,.warning p,.tbl caption,.tbl tr,figcaption,.review,.scopebar,.layer pre,.rk-topic,.rk-group>h3,.rk-group>p,.rk-history,.rk-prods,.rk-manuals",ch).map(el=>{
+  const text=(el.matches("tr,.review,.rk-topic,.rk-history,.rk-prods,.rk-manuals")?[...el.children].map(c=>c.textContent).join(" · "):el.textContent).trim().replace(/\s+/g," ");
   return {el,text,key:normalize(text)};
  });
- return {ch,article,title,tags,name:a.name,code:a.code,number:ch.dataset.page,parts:textParts,key:tags+" "+textParts.map(p=>p.key).join(" ")};
+ return {ch,article,title,tags,related:ch.matches(".related"),name:a.name,code:a.code,number:ch.dataset.page,parts:textParts,key:tags+" "+textParts.map(p=>p.key).join(" ")};
 }));
 function el(tag,msg,cl=""){const a=document.createElement(tag);a.className=cl;a.textContent=msg;return a}
 function pick(str,needles){
@@ -50,6 +50,7 @@ function find(){
  for(const x of records){
   if(!terms.every(t=>x.key.includes(t))&&!x.key.includes(whole))continue;
   let score=0,best=null;
+  if(x.related&&terms.every(t=>normalize(x.name+x.code).includes(t)))continue;
   const focus=terms.filter(t=>!normalize(x.name+x.code).includes(t));
   for(const p of x.parts){
    const n=focus.filter(t=>p.key.includes(t)).length;
@@ -58,6 +59,7 @@ function find(){
   }
   if(x.tags.includes(whole))score+=60;
   if(x.number==="1")score+=3;
+  if(x.related)score-=8;
   matches.push({x,best,score});
  }
  matches.sort((a,b)=>b.score-a.score);
@@ -70,8 +72,8 @@ function find(){
   const a=el("a","","hit"), target=best?.el.closest("[id]");
   a.href="#"+((best?.el.tagName==="PRE"?x.ch:target)?.id||x.ch.id);
   a.dataset.match=x.ch.id;
-  const short=el("small",x.name+"   /   p. "+x.number+(best?.el.tagName==="PRE"?"   /   PDF text layer":""));
-  const body=el("p",pick(best?.text||x.ch.querySelector(".reading").textContent,q.toLowerCase().split(/\s+/)));
+  const short=el("small",x.name+(x.related?"   /   Related Knowledge":"   /   p. "+x.number)+(best?.el.tagName==="PRE"?"   /   PDF text layer":""));
+  const body=el("p",pick(best?.text||(x.ch.querySelector(".reading")||x.ch).textContent,q.toLowerCase().split(/\s+/)));
   a.append(short,el("b",x.title),body);
   if(best?.el.tagName==="PRE")a.dataset.raw="true";
   a.addEventListener('click',()=>{if(a.dataset.raw)x.ch.querySelector("details.layer").open=true});
@@ -121,12 +123,12 @@ function route(){
  document.body.classList.toggle("readingNow",!!active);
  notes.hidden=target!==notes;home.hidden=!!active||target===notes;
  for(const a of readers)a.hidden=a!==active;
- document.title=active?active.dataset.name+" · Digital manuals":target===notes?"Review notes · FrSky":initialTitle;
+ document.title=active?active.dataset.name+" · Digital manuals":target===notes?"Source notes · FrSky":initialTitle;
  if(drawer.open)drawer.close();
  if(viewer.open)viewer.close();
  clearMarks();
- const ch=target?.closest('.chapter');
- if(term&&ch)highlight(ch.querySelector(".reading"),term);
+ const ch=target?.closest('.chapter,.related');
+ if(term&&ch)highlight(ch.querySelector(".reading")||ch,term);
  if(!home.hidden)find();
  const dest=target||home;
  const serial=++stamp;
