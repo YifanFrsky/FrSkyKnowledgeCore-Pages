@@ -1,0 +1,156 @@
+﻿start,chapter,unit,page,status,reason,source
+00:01,Introduction,00:01,6,Noninstructional,Opening music,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=1s
+00:04,Introduction,00:04,1,Covered concept,Two terms and the RF vocabulary,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=4s
+00:12,Introduction,00:12,3,Covered concept,One model may refer to several receivers,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=12s
+00:23,Introduction,00:23,3,Covered concept,Redundancy is a separate question,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=23s
+00:31,Introduction,00:31,6,Noninstructional,Chapter navigation,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=31s
+00:39,Introduction,00:39,1,Covered concept,First example,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=39s
+00:48,Register and Bind 1 Receiver,00:48,1,Covered concept,Basic model context only,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=48s
+00:55,Register and Bind 1 Receiver,00:55,2,Covered concept,Firmware matters,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=55s
+01:02,Register and Bind 1 Receiver,01:02,2,Procedure excluded,Module setup,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=62s
+01:11,Register and Bind 1 Receiver,01:11,2,Covered concept,Internal and external describe the module,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=71s
+01:19,Register and Bind 1 Receiver,01:11,2,Covered concept,Internal and external describe the module,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=79s
+01:28,Register and Bind 1 Receiver,01:28,2,Terminology clarified,Family terminology only. Firmware support unknown.,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=88s
+01:36,Register and Bind 1 Receiver,01:36,2,Procedure excluded,Module changes,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=96s
+01:47,Register and Bind 1 Receiver,01:47,2,Covered concept,TD example only,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=107s
+01:53,Register and Bind 1 Receiver,01:53,2,Procedure excluded,Navigation and output settings,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=113s
+02:00,Register and Bind 1 Receiver,01:53,2,Procedure excluded,Navigation and output settings,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=120s
+02:06,Register and Bind 1 Receiver,01:53,2,Procedure excluded,Navigation and output settings,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=126s
+02:14,Register and Bind 1 Receiver,01:53,2,Procedure excluded,Navigation and output settings,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=134s
+02:24,Register and Bind 1 Receiver,02:24,2,Unverified,Personal power choices are not specifications,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=144s
+02:32,Register and Bind 1 Receiver,02:24,2,Unverified,Personal power choices are not specifications,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=152s
+02:41,Register and Bind 1 Receiver,02:41,2,Procedure excluded,Power and pairing dependencies,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=161s
+02:50,Register and Bind 1 Receiver,02:41,2,Procedure excluded,Power and pairing dependencies,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=170s
+02:54,Register and Bind 1 Receiver,02:41,2,Procedure excluded,Power and pairing dependencies,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=174s
+03:02,Register and Bind 1 Receiver,03:02,1,Covered concept,Registration scope,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=182s
+03:10,Register and Bind 1 Receiver,03:02,1,Covered concept,Registration scope,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=190s
+03:17,Register and Bind 1 Receiver,03:17,1,Covered concept,Owner identity,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=197s
+03:24,Register and Bind 1 Receiver,03:17,1,Covered concept,Owner identity,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=204s
+03:31,Register and Bind 1 Receiver,03:31,1,Covered concept,Radio versus model,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=211s
+03:40,Register and Bind 1 Receiver,03:40,2,Covered concept,Backup radio example,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=220s
+03:48,Register and Bind 1 Receiver,03:48,2,Procedure excluded,Identity change omitted,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=228s
+03:56,Register and Bind 1 Receiver,03:56,2,Covered concept,Common owner context and separate model association,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=236s
+04:07,Register and Bind 1 Receiver,04:07,3,Procedure excluded,Registration procedure,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=247s
+04:14,Register and Bind 1 Receiver,04:07,3,Procedure excluded,Registration procedure,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=254s
+04:19,Register and Bind 1 Receiver,04:07,3,Procedure excluded,Registration procedure,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=259s
+04:24,Register and Bind 1 Receiver,04:24,3,Covered concept,ID versus receiver name,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=264s
+04:34,Register and Bind 1 Receiver,04:24,3,Covered concept,ID versus receiver name,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=274s
+04:40,Register and Bind 1 Receiver,04:40,3,Covered concept,UID as a separate field,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=280s
+04:48,Register and Bind 1 Receiver,04:48,3,Procedure excluded,Device confirmation,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=288s
+04:51,Register and Bind 1 Receiver,04:51,3,Covered concept,Receiver slots,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=291s
+04:59,Register and Bind 1 Receiver,04:59,3,Unverified,Visible slot count is not universal,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=299s
+05:12,Register and Bind 1 Receiver,05:12,3,Procedure excluded,Hardware and binding sequence,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=312s
+05:16,Register and Bind 1 Receiver,05:12,3,Procedure excluded,Hardware and binding sequence,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=316s
+05:23,Register and Bind 1 Receiver,05:12,3,Procedure excluded,Hardware and binding sequence,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=323s
+05:28,Register and Bind 1 Receiver,05:28,1,Repeat,First example recap,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=328s
+05:33,Set up a Second Receiver for Redundancy,05:33,3,Covered concept,Purpose of a second receiver,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=333s
+05:42,Set up a Second Receiver for Redundancy,05:42,3,Covered concept,Bands versus devices,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=342s
+05:51,Set up a Second Receiver for Redundancy,05:42,3,Covered concept,Bands versus devices,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=351s
+06:00,Set up a Second Receiver for Redundancy,06:00,3,Covered concept,Compact receiver example,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=360s
+06:09,Set up a Second Receiver for Redundancy,06:09,4,Covered concept,Physical outputs,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=369s
+06:19,Set up a Second Receiver for Redundancy,06:19,4,Terminology clarified,Port specifications only. End-to-end capacity unknown.,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=379s
+06:25,Set up a Second Receiver for Redundancy,06:25,4,Procedure excluded,Hardware use and conductors,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=385s
+06:33,Set up a Second Receiver for Redundancy,06:25,4,Procedure excluded,Hardware use and conductors,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=393s
+06:40,Set up a Second Receiver for Redundancy,06:25,4,Procedure excluded,Hardware use and conductors,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=400s
+06:48,Set up a Second Receiver for Redundancy,06:25,4,Procedure excluded,Hardware use and conductors,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=408s
+06:55,Set up a Second Receiver for Redundancy,06:55,4,Covered concept,Product documentation matters,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=415s
+07:03,Set up a Second Receiver for Redundancy,07:03,4,Procedure excluded,Wiring details,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=423s
+07:10,Set up a Second Receiver for Redundancy,07:03,4,Procedure excluded,Wiring details,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=430s
+07:18,Set up a Second Receiver for Redundancy,07:03,4,Procedure excluded,Wiring details,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=438s
+07:29,Set up a Second Receiver for Redundancy,07:03,4,Procedure excluded,Wiring details,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=449s
+07:37,Set up a Second Receiver for Redundancy,07:03,4,Procedure excluded,Wiring details,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=457s
+07:48,Set up a Second Receiver for Redundancy,07:03,4,Procedure excluded,Wiring details,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=468s
+07:59,Set up a Second Receiver for Redundancy,07:03,4,Procedure excluded,Wiring details,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=479s
+08:09,Set up a Second Receiver for Redundancy,08:09,4,Procedure excluded,Port assignment,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=489s
+08:17,Set up a Second Receiver for Redundancy,08:09,4,Procedure excluded,Port assignment,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=497s
+08:24,Set up a Second Receiver for Redundancy,08:24,4,Unverified,Model range claim not independently confirmed,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=504s
+08:34,Set up a Second Receiver for Redundancy,08:34,4,Procedure excluded,Hardware-specific changes,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=514s
+08:44,Set up a Second Receiver for Redundancy,08:34,4,Procedure excluded,Hardware-specific changes,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=524s
+08:50,Set up a Second Receiver for Redundancy,08:50,4,Covered concept,Pin and channel terminology,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=530s
+08:58,Set up a Second Receiver for Redundancy,08:50,4,Covered concept,Pin and channel terminology,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=538s
+09:05,Set up a Second Receiver for Redundancy,09:05,4,Procedure excluded,Reassignment,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=545s
+09:12,Set up a Second Receiver for Redundancy,09:05,4,Procedure excluded,Reassignment,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=552s
+09:21,Set up a Second Receiver for Redundancy,09:05,4,Procedure excluded,Reassignment,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=561s
+09:31,Set up a Second Receiver for Redundancy,09:05,4,Procedure excluded,Reassignment,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=571s
+09:40,Set up a Second Receiver for Redundancy,09:05,4,Procedure excluded,Reassignment,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=580s
+09:50,Set up a Second Receiver for Redundancy,09:50,3,Procedure excluded,Registration and power actions,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=590s
+09:59,Set up a Second Receiver for Redundancy,09:50,3,Procedure excluded,Registration and power actions,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=599s
+10:07,Set up a Second Receiver for Redundancy,09:50,3,Procedure excluded,Registration and power actions,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=607s
+10:13,Set up a Second Receiver for Redundancy,09:50,3,Procedure excluded,Registration and power actions,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=613s
+10:17,Set up a Second Receiver for Redundancy,09:50,3,Procedure excluded,Registration and power actions,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=617s
+10:25,Set up a Second Receiver for Redundancy,09:50,3,Procedure excluded,Registration and power actions,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=625s
+10:33,Set up a Second Receiver for Redundancy,10:33,3,Procedure excluded,Identifier settings,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=633s
+10:42,Set up a Second Receiver for Redundancy,10:33,3,Procedure excluded,Identifier settings,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=642s
+10:51,Set up a Second Receiver for Redundancy,10:33,3,Procedure excluded,Identifier settings,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=651s
+11:01,Set up a Second Receiver for Redundancy,11:01,3,Covered concept,UID distinguishes receivers,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=661s
+11:11,Set up a Second Receiver for Redundancy,11:11,3,Unverified,No verification of telemetry interaction,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=671s
+11:17,Set up a Second Receiver for Redundancy,11:17,3,Procedure excluded,Telemetry changes,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=677s
+11:26,Set up a Second Receiver for Redundancy,11:17,3,Procedure excluded,Telemetry changes,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=686s
+11:32,Set up a Second Receiver for Redundancy,11:17,3,Procedure excluded,Telemetry changes,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=692s
+11:40,Set up a Second Receiver for Redundancy,11:40,3,Procedure excluded,Second association procedure,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=700s
+11:48,Set up a Second Receiver for Redundancy,11:40,3,Procedure excluded,Second association procedure,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=708s
+11:56,Set up a Second Receiver for Redundancy,11:40,3,Procedure excluded,Second association procedure,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=716s
+12:04,Set up a Second Receiver for Redundancy,12:04,5,Procedure excluded,Device test,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=724s
+12:10,Set up a Second Receiver for Redundancy,12:04,5,Procedure excluded,Device test,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=730s
+12:22,Set up a Second Receiver for Redundancy,12:22,5,Covered concept,One observation cannot prove backup behavior,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=742s
+12:28,Set up a Second Receiver for Redundancy,12:22,5,Covered concept,One observation cannot prove backup behavior,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=748s
+12:37,Test Redundancy,12:37,5,Covered concept,Distinct evidence for redundancy,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=757s
+12:45,Test Redundancy,12:45,5,Procedure excluded,Failover trial,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=765s
+12:53,Test Redundancy,12:45,5,Procedure excluded,Failover trial,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=773s
+13:01,Test Redundancy,12:45,5,Procedure excluded,Failover trial,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=781s
+13:09,Test Redundancy,13:09,5,Unverified,No independent confirmation of continuity,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=789s
+13:19,Test Redundancy,13:19,5,Procedure excluded,Recovering an association,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=799s
+13:28,Test Redundancy,13:28,3,Covered concept,Receiver names distinguish entries,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=808s
+13:40,Test Redundancy,13:28,3,Covered concept,Receiver names distinguish entries,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=820s
+13:47,Test Redundancy,13:47,3,Terminology clarified,Document names only. Revision unknown.,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=827s
+13:56,Test Redundancy,13:56,5,Procedure excluded,Restart sequence,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=836s
+14:05,Test Redundancy,14:05,4,Noninstructional,Transition,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=845s
+14:11,Test Redundancy,14:11,4,Covered concept,Different meanings of channel count,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=851s
+14:16,Test Redundancy,14:11,4,Covered concept,Different meanings of channel count,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=856s
+14:24,Test Redundancy,14:24,4,Terminology clarified,Port specifications only. End-to-end capacity unknown.,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=864s
+14:31,Test Redundancy,14:31,4,Covered concept,PWM versus bus,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=871s
+14:39,Test Redundancy,14:31,4,Covered concept,PWM versus bus,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=879s
+14:49,Using more than 16 channels,14:49,4,Covered concept,Available range versus nominal capacity,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=889s
+14:56,Using more than 16 channels,14:56,4,Procedure excluded,Physical demonstration,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=896s
+15:04,Using more than 16 channels,14:56,4,Procedure excluded,Physical demonstration,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=904s
+15:12,Using more than 16 channels,15:12,4,Covered concept,Logical mix example,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=912s
+15:19,Using more than 16 channels,15:12,4,Covered concept,Logical mix example,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=919s
+15:26,Using more than 16 channels,15:26,4,Unverified,Physical outcome not reproduced,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=926s
+15:31,Using more than 16 channels,15:31,4,Covered concept,Channel range label,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=931s
+15:40,Using more than 16 channels,15:40,4,Covered concept,TD default versus capability,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=940s
+15:49,Using more than 16 channels,15:49,4,Unverified,Transmission scheduling not established,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=949s
+15:58,Using more than 16 channels,15:49,4,Unverified,Transmission scheduling not established,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=958s
+16:07,Using more than 16 channels,16:07,4,Unverified,Latency claims not measured,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=967s
+16:16,Using more than 16 channels,16:07,4,Unverified,Latency claims not measured,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=976s
+16:24,Using more than 16 channels,16:24,4,Procedure excluded,Performance choices,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=984s
+16:32,Using more than 16 channels,16:24,4,Procedure excluded,Performance choices,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=992s
+16:42,Using more than 16 channels,16:42,4,Unverified,Demonstration result only,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=1002s
+16:48,Sbus to 24 ch mode,16:48,4,Covered concept,Separate bus question,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=1008s
+16:56,Sbus to 24 ch mode,16:56,5,Procedure excluded,Device intervention,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=1016s
+17:07,Sbus to 24 ch mode,17:07,5,Unverified,Reported loss of response,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=1027s
+17:11,Sbus to 24 ch mode,17:11,4,Covered concept,Bus limits are distinct,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=1031s
+17:19,Sbus to 24 ch mode,17:19,4,Procedure excluded,Bus setting,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=1039s
+17:28,Sbus to 24 ch mode,17:19,4,Procedure excluded,Bus setting,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=1048s
+17:41,Sbus to 24 ch mode,17:41,5,Procedure excluded,Reassociation and restart,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=1061s
+17:49,Sbus to 24 ch mode,17:41,5,Procedure excluded,Reassociation and restart,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=1069s
+17:51,Sbus to 24 ch mode,17:41,5,Procedure excluded,Reassociation and restart,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=1071s
+18:02,Sbus to 24 ch mode,18:02,4,Repeat,Repeats distinction between two capacities,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=1082s
+18:12,Sbus to 24 ch mode,18:02,4,Repeat,Repeats distinction between two capacities,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=1092s
+18:19,Sbus to 24 ch mode,18:02,4,Repeat,Repeats distinction between two capacities,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=1099s
+18:28,Sbus to 24 ch mode,18:28,2,Noninstructional,Transition,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=1108s
+18:33,Sbus to 24 ch mode,18:33,2,Terminology clarified,Family terminology only. Firmware support unknown.,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=1113s
+18:41,Sbus to 24 ch mode,18:33,2,Terminology clarified,Family terminology only. Firmware support unknown.,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=1121s
+18:49,Sbus to 24 ch mode,18:49,2,Covered concept,Model ID,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=1129s
+18:55,Sbus to 24 ch mode,18:55,2,Covered concept,Automatic allocation,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=1135s
+19:02,Sbus to 24 ch mode,19:02,2,Covered concept,Binding context,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=1142s
+19:06,Sbus to 24 ch mode,19:06,5,Covered concept,Antenna topic starts across a chapter boundary,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=1146s
+19:15,A note about External Antennas,19:15,5,Procedure excluded,Hardware selection,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=1155s
+19:22,A note about External Antennas,19:15,5,Procedure excluded,Hardware selection,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=1162s
+19:31,A note about External Antennas,19:31,5,Covered concept,Safety warning,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=1171s
+19:40,A note about External Antennas,19:31,5,Covered concept,Safety warning,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=1180s
+19:46,A note about External Antennas,19:46,5,Covered concept,Equipment damage risk,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=1186s
+19:55,A note about External Antennas,19:46,5,Covered concept,Equipment damage risk,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=1195s
+20:09,Thanks and Goodbye,20:09,6,Noninstructional,Closing,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=1209s
+20:16,Thanks and Goodbye,20:16,6,Noninstructional,Contact and thanks,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=1216s
+20:23,Thanks and Goodbye,20:16,6,Noninstructional,Contact and thanks,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=1223s
+20:27,Thanks and Goodbye,20:27,6,Noninstructional,Music,https://www.youtube.com/watch?v=vJe7CnQvcC0&t=1227s

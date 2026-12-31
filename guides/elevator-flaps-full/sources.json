@@ -239,7 +239,8 @@
       "manual": [
         "https://ethos-doc.frsky-rc.com/model-setup/mixes/#output",
         "https://ethos-doc.frsky-rc.com/model-setup/mixes/#addition",
-        "https://ethos-doc.frsky-rc.com/model-setup/channels/#slow-updown"
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#slow-updown",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#channel-preview"
       ],
       "displays": [
         {
@@ -258,7 +259,14 @@
         "At 04:31 the Outputs grid labels CH5 Free mix. At 08:19 the editor again shows CH5 (Free mix). The presenter describes flaps. In this practice profile CH5 belongs to Ailerons. A number alone cannot identify the destination.",
         "Compare the two contributions",
         "The video uses the output screen to distinguish slow deployment from the elevator contribution. First identify which existing row feeds the flap channel. Then compare the new source with that same destination.",
-        "A centered elevator can coexist with a nonzero flap display. In this simulator the selected channel reads −10% with the elevator centered. Other contributions still matter."
+        "A centered elevator can coexist with a nonzero flap display. In this simulator the selected channel reads −10% with the elevator centered. Other contributions still matter. Name the channel and the bar when reporting a reading. In the default Channels theme green represents the mix and orange represents channel output. A single bar cannot establish which input changed."
+      ],
+      "additional_video_points": [
+        300,
+        426
+      ],
+      "review_frame_urls": [
+        "https://www.youtube.com/watch?v=Ix-9pCq5taY&t=426s"
       ]
     },
     {
@@ -554,5 +562,39 @@
         ]
       }
     }
+  },
+  "source_review": {
+    "scope": "The video observations are samples. Some times overlap earlier reviews. The illustrations are existing X20RS simulator captures. No new simulator, hardware or audio test was performed.",
+    "video_observations": [
+      {
+        "seconds": 426,
+        "url": "https://www.youtube.com/watch?v=Ix-9pCq5taY&t=426s",
+        "review": "Earlier sample",
+        "observation": "ELEV TO FLP, Elevator, Add, Weight 100%, Channels count 1"
+      }
+    ],
+    "topics": [
+      {
+        "page": 5,
+        "topic": "Find the flap channel by name",
+        "references": [
+          {
+            "url": "https://ethos-doc.frsky-rc.com/model-setup/channels/#channel-preview",
+            "sha256": "9bf59314ac510b9582dbb3ab0798c058e5ddb2a31dd40dd12771d94f5a942f5d"
+          },
+          {
+            "url": "https://ethos-doc.frsky-rc.com/model-setup/mixes/#output",
+            "sha256": "1b7c8fdee61776122c94a401bd3f380247c09da4b17dfdba40ff24974f570745"
+          }
+        ],
+        "video_links": [
+          "https://www.youtube.com/watch?v=Ix-9pCq5taY&t=300s",
+          "https://www.youtube.com/watch?v=Ix-9pCq5taY&t=426s"
+        ],
+        "observations": [
+          "https://www.youtube.com/watch?v=Ix-9pCq5taY&t=426s"
+        ]
+      }
+    ]
   }
 }

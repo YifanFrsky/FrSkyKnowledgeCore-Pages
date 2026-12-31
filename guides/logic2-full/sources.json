@@ -261,7 +261,8 @@
         "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#state",
         "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#repeat",
         "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#sequence",
-        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#play-file"
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#play-file",
+        "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#delay-before-active"
       ],
       "displays": [
         {
@@ -279,8 +280,16 @@
       "lesson": [
         "Set the interval between reminders separately from the initial wait.",
         "Give the alert a single meaning",
-        "In the build, Repeat is five seconds. At 05:01 the presenter adds Play file to Sequence for the active reminder only. At 05:10 he is unsure whether the pack included that recording. If the file is missing, check its name and voice pack. The logic indicator can still be correct.",
-        "For a local test check the active condition before enabling State. Around 05:23–05:41 compare first activation, the next reminder and release. If it speaks immediately, check for Always on or the raw slider."
+        "At 05:01 the presenter adds Play file to the active reminder’s sequence. At 05:10 he questions whether the voice pack includes the recording. At 05:23 SF3 shows Repeat at 5 s above Play file. This interval separates reminders. The logic switch’s Delay before active determines the initial wait here.",
+        "Check the active condition before enabling State. Compare first activation, repetition and release at 05:23–05:41. If the alert starts immediately, look for Always on or a direct slider source. If the logic indicator changes silently, check the recording name and voice pack."
+      ],
+      "additional_video_points": [
+        323,
+        332,
+        341
+      ],
+      "review_frame_urls": [
+        "https://www.youtube.com/watch?v=wMA0JGpzqi4&t=323s"
       ]
     },
     {
@@ -518,8 +527,17 @@
       "lesson": [
         "Name the new Edge switch Max Airspeed. At 16:54 the presenter moves the cursor and deletes a typo. Only the label changes. For Trigger ON condition, choose the pressed position of the momentary control.",
         "Set the short window",
-        "Set During from 0.0 to 0.4 seconds for the quick request. Press and release promptly. A longer hold should fail this short window. Edge produces a brief event for a one-time action.",
-        "During describes the input gesture. Duration describes the resulting pulse. Increasing Duration is not how to distinguish a long hold from a tap."
+        "At 18:16 and 18:22 the Edge editor shows 0.0 s and 0.4 s in During. The separate Duration row reads 0.0 s at 18:22. The screen makes the decimal clear where the captions split the number.",
+        "During describes how long the input is held. A quick press and release can qualify for this request. A hold longer than the window falls outside it. Duration describes the resulting pulse, and leaves the tap window unchanged."
+      ],
+      "additional_video_points": [
+        1089,
+        1096,
+        1102
+      ],
+      "review_frame_urls": [
+        "https://www.youtube.com/watch?v=wMA0JGpzqi4&t=1096s",
+        "https://www.youtube.com/watch?v=wMA0JGpzqi4&t=1102s"
       ]
     },
     {
@@ -674,7 +692,8 @@
       "manual": [
         "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#pattern",
         "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#strength",
-        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#select-haptic-motors"
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#select-haptic-motors",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#action-haptic"
       ],
       "displays": [
         {
@@ -692,8 +711,16 @@
       "lesson": [
         "Add another Haptic action for Quarter. Choose one long mark so the two positions feel different.",
         "Check the mapping in both directions",
-        "Half uses two dots and Quarter uses a dash. Select identifies the available motors. Strength sets the intensity. The choices shown in figure 17B belong to this X20RS session. Check the model and firmware when comparing another radio.",
+        "Half uses two dots and Quarter uses a dash. Select identifies the available motors. Strength sets the intensity. The manual calls the action Haptic. Figure 17B shows the options for this X20RS session. A sound effect cannot tell you which motor vibrated or how strong it felt. Check the model and firmware when comparing another radio.",
         "For an isolated interface check, watch the two logic rows change separately as the input crosses the marks. If a cue repeats near one mark, check the inactive delay and Repeat before widening the comparison."
+      ],
+      "additional_video_points": [
+        1894,
+        1901,
+        1911
+      ],
+      "review_frame_urls": [
+        "https://www.youtube.com/watch?v=wMA0JGpzqi4&t=1901s"
       ]
     },
     {
@@ -899,8 +926,15 @@
         "Select the same qualifying switch for both Sticky trigger fields. Check the two fields individually before leaving the editor.",
         "Read the stored state",
         "The manual describes one toggle when both trigger inputs change from false to true together. Release the gesture fully before attempting a second change. Holding the same true condition does not provide another rising transition.",
-        "In the practice model LS2 is a substitute condition. In the lesson both fields use the dedicated two-button AND. The presenter discusses an off state at startup. Check the displayed state each time the model opens."
-      ]
+        "In the practice model LS2 is a substitute condition. In the lesson both fields use the dedicated two-button AND. The manual dates the Edge option on Sticky trigger inputs to ETHOS 1.6.2. Older menus may differ. The presenter describes an off state at startup for this example. Check the displayed state each time a model opens."
+      ],
+      "additional_video_points": [
+        2645,
+        2652,
+        2660,
+        2668
+      ],
+      "review_frame_urls": []
     },
     {
       "page": 24,
@@ -965,8 +999,14 @@
       "lesson": [
         "The presenter replaces the Timer 3 slot with a third-party Lua Status widget and selects the stored NFC SW as its source.",
         "Label the source honestly",
-        "At 48:59 the editor shows NFC SW and a user-entered RECEIVER ON label. The example uses separate active and inactive text, green and red backgrounds, XL text and a hidden title. Prefer Request ON and Request OFF to avoid implying feedback.",
-        "If the widget is missing, inspect the Sticky row directly. Check the source before changing the labels. Selecting the momentary AND would display the gesture only while it remains active."
+        "At 48:59 the example pairs NFC SW with RECEIVER ON. At 49:13 the Lua Status editor shows NFC SW as Source. Active Text Parameter and Inactive Text Parameter hold the messages. Separate fields control the green and red backgrounds. The example uses XL text and hides the title.",
+        "Request ON and Request OFF make the source clearer. The author chooses the words. The momentary AND would show only the gesture, while Sticky retains the request. If the widget is missing, inspect the Sticky row directly."
+      ],
+      "additional_video_points": [
+        2953
+      ],
+      "review_frame_urls": [
+        "https://www.youtube.com/watch?v=wMA0JGpzqi4&t=2953s"
       ]
     },
     {
@@ -988,7 +1028,7 @@
         "FrSky RC · Logic Switches Part 2 Demo Builds - FrSky EthOS Instructional Series · wMA0JGpzqi4. Each example includes its demonstration and build.",
         "How to use this guide",
         "Part 1 covers definitions. The chapter guide starts at 00:24. Video links open the lesson. Manual links explain the fields. The coverage table lists chapter totals and page references.",
-        "The 384 English caption rows have 383 distinct start times. Two begin at 12:48. The last begins at 49:59. The end time uses the catalog boundary. Six original video samples and two later checks are logged separately. All 50 illustrations are X20RS simulator captures."
+        "The 384 English caption rows have 383 distinct starts. Two begin at 12:48 and the last begins at 49:59. The end time follows the catalog. The source record separates six original samples, two follow-up checks and five later observations. All 50 illustrations are existing simulator captures."
       ]
     }
   ],
@@ -1116,5 +1156,129 @@
         ]
       }
     }
+  },
+  "source_review": {
+    "scope": "The video observations are samples. Some times overlap earlier reviews. The illustrations are existing X20RS simulator captures. No new simulator, hardware or audio test was performed.",
+    "video_observations": [
+      {
+        "seconds": 323,
+        "url": "https://www.youtube.com/watch?v=wMA0JGpzqi4&t=323s",
+        "observation": "SF3 shows Repeat 5s and a Play file sequence line."
+      },
+      {
+        "seconds": 1096,
+        "url": "https://www.youtube.com/watch?v=wMA0JGpzqi4&t=1096s",
+        "observation": "Edge During shows 0.0s and 0.4s."
+      },
+      {
+        "seconds": 1102,
+        "url": "https://www.youtube.com/watch?v=wMA0JGpzqi4&t=1102s",
+        "observation": "During still 0.0s to 0.4s. Duration 0.0s."
+      },
+      {
+        "seconds": 1901,
+        "url": "https://www.youtube.com/watch?v=wMA0JGpzqi4&t=1901s",
+        "observation": "Small function editor. No audible or tactile conclusion."
+      },
+      {
+        "seconds": 2953,
+        "url": "https://www.youtube.com/watch?v=wMA0JGpzqi4&t=2953s",
+        "observation": "Lua Status, NFC SW, active and inactive text fields and two color fields."
+      }
+    ],
+    "topics": [
+      {
+        "page": 5,
+        "topic": "Choose a repeating reminder",
+        "references": [
+          {
+            "url": "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#repeat",
+            "sha256": "9c1944b817e0067896c563ea3b983081a3a27956caf950060c9e5f1c910a704a"
+          },
+          {
+            "url": "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#delay-before-active",
+            "sha256": "a937c0792b411578e7a3fe0f8fcf67454a363196c313065538babc3110cfe77b"
+          }
+        ],
+        "video_links": [
+          "https://www.youtube.com/watch?v=wMA0JGpzqi4&t=323s",
+          "https://www.youtube.com/watch?v=wMA0JGpzqi4&t=332s",
+          "https://www.youtube.com/watch?v=wMA0JGpzqi4&t=341s"
+        ],
+        "observations": [
+          "https://www.youtube.com/watch?v=wMA0JGpzqi4&t=323s"
+        ]
+      },
+      {
+        "page": 12,
+        "topic": "Make a tap request the maximum",
+        "references": [
+          {
+            "url": "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#pulse-option",
+            "sha256": "a937c0792b411578e7a3fe0f8fcf67454a363196c313065538babc3110cfe77b"
+          }
+        ],
+        "video_links": [
+          "https://www.youtube.com/watch?v=wMA0JGpzqi4&t=1089s",
+          "https://www.youtube.com/watch?v=wMA0JGpzqi4&t=1096s",
+          "https://www.youtube.com/watch?v=wMA0JGpzqi4&t=1102s"
+        ],
+        "observations": [
+          "https://www.youtube.com/watch?v=wMA0JGpzqi4&t=1096s",
+          "https://www.youtube.com/watch?v=wMA0JGpzqi4&t=1102s"
+        ]
+      },
+      {
+        "page": 17,
+        "topic": "Distinguish the two patterns",
+        "references": [
+          {
+            "url": "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#action-haptic",
+            "sha256": "9c1944b817e0067896c563ea3b983081a3a27956caf950060c9e5f1c910a704a"
+          }
+        ],
+        "video_links": [
+          "https://www.youtube.com/watch?v=wMA0JGpzqi4&t=1894s",
+          "https://www.youtube.com/watch?v=wMA0JGpzqi4&t=1901s",
+          "https://www.youtube.com/watch?v=wMA0JGpzqi4&t=1911s"
+        ],
+        "observations": [
+          "https://www.youtube.com/watch?v=wMA0JGpzqi4&t=1901s"
+        ]
+      },
+      {
+        "page": 23,
+        "topic": "Toggle once per new gesture",
+        "references": [
+          {
+            "url": "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#sticky",
+            "sha256": "a937c0792b411578e7a3fe0f8fcf67454a363196c313065538babc3110cfe77b"
+          }
+        ],
+        "video_links": [
+          "https://www.youtube.com/watch?v=wMA0JGpzqi4&t=2645s",
+          "https://www.youtube.com/watch?v=wMA0JGpzqi4&t=2652s",
+          "https://www.youtube.com/watch?v=wMA0JGpzqi4&t=2660s",
+          "https://www.youtube.com/watch?v=wMA0JGpzqi4&t=2668s"
+        ],
+        "observations": []
+      },
+      {
+        "page": 25,
+        "topic": "Display the local request",
+        "references": [
+          {
+            "url": "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#sticky",
+            "sha256": "a937c0792b411578e7a3fe0f8fcf67454a363196c313065538babc3110cfe77b"
+          }
+        ],
+        "video_links": [
+          "https://www.youtube.com/watch?v=wMA0JGpzqi4&t=2953s"
+        ],
+        "observations": [
+          "https://www.youtube.com/watch?v=wMA0JGpzqi4&t=2953s"
+        ]
+      }
+    ]
   }
 }

@@ -140,3 +140,6 @@ table td,table th{padding:.44em .52em}
 aside{margin:.65em 0;padding:.75em}
 .review-note{font-size:10.8pt}
 }
+
+.meta{flex-wrap:wrap;justify-content:center}.variant{width:100%;overflow-wrap:anywhere}.variant tbody th{color:#143f43;background:#e9f5f2}@media screen and (max-width:540px){.variant{font-size:.77em}.variant th,.variant td{padding:.28em}.flags{letter-spacing:0}}@media print{.variant{font-size:10.5pt;line-height:1.2}.variant th,.variant td{padding:.3em .5em}}
+@media print{#desktop,#keep{font-size:11.4pt;line-height:1.38}#desktop .lead,#keep .lead{font-size:11.8pt;line-height:1.34}#desktop footer,#keep footer{line-height:1.33;font-size:9.6pt}}

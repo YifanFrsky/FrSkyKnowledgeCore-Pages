@@ -324,9 +324,15 @@
       "lesson": [
         "Choose A > X with X at 70%. The comparison remains true beyond the threshold. The strict symbol excludes equality even if the rounded display appears to show 70%.",
         "Separate permission from timing",
-        "At 09:24 scroll below the delays. Confirmation before active asks permission to turn on. Confirmation before inactive asks before clearing. The prompt identifies the row, so use a meaningful name. Keep prompts confined to a stationary practice session.",
+        "At 09:24 the editor shows Confirmation before active and Confirmation before inactive. The manual mentions Cancel but repeats “active” under both headings. Record the exact option label and switch name when describing a prompt. The inactive transition remains unverified. Keep prompts confined to a stationary practice session.",
         "At 10:44 the lesson compares two separate tests. A three-second Min duration keeps a brief true event visible. Clear that minimum, set Max duration to one second and hold the input high. The result should expire even though the comparison still passes."
-      ]
+      ],
+      "additional_video_points": [
+        620,
+        628,
+        635
+      ],
+      "review_frame_urls": []
     },
     {
       "page": 7,
@@ -829,5 +835,31 @@
         ]
       }
     }
+  },
+  "source_review": {
+    "scope": "The video observations are samples. Some times overlap earlier reviews. The illustrations are existing X20RS simulator captures. No new simulator, hardware or audio test was performed.",
+    "video_observations": [],
+    "topics": [
+      {
+        "page": 6,
+        "topic": "Stay on above a threshold",
+        "references": [
+          {
+            "url": "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#confirmation-before-active",
+            "sha256": "a937c0792b411578e7a3fe0f8fcf67454a363196c313065538babc3110cfe77b"
+          },
+          {
+            "url": "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#confirmation-before-inactive",
+            "sha256": "a937c0792b411578e7a3fe0f8fcf67454a363196c313065538babc3110cfe77b"
+          }
+        ],
+        "video_links": [
+          "https://www.youtube.com/watch?v=cXn2z0vGRLw&t=620s",
+          "https://www.youtube.com/watch?v=cXn2z0vGRLw&t=628s",
+          "https://www.youtube.com/watch?v=cXn2z0vGRLw&t=635s"
+        ],
+        "observations": []
+      }
+    ]
   }
 }

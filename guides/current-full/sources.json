@@ -220,7 +220,8 @@
       "manual": [
         "https://ethos-doc.frsky-rc.com/model-setup/telemetry/#sensor-types",
         "https://ethos-doc.frsky-rc.com/model-setup/telemetry/#2-external-sensors",
-        "https://ethos-doc.frsky-rc.com/model-setup/telemetry/#protocol-decimals-unit"
+        "https://ethos-doc.frsky-rc.com/model-setup/telemetry/#protocol-decimals-unit",
+        "https://www.frsky-rc.com/wp-content/uploads/Downloads/Amanual/RB-25%20%26%20RB-25S%20Manual.pdf#page=1"
       ],
       "displays": [
         {
@@ -238,8 +239,16 @@
       "lesson": [
         "The lesson distinguishes inline sensing, inductive sensing and equipment with built-in current measurement. Identify what your hardware measures before assigning a display.",
         "Check the measurement path",
-        "An inline device measures the branch it is designed to monitor. The presenter also describes sensing around a conductor and devices with internal monitoring. A receiver supply reading may represent a different part of the system from the main pack.",
+        "An inline device measures the branch it is designed to monitor. The presenter also describes sensing around a conductor and devices with internal monitoring. The RB-25 and RB-25S manual describes built-in telemetry sensors. A receiver supply reading and a main pack reading may refer to different parts of the system. Identify the quantity and measurement point in the exact device manual.",
         "At 00:47 the captions give an unclear product code. Later wording differs. The sampled frames at 00:47 and 00:55 do not resolve it. Check the actual device label, ratings and manufacturer instructions before any physical work."
+      ],
+      "additional_video_points": [
+        34,
+        40,
+        42
+      ],
+      "review_frame_urls": [
+        "https://www.youtube.com/watch?v=0EighmTxlGg&t=40s"
       ]
     },
     {
@@ -799,7 +808,8 @@
       "manual": [
         "https://ethos-doc.frsky-rc.com/model-setup/telemetry/#range_3",
         "https://ethos-doc.frsky-rc.com/model-setup/telemetry/#reset_3",
-        "https://ethos-doc.frsky-rc.com/model-setup/telemetry/#persistent"
+        "https://ethos-doc.frsky-rc.com/model-setup/telemetry/#persistent",
+        "https://ethos-doc.frsky-rc.com/model-setup/telemetry/#consumption-sensor"
       ],
       "displays": [
         {
@@ -817,8 +827,17 @@
       "lesson": [
         "The widget demonstration selects LiPo and discusses the pack’s full capacity. A second group of fields controls the widget’s own low-battery alert.",
         "Do not copy a value mid-edit",
-        "The presenter discusses 5000 mAh. At 16:14 the video shows Zavionix Batt V2.1.5 with 4383 in Battery Capacity and 1001 in Batt Alert (mAh) during editing. These numbers differ from the spoken example. The final intended capacity cannot be established from this frame.",
+        "The presenter discusses 5000 mAh. At 16:00 Battery Capacity is still being edited. Low Battery Alert is a separate setting. Its threshold is not a second capacity reading. At 16:14 the video shows Zavionix Batt V2.1.5 with 4383 in Battery Capacity and 1001 in Batt Alert (mAh) during editing. These numbers differ from the spoken example. The final intended capacity cannot be established from this frame.",
         "The lesson also discusses the alert repetition setting. Review how an installed release interprets its threshold before enabling it. A separate ETHOS audio rule may already announce consumption, creating duplicate reminders."
+      ],
+      "additional_video_points": [
+        954,
+        960,
+        974
+      ],
+      "review_frame_urls": [
+        "https://www.youtube.com/watch?v=0EighmTxlGg&t=960s",
+        "https://www.youtube.com/watch?v=0EighmTxlGg&t=974s"
       ]
     },
     {
@@ -852,7 +871,14 @@
         "The demonstration uses a six-cell example. Confirm the actual pack type and cell count independently before interpreting any voltage-based estimate.",
         "Match the three quantities",
         "At 16:31 the presenter chooses VFAS for pack voltage. At 16:43 the current field needs the live Current sensor. At 16:55 the consumption field requires the calculated sensor created earlier. Check the respective units V, A and mAh.",
-        "A dashboard can look complete even when two fields use the wrong source. Compare each entry against the native sensor list. If Consumption is missing, return to page 11 and check both the formula and the input."
+        "At 17:14 the widget shows VFAS for Voltage Sensor, Current for Current Sensor and Consumption for Consumption Sensor. The highlight has moved to RSSI 1 Sensor. This snapshot does not establish whether the choices were saved. Compare each entry against the native sensor list. If Consumption is missing, return to page 11 and check both the formula and the input."
+      ],
+      "additional_video_points": [
+        1026,
+        1034
+      ],
+      "review_frame_urls": [
+        "https://www.youtube.com/watch?v=0EighmTxlGg&t=1034s"
       ]
     },
     {
@@ -941,7 +967,7 @@
       "lesson": [
         "FrSky RC · The Current Sensors - FrSky Ethos Instructional Series · 0EighmTxlGg · February 27, 2026. The closing remarks start at 18:52.",
         "Review the source chain",
-        "Nine chapters cover 147 caption starts through 19:01 across 23 guide sections. The original log has eleven playback observations. Four later checks include two that did not show the intended screen. See sources.json for both groups.",
+        "Nine chapters contain 147 caption starts through 19:01 across 23 guide sections. The original eleven samples, four follow-up checks and six later observations include obscured views. The source record distinguishes the three groups.",
         "All 44 illustrations come from an isolated X20RS simulator. DIY means a placeholder without incoming data. The optional widget project is linked below the HTML reader."
       ]
     }
@@ -1025,5 +1051,116 @@
         ]
       }
     }
+  },
+  "source_review": {
+    "scope": "The video observations are samples. Some times overlap earlier reviews. The illustrations are existing X20RS simulator captures. No new simulator, hardware or audio test was performed.",
+    "video_observations": [
+      {
+        "seconds": 974,
+        "url": "https://www.youtube.com/watch?v=0EighmTxlGg&t=974s",
+        "review": "Earlier sample",
+        "observation": "Zavionix Batt V2.1.5 capacity 4383, alert field 1001 mAh during editing"
+      },
+      {
+        "seconds": 40,
+        "url": "https://www.youtube.com/watch?v=0EighmTxlGg&t=40s",
+        "review": "Follow-up",
+        "observation": "Built-in current sensor heading with product images. Codes unclear."
+      },
+      {
+        "seconds": 49,
+        "url": "https://www.youtube.com/watch?v=0EighmTxlGg&t=49s",
+        "review": "Follow-up",
+        "observation": "Home overlay, no reliable code."
+      },
+      {
+        "seconds": 278,
+        "url": "https://www.youtube.com/watch?v=0EighmTxlGg&t=278s",
+        "review": "Follow-up",
+        "observation": "Receiver in hand, no sensor ID established."
+      },
+      {
+        "seconds": 579,
+        "url": "https://www.youtube.com/watch?v=0EighmTxlGg&t=579s",
+        "review": "Follow-up",
+        "observation": "Tile view obstructed."
+      },
+      {
+        "seconds": 960,
+        "url": "https://www.youtube.com/watch?v=0EighmTxlGg&t=960s",
+        "review": "Follow-up",
+        "observation": "Battery Capacity being edited separately from Low Battery Alert."
+      },
+      {
+        "seconds": 1034,
+        "url": "https://www.youtube.com/watch?v=0EighmTxlGg&t=1034s",
+        "review": "Follow-up",
+        "observation": "Voltage Sensor VFAS, Current Sensor Current, Consumption Sensor Consumption. RSSI 1 Sensor highlighted."
+      }
+    ],
+    "topics": [
+      {
+        "page": 2,
+        "topic": "Identify the type of sensor",
+        "references": [
+          {
+            "url": "https://www.frsky-rc.com/wp-content/uploads/Downloads/Amanual/RB-25%20%26%20RB-25S%20Manual.pdf#page=1",
+            "sha256": "17dd64e819f9c7a79485e70ce6d8e36a25d3fbb589ad30b355305091ae497b19"
+          },
+          {
+            "url": "https://ethos-doc.frsky-rc.com/model-setup/telemetry/#sensor-types",
+            "sha256": "9cb96a1cd2064be62aa45ccc5b77efa15e347d136de848a4944e7d2505f26668"
+          }
+        ],
+        "video_links": [
+          "https://www.youtube.com/watch?v=0EighmTxlGg&t=34s",
+          "https://www.youtube.com/watch?v=0EighmTxlGg&t=40s",
+          "https://www.youtube.com/watch?v=0EighmTxlGg&t=42s"
+        ],
+        "observations": [
+          "https://www.youtube.com/watch?v=0EighmTxlGg&t=40s"
+        ]
+      },
+      {
+        "page": 19,
+        "topic": "Separate capacity and alert settings",
+        "references": [
+          {
+            "url": "https://ethos-doc.frsky-rc.com/model-setup/telemetry/#consumption-sensor",
+            "sha256": "9cb96a1cd2064be62aa45ccc5b77efa15e347d136de848a4944e7d2505f26668"
+          }
+        ],
+        "video_links": [
+          "https://www.youtube.com/watch?v=0EighmTxlGg&t=954s",
+          "https://www.youtube.com/watch?v=0EighmTxlGg&t=960s",
+          "https://www.youtube.com/watch?v=0EighmTxlGg&t=974s"
+        ],
+        "observations": [
+          "https://www.youtube.com/watch?v=0EighmTxlGg&t=960s",
+          "https://www.youtube.com/watch?v=0EighmTxlGg&t=974s"
+        ]
+      },
+      {
+        "page": 20,
+        "topic": "Map voltage, current and consumption",
+        "references": [
+          {
+            "url": "https://ethos-doc.frsky-rc.com/model-setup/telemetry/#source",
+            "sha256": "9cb96a1cd2064be62aa45ccc5b77efa15e347d136de848a4944e7d2505f26668"
+          },
+          {
+            "url": "https://ethos-doc.frsky-rc.com/model-setup/telemetry/#consumption-sensor",
+            "sha256": "9cb96a1cd2064be62aa45ccc5b77efa15e347d136de848a4944e7d2505f26668"
+          }
+        ],
+        "video_links": [
+          "https://www.youtube.com/watch?v=0EighmTxlGg&t=1026s",
+          "https://www.youtube.com/watch?v=0EighmTxlGg&t=1034s"
+        ],
+        "observations": [
+          "https://www.youtube.com/watch?v=0EighmTxlGg&t=1034s"
+        ]
+      }
+    ]
   }
 }

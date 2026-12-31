@@ -427,6 +427,14 @@
       "figures": [
         "assets/x20rs-13.png",
         "assets/x20rs-14.png"
+      ],
+      "additional_video_points": [
+        697,
+        704
+      ],
+      "review_frame_urls": [
+        "https://www.youtube.com/watch?v=j5_wix9xw4I&t=697s",
+        "https://www.youtube.com/watch?v=j5_wix9xw4I&t=704s"
       ]
     },
     {
@@ -536,13 +544,13 @@
         1131,
         1169,
         1190,
+        1199,
         1216,
         1224,
         1251,
-        1506,
-        1199,
         1491,
-        1498
+        1498,
+        1506
       ],
       "manual": [
         "https://ethos-doc.frsky-rc.com/configure-screens/standard-widgets/#timer-logs",
@@ -551,6 +559,12 @@
       "figures": [
         "assets/x20rs-44.png",
         "assets/x20rs-50.png"
+      ],
+      "additional_video_points": [
+        1498
+      ],
+      "review_frame_urls": [
+        "https://www.youtube.com/watch?v=j5_wix9xw4I&t=1498s"
       ]
     },
     {
@@ -698,7 +712,7 @@
         697,
         704
       ],
-      "detail": "The video shows Timer2 counting down. In our blank X20RS profile, Timer2 stayed at 05:00 even near full virtual stick travel. We confirmed the event selection. The reason the timer stayed at its starting value is unknown. Page 11 tests the rate with a separate switch."
+      "detail": "The blank proportional field means real time while running. The two readings cannot identify the exact start or pause instant. In our blank X20RS profile, Timer2 stayed at 05:00 even near full virtual stick travel. We confirmed the event selection. The reason the timer stayed at its starting value is unknown. Page 11 tests the rate with a separate switch."
     },
     {
       "page": 14,
@@ -711,7 +725,7 @@
         1216,
         1224
       ],
-      "detail": "The presenter mentions about 12 visible entries in a small widget and up to 60 in a larger view. These counts describe screen layouts. The cited manual gives no maximum number of stored laps."
+      "detail": "At 24:58 the full-screen LAP view shows entries 01 through 10 on the left and 11 through 13 on the right. That counts visible rows in this recording. The cited manual gives no maximum number of stored laps."
     },
     {
       "page": 17,
@@ -757,5 +771,68 @@
     "page": 14,
     "caption_rows": 215,
     "note": "At 24:58 a sampled full-screen log shows entries 01 to 13. Retention and capacity are unverified. Existing simulator captures and sampled frames only. No independent audio verification."
+  },
+  "source_review": {
+    "scope": "The video observations are samples. Some times overlap earlier reviews. The illustrations are existing X20RS simulator captures. No new simulator, hardware or audio test was performed.",
+    "video_observations": [
+      {
+        "seconds": 697,
+        "url": "https://www.youtube.com/watch?v=j5_wix9xw4I&t=697s",
+        "review": "Earlier sample",
+        "observation": "Throttle Timer, Down, start 05:00, value 04:58, Throttle active, Default stop."
+      },
+      {
+        "seconds": 704,
+        "url": "https://www.youtube.com/watch?v=j5_wix9xw4I&t=704s",
+        "review": "Earlier sample",
+        "observation": "Same event and blank proportional source, value 04:54."
+      },
+      {
+        "seconds": 1498,
+        "url": "https://www.youtube.com/watch?v=j5_wix9xw4I&t=1498s",
+        "review": "Follow-up",
+        "observation": "LAP with 01–10 at left and 11–13 at right."
+      }
+    ],
+    "topics": [
+      {
+        "page": 8,
+        "topic": "Start from a throttle event",
+        "references": [
+          {
+            "url": "https://ethos-doc.frsky-rc.com/model-setup/timers/#stop-condition",
+            "sha256": "a4d7e941afd79ccc8024bea97ed072e26efa3a54e8304599443f25b80018afc1"
+          },
+          {
+            "url": "https://ethos-doc.frsky-rc.com/model-setup/timers/#proportional-timing-source",
+            "sha256": "a4d7e941afd79ccc8024bea97ed072e26efa3a54e8304599443f25b80018afc1"
+          }
+        ],
+        "video_links": [
+          "https://www.youtube.com/watch?v=j5_wix9xw4I&t=697s",
+          "https://www.youtube.com/watch?v=j5_wix9xw4I&t=704s"
+        ],
+        "observations": [
+          "https://www.youtube.com/watch?v=j5_wix9xw4I&t=697s",
+          "https://www.youtube.com/watch?v=j5_wix9xw4I&t=704s"
+        ]
+      },
+      {
+        "page": 14,
+        "topic": "Read the last lap and the live lap",
+        "references": [
+          {
+            "url": "https://ethos-doc.frsky-rc.com/configure-screens/standard-widgets/#timer-logs",
+            "sha256": "81b9bb39d1059bbeb0868a4310a1c08754a3f9726b1bf431b6e02713b2a00afc"
+          }
+        ],
+        "video_links": [
+          "https://www.youtube.com/watch?v=j5_wix9xw4I&t=1498s"
+        ],
+        "observations": [
+          "https://www.youtube.com/watch?v=j5_wix9xw4I&t=1498s"
+        ]
+      }
+    ]
   }
 }

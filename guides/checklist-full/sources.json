@@ -37,6 +37,9 @@
     "https://ethos-doc.frsky-rc.com/model-setup/checklist/": {
       "modified": "Tue, 29 Dec 2026 10:17:33 GMT",
       "sha256": "26490804147050329ce02590381e44d8c7532dab7dd434e93250614d77dc7342"
+    },
+    "https://ethos-doc.frsky-rc.com/model-setup/edit-model/": {
+      "sha256": "ae4be9c4fd10b3867718a429fa76069538ec4eb118b2b38e26b9977a2ce59756"
     }
   },
   "simulator": "X20RS EU 26.2.2, isolated in-memory practice model. No physical verification.",
@@ -293,12 +296,14 @@
       "start": 339,
       "end_exclusive": 362,
       "additional_video_points": [
+        323,
         347
       ],
       "video": "https://www.youtube.com/watch?v=Oc86EeFHPAU&t=339s",
       "manual": [
         "https://ethos-doc.frsky-rc.com/model-setup/checklist/#function-switches-check",
-        "https://ethos-doc.frsky-rc.com/model-setup/checklist/#switches-check"
+        "https://ethos-doc.frsky-rc.com/model-setup/checklist/#switches-check",
+        "https://ethos-doc.frsky-rc.com/model-setup/edit-model/#persistent"
       ],
       "displays": [
         {
@@ -317,7 +322,10 @@
         "If a function needs a specific starting state, open its row and inspect the available choices.",
         "Match the menu to the control",
         "The presenter gives an example of a maintained FS1 that should be on. For that example choose ON. For a momentary button with no required startup state, the presenter leaves the row at No check.",
-        "The manual says the group load skips excluded function switches. Verify the individual entries after capture. Do not assume every button restores a previous state at power-up."
+        "The manual says the group load skips excluded function switches. Verify the individual entries after capture. The Edit model chapter explains that Persistent, when enabled, restores the function switch state at power-up or model reload. The checklist specifies the expected state separately. Its target cannot tell you whether Persistent is enabled."
+      ],
+      "review_frame_urls": [
+        "https://www.youtube.com/watch?v=Oc86EeFHPAU&t=323s"
       ]
     },
     {
@@ -395,8 +403,11 @@
       "start": 406,
       "end_exclusive": 443,
       "additional_video_points": [
+        109,
         415,
-        426
+        426,
+        433,
+        452
       ],
       "video": "https://www.youtube.com/watch?v=Oc86EeFHPAU&t=406s",
       "manual": [
@@ -419,7 +430,10 @@
         "The video uses a high-end check for the third pot and the right slider. Both rows use greater than.",
         "Check the sign before the number",
         "For the video example, choose > on S3 and enter 95%. Set Slider left to No check. Choose > for Slider right and enter 95% there too. A value of 96% meets this comparison. Exactly 95% does not.",
-        "The presenter associates the third pot with brakes and the right slider with volume. A high slider reading cannot guarantee that the voice files, audio settings or speaker will produce a warning."
+        "At 01:49 and 07:13 the presenter mentions different uses for the right slider. At 07:32 the screen shows a requirement for Slider right to exceed 95%. The slider’s job depends on the model. A high slider reading cannot guarantee that the voice files, audio settings or speaker will produce a warning."
+      ],
+      "review_frame_urls": [
+        "https://www.youtube.com/watch?v=Oc86EeFHPAU&t=452s"
       ]
     },
     {
@@ -514,5 +528,62 @@
         "The downloadable coverage tables link each topic and caption start to the guide. The offline copy includes the screenshots and PDF. The original video and ETHOS manual require an internet connection."
       ]
     }
-  ]
+  ],
+  "source_review": {
+    "scope": "The video observations are samples. Some times overlap earlier reviews. The illustrations are existing X20RS simulator captures. No new simulator, hardware or audio test was performed.",
+    "video_observations": [
+      {
+        "seconds": 452,
+        "url": "https://www.youtube.com/watch?v=Oc86EeFHPAU&t=452s",
+        "review": "Earlier sample",
+        "observation": "X20 Pro Pot1 ~ -62%, Pot2 No check, Pot3 > 95%, Slider left No check, Slider right > 95%"
+      },
+      {
+        "seconds": 323,
+        "url": "https://www.youtube.com/watch?v=Oc86EeFHPAU&t=323s",
+        "review": "Earlier sample",
+        "observation": "SH through SL are shown as Up. Function switches and Pots / Sliders are separate collapsed groups. Their settings are not visible in the five Up rows."
+      }
+    ],
+    "topics": [
+      {
+        "page": 8,
+        "topic": "Choose a meaningful state",
+        "references": [
+          {
+            "url": "https://ethos-doc.frsky-rc.com/model-setup/edit-model/#persistent",
+            "sha256": "ae4be9c4fd10b3867718a429fa76069538ec4eb118b2b38e26b9977a2ce59756"
+          },
+          {
+            "url": "https://ethos-doc.frsky-rc.com/model-setup/checklist/#function-switches-check",
+            "sha256": "26490804147050329ce02590381e44d8c7532dab7dd434e93250614d77dc7342"
+          }
+        ],
+        "video_links": [
+          "https://www.youtube.com/watch?v=Oc86EeFHPAU&t=323s"
+        ],
+        "observations": [
+          "https://www.youtube.com/watch?v=Oc86EeFHPAU&t=323s"
+        ]
+      },
+      {
+        "page": 11,
+        "topic": "Require a value above 95%",
+        "references": [
+          {
+            "url": "https://ethos-doc.frsky-rc.com/model-setup/checklist/#pots-sliders-check",
+            "sha256": "26490804147050329ce02590381e44d8c7532dab7dd434e93250614d77dc7342"
+          }
+        ],
+        "video_links": [
+          "https://www.youtube.com/watch?v=Oc86EeFHPAU&t=109s",
+          "https://www.youtube.com/watch?v=Oc86EeFHPAU&t=433s",
+          "https://www.youtube.com/watch?v=Oc86EeFHPAU&t=452s"
+        ],
+        "observations": [
+          "https://www.youtube.com/watch?v=Oc86EeFHPAU&t=452s"
+        ]
+      }
+    ]
+  }
 }

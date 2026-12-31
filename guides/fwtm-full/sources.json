@@ -119,6 +119,9 @@
     "https://ethos-doc.frsky-rc.com/model-setup/trims/": {
       "modified": "Tue, 29 Dec 2026 10:17:33 GMT",
       "sha256": "cd0a497626a9ba0d651bbf5fb095c2c863c1206bc52eebe379a42a4cf556b339"
+    },
+    "https://ethos-doc.frsky-rc.com/model-setup/model-select/": {
+      "sha256": "0acdf36cdef54b0860e18459284de0f414be65ccb2fc78c5acb8bcbc965b0a64"
     }
   },
   "simulator": "X20RS EU 26.2.2, isolated in-memory practice model. No physical verification.",
@@ -136,7 +139,9 @@
       "video": "https://www.youtube.com/watch?v=xSuzrsA6YAM&t=0s",
       "manual": [
         "https://ethos-doc.frsky-rc.com/model-setup/trainer/#trainer",
-        "https://ethos-doc.frsky-rc.com/model-setup/trainer/#trainer-channels"
+        "https://ethos-doc.frsky-rc.com/model-setup/trainer/#trainer-channels",
+        "https://www.frsky-rc.com/wp-content/uploads/Downloads/Amanual/FWTM%20Manual.pdf#page=1",
+        "https://www.frsky-rc.com/wp-content/uploads/Downloads/Amanual/FWTM%20Lite%20Manual.pdf#page=1"
       ],
       "displays": [
         {
@@ -154,9 +159,30 @@
       "lesson": [
         "Which version does the lesson show? FrSky RC’s September 2025 title uses FWTM, while its description explicitly identifies the FWTM Lite. Keep that distinction in a support request.",
         "Identify the product first",
-        "The accessory receives student input for the instructor radio. FrSky’s FWTM Lite manual, page 1, lists a Lite type bay, 62.4 × 30 × 14.5 mm and 18.5 g. The standard FWTM has a separate manual.",
-        "At 00:55 the presenter contrasts 16 channels with eight in his Bluetooth example. ETHOS documents up to 16 trainer controls. The number of controls a lesson uses can be smaller."
-      ]
+        "The accessory receives student input for the instructor radio. The two specifications on page 1 of the respective manuals help identify the module.",
+        "At 00:55 the presenter compares 16 channels with eight in his Bluetooth example. ETHOS describes up to 16 trainer controls. The actual number in a lesson can be smaller."
+      ],
+      "comparison": [
+        [
+          "FWTM",
+          "XJT",
+          "63.8 × 48 × 34.3 mm",
+          "31.9 g"
+        ],
+        [
+          "FWTM Lite",
+          "Lite",
+          "62.4 × 30 × 14.5 mm",
+          "18.5 g"
+        ]
+      ],
+      "additional_video_points": [
+        23,
+        55,
+        78,
+        87
+      ],
+      "review_frame_urls": []
     },
     {
       "page": 2,
@@ -172,7 +198,8 @@
       "video": "https://www.youtube.com/watch?v=xSuzrsA6YAM&t=98s",
       "manual": [
         "https://ethos-doc.frsky-rc.com/model-setup/trainer/#trainer",
-        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#mixes"
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#mixes",
+        "https://ethos-doc.frsky-rc.com/model-setup/model-select/#adding-a-new-model"
       ],
       "displays": [
         {
@@ -190,8 +217,15 @@
       "lesson": [
         "At 01:42 the presenter identifies the X20 Pro as the instructor radio and the X14S as the student radio. All figures here come from a separate X20RS simulator.",
         "Distinguish a radio from its model file",
-        "At 02:59 the instructor’s Create model screen lists Aileron1 and Aileron2 separately. Those headings preview profile assignments. They cannot count incoming student inputs. At 03:23 the presenter describes a four-control student profile alongside several instructor profiles.",
-        "A profile name such as Student tells you its intended purpose. It cannot identify the physical radio, installed module or current connection. Record the radio model and profile separately."
+        "At 02:59 the instructor’s Create model screen lists Aileron1 and Aileron2 separately. Those headings preview profile assignments. They cannot count incoming student inputs. At 03:23 the presenter contrasts one four-control student profile with several instructor profiles. A profile name alone cannot identify the radio or module.",
+        "In figure 02A, the large plus tile belongs to Model select. The manual describes two choices. Create model starts a new profile. Receive model transfers a model file from another radio. Neither choice establishes a trainer link."
+      ],
+      "additional_video_points": [
+        216,
+        223
+      ],
+      "review_frame_urls": [
+        "https://www.youtube.com/watch?v=xSuzrsA6YAM&t=223s"
       ]
     },
     {
@@ -225,9 +259,16 @@
       "lesson": [
         "On this X20RS build the Trainer tile is on the second Model page. The manual uses Master for the instructor role and Slave for the student role.",
         "Separate menu location from link status",
-        "At 04:52 the video shows the two role names. At 04:56 a different list is labeled Link mode. A highlighted item identifies the selected field or option. It cannot confirm that another radio is connected.",
+        "At 04:52 the video shows the two role names. At 04:56 a different list is labeled Link mode. Highlighting a field shows the current selection. The manual says there are no default trainer links. An empty list alone cannot tell you whether the radio has detected an accessory.",
         "The chapter at 05:34 concerns registration and binding. Those terms describe separate concepts in the video. For a support report, preserve the exact wording of any message and which screen displayed it."
-      ]
+      ],
+      "additional_video_points": [
+        306,
+        313,
+        319,
+        328
+      ],
+      "review_frame_urls": []
     },
     {
       "page": 4,
@@ -315,8 +356,8 @@
       "lesson": [
         "These six reading sections group ten published chapters. Footers link to the original chapter times, including portions excluded from this overview.",
         "What the sources establish",
-        "The review mapped 87 English cue starts across 11:20. Five original samples and four later checks are listed separately. Ten illustrations show generic screens in an isolated X20RS simulator.",
-        "Product references are FrSky’s FWTM and FWTM Lite instruction manuals, page 1, Introduction and the Lite specifications. The evidence file records both document names and hashes. The coverage table lists the exclusions."
+        "The review mapped 87 English cue starts across 11:20. The initial five samples, four follow-up checks and four later observations include overlapping times. All ten illustrations come from the same isolated X20RS simulator.",
+        "Compare the specifications on page 1 of each FrSky module manual. The product links are on page 1 of this guide. The evidence file records both document hashes and identifies obscured video frames."
       ]
     }
   ],
@@ -394,5 +435,87 @@
         ]
       }
     }
+  },
+  "source_review": {
+    "scope": "The video observations are samples. Some times overlap earlier reviews. The illustrations are existing X20RS simulator captures. No new simulator, hardware or audio test was performed.",
+    "video_observations": [
+      {
+        "seconds": 223,
+        "url": "https://www.youtube.com/watch?v=xSuzrsA6YAM&t=223s",
+        "observation": "Model grid, first tile highlighted. Small lettering obscured by controls."
+      },
+      {
+        "seconds": 263,
+        "url": "https://www.youtube.com/watch?v=xSuzrsA6YAM&t=263s",
+        "observation": "Radio face only. Profile unreadable."
+      },
+      {
+        "seconds": 269,
+        "url": "https://www.youtube.com/watch?v=xSuzrsA6YAM&t=269s",
+        "observation": "Front controls only. No name confirmed."
+      },
+      {
+        "seconds": 554,
+        "url": "https://www.youtube.com/watch?v=xSuzrsA6YAM&t=554s",
+        "observation": "Two radios in frame, player overlay. No control ownership established."
+      }
+    ],
+    "topics": [
+      {
+        "page": 1,
+        "topic": "FWTM Wireless Trainer Module",
+        "references": [
+          {
+            "url": "https://www.frsky-rc.com/wp-content/uploads/Downloads/Amanual/FWTM%20Manual.pdf#page=1",
+            "sha256": "0005c93972f6f0179104ec826d33756e2763d295124bb7123a1ead4b43118316"
+          },
+          {
+            "url": "https://www.frsky-rc.com/wp-content/uploads/Downloads/Amanual/FWTM%20Lite%20Manual.pdf#page=1",
+            "sha256": "bdd7393218d5f5f04264f62469365f81b621b772157a2b8388fb882742e45344"
+          }
+        ],
+        "video_links": [
+          "https://www.youtube.com/watch?v=xSuzrsA6YAM&t=23s",
+          "https://www.youtube.com/watch?v=xSuzrsA6YAM&t=55s",
+          "https://www.youtube.com/watch?v=xSuzrsA6YAM&t=78s",
+          "https://www.youtube.com/watch?v=xSuzrsA6YAM&t=87s"
+        ],
+        "observations": []
+      },
+      {
+        "page": 2,
+        "topic": "Which radio is which?",
+        "references": [
+          {
+            "url": "https://ethos-doc.frsky-rc.com/model-setup/model-select/#adding-a-new-model",
+            "sha256": "0acdf36cdef54b0860e18459284de0f414be65ccb2fc78c5acb8bcbc965b0a64"
+          }
+        ],
+        "video_links": [
+          "https://www.youtube.com/watch?v=xSuzrsA6YAM&t=216s",
+          "https://www.youtube.com/watch?v=xSuzrsA6YAM&t=223s"
+        ],
+        "observations": [
+          "https://www.youtube.com/watch?v=xSuzrsA6YAM&t=223s"
+        ]
+      },
+      {
+        "page": 3,
+        "topic": "Find Trainer in the Model menu",
+        "references": [
+          {
+            "url": "https://ethos-doc.frsky-rc.com/model-setup/trainer/#trainer",
+            "sha256": "2e8766ce1ad2a9ef0ddd4f2f524f60640d426988da579df46371dafafca8f581"
+          }
+        ],
+        "video_links": [
+          "https://www.youtube.com/watch?v=xSuzrsA6YAM&t=306s",
+          "https://www.youtube.com/watch?v=xSuzrsA6YAM&t=313s",
+          "https://www.youtube.com/watch?v=xSuzrsA6YAM&t=319s",
+          "https://www.youtube.com/watch?v=xSuzrsA6YAM&t=328s"
+        ],
+        "observations": []
+      }
+    ]
   }
 }

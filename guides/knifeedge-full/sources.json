@@ -258,7 +258,10 @@
       "video": "https://www.youtube.com/watch?v=fACGOjBpt3c&t=272s",
       "manual": [
         "https://ethos-doc.frsky-rc.com/model-setup/variables-vars/#repurposed-trim",
-        "https://ethos-doc.frsky-rc.com/model-setup/variables-vars/#value"
+        "https://ethos-doc.frsky-rc.com/model-setup/variables-vars/#value",
+        "https://ethos-doc.frsky-rc.com/model-setup/variables-vars/#name",
+        "https://ethos-doc.frsky-rc.com/model-setup/variables-vars/#comment",
+        "https://ethos-doc.frsky-rc.com/model-setup/variables-vars/#values"
       ],
       "displays": [
         {
@@ -276,8 +279,14 @@
       "lesson": [
         "The third and fourth variables follow the same switch pattern. Change the trim field to Trim Elevator for both.",
         "Read the columns across each pair",
-        "For KNF ELE RT the video uses SB middle. For KNF ELE LT it uses SB down. Both use 0.5% increments. The presenter corrects the unit to percent near 05:45.",
+        "At 05:09 the Name field reads KNF ELE RT. Comment explains the entry and Values lists its numeric settings. Use Name to distinguish the group when the captions are unclear. The video uses SB middle for KNF ELE RT. For KNF ELE LT it uses SB down. Both use 0.5% increments. The presenter corrects the unit to percent near 05:45.",
         "At 05:54 Var4 shows a stored value of 0.0% and an action labeled Trim Elevator with 0.5 highlighted. The latter is the edit step. Check the action label separately from the variable name. A different trim can affect the wrong entry."
+      ],
+      "additional_video_points": [
+        309
+      ],
+      "review_frame_urls": [
+        "https://www.youtube.com/watch?v=fACGOjBpt3c&t=309s"
       ]
     },
     {
@@ -377,7 +386,13 @@
         "In each Free mix, open Source and choose Analogs › Rudder. The two entries differ in where their results go.",
         "Read the model’s channel map first",
         "The first entry contributes to ailerons. The second contributes to elevator. At 08:16 the presenter explains why a model with separate aileron channels may need two destinations in the first entry.",
-        "The captions call this channel count. This build labels the field Outputs count. Read the existing channel names before interpreting any channel number in the example."
+        "At 08:37 the Free mix editor shows Channels count above Output. The count tells you how many destinations the mix has. Output identifies a destination. The practice build uses the label Outputs count. Use the names in your model to interpret the numbers."
+      ],
+      "additional_video_points": [
+        517
+      ],
+      "review_frame_urls": [
+        "https://www.youtube.com/watch?v=fACGOjBpt3c&t=517s"
       ]
     },
     {
@@ -444,7 +459,13 @@
         "Read point numbers from left to right. Point 1 takes KNF AIL LT, point 2 stays at zero and point 3 takes KNF AIL RT.",
         "Select the result column",
         "The video uses a long press on an endpoint value, then Use source and Vars. Select the matching named variable. Repeat for the other end. Keep the horizontal endpoint coordinates fixed.",
-        "The manual confirms that a Var can drive a point. Its example uses the middle point, whereas this lesson uses the ends. The marks beside a field indicate that more choices may be available."
+        "The manual confirms that a Var can drive a point. Its example uses the middle point, whereas this lesson uses the ends. At 10:46 Curve1 shows Smooth, Easy mode and Offset above Points. The numbered rows belong to Points. A hand covers some cells, so the frame cannot establish every value. Marks beside a field can indicate further choices."
+      ],
+      "additional_video_points": [
+        646
+      ],
+      "review_frame_urls": [
+        "https://www.youtube.com/watch?v=fACGOjBpt3c&t=646s"
       ]
     },
     {
@@ -635,7 +656,7 @@
       "lesson": [
         "The closing remarks add no further setup. Use the chapter links to compare the lesson with this simulator walkthrough.",
         "What the evidence covers",
-        "All 161 English cues were reviewed. The original three video checks at 06:02, 10:19 and 20:22 cover the variable list, curve and Invert menu. Four additional samples include a partially obscured editor. The player shows 22:04, one second shorter than the catalog.",
+        "All 161 English cues were reviewed. The original checks at 06:02, 10:19 and 20:22 cover the variable list, curve and Invert menu. Four follow-up checks and three later observations overlap at 10:46. The player shows 22:04, one second less than the catalog.",
         "The 30 images are native simulator displays from an isolated practice model. The coverage table records the source intervals and the limits of each illustration."
       ]
     }
@@ -702,5 +723,87 @@
         ]
       }
     }
+  },
+  "source_review": {
+    "scope": "The video observations are samples. Some times overlap earlier reviews. The illustrations are existing X20RS simulator captures. No new simulator, hardware or audio test was performed.",
+    "video_observations": [
+      {
+        "seconds": 309,
+        "url": "https://www.youtube.com/watch?v=fACGOjBpt3c&t=309s",
+        "observation": "Name KNF ELE RT, Comment and Values rows. Top partly covered."
+      },
+      {
+        "seconds": 517,
+        "url": "https://www.youtube.com/watch?v=fACGOjBpt3c&t=517s",
+        "observation": "Free mix shows Channels count and Output. Small destination text uncertain."
+      },
+      {
+        "seconds": 646,
+        "url": "https://www.youtube.com/watch?v=fACGOjBpt3c&t=646s",
+        "observation": "Curve1 shows Smooth, Easy mode, Offset and Points. Finger covers cells."
+      }
+    ],
+    "topics": [
+      {
+        "page": 5,
+        "topic": "Add the elevator pair",
+        "references": [
+          {
+            "url": "https://ethos-doc.frsky-rc.com/model-setup/variables-vars/#name",
+            "sha256": "a7296f8d0b50a230c8f01cc5e4b9267019628d6e9dd4af4d7d6061ce9e882cfe"
+          },
+          {
+            "url": "https://ethos-doc.frsky-rc.com/model-setup/variables-vars/#comment",
+            "sha256": "a7296f8d0b50a230c8f01cc5e4b9267019628d6e9dd4af4d7d6061ce9e882cfe"
+          },
+          {
+            "url": "https://ethos-doc.frsky-rc.com/model-setup/variables-vars/#value",
+            "sha256": "a7296f8d0b50a230c8f01cc5e4b9267019628d6e9dd4af4d7d6061ce9e882cfe"
+          },
+          {
+            "url": "https://ethos-doc.frsky-rc.com/model-setup/variables-vars/#values",
+            "sha256": "a7296f8d0b50a230c8f01cc5e4b9267019628d6e9dd4af4d7d6061ce9e882cfe"
+          }
+        ],
+        "video_links": [
+          "https://www.youtube.com/watch?v=fACGOjBpt3c&t=309s"
+        ],
+        "observations": [
+          "https://www.youtube.com/watch?v=fACGOjBpt3c&t=309s"
+        ]
+      },
+      {
+        "page": 8,
+        "topic": "Distinguish source from destination",
+        "references": [
+          {
+            "url": "https://ethos-doc.frsky-rc.com/model-setup/mixes/#channels-count_2",
+            "sha256": "1b7c8fdee61776122c94a401bd3f380247c09da4b17dfdba40ff24974f570745"
+          }
+        ],
+        "video_links": [
+          "https://www.youtube.com/watch?v=fACGOjBpt3c&t=517s"
+        ],
+        "observations": [
+          "https://www.youtube.com/watch?v=fACGOjBpt3c&t=517s"
+        ]
+      },
+      {
+        "page": 10,
+        "topic": "Connect the aileron endpoints",
+        "references": [
+          {
+            "url": "https://ethos-doc.frsky-rc.com/model-setup/curves/#points",
+            "sha256": "30ff5ca278be01a3c2644d7fe9ba43e04c489f4a1078d0e0dc4140afc9f99d9a"
+          }
+        ],
+        "video_links": [
+          "https://www.youtube.com/watch?v=fACGOjBpt3c&t=646s"
+        ],
+        "observations": [
+          "https://www.youtube.com/watch?v=fACGOjBpt3c&t=646s"
+        ]
+      }
+    ]
   }
 }

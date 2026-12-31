@@ -508,6 +508,7 @@
       "start": 676,
       "end_exclusive": 764,
       "additional_video_points": [
+        513,
         706,
         724,
         733
@@ -515,7 +516,9 @@
       "video": "https://www.youtube.com/watch?v=pAF24etcZWs&t=676s",
       "manual": [
         "https://ethos-doc.frsky-rc.com/model-setup/mixes/#offset",
-        "https://ethos-doc.frsky-rc.com/model-setup/variables-vars/#value"
+        "https://ethos-doc.frsky-rc.com/model-setup/variables-vars/#value",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#reordering-free-mix-actions",
+        "https://ethos-doc.frsky-rc.com/model-setup/variables-vars/#repurposed-trim"
       ],
       "displays": [
         {
@@ -534,7 +537,11 @@
         "At 11:16 the presenter returns to STEER and chooses Offset. The stored correction is a source for this action.",
         "Resolve the caption at 12:04",
         "At 11:46 he holds the active offset field and chooses Use a source. Under Vars the selected member reads NOSE TRIM at 12:04. The caption sounds like “no trim”, which would suggest the opposite meaning.",
-        "At 12:13 he returns to the graph. A vertical shift can indicate an added correction even when the stick is centered. Read the action order before drawing conclusions about the result."
+        "At 12:13 he returns to the graph. A vertical shift can indicate an added correction even when the stick is centered. The manual recommends Curve before Offset. In that order a later offset can shift even a flat response vertically. The source label alone cannot establish the offset after a change of state."
+      ],
+      "review_frame_urls": [
+        "https://www.youtube.com/watch?v=pAF24etcZWs&t=513s",
+        "https://www.youtube.com/watch?v=pAF24etcZWs&t=724s"
       ]
     },
     {
@@ -603,5 +610,46 @@
     "caption_entries": 112,
     "frame_notes": 11,
     "scope": "Selected frames only. The illustrations are from an isolated X20RS simulator. No independent audio or physical behavior verification."
+  },
+  "source_review": {
+    "scope": "The video observations are samples. Some times overlap earlier reviews. The illustrations are existing X20RS simulator captures. No new simulator, hardware or audio test was performed.",
+    "video_observations": [
+      {
+        "seconds": 513,
+        "url": "https://www.youtube.com/watch?v=pAF24etcZWs&t=513s",
+        "review": "Earlier sample",
+        "observation": "Weight 50%, Expo 30%, conditional GEAR UP curve, CH7 STEER"
+      },
+      {
+        "seconds": 724,
+        "url": "https://www.youtube.com/watch?v=pAF24etcZWs&t=724s",
+        "review": "Earlier sample",
+        "observation": "Vars member NOSE TRIM"
+      }
+    ],
+    "topics": [
+      {
+        "page": 13,
+        "topic": "Trace the offset back to Vars",
+        "references": [
+          {
+            "url": "https://ethos-doc.frsky-rc.com/model-setup/mixes/#reordering-free-mix-actions",
+            "sha256": "1b7c8fdee61776122c94a401bd3f380247c09da4b17dfdba40ff24974f570745"
+          },
+          {
+            "url": "https://ethos-doc.frsky-rc.com/model-setup/variables-vars/#repurposed-trim",
+            "sha256": "a7296f8d0b50a230c8f01cc5e4b9267019628d6e9dd4af4d7d6061ce9e882cfe"
+          }
+        ],
+        "video_links": [
+          "https://www.youtube.com/watch?v=pAF24etcZWs&t=513s",
+          "https://www.youtube.com/watch?v=pAF24etcZWs&t=724s"
+        ],
+        "observations": [
+          "https://www.youtube.com/watch?v=pAF24etcZWs&t=513s",
+          "https://www.youtube.com/watch?v=pAF24etcZWs&t=724s"
+        ]
+      }
+    ]
   }
 }

@@ -126,7 +126,8 @@
       "video": "https://www.youtube.com/watch?v=9SnTLMlyC5Q&t=0s",
       "manual": [
         "https://ethos-doc.frsky-rc.com/model-setup/telemetry/#telemetry",
-        "https://ethos-doc.frsky-rc.com/configure-screens/standard-widgets/#lipo"
+        "https://ethos-doc.frsky-rc.com/configure-screens/standard-widgets/#lipo",
+        "https://www.frsky-rc.com/wp-content/uploads/Downloads/Amanual/FLVS%20ADV%20Manual.pdf#page=1"
       ],
       "displays": [
         {
@@ -144,9 +145,10 @@
       "lesson": [
         "Use the six-cell example to distinguish pack voltage, weakest cell, recorded minimum and cell count.",
         "What the sensor reports",
-        "FrSky’s FLVS ADV Li-Po Voltage Sensor manual (F0221, pp. 1–2) covers 2S through 8S and versions with and without a screen. It lists a 128 × 64 OLED for the display version, 0.01 V resolution and 0.05 V detection precision.",
+        "FrSky’s FLVS ADV Li-Po Voltage Sensor manual (F0221, pp. 1–2) covers 2S through 8S and versions with and without a screen. FrSky specifies 0.05 V detection precision. Only the version with a 128 × 64 OLED has the listed 0.01 V display resolution. Showing more decimal places in ETHOS changes how a reading looks. It cannot improve the sensor’s precision.",
         "Every screenshot comes from an isolated X20RS EU session. Multi LiPo is a calculated placeholder throughout. Dashes mean no reading."
-      ]
+      ],
+      "review_frame_urls": []
     },
     {
       "page": 2,
@@ -191,12 +193,15 @@
       "start": 159,
       "end_exclusive": 216,
       "additional_video_points": [
-        191
+        191,
+        309
       ],
       "video": "https://www.youtube.com/watch?v=9SnTLMlyC5Q&t=159s",
       "manual": [
         "https://ethos-doc.frsky-rc.com/model-setup/rf-system/#receiver-options",
-        "https://ethos-doc.frsky-rc.com/model-setup/telemetry/#fbus-control-and-telemetry"
+        "https://ethos-doc.frsky-rc.com/model-setup/telemetry/#fbus-control-and-telemetry",
+        "https://www.frsky-rc.com/wp-content/uploads/Downloads/Amanual/TD%20R6%20Manual.pdf#page=1",
+        "https://www.frsky-rc.com/wp-content/uploads/Downloads/Manual/TD%20MX/TD%20MX%20Manual.pdf#page=1"
       ],
       "displays": [
         {
@@ -210,12 +215,15 @@
           "observation": "Model contains the RF system entry."
         }
       ],
-      "scope": "Unverified - Dedicated port examples for TD MX and R6 were not checked. Wiring, power and port changes are outside this guide.",
+      "scope": "Unverified - The TD SR12 view at 05:09 cannot establish menu layout or compatibility on another receiver. Wiring, power and port changes are outside this guide.",
       "lesson": [
         "The video uses a TD SR12. Record the exact receiver variant before interpreting its menus.",
         "Read the port table",
         "FrSky’s TD R12 and TD SR12 manual (F0051, pp. 1–2 and 8) lists PWM, SBUS out, FBUS and S.Port options for CP1–CP12. CP1 also lists SBUS In. Available functions depend on receiver configuration.",
-        "F0221 lists both FBUS and S.Port. Its Smart Port example mentions the X8R. That example alone cannot establish compatibility across receivers."
+        "F0221 lists both FBUS and S.Port. Its Smart Port example mentions the X8R. The TD R6 and TD SR6 manual identifies FBUS and S.Port. The TD MX manual labels S.Port and describes FBUS support. These names identify the interfaces."
+      ],
+      "review_frame_urls": [
+        "https://www.youtube.com/watch?v=9SnTLMlyC5Q&t=309s"
       ]
     },
     {
@@ -510,13 +518,15 @@
       "start": 722,
       "end_exclusive": 756,
       "additional_video_points": [
-        742
+        742,
+        805
       ],
       "video": "https://www.youtube.com/watch?v=9SnTLMlyC5Q&t=722s",
       "manual": [
         "https://ethos-doc.frsky-rc.com/model-setup/telemetry/#reset",
         "https://ethos-doc.frsky-rc.com/user-interface-and-navigation/editing-controls/#sensor-options",
-        "https://ethos-doc.frsky-rc.com/model-setup/telemetry/#multi-lipo-sensor"
+        "https://ethos-doc.frsky-rc.com/model-setup/telemetry/#multi-lipo-sensor",
+        "https://ethos-doc.frsky-rc.com/configure-screens/standard-widgets/#lipo"
       ],
       "displays": [
         {
@@ -534,8 +544,11 @@
       "lesson": [
         "On the next Value tile, select the pack source and use its Minimum option as demonstrated.",
         "Time history versus cell ranking",
-        "The minimum pack voltage records the lowest total observed over the applicable history. Lowest compares cells at one moment. Later narration about voltage drop can blur this distinction.",
+        "The minimum pack voltage records the lowest total observed over the applicable history. Lowest compares cells at one moment. At 13:25 the display shows six cells. Lowest reads 3.89 V. LiPo and LiPo Min both read 23.56 V. The two pack values happen to agree in this frame. The smaller number describes one cell.",
         "Check the reset history before comparing two minimums. The calculated source shown here only exposes menus offline. You can skip that editor when using the discovered source in the video."
+      ],
+      "review_frame_urls": [
+        "https://www.youtube.com/watch?v=9SnTLMlyC5Q&t=805s"
       ]
     },
     {
@@ -965,5 +978,72 @@
     "page": 13,
     "caption_rows": 196,
     "note": "The 4S and 6S distinction is a suggestion in the captions. No live pack, warning or automatic selection was tested. Existing simulator captures and sampled frames only. No independent audio verification."
+  },
+  "source_review": {
+    "scope": "The video observations are samples. Some times overlap earlier reviews. The illustrations are existing X20RS simulator captures. No new simulator, hardware or audio test was performed.",
+    "video_observations": [
+      {
+        "seconds": 309,
+        "url": "https://www.youtube.com/watch?v=9SnTLMlyC5Q&t=309s",
+        "review": "Earlier sample",
+        "observation": "RX settings distinguishes rows for pins from the channel labels beside them. Electrical setup is outside this review."
+      },
+      {
+        "seconds": 805,
+        "url": "https://www.youtube.com/watch?v=9SnTLMlyC5Q&t=805s",
+        "review": "Follow-up",
+        "observation": "Lowest 3.89 V, LiPo and LiPo Min both 23.56 V, Count 6."
+      }
+    ],
+    "topics": [
+      {
+        "page": 1,
+        "topic": "Read an FLVS ADV on ETHOS",
+        "references": [
+          {
+            "url": "https://www.frsky-rc.com/wp-content/uploads/Downloads/Amanual/FLVS%20ADV%20Manual.pdf#page=1",
+            "sha256": "f890a8d7037cc652f92f08e7fb9b65e22d159692a057a66e871144c0df45f0ac"
+          }
+        ],
+        "video_links": [],
+        "observations": []
+      },
+      {
+        "page": 3,
+        "topic": "Identify the receiver first",
+        "references": [
+          {
+            "url": "https://www.frsky-rc.com/wp-content/uploads/Downloads/Amanual/TD%20R6%20Manual.pdf#page=1",
+            "sha256": "b860f505e5aca078cc5bb941fb51eb3b292151ee06650958eba52bbd30de5423"
+          },
+          {
+            "url": "https://www.frsky-rc.com/wp-content/uploads/Downloads/Manual/TD%20MX/TD%20MX%20Manual.pdf#page=1",
+            "sha256": "6887af999a3d40cd9ba85f9391cc82a573b1c5bac0ad5501191976f2ecf1b5f3"
+          }
+        ],
+        "video_links": [
+          "https://www.youtube.com/watch?v=9SnTLMlyC5Q&t=309s"
+        ],
+        "observations": [
+          "https://www.youtube.com/watch?v=9SnTLMlyC5Q&t=309s"
+        ]
+      },
+      {
+        "page": 12,
+        "topic": "Keep a minimum in context",
+        "references": [
+          {
+            "url": "https://ethos-doc.frsky-rc.com/configure-screens/standard-widgets/#lipo",
+            "sha256": "81b9bb39d1059bbeb0868a4310a1c08754a3f9726b1bf431b6e02713b2a00afc"
+          }
+        ],
+        "video_links": [
+          "https://www.youtube.com/watch?v=9SnTLMlyC5Q&t=805s"
+        ],
+        "observations": [
+          "https://www.youtube.com/watch?v=9SnTLMlyC5Q&t=805s"
+        ]
+      }
+    ]
   }
 }

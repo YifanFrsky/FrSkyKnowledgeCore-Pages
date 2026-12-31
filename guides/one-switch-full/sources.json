@@ -446,7 +446,8 @@
       "manual": [
         "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#sequence",
         "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#play-file",
-        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#play-value"
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#play-value",
+        "https://ethos-doc.frsky-rc.com/system-setup/general/#user-sound-files"
       ],
       "displays": [
         {
@@ -464,8 +465,16 @@
       "lesson": [
         "The hold example adds context before the reading. Read the audio editor from top to bottom, then follow the sequence in order.",
         "Why two lines help",
-        "The second gesture is discussed around 09:09–09:48. At 10:30 the presenter describes a custom recording to identify maximum airspeed. That recording tells the listener what the next number means.",
+        "The second gesture is discussed around 09:09–09:48. At 10:30 the presenter describes a custom recording to identify maximum airspeed. It labels the next number. Older versions called Play audio “Play track” or “Play sequence”. The General chapter lists audio/en/us/ and audio/en/gb/ for English user files. A custom greeting can be absent from your file list.",
         "Around 10:54–11:24 the lesson distinguishes a current value from a maximum. At 11:02 the screen reads Air speed. The presenter describes holding Source to choose a statistic. At 11:15 it reads Air speed Max. At 11:24 the file precedes the value. The selected statistic must agree with the label."
+      ],
+      "additional_video_points": [
+        630,
+        633,
+        684
+      ],
+      "review_frame_urls": [
+        "https://www.youtube.com/watch?v=kADdqw6o744&t=684s"
       ]
     },
     {
@@ -480,7 +489,8 @@
       "manual": [
         "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#sequence",
         "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#play-file",
-        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#sequence-management"
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#sequence-management",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#play-value"
       ],
       "displays": [
         {
@@ -498,8 +508,16 @@
       "lesson": [
         "The third gesture collects several readings into a single response. Treat each label and its following value as a pair.",
         "Trace each pair in order",
-        "The presenter discusses labels for RSSI and VFR readings. The presenter groups two RSSI pairs before two VFR pairs. A custom label file is separate from its live value. This overview covers only how the sequence communicates meaning. Radio settings and performance tests are excluded.",
+        "The presenter discusses labels for RSSI and VFR readings. The presenter groups two RSSI pairs before two VFR pairs. At 13:53 the file entry is blank. A blank File field identifies no recording, even if the next line’s Source names a valid value. Check the two rows separately when a label is missing. This overview covers only how the sequence communicates meaning. Radio settings and performance tests are excluded.",
         "In the timer example, a first pair could identify and read Timer 1. A second pair could identify and read Timer 2. If the order is unclear, read the lines as a sentence and check which number follows each label."
+      ],
+      "additional_video_points": [
+        722,
+        729,
+        833
+      ],
+      "review_frame_urls": [
+        "https://www.youtube.com/watch?v=kADdqw6o744&t=833s"
       ]
     },
     {
@@ -546,7 +564,8 @@
       "video": "https://www.youtube.com/watch?v=kADdqw6o744&t=926s",
       "manual": [
         "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#sequence-management",
-        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#sequence"
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#sequence",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#priority"
       ],
       "displays": [
         {
@@ -565,7 +584,16 @@
         "At 15:26 the presenter reviews a long announcement. The later list puts labels on odd rows and readings on even rows. ETHOS does not require this pattern.",
         "Why Move may be missing",
         "Compare the previous page with this menu. Move was absent for one row and visible with two. The manual describes moving a line up or down. Recheck the adjacent label after reordering an individual line.",
-        "The timer example has two values and no label files. For the eight-row video list, trace pairs 1–2, 3–4, 5–6 and 7–8. Each pair answers one question."
+        "The timer example has two values and no label files. For the eight-row video list, trace pairs 1–2, 3–4, 5–6 and 7–8. The list shows the intended order. A higher-priority system alert can interrupt lower-priority audio. The list cannot establish which lines were heard."
+      ],
+      "additional_video_points": [
+        926,
+        934,
+        947,
+        994
+      ],
+      "review_frame_urls": [
+        "https://www.youtube.com/watch?v=kADdqw6o744&t=994s"
       ]
     },
     {
@@ -628,5 +656,97 @@
     "caption_entries": 151,
     "frame_notes": 23,
     "scope": "Selected frames only. The illustrations are from an isolated X20RS simulator. No independent audio or physical behavior verification."
+  },
+  "source_review": {
+    "scope": "The video observations are samples. Some times overlap earlier reviews. The illustrations are existing X20RS simulator captures. No new simulator, hardware or audio test was performed.",
+    "video_observations": [
+      {
+        "seconds": 684,
+        "url": "https://www.youtube.com/watch?v=kADdqw6o744&t=684s",
+        "review": "Earlier sample",
+        "observation": "File then Max"
+      },
+      {
+        "seconds": 833,
+        "url": "https://www.youtube.com/watch?v=kADdqw6o744&t=833s",
+        "review": "Earlier sample",
+        "observation": "Blank Play file"
+      },
+      {
+        "seconds": 994,
+        "url": "https://www.youtube.com/watch?v=kADdqw6o744&t=994s",
+        "review": "Earlier sample",
+        "observation": "Only row two Min"
+      }
+    ],
+    "topics": [
+      {
+        "page": 10,
+        "topic": "Separate the label from the number",
+        "references": [
+          {
+            "url": "https://ethos-doc.frsky-rc.com/system-setup/general/#user-sound-files",
+            "sha256": "c42ece7b724bd904d7f0516c103a29a4a8798aa030ee651007aaf8ec425aae1d"
+          },
+          {
+            "url": "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#play-file",
+            "sha256": "9c1944b817e0067896c563ea3b983081a3a27956caf950060c9e5f1c910a704a"
+          }
+        ],
+        "video_links": [
+          "https://www.youtube.com/watch?v=kADdqw6o744&t=630s",
+          "https://www.youtube.com/watch?v=kADdqw6o744&t=633s",
+          "https://www.youtube.com/watch?v=kADdqw6o744&t=684s"
+        ],
+        "observations": [
+          "https://www.youtube.com/watch?v=kADdqw6o744&t=684s"
+        ]
+      },
+      {
+        "page": 11,
+        "topic": "Read a longer sequence",
+        "references": [
+          {
+            "url": "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#play-file",
+            "sha256": "9c1944b817e0067896c563ea3b983081a3a27956caf950060c9e5f1c910a704a"
+          },
+          {
+            "url": "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#play-value",
+            "sha256": "9c1944b817e0067896c563ea3b983081a3a27956caf950060c9e5f1c910a704a"
+          }
+        ],
+        "video_links": [
+          "https://www.youtube.com/watch?v=kADdqw6o744&t=722s",
+          "https://www.youtube.com/watch?v=kADdqw6o744&t=729s",
+          "https://www.youtube.com/watch?v=kADdqw6o744&t=833s"
+        ],
+        "observations": [
+          "https://www.youtube.com/watch?v=kADdqw6o744&t=833s"
+        ]
+      },
+      {
+        "page": 13,
+        "topic": "Read the sequence as a list",
+        "references": [
+          {
+            "url": "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#sequence",
+            "sha256": "9c1944b817e0067896c563ea3b983081a3a27956caf950060c9e5f1c910a704a"
+          },
+          {
+            "url": "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#priority",
+            "sha256": "9c1944b817e0067896c563ea3b983081a3a27956caf950060c9e5f1c910a704a"
+          }
+        ],
+        "video_links": [
+          "https://www.youtube.com/watch?v=kADdqw6o744&t=926s",
+          "https://www.youtube.com/watch?v=kADdqw6o744&t=934s",
+          "https://www.youtube.com/watch?v=kADdqw6o744&t=947s",
+          "https://www.youtube.com/watch?v=kADdqw6o744&t=994s"
+        ],
+        "observations": [
+          "https://www.youtube.com/watch?v=kADdqw6o744&t=994s"
+        ]
+      }
+    ]
   }
 }

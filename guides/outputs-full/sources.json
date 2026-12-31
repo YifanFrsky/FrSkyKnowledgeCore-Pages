@@ -498,10 +498,16 @@
       ],
       "scope": "Unverified — We declined the warning in the simulator. No receiver arrangement, mechanical travel or extended range was tested.",
       "lesson": [
-        "At 11:01 the video shows an SBUS redundancy compatibility warning. Treat it as a reason to stop and check the system documentation.",
+        "The video shows the SBUS redundancy warning at 11:01. At 11:03 the highlight on No shows focus. A still cannot prove a button press. Figure 10B separately records the simulator after we declined. Stop and check the system documentation when this warning appears.",
         "Distinguish the editor range from usable travel",
         "The manual describes about ±125% as the movement limit for an SBUS redundancy system. The video checks both signs. The editor’s wider range, up to ±150%, does not establish support by any connected equipment.",
         "At 12:12 the presenter describes the possibility of a displayed increase with no extra physical travel. An electronic limit and a mechanical obstruction can look similar on screen. Do not override a warning to investigate this with attached equipment."
+      ],
+      "additional_video_points": [
+        663
+      ],
+      "review_frame_urls": [
+        "https://www.youtube.com/watch?v=kjwwY_dqasQ&t=663s"
       ]
     },
     {
@@ -515,7 +521,9 @@
       "video": "https://www.youtube.com/watch?v=kjwwY_dqasQ&t=784s",
       "manual": [
         "https://ethos-doc.frsky-rc.com/model-setup/channels/#centersubtrim",
-        "https://ethos-doc.frsky-rc.com/model-setup/channels/#warning_1"
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#warning_1",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#minmax",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#channel-preview"
       ],
       "displays": [
         {
@@ -531,10 +539,22 @@
       ],
       "scope": "The video and simulator use different endpoints. Only the simulator field readings were reproduced here.",
       "lesson": [
-        "Center/Subtrim offsets the middle and retains the endpoint settings. At 14:19 the original CH1 screen shows −93.0%, +92.8%, zero subtrim and 1500 µs PWM center.",
+        "Center/Subtrim shifts neutral while retaining the endpoint settings. On Channel1, Max is highlighted at 13:51. At 14:19 the focus is on Center/Subtrim. The earlier review of that later screen recorded −93.0%, +92.8%, zero subtrim and 1500 µs PWM center.",
         "Why a large correction feels uneven",
         "When neutral moves toward one endpoint, less range remains in that direction and more remains in the other. At 14:27 the presenter exaggerates the correction to make the difference obvious, then returns to zero.",
-        "Use the example to recognize unequal remaining travel. The manual warns against large subtrim offsets. If substantial correction seems necessary, review the starting geometry and the intended mix before changing further values."
+        "Read each number with its field and timestamp. The overlay obscures the endpoints at 13:59. An intermediate edit cannot establish the final value or physical travel. The manual warns against large subtrim offsets. If substantial correction seems necessary, review the starting geometry and the intended mix before changing further values."
+      ],
+      "additional_video_points": [
+        824,
+        831,
+        838,
+        839,
+        859
+      ],
+      "review_frame_urls": [
+        "https://www.youtube.com/watch?v=kjwwY_dqasQ&t=831s",
+        "https://www.youtube.com/watch?v=kjwwY_dqasQ&t=839s",
+        "https://www.youtube.com/watch?v=kjwwY_dqasQ&t=859s"
       ]
     },
     {
@@ -952,7 +972,7 @@
         "FrSky RC · The Outputs Menu: A Comprehensive Guide · kjwwY_dqasQ · March 4, 2026. Closing remarks start at 28:42.",
         "How to follow the evidence",
         "The 14 published chapters are divided into 24 reading sections. The coverage table accounts for 222 English caption starts through 28:52. Video links open the relevant passage.",
-        "The 46 illustrations are native X20RS simulator displays. Six original playback observations are recorded separately in sources.json. The monitor examples are software readings only."
+        "All 46 illustrations come from the X20RS simulator. The source record separates six original samples, five follow-up checks and four later observations. Some times overlap. Monitor values are software readings only."
       ]
     }
   ],
@@ -1032,5 +1052,74 @@
         ]
       }
     }
+  },
+  "source_review": {
+    "scope": "The video observations are samples. Some times overlap earlier reviews. The illustrations are existing X20RS simulator captures. No new simulator, hardware or audio test was performed.",
+    "video_observations": [
+      {
+        "seconds": 663,
+        "url": "https://www.youtube.com/watch?v=kjwwY_dqasQ&t=663s",
+        "observation": "SBUS/redundancy warning, No highlighted."
+      },
+      {
+        "seconds": 831,
+        "url": "https://www.youtube.com/watch?v=kjwwY_dqasQ&t=831s",
+        "observation": "Channel1 Min -93.0%, highlighted Max appears 75.7%. Intermediate view."
+      },
+      {
+        "seconds": 839,
+        "url": "https://www.youtube.com/watch?v=kjwwY_dqasQ&t=839s",
+        "observation": "Seek 838 landed at 839. Overlay hides endpoint fields."
+      },
+      {
+        "seconds": 859,
+        "url": "https://www.youtube.com/watch?v=kjwwY_dqasQ&t=859s",
+        "observation": "Channel1 with Center/Subtrim highlighted. Numbers small. Earlier catalog sample records Max 92.8%."
+      }
+    ],
+    "topics": [
+      {
+        "page": 10,
+        "topic": "Recognize the redundancy warning",
+        "references": [
+          {
+            "url": "https://ethos-doc.frsky-rc.com/model-setup/channels/#warning",
+            "sha256": "9bf59314ac510b9582dbb3ab0798c058e5ddb2a31dd40dd12771d94f5a942f5d"
+          }
+        ],
+        "video_links": [
+          "https://www.youtube.com/watch?v=kjwwY_dqasQ&t=663s"
+        ],
+        "observations": [
+          "https://www.youtube.com/watch?v=kjwwY_dqasQ&t=663s"
+        ]
+      },
+      {
+        "page": 11,
+        "topic": "Move neutral while keeping the ends",
+        "references": [
+          {
+            "url": "https://ethos-doc.frsky-rc.com/model-setup/channels/#minmax",
+            "sha256": "9bf59314ac510b9582dbb3ab0798c058e5ddb2a31dd40dd12771d94f5a942f5d"
+          },
+          {
+            "url": "https://ethos-doc.frsky-rc.com/model-setup/channels/#channel-preview",
+            "sha256": "9bf59314ac510b9582dbb3ab0798c058e5ddb2a31dd40dd12771d94f5a942f5d"
+          }
+        ],
+        "video_links": [
+          "https://www.youtube.com/watch?v=kjwwY_dqasQ&t=824s",
+          "https://www.youtube.com/watch?v=kjwwY_dqasQ&t=831s",
+          "https://www.youtube.com/watch?v=kjwwY_dqasQ&t=838s",
+          "https://www.youtube.com/watch?v=kjwwY_dqasQ&t=839s",
+          "https://www.youtube.com/watch?v=kjwwY_dqasQ&t=859s"
+        ],
+        "observations": [
+          "https://www.youtube.com/watch?v=kjwwY_dqasQ&t=831s",
+          "https://www.youtube.com/watch?v=kjwwY_dqasQ&t=839s",
+          "https://www.youtube.com/watch?v=kjwwY_dqasQ&t=859s"
+        ]
+      }
+    ]
   }
 }

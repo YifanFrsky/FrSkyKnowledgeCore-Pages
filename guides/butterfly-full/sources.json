@@ -529,7 +529,8 @@
       "manual": [
         "https://ethos-doc.frsky-rc.com/model-setup/mixes/#reverse",
         "https://ethos-doc.frsky-rc.com/model-setup/channels/#direction",
-        "https://ethos-doc.frsky-rc.com/model-setup/curves/#easy-mode-on"
+        "https://ethos-doc.frsky-rc.com/model-setup/curves/#easy-mode-on",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#channel-preview"
       ],
       "displays": [
         {
@@ -545,10 +546,17 @@
       ],
       "scope": "Unverified — the simulator confirms the routing and local Reverse controls. No surface motion, travel clearance or correct physical sign was tested.",
       "lesson": [
-        "Compare ordinary aileron movement with the extra movement contributed by the switch. They answer different questions.",
+        "Compare ordinary aileron movement with the extra movement contributed by the switch. On the Channels screen the default ETHOS theme shows the mix in green and channel output in orange. Identify the bar when describing a reading. Neither bar measures physical movement.",
         "Check the contribution in isolation",
         "With the switch up the added amount should be zero. With the stick centered compare the middle and full positions. In the video ordinary roll moves the surfaces oppositely, while the added spoiler command raises both.",
         "At 07:29 the middle point is zero for full-only use. The 07:56 correction is local to SPOILERS. Reversing a channel would affect other mixes too. At 08:10 the presenter corrects the point number. With three points, the middle and end heights are independent. With two, the straight line fixes the middle reading."
+      ],
+      "additional_video_points": [
+        365,
+        372
+      ],
+      "review_frame_urls": [
+        "https://www.youtube.com/watch?v=LFZJFldGAvI&t=365s"
       ]
     },
     {
@@ -691,8 +699,16 @@
       "lesson": [
         "The presenter explains why the trim is reassigned before linking it to the curve.",
         "Understand the transfer caveat",
-        "At 09:20 the presenter says the repurposed trim is excluded from the normal move-trims-to-subtrims workflow. The manual describes trim transfer and condition-dependent repurposing separately.",
+        "At 09:20 the presenter says the repurposed trim is excluded from the normal move-trims-to-subtrims workflow. The manual explains that the trim serves the variable while its active condition applies and resumes its ordinary role outside that condition. It describes trim transfer separately. The claimed exception comes from the presenter.",
         "Record the variable value before any trim maintenance. Do not run a transfer to test this on a live model. The figure confirms the action settings only."
+      ],
+      "additional_video_points": [
+        556,
+        560,
+        575
+      ],
+      "review_frame_urls": [
+        "https://www.youtube.com/watch?v=LFZJFldGAvI&t=556s"
       ]
     },
     {
@@ -976,5 +992,63 @@
         ]
       }
     }
+  },
+  "source_review": {
+    "scope": "The video observations are samples. Some times overlap earlier reviews. The illustrations are existing X20RS simulator captures. No new simulator, hardware or audio test was performed.",
+    "video_observations": [
+      {
+        "seconds": 365,
+        "url": "https://www.youtube.com/watch?v=LFZJFldGAvI&t=365s",
+        "review": "Earlier sample",
+        "observation": "Three numbered rows and ascending graph"
+      },
+      {
+        "seconds": 556,
+        "url": "https://www.youtube.com/watch?v=LFZJFldGAvI&t=556s",
+        "review": "Earlier sample",
+        "observation": "Always on, Repurpose, T6, 0.5"
+      }
+    ],
+    "topics": [
+      {
+        "page": 13,
+        "topic": "Separate roll from collective movement",
+        "references": [
+          {
+            "url": "https://ethos-doc.frsky-rc.com/model-setup/channels/#channel-preview",
+            "sha256": "9bf59314ac510b9582dbb3ab0798c058e5ddb2a31dd40dd12771d94f5a942f5d"
+          }
+        ],
+        "video_links": [
+          "https://www.youtube.com/watch?v=LFZJFldGAvI&t=365s",
+          "https://www.youtube.com/watch?v=LFZJFldGAvI&t=372s"
+        ],
+        "observations": [
+          "https://www.youtube.com/watch?v=LFZJFldGAvI&t=365s"
+        ]
+      },
+      {
+        "page": 17,
+        "topic": "Check what T6 will control",
+        "references": [
+          {
+            "url": "https://ethos-doc.frsky-rc.com/model-setup/variables-vars/#repurposed-trim",
+            "sha256": "a7296f8d0b50a230c8f01cc5e4b9267019628d6e9dd4af4d7d6061ce9e882cfe"
+          },
+          {
+            "url": "https://ethos-doc.frsky-rc.com/model-setup/trims/#move-trims-to-subtrims",
+            "sha256": "cd0a497626a9ba0d651bbf5fb095c2c863c1206bc52eebe379a42a4cf556b339"
+          }
+        ],
+        "video_links": [
+          "https://www.youtube.com/watch?v=LFZJFldGAvI&t=556s",
+          "https://www.youtube.com/watch?v=LFZJFldGAvI&t=560s",
+          "https://www.youtube.com/watch?v=LFZJFldGAvI&t=575s"
+        ],
+        "observations": [
+          "https://www.youtube.com/watch?v=LFZJFldGAvI&t=556s"
+        ]
+      }
+    ]
   }
 }

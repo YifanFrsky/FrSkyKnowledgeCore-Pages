@@ -1075,6 +1075,7 @@
         321,
         331,
         340,
+        343,
         352,
         360,
         366,
@@ -1091,6 +1092,14 @@
       "figures": [
         "assets/x20rs-22.png",
         "assets/x20rs-18.png"
+      ],
+      "additional_video_points": [
+        340,
+        343
+      ],
+      "review_frame_urls": [
+        "https://www.youtube.com/watch?v=SG4RoiUOU8Y&t=340s",
+        "https://www.youtube.com/watch?v=SG4RoiUOU8Y&t=343s"
       ]
     },
     {
@@ -1815,5 +1824,42 @@
       ]
     ],
     "warning": "This simulation accepted a +125% limit and warned when requesting another 1% increment. No was selected and +100% restored. Hardware behavior unverified."
+  },
+  "source_review": {
+    "scope": "The video observations are samples. Some times overlap earlier reviews. The illustrations are existing X20RS simulator captures. No new simulator, hardware or audio test was performed.",
+    "video_observations": [
+      {
+        "seconds": 340,
+        "url": "https://www.youtube.com/watch?v=SG4RoiUOU8Y&t=340s",
+        "review": "Earlier sample",
+        "observation": "CH8 Maximum reads 100%."
+      },
+      {
+        "seconds": 343,
+        "url": "https://www.youtube.com/watch?v=SG4RoiUOU8Y&t=343s",
+        "review": "Follow-up",
+        "observation": "CH8 Maximum 114.0%, green Mixes 100%."
+      }
+    ],
+    "topics": [
+      {
+        "page": 11,
+        "topic": "Record the door signs",
+        "references": [
+          {
+            "url": "https://ethos-doc.frsky-rc.com/model-setup/channels/#channel-preview",
+            "sha256": "9bf59314ac510b9582dbb3ab0798c058e5ddb2a31dd40dd12771d94f5a942f5d"
+          }
+        ],
+        "video_links": [
+          "https://www.youtube.com/watch?v=SG4RoiUOU8Y&t=340s",
+          "https://www.youtube.com/watch?v=SG4RoiUOU8Y&t=343s"
+        ],
+        "observations": [
+          "https://www.youtube.com/watch?v=SG4RoiUOU8Y&t=340s",
+          "https://www.youtube.com/watch?v=SG4RoiUOU8Y&t=343s"
+        ]
+      }
+    ]
   }
 }

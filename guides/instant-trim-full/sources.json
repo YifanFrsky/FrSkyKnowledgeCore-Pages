@@ -489,7 +489,8 @@
       "video": "https://www.youtube.com/watch?v=owHPLpcSbjc&t=403s",
       "manual": [
         "https://ethos-doc.frsky-rc.com/model-setup/channels/#centersubtrim",
-        "https://ethos-doc.frsky-rc.com/model-setup/trims/#instant-trim"
+        "https://ethos-doc.frsky-rc.com/model-setup/trims/#instant-trim",
+        "https://ethos-doc.frsky-rc.com/model-setup/trims/#move-trims-to-subtrims"
       ],
       "displays": [
         {
@@ -503,12 +504,15 @@
           "observation": "Center/Subtrim reads 2.5%. The display still reads 1513 µs."
         }
       ],
-      "scope": "Unverified - Minus seven is caption evidence only. The simulator values describe software displays and do not establish servo travel.",
+      "scope": "Unverified - Our elevator example comes from a separate simulator model. The simulator values describe software displays and do not establish servo travel.",
       "lesson": [
-        "The presenter calls this view Outputs and describes an aileron center of minus seven. In this build open Model → Channels.",
+        "At 06:50 the presenter’s Channel1 screen shows Aileron1 with Center/Subtrim at −7.0%. He calls this view Outputs. In this build open Model → Channels.",
         "Compare like with like",
         "For our elevator, Center/Subtrim changed from 0.0% to 2.5%. The displayed output stayed at 2.5% and 1513 µs. This explains why a centered trim indicator can coexist with a stored correction.",
         "Check the other modes and shared axes separately. Remove the temporary Instant trim assignment after use. The isolated copy was discarded when the session ended."
+      ],
+      "review_frame_urls": [
+        "https://www.youtube.com/watch?v=owHPLpcSbjc&t=410s"
       ]
     },
     {
@@ -533,5 +537,38 @@
         "The independent X20RS session covered button configuration, trigger selection and one FM0 trim transfer. See sources.json for manual links, screenshot hashes and page notes."
       ]
     }
-  ]
+  ],
+  "source_review": {
+    "scope": "The video observations are samples. Some times overlap earlier reviews. The illustrations are existing X20RS simulator captures. No new simulator, hardware or audio test was performed.",
+    "video_observations": [
+      {
+        "seconds": 410,
+        "url": "https://www.youtube.com/watch?v=owHPLpcSbjc&t=410s",
+        "review": "Follow-up",
+        "observation": "Channel1 Aileron1, Center/Subtrim −7.0%."
+      }
+    ],
+    "topics": [
+      {
+        "page": 13,
+        "topic": "Find the stored correction",
+        "references": [
+          {
+            "url": "https://ethos-doc.frsky-rc.com/model-setup/channels/#centersubtrim",
+            "sha256": "9bf59314ac510b9582dbb3ab0798c058e5ddb2a31dd40dd12771d94f5a942f5d"
+          },
+          {
+            "url": "https://ethos-doc.frsky-rc.com/model-setup/trims/#move-trims-to-subtrims",
+            "sha256": "cd0a497626a9ba0d651bbf5fb095c2c863c1206bc52eebe379a42a4cf556b339"
+          }
+        ],
+        "video_links": [
+          "https://www.youtube.com/watch?v=owHPLpcSbjc&t=410s"
+        ],
+        "observations": [
+          "https://www.youtube.com/watch?v=owHPLpcSbjc&t=410s"
+        ]
+      }
+    ]
+  }
 }

@@ -191,10 +191,18 @@
       ],
       "scope": "Unverified — No charger was connected. Use your model’s approved charging instructions. Menu access and a USB icon alone cannot establish charging status.",
       "lesson": [
-        "At 00:29 the presenter connects a wall adapter during a long setup session. The USB mode dialog determines whether the radio enters a data mode.",
+        "At 00:29 the presenter connects a wall adapter. The General chapter describes USB mode preselection for a computer connection. That menu offers a data-mode choice and gives no charging specification.",
         "If a USB symbol replaces the menus",
         "In the demonstration, selecting ETHOS Suite puts the transmitter in drive mode. At 00:57 the presenter instead taps outside the selection box to dismiss it and continues using the menus. Avoid interrupting an active transfer or update.",
         "If the choice never appears, inspect System › General near the bottom. At 01:26 the video shows Not set. The simulator calls the suite option FrSky Suite. Select Not set if you want the prompt on future connections."
+      ],
+      "additional_video_points": [
+        29,
+        35,
+        86
+      ],
+      "review_frame_urls": [
+        "https://www.youtube.com/watch?v=2eTg3psrOKE&t=86s"
       ]
     },
     {
@@ -731,5 +739,40 @@
         ]
       }
     }
+  },
+  "source_review": {
+    "scope": "The video observations are samples. Some times overlap earlier reviews. The illustrations are existing X20RS simulator captures. No new simulator, hardware or audio test was performed.",
+    "video_observations": [
+      {
+        "seconds": 86,
+        "url": "https://www.youtube.com/watch?v=2eTg3psrOKE&t=86s",
+        "review": "Earlier sample",
+        "observation": "General USB mode preselection Not set"
+      }
+    ],
+    "topics": [
+      {
+        "page": 2,
+        "topic": "Keep menus available over USB",
+        "references": [
+          {
+            "url": "https://ethos-doc.frsky-rc.com/system-setup/general/#usb-mode-preselection",
+            "sha256": "c42ece7b724bd904d7f0516c103a29a4a8798aa030ee651007aaf8ec425aae1d"
+          },
+          {
+            "url": "https://ethos-doc.frsky-rc.com/system-setup/general/#not-set",
+            "sha256": "c42ece7b724bd904d7f0516c103a29a4a8798aa030ee651007aaf8ec425aae1d"
+          }
+        ],
+        "video_links": [
+          "https://www.youtube.com/watch?v=2eTg3psrOKE&t=29s",
+          "https://www.youtube.com/watch?v=2eTg3psrOKE&t=35s",
+          "https://www.youtube.com/watch?v=2eTg3psrOKE&t=86s"
+        ],
+        "observations": [
+          "https://www.youtube.com/watch?v=2eTg3psrOKE&t=86s"
+        ]
+      }
+    ]
   }
 }

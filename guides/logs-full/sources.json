@@ -1085,11 +1085,20 @@
         "https://ethos-doc.frsky-rc.com/system-setup/general/#usb-mode-preselection",
         "https://ethos-doc.frsky-rc.com/system-setup/general/#ethos-suite",
         "https://ethos-doc.frsky-rc.com/frsky-suite/operation/#log-viewer",
-        "https://ethos-doc.frsky-rc.com/frsky-suite/operation/#select-csv-file"
+        "https://ethos-doc.frsky-rc.com/frsky-suite/operation/#select-csv-file",
+        "https://ethos-doc.frsky-rc.com/system-setup/file-manager/#logs"
       ],
       "figures": [
         "assets/x20rs-17.png",
         "assets/x20rs-30.png"
+      ],
+      "additional_video_points": [
+        577,
+        592
+      ],
+      "review_frame_urls": [
+        "https://www.youtube.com/watch?v=lV_cRLS0xbk&t=577s",
+        "https://www.youtube.com/watch?v=lV_cRLS0xbk&t=592s"
       ]
     },
     {
@@ -1188,7 +1197,6 @@
       "anchor": "keep",
       "title": "Keep a copy before cleanup",
       "video_seconds": [
-        892,
         841,
         851,
         862,
@@ -1196,6 +1204,7 @@
         871,
         878,
         887,
+        892,
         896,
         903
       ],
@@ -1208,7 +1217,9 @@
       "figures": [
         "assets/x20rs-26.png",
         "assets/x20rs-33.png"
-      ]
+      ],
+      "additional_video_points": [],
+      "review_frame_urls": []
     },
     {
       "page": 25,
@@ -1522,5 +1533,58 @@
       "mean_Aileron_displayed": -30.1,
       "scope": "Direct local UI observation, no USB device. The corresponding X20RS viewer shows 21:39:22.460."
     }
+  },
+  "source_review": {
+    "scope": "The video observations are samples. Some times overlap earlier reviews. The illustrations are existing X20RS simulator captures. No new simulator, hardware or audio test was performed.",
+    "video_observations": [
+      {
+        "seconds": 577,
+        "url": "https://www.youtube.com/watch?v=lV_cRLS0xbk&t=577s",
+        "review": "Earlier sample",
+        "observation": "USB choices include Ethos Suite."
+      },
+      {
+        "seconds": 592,
+        "url": "https://www.youtube.com/watch?v=lV_cRLS0xbk&t=592s",
+        "review": "Follow-up",
+        "observation": "Windows Explorer, RADIO (D:) root includes logs."
+      }
+    ],
+    "topics": [
+      {
+        "page": 19,
+        "topic": "Open the same log in Suite",
+        "references": [
+          {
+            "url": "https://ethos-doc.frsky-rc.com/system-setup/general/#ethos-suite",
+            "sha256": "c42ece7b724bd904d7f0516c103a29a4a8798aa030ee651007aaf8ec425aae1d"
+          },
+          {
+            "url": "https://ethos-doc.frsky-rc.com/system-setup/file-manager/#logs",
+            "sha256": "5e7c0df9aa3cfdbe5ee0e1399430cd32b67cfe7826fc8b0dce34e4bf42de6a72"
+          }
+        ],
+        "video_links": [
+          "https://www.youtube.com/watch?v=lV_cRLS0xbk&t=577s",
+          "https://www.youtube.com/watch?v=lV_cRLS0xbk&t=592s"
+        ],
+        "observations": [
+          "https://www.youtube.com/watch?v=lV_cRLS0xbk&t=577s",
+          "https://www.youtube.com/watch?v=lV_cRLS0xbk&t=592s"
+        ]
+      },
+      {
+        "page": 24,
+        "topic": "Keep a copy before cleanup",
+        "references": [
+          {
+            "url": "https://ethos-doc.frsky-rc.com/system-setup/general/#storage-location-x18-and-x20-prorrs",
+            "sha256": "c42ece7b724bd904d7f0516c103a29a4a8798aa030ee651007aaf8ec425aae1d"
+          }
+        ],
+        "video_links": [],
+        "observations": []
+      }
+    ]
   }
 }
