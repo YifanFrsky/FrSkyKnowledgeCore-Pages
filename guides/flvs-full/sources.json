@@ -572,8 +572,13 @@
       "lesson": [
         "Choose Value again, select the same LiPo source and use the video’s long-press menu to select Count.",
         "Read the four tiles together",
-        "For the presenter’s 6S example, expect a count of six. If count differs, check the selected pack and sensor before comparing voltages. Count alone says nothing about charge.",
+        "For the presenter’s 6S example, expect a count of six. If count differs, check the selected pack and sensor before comparing voltages. Count tells you how many cells the sensor reports. It cannot tell you the state of charge. At 01:54 the presenter suggests different reminders for 4S and 6S packs. Automatic selection by cell count remains unverified.",
         "The presenter discusses voltage falling under load and recovering afterward. A historical minimum can stay lower than the present total after recovery. Look at Lowest separately to identify cell imbalance."
+      ],
+      "related_video_points": [
+        114,
+        121,
+        129
       ]
     },
     {
@@ -950,5 +955,15 @@
         "Sources include the ETHOS manual and FrSky manuals F0221 and F0051. See sources.json for hashes and scope."
       ]
     }
-  ]
+  ],
+  "caption_review": {
+    "review_links": [
+      "https://www.youtube.com/watch?v=9SnTLMlyC5Q&t=114s",
+      "https://www.youtube.com/watch?v=9SnTLMlyC5Q&t=121s",
+      "https://www.youtube.com/watch?v=9SnTLMlyC5Q&t=129s"
+    ],
+    "page": 13,
+    "caption_rows": 196,
+    "note": "The 4S and 6S distinction is a suggestion in the captions. No live pack, warning or automatic selection was tested. Existing simulator captures and sampled frames only. No independent audio verification."
+  }
 }

@@ -539,7 +539,10 @@
         1216,
         1224,
         1251,
-        1506
+        1506,
+        1199,
+        1491,
+        1498
       ],
       "manual": [
         "https://ethos-doc.frsky-rc.com/configure-screens/standard-widgets/#timer-logs",
@@ -744,5 +747,15 @@
       ],
       "detail": "The final caption starts at 27:59. The player runs to 31:13. Samples at 28:13, 28:57 and 30:50 showed black frames. We did not check the full interval for additional content."
     }
-  ]
+  ],
+  "caption_review": {
+    "review_links": [
+      "https://www.youtube.com/watch?v=j5_wix9xw4I&t=1199s",
+      "https://www.youtube.com/watch?v=j5_wix9xw4I&t=1491s",
+      "https://www.youtube.com/watch?v=j5_wix9xw4I&t=1498s"
+    ],
+    "page": 14,
+    "caption_rows": 215,
+    "note": "At 24:58 a sampled full-screen log shows entries 01 to 13. Retention and capacity are unverified. Existing simulator captures and sampled frames only. No independent audio verification."
+  }
 }
