@@ -1,0 +1,126 @@
+{
+  "title": "Which RF007 is in the video?",
+  "type": "Terminology overview",
+  "scope": "Product and software names only. Reviewers classified 181 caption entries in ten chapters and sampled three frames. The receiver suffix difference remains unresolved. One reused simulator image. No hardware test.",
+  "video": {
+    "publisher": "FrSky RC",
+    "title": "FrSky Vantac RF007 - Preliminary Setup and Getting Connected",
+    "url": "https://www.youtube.com/watch?v=SE0Vc6pvX_U",
+    "published": "2025-04-27T02:37:02-07:00"
+  },
+  "observations": [
+    {
+      "time": "00:21",
+      "type": "Caption",
+      "summary": "The TWIN example and the receiver names",
+      "url": "https://www.youtube.com/watch?v=SE0Vc6pvX_U&t=21s",
+      "reference": "https://www.frsky-rc.com/rf007/"
+    },
+    {
+      "time": "00:28",
+      "type": "Caption",
+      "summary": "The presenter refers to the X20RS.",
+      "url": "https://www.youtube.com/watch?v=SE0Vc6pvX_U&t=28s",
+      "reference": "https://www.frsky-rc.com/wp-content/uploads/Downloads/Amanual/VANTAC%20RF007%20Manual.pdf#page=1"
+    },
+    {
+      "time": "01:07",
+      "type": "Caption",
+      "summary": "Flybarless vocabulary",
+      "url": "https://www.youtube.com/watch?v=SE0Vc6pvX_U&t=67s",
+      "reference": "https://www.frsky-rc.com/wp-content/uploads/Downloads/Amanual/VANTAC%20RF007%20Manual.pdf#page=1"
+    },
+    {
+      "time": "06:30",
+      "type": "Caption",
+      "summary": "The two Lua projects",
+      "url": "https://www.youtube.com/watch?v=SE0Vc6pvX_U&t=390s",
+      "reference": "https://www.frsky-rc.com/rf007/"
+    },
+    {
+      "time": "07:14",
+      "type": "Frame",
+      "summary": "Lua packages and desktop software",
+      "url": "https://www.youtube.com/watch?v=SE0Vc6pvX_U&t=434s",
+      "reference": "https://www.frsky-rc.com/wp-content/uploads/Downloads/Amanual/VANTAC%20RF007%20Manual.pdf#page=1"
+    },
+    {
+      "time": "07:56",
+      "type": "Caption",
+      "summary": "The presenter mentions Lua Suite 2.1.1.",
+      "url": "https://www.youtube.com/watch?v=SE0Vc6pvX_U&t=476s",
+      "reference": "https://www.frsky-rc.com/rf007/"
+    },
+    {
+      "time": "08:18",
+      "type": "Caption",
+      "summary": "The standard script is described as 2.1.0.",
+      "url": "https://www.youtube.com/watch?v=SE0Vc6pvX_U&t=498s",
+      "reference": "https://www.frsky-rc.com/rf007/"
+    },
+    {
+      "time": "09:08",
+      "type": "Caption",
+      "summary": "Historical desktop and Lua versions",
+      "url": "https://www.youtube.com/watch?v=SE0Vc6pvX_U&t=548s",
+      "reference": "https://ethos-doc.frsky-rc.com/system-setup/info/#firmware-version"
+    },
+    {
+      "time": "09:24",
+      "type": "Frame",
+      "summary": "The screen shows ETHOS Suite on the desktop.",
+      "url": "https://www.youtube.com/watch?v=SE0Vc6pvX_U&t=564s",
+      "reference": "https://ethos-doc.frsky-rc.com/frsky-suite/operation/#lua-library"
+    },
+    {
+      "time": "09:39",
+      "type": "Frame",
+      "summary": "A catalog entry and the limits of the evidence",
+      "url": "https://www.youtube.com/watch?v=SE0Vc6pvX_U&t=579s",
+      "reference": "https://ethos-doc.frsky-rc.com/frsky-suite/operation/#lua-library"
+    },
+    {
+      "time": "15:20",
+      "type": "Caption",
+      "summary": "The presenter refers to a compact text interface.",
+      "url": "https://www.youtube.com/watch?v=SE0Vc6pvX_U&t=920s",
+      "reference": "https://www.frsky-rc.com/rf007/"
+    },
+    {
+      "time": "17:02",
+      "type": "Caption",
+      "summary": "Widgets in the video discussion",
+      "url": "https://www.youtube.com/watch?v=SE0Vc6pvX_U&t=1022s",
+      "reference": "https://www.frsky-rc.com/rf007/"
+    }
+  ],
+  "references": [
+    {
+      "label": "Manual p. 1",
+      "url": "https://www.frsky-rc.com/wp-content/uploads/Downloads/Amanual/VANTAC%20RF007%20Manual.pdf#page=1",
+      "sha256": "0cdc4e7c5444b75e0c67da2558a67de7a5287c176cb6a22db7836aeafc409266"
+    },
+    {
+      "label": "RF007 Series",
+      "url": "https://www.frsky-rc.com/rf007/",
+      "sha256": "f3d710a6cc6e02a20bc5d23d285404f1e2e9b1aca170b1107220a37732e9788e"
+    },
+    {
+      "label": "Lua library",
+      "url": "https://ethos-doc.frsky-rc.com/frsky-suite/operation/#lua-library",
+      "sha256": "217635261f6fcaa860292623c4650acb42012ba38857e041328ad823ec3c00d6"
+    },
+    {
+      "label": "Radio firmware",
+      "url": "https://ethos-doc.frsky-rc.com/system-setup/info/#firmware-version",
+      "sha256": "12162cef2c5723565553d6aa37fb33aa64490f6048967d5b93ae2034d145fca0"
+    }
+  ],
+  "illustrations": [
+    {
+      "path": "assets/view-1.png",
+      "source": "Prior isolated X20RS EU capture, guide 23, figure 03B (ETHOS 26.2.2 EU simulator, reused)",
+      "sha256": "b71554425f3c261ba354d757f44754ce6c94c9ec34cf32c150be28599d8454ca"
+    }
+  ]
+}

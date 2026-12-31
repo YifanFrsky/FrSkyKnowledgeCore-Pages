@@ -1,0 +1,163 @@
+{
+  "title": "Trainer Rates Switches",
+  "type": "Terminology overview",
+  "scope": "Interface terminology only. Reviewers classified 99 caption entries across five chapters and sampled six frames. Four reused simulator images illustrate unrelated examples. No live training link or hardware test.",
+  "video": {
+    "publisher": "FrSky RC",
+    "title": "Trainer Rates Switches - FrSky ETHOS Tutorial Series",
+    "url": "https://www.youtube.com/watch?v=OCCHxiwSsRI",
+    "published": "2025-04-03T09:09:54-07:00"
+  },
+  "observations": [
+    {
+      "time": "00:07",
+      "type": "Frame",
+      "summary": "The example profile name is visible.",
+      "url": "https://www.youtube.com/watch?v=OCCHxiwSsRI&t=7s",
+      "reference": "https://ethos-doc.frsky-rc.com/model-setup/trainer/#trainer"
+    },
+    {
+      "time": "00:13",
+      "type": "Caption",
+      "summary": "A follow-up about rate terminology",
+      "url": "https://www.youtube.com/watch?v=OCCHxiwSsRI&t=13s",
+      "reference": "https://ethos-doc.frsky-rc.com/model-setup/trainer/#trainer"
+    },
+    {
+      "time": "01:47",
+      "type": "Caption",
+      "summary": "STU abbreviates student.",
+      "url": "https://www.youtube.com/watch?v=OCCHxiwSsRI&t=107s",
+      "reference": "https://ethos-doc.frsky-rc.com/model-setup/trainer/#trainer"
+    },
+    {
+      "time": "03:22",
+      "type": "Frame",
+      "summary": "Role names and entry labels",
+      "url": "https://www.youtube.com/watch?v=OCCHxiwSsRI&t=202s",
+      "reference": "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#name"
+    },
+    {
+      "time": "03:31",
+      "type": "Caption",
+      "summary": "Individual entry names in context",
+      "url": "https://www.youtube.com/watch?v=OCCHxiwSsRI&t=211s",
+      "reference": "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#name"
+    },
+    {
+      "time": "04:46",
+      "type": "Frame",
+      "summary": "An Ailerons menu appears over Mixes.",
+      "url": "https://www.youtube.com/watch?v=OCCHxiwSsRI&t=286s",
+      "reference": "https://ethos-doc.frsky-rc.com/model-setup/mixes/#mixes"
+    },
+    {
+      "time": "05:24",
+      "type": "Caption",
+      "summary": "The example contrasts are exaggerated.",
+      "url": "https://www.youtube.com/watch?v=OCCHxiwSsRI&t=324s",
+      "reference": "https://ethos-doc.frsky-rc.com/model-setup/mixes/#weight-rates"
+    },
+    {
+      "time": "07:33",
+      "type": "Frame",
+      "summary": "Weight and curve headings in the editor",
+      "url": "https://www.youtube.com/watch?v=OCCHxiwSsRI&t=453s",
+      "reference": "https://ethos-doc.frsky-rc.com/model-setup/mixes/#weight-rates"
+    },
+    {
+      "time": "08:05",
+      "type": "Caption",
+      "summary": "Two low labels in different groups",
+      "url": "https://www.youtube.com/watch?v=OCCHxiwSsRI&t=485s",
+      "reference": "https://ethos-doc.frsky-rc.com/model-setup/mixes/#weight-rates"
+    },
+    {
+      "time": "09:09",
+      "type": "Caption",
+      "summary": "Discussion of list precedence",
+      "url": "https://www.youtube.com/watch?v=OCCHxiwSsRI&t=549s",
+      "reference": "https://ethos-doc.frsky-rc.com/model-setup/mixes/#weight-rates"
+    },
+    {
+      "time": "09:34",
+      "type": "Caption",
+      "summary": "A row without a switch label",
+      "url": "https://www.youtube.com/watch?v=OCCHxiwSsRI&t=574s",
+      "reference": "https://ethos-doc.frsky-rc.com/model-setup/mixes/#weight-rates"
+    },
+    {
+      "time": "10:56",
+      "type": "Frame",
+      "summary": "Expo appears in the Type list.",
+      "url": "https://www.youtube.com/watch?v=OCCHxiwSsRI&t=656s",
+      "reference": "https://ethos-doc.frsky-rc.com/model-setup/mixes/#curve"
+    },
+    {
+      "time": "12:21",
+      "type": "Frame",
+      "summary": "Curve and Weight / Rates are separate headings.",
+      "url": "https://www.youtube.com/watch?v=OCCHxiwSsRI&t=741s",
+      "reference": "https://ethos-doc.frsky-rc.com/model-setup/mixes/#curve"
+    }
+  ],
+  "references": [
+    {
+      "label": "Trainer",
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/trainer/#trainer",
+      "sha256": "2e8766ce1ad2a9ef0ddd4f2f524f60640d426988da579df46371dafafca8f581"
+    },
+    {
+      "label": "Master",
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/trainer/#master",
+      "sha256": "2e8766ce1ad2a9ef0ddd4f2f524f60640d426988da579df46371dafafca8f581"
+    },
+    {
+      "label": "Entry name",
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#name",
+      "sha256": "a937c0792b411578e7a3fe0f8fcf67454a363196c313065538babc3110cfe77b"
+    },
+    {
+      "label": "Logic switches",
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#logic-switches",
+      "sha256": "a937c0792b411578e7a3fe0f8fcf67454a363196c313065538babc3110cfe77b"
+    },
+    {
+      "label": "Mixes",
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/mixes/#mixes",
+      "sha256": "1b7c8fdee61776122c94a401bd3f380247c09da4b17dfdba40ff24974f570745"
+    },
+    {
+      "label": "Weight / Rates",
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/mixes/#weight-rates",
+      "sha256": "1b7c8fdee61776122c94a401bd3f380247c09da4b17dfdba40ff24974f570745"
+    },
+    {
+      "label": "Curve",
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/mixes/#curve",
+      "sha256": "1b7c8fdee61776122c94a401bd3f380247c09da4b17dfdba40ff24974f570745"
+    }
+  ],
+  "illustrations": [
+    {
+      "path": "assets/curve.png",
+      "source": "X20RS EU 26.2.2 simulator, reused from guide 10 14A",
+      "sha256": "343ed10835886441c457ef2b6c97cfdc09cb8e3de108e9f50514ff5bfd531cf3"
+    },
+    {
+      "path": "assets/logic.png",
+      "source": "X20RS EU 26.2.2 simulator, reused from guide 08 03A",
+      "sha256": "a87817ac53e420524fbcc2d063face0065464d53358b25dc4e10bf66b893f1da"
+    },
+    {
+      "path": "assets/mixes.png",
+      "source": "X20RS EU 26.2.2 simulator, reused from guide 10 09B",
+      "sha256": "e936594329aa5efd2c49e39f7080e333e03008aedc5eb588a0d825351e8a5a04"
+    },
+    {
+      "path": "assets/trainer.png",
+      "source": "X20RS EU 26.2.2 simulator, reused from guide 24 03A",
+      "sha256": "9e34da8514bef26198a21599ab26508b55b72afbc004fd4c683966e53057db64"
+    }
+  ]
+}
