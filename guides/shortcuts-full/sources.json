@@ -261,7 +261,7 @@
       "lesson": [
         "Open System › Hardware › Home keymap. Write down the current destinations. The short and long entries are independent.",
         "Try the Mixes example",
-        "Select DISP short, choose Model and then Mixes. At 03:38 the video shows Mixes highlighted. This temporarily replaces the usual screen configuration shortcut. To undo it, return to DISP short and choose Configure screens again.",
+        "Select DISP short, then Model and Mixes. At 03:38 the picker highlights Mixes. A highlight alone cannot confirm a saved assignment. At 03:43 the list again shows Configure screens for DISP short and Outputs for DISP long. To restore the usual shortcut, choose Configure screens again. Check the destination beside each gesture on return.",
         "The manual allows reassignment of both DISP gestures and the long presses of MDL and SYS. Their short presses retain Model and System. A blank SYS long entry in the simulator explains why the presenter’s custom shortcut may be absent."
       ]
     },
@@ -460,7 +460,7 @@
       "lesson": [
         "Expand the arrow beside a channel. Read the channel total first, then inspect the indented rows for each contribution.",
         "Separate an inactive row from a zero value",
-        "At 08:13 the video shows three contributors under CH1. The middle entry is dim. At 08:24 the presenter explains that this mix is inactive. In A the active Ailerons row has a green marker even though its current value is zero.",
+        "Around 08:12 the middle row under CH1 is dim. SPOILERS has a green marker and reads 0%. At 08:24 the presenter explains the inactive row. The marker shows whether a mix is active. The number shows its contribution at that instant. Figure 10A illustrates the same distinction with Ailerons.",
         "If a channel changes unexpectedly, compare the active indicators, operation and value on each row. Repeat on the next channel or a flap channel. To leave the grouped display, select a submix and choose Table view."
       ]
     },
@@ -630,7 +630,7 @@
       "lesson": [
         "Choose Use a source. Tap the new selector and choose an analog knob. In this practice model the chosen source is S1.",
         "Restore the intended number",
-        "At 13:04 the presenter illustrates a knob as the source for Expo. A source can vary. To return to a fixed setting, select Convert to value. ETHOS takes the current source reading. It does not remember the number you started with.",
+        "Compare Expo at 12:49 and 13:13. A fixed number offers Use a source. With a source selected, the menu offers Convert to value. The presenter illustrates a knob at 13:04. Conversion takes the current reading, so it cannot recover the earlier number.",
         "The simulator converted S1 to 0% at its current position. At 13:22 the presenter restores 50% manually. Restore your own recorded value and confirm the field displays a number again before leaving the editor."
       ]
     },
@@ -656,5 +656,80 @@
         "The 30 illustrations are native simulator captures. Six separate video observations are listed in sources.json. Links to the manual and video need internet access."
       ]
     }
-  ]
+  ],
+  "caption_review": {
+    "source": "https://www.youtube.com/watch?v=2eTg3psrOKE",
+    "caption_rows": 105,
+    "distinct_start_times": 105,
+    "scope": "English captions and selected playback observations. Seek times are approximate. The original simulator images are unchanged. No independent audio or hardware verification.",
+    "playback_rechecks": [
+      {
+        "seconds": 223,
+        "url": "https://www.youtube.com/watch?v=2eTg3psrOKE&t=223s",
+        "observation": "The keymap lists Configure screens and Outputs for the two DISP gestures."
+      },
+      {
+        "seconds": 492,
+        "url": "https://www.youtube.com/watch?v=2eTg3psrOKE&t=492s",
+        "observation": "Under CH1 the middle line is dim. SPOILERS has a green marker at 0%."
+      },
+      {
+        "seconds": 616,
+        "url": "https://www.youtube.com/watch?v=2eTg3psrOKE&t=616s",
+        "observation": "Reset and Start are separate. This view does not establish the Edge choice."
+      },
+      {
+        "seconds": 793,
+        "url": "https://www.youtube.com/watch?v=2eTg3psrOKE&t=793s",
+        "observation": "The Expo source menu offers Convert to value."
+      }
+    ],
+    "manual_sources": {
+      "https://ethos-doc.frsky-rc.com/user-interface-and-navigation/": {
+        "modified": "Tue, 29 Dec 2026 10:17:33 GMT",
+        "sha256": "39582940d8ec86cc0b7c276d5b342d9b2fbd3c75b95f5a89e381e0128bb8290b"
+      },
+      "https://ethos-doc.frsky-rc.com/system-setup/hardware/": {
+        "modified": "Tue, 29 Dec 2026 10:17:13 GMT",
+        "sha256": "0f3efccff3573b90ac0c597aa2e3183f0d8ef2ecdf5814680888041b2c0261ba"
+      },
+      "https://ethos-doc.frsky-rc.com/system-setup/general/": {
+        "modified": "Tue, 29 Dec 2026 10:17:13 GMT",
+        "sha256": "c42ece7b724bd904d7f0516c103a29a4a8798aa030ee651007aaf8ec425aae1d"
+      },
+      "https://ethos-doc.frsky-rc.com/user-interface-and-navigation/editing-controls/": {
+        "modified": "Tue, 29 Dec 2026 10:17:13 GMT",
+        "sha256": "46d6b142f71c2ee31cf940552e774703af1ba6690f4a27a520d8967063749946"
+      },
+      "https://ethos-doc.frsky-rc.com/model-setup/mixes/": {
+        "modified": "Tue, 29 Dec 2026 10:17:29 GMT",
+        "sha256": "1b7c8fdee61776122c94a401bd3f380247c09da4b17dfdba40ff24974f570745"
+      },
+      "https://ethos-doc.frsky-rc.com/model-setup/timers/": {
+        "modified": "Tue, 29 Dec 2026 10:17:29 GMT",
+        "sha256": "a4d7e941afd79ccc8024bea97ed072e26efa3a54e8304599443f25b80018afc1"
+      }
+    },
+    "reader_pages": {
+      "4": {
+        "page_id": "p4",
+        "review_links": [
+          "https://www.youtube.com/watch?v=2eTg3psrOKE&t=223s"
+        ]
+      },
+      "10": {
+        "page_id": "p10",
+        "review_links": [
+          "https://www.youtube.com/watch?v=2eTg3psrOKE&t=492s"
+        ]
+      },
+      "15": {
+        "page_id": "p15",
+        "review_links": [
+          "https://www.youtube.com/watch?v=2eTg3psrOKE&t=769s",
+          "https://www.youtube.com/watch?v=2eTg3psrOKE&t=793s"
+        ]
+      }
+    }
+  }
 }

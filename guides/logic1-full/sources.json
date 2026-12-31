@@ -486,7 +486,7 @@
           "observation": "The two delay rows appear above confirmation."
         }
       ],
-      "scope": "The video screen resolves an ambiguous caption. B shows the separate 2 s and 1 s timing exercise, not the motion values.",
+      "scope": "Unverified — The |∆| > X symbol suggests a strict comparison. The manual includes equality. As on page 10, a five-point change in either direction avoids the three-point boundary. Figure 11B shows the separate 2 s and 1 s timing example. Exact equality was not tested.",
       "lesson": [
         "Choose the absolute delta function to ignore the sign of the change. Keep X at 3% for the comparison with the previous page.",
         "Keep brief gaps from splitting one movement",
@@ -557,7 +557,7 @@
         "Select AND. Set Value 1 to SA up and Value 2 to SB up. Choose Add a new condition and select SC up. Remove any leftover terms from earlier experiments.",
         "Test one missing requirement",
         "At 19:27 all three switches must be up. Move just one away and the result clears. Restore it and repeat with the others. This catches duplicate selections that can make one control seem irrelevant.",
-        "At 20:00 the presenter selects an existing near-70% logic switch as another input. That row must also be true. Choose Logic switches in the category picker and find your named comparison. Avoid referring back to the row being edited."
+        "At 20:00 the presenter uses another logic switch as a condition, then returns to SA. Count the entries after each edit. Replacing one preserves the count. Adding one creates another requirement. The fourth row in figure 13B belongs to our simulator example. Find the named comparison under Logic switches and avoid referring back to the row you are editing."
       ]
     },
     {
@@ -721,12 +721,12 @@
           "observation": "Numeric limits define a 0.0 to 2.0 s window."
         }
       ],
-      "scope": "Unverified — A finger obscures the upper field at 28:13. The caption describes two seconds and B reproduces the setting. Exact boundary timing was not measured.",
+      "scope": "Unverified — The seek time is approximate. The later view resolves the display, but no measurement establishes exact behavior at the boundary or the resulting pulse length.",
       "lesson": [
         "Edge creates a pulse. During defines the gesture that qualifies. Duration controls the resulting pulse. Start with Trigger ON set to SA up.",
         "Compare press, release and a timed release",
         "At 25:47 the default second field is ---. With a zero lower time, leaving the selected position triggers the pulse. At 26:45 select Rising edge to respond on entry instead. At 27:54 the video shows the momentary SH input and dashes again.",
-        "At 28:13 compare a one-second press with a hold clearly longer than two seconds. Only the short release should qualify for B. Separate Edge rows can distinguish a quick request for a peak reading from a longer request for the current value."
+        "At 28:13 a finger hides the second During field. A later view near 28:22 shows During from 0.0 to 2.0 s and Duration at 0.0 s. The two seconds describe the gesture window. Compare a one-second press with a hold clearly longer than two seconds. Only the short release should qualify in figure 18B. Separate Edge rows can request peak and live readings."
       ]
     },
     {
@@ -786,5 +786,48 @@
         "The review covers 241 English cue starts through 31:35. Six selected video checks are logged separately from the 38 native simulator images."
       ]
     }
-  ]
+  ],
+  "caption_review": {
+    "source": "https://www.youtube.com/watch?v=cXn2z0vGRLw",
+    "caption_rows": 241,
+    "distinct_start_times": 241,
+    "scope": "English captions and selected playback observations. Seek times are approximate. The original simulator images are unchanged. No independent audio or hardware verification.",
+    "playback_rechecks": [
+      {
+        "seconds": 1702,
+        "url": "https://www.youtube.com/watch?v=cXn2z0vGRLw&t=1702s",
+        "observation": "A later Edge view shows During from 0.0 to 2.0 s and a separate 0.0 s Duration. The player clock may lag the frame."
+      }
+    ],
+    "manual_sources": {
+      "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/": {
+        "modified": "Tue, 29 Dec 2026 10:17:33 GMT",
+        "sha256": "a937c0792b411578e7a3fe0f8fcf67454a363196c313065538babc3110cfe77b"
+      },
+      "https://ethos-doc.frsky-rc.com/model-setup/special-functions/": {
+        "modified": "Tue, 29 Dec 2026 10:17:13 GMT",
+        "sha256": "9c1944b817e0067896c563ea3b983081a3a27956caf950060c9e5f1c910a704a"
+      }
+    },
+    "reader_pages": {
+      "11": {
+        "page_id": "p11",
+        "review_links": [
+          "https://www.youtube.com/watch?v=cXn2z0vGRLw&t=952s"
+        ]
+      },
+      "13": {
+        "page_id": "p13",
+        "review_links": [
+          "https://www.youtube.com/watch?v=cXn2z0vGRLw&t=1200s"
+        ]
+      },
+      "18": {
+        "page_id": "p18",
+        "review_links": [
+          "https://www.youtube.com/watch?v=cXn2z0vGRLw&t=1702s"
+        ]
+      }
+    }
+  }
 }

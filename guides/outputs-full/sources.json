@@ -397,11 +397,11 @@
           "observation": "Selecting Minimum opens the numeric controls."
         }
       ],
-      "scope": "Unverified — The still images show the selected field. They do not test the live bold indication across every control position.",
+      "scope": "Unverified — The sampled crop cuts off part of the editor. It cannot establish which endpoint was bold at that moment. The simulator images show field selection only.",
       "lesson": [
         "Minimum and Maximum bound the output. The video distinguishes these limits from selectable rates. Use the labels and signs to identify each side.",
         "Find which side is active",
-        "At 07:34 the presenter moves the input slightly and watches the corresponding endpoint appear bold. The manual calls this a setup aid. Check the emphasized field before editing, particularly if the channel has been reversed.",
+        "At 07:34 the presenter describes bold type as a clue to the relevant endpoint. The manual documents this setup aid. Read the selected field carefully, especially if the channel direction has changed.",
         "Minimum governs the negative side and Maximum the positive side. A smaller magnitude reduces that side’s range. Match the original value when leaving the exercise. For selectable rates inspect the mix instead."
       ]
     },
@@ -566,7 +566,7 @@
       "lesson": [
         "PWM center shifts the pulse range, including its limits. A percentage trace can look unchanged even when the pulse display moves.",
         "Look at the units before comparing",
-        "The earlier +2% subtrim is still present. In this isolated edit, increasing the PWM center by one microsecond moves the pulse readout by one microsecond. Neither percentage changes. This explains the manual’s caution about relying on the percentage monitor.",
+        "At 15:21 the video shows PWM center at 1500 µs and Center/Subtrim at 0.0%. The simulator starts with +2% subtrim. Compare each example with its own starting values. In the simulator a one-microsecond increase in PWM center moves the pulse readout by one microsecond. Neither percentage changes.",
         "At 16:21 the presenter discusses initial arm alignment near a right angle, reserving small later corrections for subtrim. Because PWM center moves the whole range, previous endpoint clearance needs fresh verification after a change."
       ]
     },
@@ -765,7 +765,7 @@
         "At 23:24 the original video shows separate CH2 and CH6 plots. The presenter keeps one as a reference and adjusts the other by small amounts.",
         "Read X and Y separately",
         "X locates the position being compared. Y is the correction at that position. At 23:48 the presenter selects a point, uses Enter and adjusts the correction. Confirm the intended plot before editing. Compare the next point, then examine the other side of center.",
-        "At 24:24 the lesson contrasts the fine ±10% balance scale with a conventional ±100% example. This narrower scale is visible in the simulator. A flat line means zero programmed correction, which says nothing about measured mechanical equality."
+        "At 24:24 compare the ±10% balance scale with a conventional ±100% example. A narrower scale makes small changes easier to see. It cannot establish the smallest possible edit or device precision. A flat line means zero programmed correction. Mechanical equality remains unverified."
       ]
     },
     {
@@ -798,7 +798,7 @@
         "At 25:26 the presenter returns to the gear menu and enables Smooth. Recheck intermediate positions because changing interpolation can alter the path between edited points.",
         "Check both members before clearing",
         "At 25:39 the presenter describes moving slowly through the range after smoothing. Review the ends, center and intervals between points. If using Lock to inspect a position, remember that it holds inputs. Confirm it is released before resuming.",
-        "At 26:03 the lesson raises a cleanup issue. Each channel has its own curve. Inspect each member separately. Clearing an individual curve should never be treated as proof the entire group has been cleared."
+        "At 25:58 the Balance curve plot has its own Edit and Clear buttons. Balance channels appears separately below. Read the channel name above the plot. At 26:03 the presenter raises a cleanup issue. Each preview covers one channel, so a cleared curve says nothing about the other members."
       ]
     },
     {
@@ -955,5 +955,82 @@
         "The 46 illustrations are native X20RS simulator displays. Six original playback observations are recorded separately in sources.json. The monitor examples are software readings only."
       ]
     }
-  ]
+  ],
+  "caption_review": {
+    "source": "https://www.youtube.com/watch?v=kjwwY_dqasQ",
+    "caption_rows": 222,
+    "distinct_start_times": 222,
+    "scope": "English captions and selected playback observations. Seek times are approximate. The original simulator images are unchanged. No independent audio or hardware verification.",
+    "playback_rechecks": [
+      {
+        "seconds": 329,
+        "url": "https://www.youtube.com/watch?v=kjwwY_dqasQ&t=329s",
+        "observation": "The partial display shows Channel 21.9% and Mixes 0% at a different instant from 05:22."
+      },
+      {
+        "seconds": 454,
+        "url": "https://www.youtube.com/watch?v=kjwwY_dqasQ&t=454s",
+        "observation": "The cropped Direction view cannot resolve which endpoint is bold."
+      },
+      {
+        "seconds": 921,
+        "url": "https://www.youtube.com/watch?v=kjwwY_dqasQ&t=921s",
+        "observation": "CH1 shows PWM center 1500 µs and zero subtrim. This view is separate from 14:19."
+      },
+      {
+        "seconds": 1558,
+        "url": "https://www.youtube.com/watch?v=kjwwY_dqasQ&t=1558s",
+        "observation": "Edit and Clear belong to the individual Balance curve preview above the group commands."
+      },
+      {
+        "seconds": 1617,
+        "url": "https://www.youtube.com/watch?v=kjwwY_dqasQ&t=1617s",
+        "observation": "Swap channels shows CH2 with an empty second field. No completed swap is shown."
+      }
+    ],
+    "manual_sources": {
+      "https://ethos-doc.frsky-rc.com/model-setup/channels/": {
+        "modified": "Tue, 29 Dec 2026 10:17:29 GMT",
+        "sha256": "9bf59314ac510b9582dbb3ab0798c058e5ddb2a31dd40dd12771d94f5a942f5d"
+      },
+      "https://ethos-doc.frsky-rc.com/model-setup/mixes/": {
+        "modified": "Tue, 29 Dec 2026 10:17:29 GMT",
+        "sha256": "1b7c8fdee61776122c94a401bd3f380247c09da4b17dfdba40ff24974f570745"
+      },
+      "https://ethos-doc.frsky-rc.com/system-setup/hardware/": {
+        "modified": "Tue, 29 Dec 2026 10:17:13 GMT",
+        "sha256": "0f3efccff3573b90ac0c597aa2e3183f0d8ef2ecdf5814680888041b2c0261ba"
+      },
+      "https://ethos-doc.frsky-rc.com/user-interface-and-navigation/editing-controls/": {
+        "modified": "Tue, 29 Dec 2026 10:17:13 GMT",
+        "sha256": "46d6b142f71c2ee31cf940552e774703af1ba6690f4a27a520d8967063749946"
+      }
+    },
+    "reader_pages": {
+      "7": {
+        "page_id": "p7",
+        "review_links": [
+          "https://www.youtube.com/watch?v=kjwwY_dqasQ&t=454s"
+        ]
+      },
+      "12": {
+        "page_id": "p12",
+        "review_links": [
+          "https://www.youtube.com/watch?v=kjwwY_dqasQ&t=921s"
+        ]
+      },
+      "18": {
+        "page_id": "p18",
+        "review_links": [
+          "https://www.youtube.com/watch?v=kjwwY_dqasQ&t=1464s"
+        ]
+      },
+      "19": {
+        "page_id": "p19",
+        "review_links": [
+          "https://www.youtube.com/watch?v=kjwwY_dqasQ&t=1558s"
+        ]
+      }
+    }
+  }
 }
