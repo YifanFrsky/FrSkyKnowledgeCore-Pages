@@ -11,8 +11,13 @@ const records=readers.flatMap(article=>all(".chapter,.related",article).map(ch=>
  const a=article.dataset;
  const tags=normalize(a.name+" "+a.code+" "+title);
  const textParts=all(".reading h3,.scope p,.scope tbody tr,.reading li,.body p,.note p,.warning p,.tbl caption,.tbl tr,figcaption,.review,.scopebar,.layer pre,.rk-topic,.rk-group>h3,.rk-group>p,.rk-history,.rk-prods,.rk-manuals",ch).map(el=>{
-  const text=(el.matches("tr,.review,.rk-topic,.rk-history,.rk-prods,.rk-manuals")?[...el.children].map(c=>c.textContent).join(" · "):el.textContent).trim().replace(/\s+/g," ");
-  return {el,text,key:normalize(text)};
+  const topic=el.matches(".rk-topic"), group=el.matches(".rk-prods,.rk-history");
+  const label=topic?el.querySelector("h4").textContent:"";
+  const fields=topic?all(".rk-source,.rk-actions a",el)
+              :group?all("b,strong,span,a",el)
+              :el.matches("tr,.review,.rk-manuals")?[...el.children]:[el];
+  const text=fields.map(v=>v.textContent.trim()).filter(Boolean).join(" · ").replace(/\s+/g," ");
+  return {el,text,label,key:normalize(label+" "+text)};
  });
  return {ch,article,title,tags,related:ch.matches(".related"),name:a.name,code:a.code,number:ch.dataset.page,parts:textParts,key:tags+" "+textParts.map(p=>p.key).join(" ")};
 }));
@@ -74,7 +79,7 @@ function find(){
   a.dataset.match=x.ch.id;
   const short=el("small",x.name+(x.related?"   /   Related Knowledge":"   /   p. "+x.number)+(best?.el.tagName==="PRE"?"   /   PDF text layer":""));
   const body=el("p",pick(best?.text||(x.ch.querySelector(".reading")||x.ch).textContent,q.toLowerCase().split(/\s+/)));
-  a.append(short,el("b",x.title),body);
+  a.append(short,el("b",best?.label||(x.related?"Related resources":x.title)),body);
   if(best?.el.tagName==="PRE")a.dataset.raw="true";
   a.addEventListener('click',()=>{if(a.dataset.raw)x.ch.querySelector("details.layer").open=true});
   highlight(a,q);results.append(a);
