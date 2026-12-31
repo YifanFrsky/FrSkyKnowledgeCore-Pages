@@ -1,0 +1,1819 @@
+{
+  "title": "The Sequencer Mix",
+  "language": "en",
+  "video": {
+    "title": "The Sequencer Mix - FrSky EthOS Instructional Series",
+    "id": "SG4RoiUOU8Y",
+    "url": "https://www.youtube.com/watch?v=SG4RoiUOU8Y",
+    "publisher": "FrSky RC",
+    "date": "2026-12-22",
+    "duration_s": 1151,
+    "cue_count": 146,
+    "last_caption_s": 1145,
+    "caption_starts_seconds": [
+      0,
+      4,
+      10,
+      17,
+      23,
+      32,
+      40,
+      46,
+      57,
+      66,
+      78,
+      85,
+      92,
+      101,
+      108,
+      115,
+      123,
+      133,
+      140,
+      148,
+      156,
+      164,
+      171,
+      177,
+      187,
+      191,
+      199,
+      208,
+      215,
+      224,
+      231,
+      238,
+      246,
+      250,
+      257,
+      264,
+      273,
+      281,
+      288,
+      297,
+      306,
+      315,
+      321,
+      331,
+      340,
+      352,
+      360,
+      366,
+      374,
+      381,
+      390,
+      398,
+      407,
+      412,
+      427,
+      439,
+      445,
+      452,
+      456,
+      462,
+      463,
+      472,
+      481,
+      486,
+      493,
+      502,
+      513,
+      524,
+      533,
+      543,
+      550,
+      560,
+      568,
+      574,
+      582,
+      589,
+      598,
+      606,
+      616,
+      623,
+      628,
+      632,
+      642,
+      645,
+      652,
+      660,
+      666,
+      678,
+      688,
+      695,
+      705,
+      712,
+      719,
+      726,
+      733,
+      743,
+      747,
+      756,
+      763,
+      770,
+      772,
+      780,
+      794,
+      798,
+      806,
+      813,
+      821,
+      828,
+      836,
+      845,
+      854,
+      860,
+      867,
+      875,
+      882,
+      894,
+      902,
+      906,
+      917,
+      926,
+      933,
+      941,
+      950,
+      954,
+      962,
+      969,
+      979,
+      988,
+      999,
+      1008,
+      1014,
+      1023,
+      1032,
+      1041,
+      1042,
+      1051,
+      1059,
+      1072,
+      1080,
+      1086,
+      1094,
+      1118,
+      1126,
+      1133,
+      1137,
+      1145
+    ],
+    "chapter_starts_seconds": [
+      0,
+      22,
+      133,
+      628,
+      678,
+      917,
+      1127
+    ],
+    "review": "All available English cues reviewed. Visual samples only, player times rounded down to seconds. Some samples are partly obscured. Audio unverified.",
+    "frame_notes": {
+      "17": "Channels screen, CH7 and CH8 unnamed.",
+      "177": "Mixes list before temporary rows.",
+      "215": "Channel naming prompt.",
+      "264": "CH7 editor at zero.",
+      "297": "X20 Pro visible. Confirm dialog names SBUS/redundancy without stating a percentage.",
+      "321": "CH7 Maximum reads 125%.",
+      "340": "CH8 Maximum reads 100%.",
+      "366": "CH8 Maximum reads 125%.",
+      "398": "CH8 at positive travel.",
+      "445": "Copy name prompt in Free mix.",
+      "456": "CH6 GEAR selected.",
+      "493": "CH6 at negative travel.",
+      "574": "DOORS 7,8 from S1 and GEAR 6 from SF.",
+      "598": "Only GEAR remains of the two test rows.",
+      "606": "Neither temporary mix remains.",
+      "642": "Add after dialog.",
+      "678": "SF up and SF down in forward and backward fields, both 4.0 s.",
+      "688": "CH7 DOORS selected in channel list.",
+      "705": "Five points on CH7.",
+      "747": "Four rows at 0, 1, 3 and 4 s on CH7 before entering Y values.",
+      "772": "CH7 curve still under construction.",
+      "794": "CH7 trough and return ramp.",
+      "813": "Outputs 1 and 2 named DOORS.",
+      "860": "CH8 unfinished, one point at -99%.",
+      "875": "CH8 final four-point shape.",
+      "894": "CH8 horizontal hold at -100%.",
+      "906": "CH8 last point +100%.",
+      "941": "CH6 GEAR highlighted.",
+      "954": "CH6 four default times.",
+      "1008": "CH6 still has an intermediate slope.",
+      "1014": "CH6 two nodes at 1.00 s.",
+      "1032": "CH6 forward step near left edge.",
+      "1042": "Single CH6 curve remains in editor.",
+      "1059": "Three outputs in order 7, 8, 6.",
+      "1072": "Left arrow and 4 to 1 numbering, middle times 3.00 s.",
+      "1086": "Both inner times now 1.00 s.",
+      "1094": "Left arrow and return step near right edge.",
+      "1099": "Return editor partially occluded.",
+      "1104": "Demonstration inset, wheel out of view. Header obstructs part of frame.",
+      "1109": "Wheel visible in the inset. Header obstructs part of frame.",
+      "1114": "Wheel out of view in this sample. Header obstructs part of frame.",
+      "1118": "Three output rows and live cursor.",
+      "1133": "Final channel list remains visible.",
+      "1145": "Partly occluded closing screen."
+    },
+    "chapter_map": [
+      {
+        "start_s": 0,
+        "title": "Introduction",
+        "anchor": "start",
+        "page": 1
+      },
+      {
+        "start_s": 22,
+        "title": "What is a Sequencer",
+        "anchor": "idea",
+        "page": 2
+      },
+      {
+        "start_s": 133,
+        "title": "Determine Timings",
+        "anchor": "plan",
+        "page": 4
+      },
+      {
+        "start_s": 628,
+        "title": "Create a Sequence Mix",
+        "anchor": "mix",
+        "page": 18
+      },
+      {
+        "start_s": 678,
+        "title": "Create the Door Sequences",
+        "anchor": "first",
+        "page": 21
+      },
+      {
+        "start_s": 917,
+        "title": "Create the Retract Sequence",
+        "anchor": "retract",
+        "page": 27
+      },
+      {
+        "start_s": 1127,
+        "title": "Thanks and Goodbye",
+        "anchor": "finish",
+        "page": 36
+      }
+    ]
+  },
+  "manuals": {
+    "mixes": {
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/mixes/",
+      "modified": "Tue, 29 Dec 2026 10:17:13 GMT",
+      "sha256": "1b7c8fdee61776122c94a401bd3f380247c09da4b17dfdba40ff24974f570745",
+      "checked": "2026-12-31T06:04:01.232217+00:00",
+      "anchors": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#sequencer",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#sequencer-operation-summary",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#add-a-new-output",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#high-level-control-path-overview",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#add-mix",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#free-mix",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#name_1",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#source",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#source-categories",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#operation",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#weight-action",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#channels-count_2",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#output",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#view-per-channel-option-mixes-grouping",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#forward-duration",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#backward-duration",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#output1",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#mixes",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#addition",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#name_2",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#active-condition_4",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#loop-mode",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#flight-modes_3",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#forward-condition",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#backward-condition",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#early",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#early_1",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#pause-condition",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#output1-menu",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#edit-curve",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#add-a-backward-curve",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#remove-output",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#edit-backward-curve",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#edit-forward-curve",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#use-only-one-curve"
+      ]
+    },
+    "model-select": {
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/model-select/",
+      "modified": "Tue, 29 Dec 2026 10:17:29 GMT",
+      "sha256": "0acdf36cdef54b0860e18459284de0f414be65ccb2fc78c5acb8bcbc965b0a64",
+      "checked": "2026-12-31T06:04:01.283417+00:00",
+      "anchors": [
+        "https://ethos-doc.frsky-rc.com/model-setup/model-select/#adding-a-new-model"
+      ]
+    },
+    "channels": {
+      "url": "https://ethos-doc.frsky-rc.com/model-setup/channels/",
+      "modified": "Tue, 29 Dec 2026 10:17:33 GMT",
+      "sha256": "9bf59314ac510b9582dbb3ab0798c058e5ddb2a31dd40dd12771d94f5a942f5d",
+      "checked": "2026-12-31T06:04:01.370874+00:00",
+      "anchors": [
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#channel-preview",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#channels",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#channels-setup",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#setup-aid",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#minmax",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#centersubtrim",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#warning",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#name"
+      ]
+    },
+    "example": {
+      "url": "https://ethos-doc.frsky-rc.com/programming-tutorials/emphasis/",
+      "modified": "Tue, 29 Dec 2026 10:17:29 GMT",
+      "sha256": "d7e7c81ac73e2beb8098d9888718b3b471d3aa8d651ed901ecc29bc570414234",
+      "checked": "2026-12-31T06:04:55.023853+00:00",
+      "anchors": [
+        "https://ethos-doc.frsky-rc.com/programming-tutorials/emphasis/#step-1-configure-the-gear-door-and-retracts-channels",
+        "https://ethos-doc.frsky-rc.com/programming-tutorials/emphasis/#edit-curve",
+        "https://ethos-doc.frsky-rc.com/programming-tutorials/emphasis/#step-2-add-a-sequencer-mix",
+        "https://ethos-doc.frsky-rc.com/programming-tutorials/emphasis/#forward-condition",
+        "https://ethos-doc.frsky-rc.com/programming-tutorials/emphasis/#backward-condition",
+        "https://ethos-doc.frsky-rc.com/programming-tutorials/emphasis/#output2-menu",
+        "https://ethos-doc.frsky-rc.com/programming-tutorials/emphasis/#edit-forward-curve",
+        "https://ethos-doc.frsky-rc.com/programming-tutorials/emphasis/#edit-backward-curve",
+        "https://ethos-doc.frsky-rc.com/programming-tutorials/emphasis/#13-how-to-configure-a-gear-door-and-landing-gear-sequencer",
+        "https://ethos-doc.frsky-rc.com/programming-tutorials/emphasis/#outputs"
+      ]
+    }
+  },
+  "frames": {
+    "assets/x20rs-57.png": {
+      "sha256": "f55463658752395a0a2e3a9b9ac9ce746904507d3c1a9e7ea5500c10d7c9c4ed",
+      "captured_utc": "2026-12-31T06:14:34.621743+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-54.png": {
+      "sha256": "ffc6425627bb0d9943ec5b769b2a9269fb2b0bbbd88f4a9f6824e40f3bf30c71",
+      "captured_utc": "2026-12-31T06:14:26.613777+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-37.png": {
+      "sha256": "d0a9e45de79c0f1fd646414ca28b1d83f5f325393666b9839d64548e0b778807",
+      "captured_utc": "2026-12-31T06:13:18.815427+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-49.png": {
+      "sha256": "d4949875e79ad99d4d22124693508e54144a034a72b3b213a31cc5f1e0dfd65f",
+      "captured_utc": "2026-12-31T06:13:59.452866+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-60.png": {
+      "sha256": "8e9827bce134b9d27be13c46f3284d2dc618a112f391f45a578e90c0c51c8d09",
+      "captured_utc": "2026-12-31T06:14:40.519712+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-66.png": {
+      "sha256": "55fa9840d2afea835128acfdabff26cd9d10195b6b7dbf376a559cd4ebfff42d",
+      "captured_utc": "2026-12-31T06:14:48.415966+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-01.png": {
+      "sha256": "3f785b58268bffd4e3249b23ce26671adb4801956c895950b735d5b9862bf17f",
+      "captured_utc": "2026-12-31T06:09:08.111834+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-02.png": {
+      "sha256": "f1a8e808c41897ec310fd737eeef960426981271f13b048ecf9bbc0b04eaa1cc",
+      "captured_utc": "2026-12-31T06:09:11.919671+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-06.png": {
+      "sha256": "200004523774b1da8db120daaafba88242a6642c68cedab85098d5b4a378d326",
+      "captured_utc": "2026-12-31T06:09:24.982074+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-07.png": {
+      "sha256": "c731640b1b4a8aa8ca81ee9eeb890055b1655964c3666785ddb875b86662c464",
+      "captured_utc": "2026-12-31T06:09:25.583235+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-10.png": {
+      "sha256": "0b427251dcc2677c802fd42e3321dcf7c6b3f9b4295c1d47e591f3bfeeed3db2",
+      "captured_utc": "2026-12-31T06:09:42.901789+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-12.png": {
+      "sha256": "fd86c33bb110cad120bde69f26c0af8cc6410df33f62d4d0c91fc5607bbf4cb1",
+      "captured_utc": "2026-12-31T06:09:53.393699+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-13.png": {
+      "sha256": "bf34e3f1e2f07c216b42214e5e572ece6975b587f38e5d8e8787e56889b6e87f",
+      "captured_utc": "2026-12-31T06:10:08.912183+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-15.png": {
+      "sha256": "a89b39c827bbc3f8f6e3449b06e96f10330f996ec45e2cea4188650e6a397d3b",
+      "captured_utc": "2026-12-31T06:10:45.956500+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-03.png": {
+      "sha256": "bbbb3ab1f5e912d4a731c12849c14b48b4f80afc954fd2a2c78a3fbf6bd06503",
+      "captured_utc": "2026-12-31T06:09:12.587944+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-04.png": {
+      "sha256": "077ae12068cc869e4882e21342ce422ac1c95d2cbec2a29823b12c30b963a7a9",
+      "captured_utc": "2026-12-31T06:09:17.012564+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-18.png": {
+      "sha256": "1a62eea9eb7100e9d7ae9fe3f8aa39d1fa88b4865750cbf330f28fb2efee022b",
+      "captured_utc": "2026-12-31T06:11:02.595787+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-19.png": {
+      "sha256": "1b138dc2ad9c2fcf633e9a29cb83a691ee383b8c1025c0736be54c57f5898c0d",
+      "captured_utc": "2026-12-31T06:11:09.968616+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-20.png": {
+      "sha256": "7e18395b23cb081246855f8f886ea7b11162a06db2622d5611be0eeb1e3caaad",
+      "captured_utc": "2026-12-31T06:11:22.579485+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-21.png": {
+      "sha256": "edae42f20d49768d496a5c1149498aedb404439a41741947ad05eb2deeb7ade3",
+      "captured_utc": "2026-12-31T06:11:26.611123+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-22.png": {
+      "sha256": "d766a7c500ac4263a9035a7b9b6a95d74fe513dbb63989a788be63a4d9d059a2",
+      "captured_utc": "2026-12-31T06:11:34.042846+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-16.png": {
+      "sha256": "9b794c335deda64a4a11ed381ec58dd0cc3750cb9a86293506f782dec85025f8",
+      "captured_utc": "2026-12-31T06:10:50.296907+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-14.png": {
+      "sha256": "a36ac901837dd91ff39aa6e092268dc15ed9d3ea0e1f03e370524016286780e2",
+      "captured_utc": "2026-12-31T06:10:37.290674+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-17.png": {
+      "sha256": "7707c0a09c75f7385916b03b8b455ffcf939355aec0ac4df94c36b9dd5a19dab",
+      "captured_utc": "2026-12-31T06:10:54.654950+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-30.png": {
+      "sha256": "a1e006119f41cb5f9119b7dfae7c95ecc487d60d7eb3f503988097d4292c5c41",
+      "captured_utc": "2026-12-31T06:12:41.239264+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-34.png": {
+      "sha256": "801b6a5a2fa06d464d9500bb207c640e0f00f0ac558a834b6ac994e99d60b0e9",
+      "captured_utc": "2026-12-31T06:13:08.629218+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-38.png": {
+      "sha256": "7cfc60cbe177d53f78db825d9812ad2b7ac542dcb4555b2fc1d1e8ab54e44f3f",
+      "captured_utc": "2026-12-31T06:13:23.860611+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-41.png": {
+      "sha256": "a2981968175aa9497212fa52d1107c30d8125fa299a2992af64bdcff303d63f6",
+      "captured_utc": "2026-12-31T06:13:39.596490+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-23.png": {
+      "sha256": "d18796d3eeb6e0d4c684c616aac42a5448d9409629005c006a0fdf79f0123864",
+      "captured_utc": "2026-12-31T06:11:43.672497+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-24.png": {
+      "sha256": "43b8fc5501b6866be974414f3185f0815b28425bfb04bd53a5f9b281b4362842",
+      "captured_utc": "2026-12-31T06:11:50.434956+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-25.png": {
+      "sha256": "9f3ef702d616efdd9a8447f4e0f6de46987fadd415762544ac0b686be5a6719c",
+      "captured_utc": "2026-12-31T06:11:58.770936+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-26.png": {
+      "sha256": "d34f84d5a41a2f90d299833afee438fc838478997d0f7250bc5c8fa8d7e5ca7c",
+      "captured_utc": "2026-12-31T06:11:59.596413+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-27.png": {
+      "sha256": "2aba51f78c82cbeff62239ffa32961687e3d9b14bd5103a18681b7aab4df4881",
+      "captured_utc": "2026-12-31T06:12:04.337791+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-28.png": {
+      "sha256": "9dce6ae3526057bfc8300743e6c14da3caf331b3df620ce29b33b82a3713cf74",
+      "captured_utc": "2026-12-31T06:12:28.942264+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-29.png": {
+      "sha256": "56bdf0b54803567b07428f03d9898a161e1da100d3c06520e92be029fd4d9d76",
+      "captured_utc": "2026-12-31T06:12:37.417067+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-31.png": {
+      "sha256": "6fb65a8a1bf58c09b6d7407918c79513130aec2bb48bf8ba054e9052c2368972",
+      "captured_utc": "2026-12-31T06:12:45.492498+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-32.png": {
+      "sha256": "998cdb4752b7faeca1fbfa6383431994776bd9ef5a3ed6d89657af8fb04dfb7c",
+      "captured_utc": "2026-12-31T06:12:46.088971+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-33.png": {
+      "sha256": "7638af1a53e9739ed04d373e41f9720a36a56cad8a77e2d8dc76adae4c0e7bb9",
+      "captured_utc": "2026-12-31T06:12:57.788294+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-35.png": {
+      "sha256": "c95e0babc7a10e01e5d72fa7214141e88fcfa9acfdf670b84d0a008494b54fe9",
+      "captured_utc": "2026-12-31T06:13:12.607078+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-36.png": {
+      "sha256": "fc90053efd0c8b556dd3e3bb7d6401f46b0b996fc1af1b48eb4d6879f4d455c8",
+      "captured_utc": "2026-12-31T06:13:18.250659+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-39.png": {
+      "sha256": "c2a055b16df0854276d685cb02dea06034ef62a0793a37cfb9ae202fa28ca413",
+      "captured_utc": "2026-12-31T06:13:34.828557+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-40.png": {
+      "sha256": "0ddc484263ef56f87481c3144ae229b7ec7dbad8089ee52c70782c11fef823bd",
+      "captured_utc": "2026-12-31T06:13:35.405406+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-42.png": {
+      "sha256": "0510e9c617868528c1e04a9564b1195e2df4b6b29a367809486f0bcf3306eddd",
+      "captured_utc": "2026-12-31T06:13:40.122260+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-46.png": {
+      "sha256": "3f024db5349f5a49274a8da29afc231c10c7f09ecd275cae3efe4912174cab8b",
+      "captured_utc": "2026-12-31T06:13:46.441260+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-47.png": {
+      "sha256": "ea91b97d18926a94168a412db386c2081216e7d2d735ce5101c68d864d877b5d",
+      "captured_utc": "2026-12-31T06:13:54.375513+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-50.png": {
+      "sha256": "1c9321575270a55af482cadcb09d7c9a61d505a189e31407d9778929018c5865",
+      "captured_utc": "2026-12-31T06:14:04.616109+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-48.png": {
+      "sha256": "a7fd03e81ed67f7fc546a28c21ebdcda28a8c4e3e3f733cf5371e2640a6c81d2",
+      "captured_utc": "2026-12-31T06:13:58.753223+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-56.png": {
+      "sha256": "b94acb056bc4be96c4a638dfb0e4e6df886f253db24c496420ddcb1cf0aeade4",
+      "captured_utc": "2026-12-31T06:14:34.031550+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-51.png": {
+      "sha256": "08d752c3e769d2a342eb90f794a5c67e588278645cc1d7f4c0e9fd22941a164d",
+      "captured_utc": "2026-12-31T06:14:08.897297+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-52.png": {
+      "sha256": "5fdc97c6665be0244c3588560ffc5705ee91d06a9329e950e4d7d3676642756b",
+      "captured_utc": "2026-12-31T06:14:20.982743+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-53.png": {
+      "sha256": "6826ea82dbd69e7c9155c0fa43a372f4b1105490ad87f7a7e13d0ddf818608b2",
+      "captured_utc": "2026-12-31T06:14:21.562275+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-58.png": {
+      "sha256": "8d1eabd0a57dffe471f90fcd4317187582d516b3af6ed524e3f7c58c46763a25",
+      "captured_utc": "2026-12-31T06:14:35.274761+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-59.png": {
+      "sha256": "86f168e4bec141d814fee3debb46ce4ce0c7e12e22fd1cc5316eb6f8b25b909d",
+      "captured_utc": "2026-12-31T06:14:35.883742+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-61.png": {
+      "sha256": "21feed31acefc61baaa1f97dec7708d2ec11fef439779f2ba08e5577c0e35614",
+      "captured_utc": "2026-12-31T06:14:41.176533+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-63.png": {
+      "sha256": "bec7693d4581abd1850cf50736621d2dea5dbd4fd5b601f2d26ea91c09c6a1d1",
+      "captured_utc": "2026-12-31T06:14:42.202634+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-65.png": {
+      "sha256": "c4df3e95cecd4bb1ff1ca8f6a8ec55b5ad79b6b736f85c1ecb76edd44c0cdb34",
+      "captured_utc": "2026-12-31T06:14:47.904498+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    },
+    "assets/x20rs-55.png": {
+      "sha256": "8c8c6ee1e35b9446cdf12ca05c5aa440ca06ca6d6e81c9c081263d9d25624908",
+      "captured_utc": "2026-12-31T06:14:27.129827+00:00",
+      "source": "FrSky Suite native display",
+      "dimensions": [
+        800,
+        480
+      ]
+    }
+  },
+  "sections": [
+    {
+      "page": 1,
+      "anchor": "start",
+      "title": "The sequencer mix",
+      "video_seconds": [
+        0,
+        4,
+        10,
+        17
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#sequencer",
+        "https://ethos-doc.frsky-rc.com/model-setup/model-select/#adding-a-new-model"
+      ],
+      "figures": [
+        "assets/x20rs-57.png",
+        "assets/x20rs-54.png"
+      ]
+    },
+    {
+      "page": 2,
+      "anchor": "idea",
+      "title": "What changes with time?",
+      "video_seconds": [
+        22,
+        23,
+        32,
+        40,
+        46,
+        57,
+        66
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#sequencer",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#sequencer-operation-summary",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#add-a-new-output"
+      ],
+      "figures": [
+        "assets/x20rs-37.png",
+        "assets/x20rs-49.png"
+      ]
+    },
+    {
+      "page": 3,
+      "anchor": "order",
+      "title": "Write the sequence in words",
+      "video_seconds": [
+        78,
+        85,
+        92,
+        101,
+        108,
+        115,
+        123,
+        463,
+        1094
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#add-a-new-output",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#sequencer-operation-summary"
+      ],
+      "figures": [
+        "assets/x20rs-60.png",
+        "assets/x20rs-66.png"
+      ]
+    },
+    {
+      "page": 4,
+      "anchor": "plan",
+      "title": "Begin with an empty destination",
+      "video_seconds": [
+        133,
+        140,
+        148,
+        156,
+        164
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/model-select/#adding-a-new-model",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#high-level-control-path-overview",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#channel-preview"
+      ],
+      "figures": [
+        "assets/x20rs-01.png",
+        "assets/x20rs-02.png"
+      ]
+    },
+    {
+      "page": 5,
+      "anchor": "free",
+      "title": "Add a temporary free mix",
+      "video_seconds": [
+        171,
+        177,
+        187
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#add-mix",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#free-mix",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#name_1"
+      ],
+      "figures": [
+        "assets/x20rs-06.png",
+        "assets/x20rs-07.png"
+      ]
+    },
+    {
+      "page": 6,
+      "anchor": "source",
+      "title": "Use a proportional door control",
+      "video_seconds": [
+        191
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#source",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#source-categories",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#operation",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#weight-action"
+      ],
+      "figures": [
+        "assets/x20rs-10.png",
+        "assets/x20rs-12.png"
+      ]
+    },
+    {
+      "page": 7,
+      "anchor": "routes",
+      "title": "Route one source to two doors",
+      "video_seconds": [
+        199,
+        208,
+        215
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#channels-count_2",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#output",
+        "https://ethos-doc.frsky-rc.com/programming-tutorials/emphasis/#step-1-configure-the-gear-door-and-retracts-channels"
+      ],
+      "figures": [
+        "assets/x20rs-13.png",
+        "assets/x20rs-15.png"
+      ]
+    },
+    {
+      "page": 8,
+      "anchor": "bars",
+      "title": "Read both bars on each channel",
+      "video_seconds": [
+        224,
+        231,
+        238,
+        246,
+        250
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#channels",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#channel-preview",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#channels-setup",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#high-level-control-path-overview"
+      ],
+      "figures": [
+        "assets/x20rs-03.png",
+        "assets/x20rs-04.png"
+      ]
+    },
+    {
+      "page": 9,
+      "anchor": "ends",
+      "title": "Find the relevant endpoint",
+      "video_seconds": [
+        257,
+        264,
+        273,
+        281
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#setup-aid",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#minmax",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#centersubtrim"
+      ],
+      "figures": [
+        "assets/x20rs-18.png",
+        "assets/x20rs-19.png"
+      ]
+    },
+    {
+      "page": 10,
+      "anchor": "warning",
+      "title": "Read the SBUS warning literally",
+      "video_seconds": [
+        288,
+        297,
+        306,
+        315
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#warning",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#minmax"
+      ],
+      "figures": [
+        "assets/x20rs-20.png",
+        "assets/x20rs-21.png"
+      ]
+    },
+    {
+      "page": 11,
+      "anchor": "signs",
+      "title": "Record the door signs",
+      "video_seconds": [
+        321,
+        331,
+        340,
+        352,
+        360,
+        366,
+        374,
+        381,
+        390,
+        398
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#channel-preview",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#minmax",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#view-per-channel-option-mixes-grouping"
+      ],
+      "figures": [
+        "assets/x20rs-22.png",
+        "assets/x20rs-18.png"
+      ]
+    },
+    {
+      "page": 12,
+      "anchor": "gear",
+      "title": "Give the gear a separate switch",
+      "video_seconds": [
+        407,
+        412,
+        427,
+        439,
+        445,
+        452,
+        456,
+        462
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#free-mix",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#source",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#output",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#name"
+      ],
+      "figures": [
+        "assets/x20rs-16.png",
+        "assets/x20rs-14.png"
+      ]
+    },
+    {
+      "page": 13,
+      "anchor": "labels",
+      "title": "Keep a sign and timing sheet",
+      "video_seconds": [
+        463,
+        472,
+        481,
+        486
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#name",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#source",
+        "https://ethos-doc.frsky-rc.com/programming-tutorials/emphasis/#step-1-configure-the-gear-door-and-retracts-channels"
+      ],
+      "figures": [
+        "assets/x20rs-17.png",
+        "assets/x20rs-30.png"
+      ]
+    },
+    {
+      "page": 14,
+      "anchor": "budget",
+      "title": "Budget four seconds",
+      "video_seconds": [
+        493,
+        502,
+        513,
+        524,
+        533
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#forward-duration",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#backward-duration",
+        "https://ethos-doc.frsky-rc.com/programming-tutorials/emphasis/#edit-curve"
+      ],
+      "figures": [
+        "assets/x20rs-34.png",
+        "assets/x20rs-37.png"
+      ]
+    },
+    {
+      "page": 15,
+      "anchor": "stages",
+      "title": "Check one behavior at a time",
+      "video_seconds": [
+        543,
+        550,
+        560,
+        568
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#output1",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#add-a-new-output"
+      ],
+      "figures": [
+        "assets/x20rs-38.png",
+        "assets/x20rs-41.png"
+      ]
+    },
+    {
+      "page": 16,
+      "anchor": "remove",
+      "title": "Remove the temporary contributors",
+      "video_seconds": [
+        574,
+        582,
+        589,
+        598
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#mixes",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#addition",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#name"
+      ],
+      "figures": [
+        "assets/x20rs-23.png",
+        "assets/x20rs-24.png"
+      ]
+    },
+    {
+      "page": 17,
+      "anchor": "zero",
+      "title": "Read the idle values again",
+      "video_seconds": [
+        606,
+        616,
+        623
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#view-per-channel-option-mixes-grouping",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#centersubtrim",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#channel-preview"
+      ],
+      "figures": [
+        "assets/x20rs-25.png",
+        "assets/x20rs-26.png"
+      ]
+    },
+    {
+      "page": 18,
+      "anchor": "mix",
+      "title": "Insert a Sequencer",
+      "video_seconds": [
+        628,
+        632,
+        642,
+        645
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/programming-tutorials/emphasis/#step-2-add-a-sequencer-mix",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#name_2",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#active-condition_4",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#loop-mode",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#flight-modes_3"
+      ],
+      "figures": [
+        "assets/x20rs-07.png",
+        "assets/x20rs-27.png"
+      ]
+    },
+    {
+      "page": 19,
+      "anchor": "gate",
+      "title": "Set direction and duration",
+      "video_seconds": [
+        652,
+        660,
+        666,
+        678
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#forward-condition",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#backward-condition",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#forward-duration",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#backward-duration",
+        "https://ethos-doc.frsky-rc.com/programming-tutorials/emphasis/#forward-condition",
+        "https://ethos-doc.frsky-rc.com/programming-tutorials/emphasis/#backward-condition"
+      ],
+      "figures": [
+        "assets/x20rs-28.png",
+        "assets/x20rs-29.png"
+      ]
+    },
+    {
+      "page": 20,
+      "anchor": "options",
+      "title": "Know what can interrupt a run",
+      "video_seconds": [
+        645,
+        666
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#early",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#early_1",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#pause-condition",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#loop-mode",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#sequencer-operation-summary"
+      ],
+      "figures": [
+        "assets/x20rs-29.png",
+        "assets/x20rs-27.png"
+      ]
+    },
+    {
+      "page": 21,
+      "anchor": "first",
+      "title": "Assign the first door",
+      "video_seconds": [
+        678,
+        688,
+        695
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#output1",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#output1-menu",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#edit-curve",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#add-a-backward-curve"
+      ],
+      "figures": [
+        "assets/x20rs-30.png",
+        "assets/x20rs-31.png"
+      ]
+    },
+    {
+      "page": 22,
+      "anchor": "points",
+      "title": "Choose four points",
+      "video_seconds": [
+        705,
+        712,
+        719
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#edit-curve",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#forward-duration"
+      ],
+      "figures": [
+        "assets/x20rs-32.png",
+        "assets/x20rs-33.png"
+      ]
+    },
+    {
+      "page": 23,
+      "anchor": "time",
+      "title": "Set the hold boundaries",
+      "video_seconds": [
+        726,
+        733,
+        743
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#edit-curve",
+        "https://ethos-doc.frsky-rc.com/programming-tutorials/emphasis/#edit-curve"
+      ],
+      "figures": [
+        "assets/x20rs-34.png",
+        "assets/x20rs-35.png"
+      ]
+    },
+    {
+      "page": 24,
+      "anchor": "shape",
+      "title": "Draw the door profile",
+      "video_seconds": [
+        747,
+        756,
+        763,
+        770,
+        772,
+        780
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#edit-curve",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#sequencer-operation-summary"
+      ],
+      "figures": [
+        "assets/x20rs-36.png",
+        "assets/x20rs-37.png"
+      ]
+    },
+    {
+      "page": 25,
+      "anchor": "second",
+      "title": "Add CH8 independently",
+      "video_seconds": [
+        794,
+        798,
+        806,
+        813,
+        821,
+        828,
+        836,
+        845,
+        854,
+        860,
+        875
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#add-a-new-output",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#edit-curve",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#remove-output",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#add-a-backward-curve"
+      ],
+      "figures": [
+        "assets/x20rs-39.png",
+        "assets/x20rs-40.png"
+      ]
+    },
+    {
+      "page": 26,
+      "anchor": "pair",
+      "title": "Check the doors by themselves",
+      "video_seconds": [
+        867,
+        875,
+        882,
+        894,
+        902,
+        906
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#sequencer-operation-summary",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#add-a-new-output"
+      ],
+      "figures": [
+        "assets/x20rs-42.png",
+        "assets/x20rs-46.png"
+      ]
+    },
+    {
+      "page": 27,
+      "anchor": "retract",
+      "title": "Give the gear its own output",
+      "video_seconds": [
+        917,
+        926,
+        933,
+        941,
+        950
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#add-a-new-output",
+        "https://ethos-doc.frsky-rc.com/programming-tutorials/emphasis/#output2-menu",
+        "https://ethos-doc.frsky-rc.com/programming-tutorials/emphasis/#edit-forward-curve"
+      ],
+      "figures": [
+        "assets/x20rs-47.png",
+        "assets/x20rs-50.png"
+      ]
+    },
+    {
+      "page": 28,
+      "anchor": "step",
+      "title": "Turn the slope into a step",
+      "video_seconds": [
+        954,
+        962,
+        969,
+        979,
+        988,
+        999,
+        1008,
+        1014
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#edit-curve",
+        "https://ethos-doc.frsky-rc.com/programming-tutorials/emphasis/#edit-forward-curve"
+      ],
+      "figures": [
+        "assets/x20rs-48.png",
+        "assets/x20rs-49.png"
+      ]
+    },
+    {
+      "page": 29,
+      "anchor": "copy",
+      "title": "Why the return would be late",
+      "video_seconds": [
+        1023,
+        1032,
+        1041,
+        1042,
+        1051,
+        1059
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#sequencer-operation-summary",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#add-a-backward-curve",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#edit-backward-curve"
+      ],
+      "figures": [
+        "assets/x20rs-56.png",
+        "assets/x20rs-51.png"
+      ]
+    },
+    {
+      "page": 30,
+      "anchor": "reverse",
+      "title": "Move both return points",
+      "video_seconds": [
+        1072,
+        1080
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#edit-backward-curve",
+        "https://ethos-doc.frsky-rc.com/programming-tutorials/emphasis/#edit-backward-curve"
+      ],
+      "figures": [
+        "assets/x20rs-52.png",
+        "assets/x20rs-53.png"
+      ]
+    },
+    {
+      "page": 31,
+      "anchor": "return",
+      "title": "Compare the completed curves",
+      "video_seconds": [
+        1086,
+        1094
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#edit-forward-curve",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#edit-backward-curve",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#sequencer-operation-summary"
+      ],
+      "figures": [
+        "assets/x20rs-54.png",
+        "assets/x20rs-56.png"
+      ]
+    },
+    {
+      "page": 32,
+      "anchor": "forwardcheck",
+      "title": "Watch the three requests",
+      "video_seconds": [
+        1094,
+        1104,
+        1109,
+        1114
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#output1",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#sequencer-operation-summary"
+      ],
+      "figures": [
+        "assets/x20rs-58.png",
+        "assets/x20rs-59.png"
+      ]
+    },
+    {
+      "page": 33,
+      "anchor": "backcheck",
+      "title": "Watch the return pass",
+      "video_seconds": [
+        1118,
+        1126
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#sequencer-operation-summary",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#backward-duration"
+      ],
+      "figures": [
+        "assets/x20rs-61.png",
+        "assets/x20rs-63.png"
+      ]
+    },
+    {
+      "page": 34,
+      "anchor": "compare",
+      "title": "Keep the two recipes separate",
+      "video_seconds": [
+        493,
+        678,
+        1118,
+        1126
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/programming-tutorials/emphasis/#13-how-to-configure-a-gear-door-and-landing-gear-sequencer",
+        "https://ethos-doc.frsky-rc.com/programming-tutorials/emphasis/#outputs",
+        "https://ethos-doc.frsky-rc.com/programming-tutorials/emphasis/#forward-condition",
+        "https://ethos-doc.frsky-rc.com/programming-tutorials/emphasis/#backward-condition",
+        "https://ethos-doc.frsky-rc.com/programming-tutorials/emphasis/#edit-curve",
+        "https://ethos-doc.frsky-rc.com/programming-tutorials/emphasis/#edit-backward-curve"
+      ],
+      "figures": [
+        "assets/x20rs-29.png",
+        "assets/x20rs-65.png"
+      ]
+    },
+    {
+      "page": 35,
+      "anchor": "practice",
+      "title": "Predict the bar positions",
+      "video_seconds": [
+        747,
+        1014,
+        1072,
+        1094,
+        1118,
+        1126
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#sequencer-operation-summary",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#edit-curve"
+      ],
+      "figures": []
+    },
+    {
+      "page": 36,
+      "anchor": "finish",
+      "title": "Read the finished configuration",
+      "video_seconds": [
+        1127,
+        1133,
+        1137,
+        1145
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#use-only-one-curve",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#remove-output",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#loop-mode"
+      ],
+      "figures": [
+        "assets/x20rs-55.png",
+        "assets/x20rs-65.png"
+      ]
+    },
+    {
+      "page": 37,
+      "anchor": "sources",
+      "title": "Video index and evidence",
+      "video_seconds": [
+        0,
+        22,
+        133,
+        628,
+        678,
+        917,
+        1127,
+        1145
+      ],
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#sequencer",
+        "https://ethos-doc.frsky-rc.com/model-setup/channels/#warning",
+        "https://ethos-doc.frsky-rc.com/programming-tutorials/emphasis/#13-how-to-configure-a-gear-door-and-landing-gear-sequencer"
+      ],
+      "figures": []
+    }
+  ],
+  "review_notes": [
+    {
+      "page": 1,
+      "section": "start",
+      "anchor": "start-limit",
+      "label": "Unverified",
+      "topic": "Availability",
+      "detail": "The presenter calls this an ETHOS 26 feature. The earliest supported build and support on other radios were not independently established.",
+      "video_seconds": [
+        0
+      ]
+    },
+    {
+      "page": 2,
+      "section": "idea",
+      "anchor": "idea-limit",
+      "label": "Unverified",
+      "topic": "Existing equipment",
+      "detail": "The built-in system is described in the lesson. Its wiring, interaction with the radio and behavior were not evaluated here.",
+      "video_seconds": [
+        22
+      ]
+    },
+    {
+      "page": 10,
+      "section": "warning",
+      "anchor": "warning-limit",
+      "label": "Unverified",
+      "topic": "Hardware behavior",
+      "detail": "No redundant receiver, switchover, output pulse or safe endpoint was tested. The example is not a travel recommendation.",
+      "video_seconds": [
+        288
+      ]
+    },
+    {
+      "page": 13,
+      "section": "labels",
+      "anchor": "labels-limit",
+      "label": "Unverified",
+      "topic": "Measured travel",
+      "detail": "The spoken count is an estimate from one example. No calibrated duration or worst-case time was established.",
+      "video_seconds": [
+        463
+      ]
+    },
+    {
+      "page": 15,
+      "section": "stages",
+      "anchor": "stages-limit",
+      "label": "Unverified",
+      "topic": "Mechanical safety",
+      "detail": "The sequence assumes sufficient clearance. There is no load, obstruction detection or measured safety margin in this simulation.",
+      "video_seconds": [
+        543
+      ]
+    },
+    {
+      "page": 17,
+      "section": "zero",
+      "anchor": "zero-limit",
+      "label": "Unverified",
+      "topic": "Neutral position",
+      "detail": "The presenter also mentions disabling a mix. This exercise checked removal only. It cannot establish the rest position of any physical servo.",
+      "video_seconds": [
+        606
+      ]
+    },
+    {
+      "page": 20,
+      "section": "options",
+      "anchor": "options-limit",
+      "label": "Unverified",
+      "topic": "Interruptions",
+      "detail": "The UI displayed the settings. Mid-run reversal, pausing, loop behavior and flight-mode changes were not exercised.",
+      "video_seconds": [
+        645
+      ]
+    },
+    {
+      "page": 27,
+      "section": "retract",
+      "anchor": "retract-limit",
+      "label": "Unverified",
+      "topic": "Controller requirements",
+      "detail": "The example assumes a switch-like input and controller-managed travel. Suitability for a particular mechanism has not been established.",
+      "video_seconds": [
+        917
+      ]
+    },
+    {
+      "page": 33,
+      "section": "backcheck",
+      "anchor": "backcheck-limit",
+      "label": "Unverified",
+      "topic": "Timing margin",
+      "detail": "Sampled software bars establish ordering. No exact switching latency, clearance, travel under load or margin was verified.",
+      "video_seconds": [
+        1118
+      ]
+    },
+    {
+      "page": 36,
+      "section": "finish",
+      "anchor": "finish-limit",
+      "label": "Unverified",
+      "topic": "Limits of the exercise",
+      "detail": "The final screen verifies the model configuration in this simulation only. The example does not establish real-world suitability.",
+      "video_seconds": [
+        1127
+      ]
+    },
+    {
+      "page": 37,
+      "section": "sources",
+      "anchor": "scope",
+      "label": "Review limit",
+      "topic": "Review scope",
+      "detail": "Unverified labels flag limits. Narration was not independently checked. No receiver, servo, airframe, RF or physical timing tests were performed.",
+      "video_seconds": [
+        1145
+      ]
+    }
+  ],
+  "simulator": {
+    "product": "FrSky Suite 2.0.2",
+    "radio": "X20RS",
+    "release": "ETHOS 26.2.2 EU",
+    "profile": "Isolated New model. Two temporary free mixes followed by a single Sequencer on CH7, CH8 and CH6. SF up forward, SF down backward. Both durations 4.0 s.",
+    "capture": "Native display PNG via Suite screenshot, unmodified",
+    "limits": "UI and simulated channel values only. No real equipment, RF, redundancy, mechanical travel or flight test. Capture timestamps reflect host file writes."
+  },
+  "observations": {
+    "door_xy_s_percent": [
+      [
+        0,
+        100
+      ],
+      [
+        1,
+        -100
+      ],
+      [
+        3,
+        -100
+      ],
+      [
+        4,
+        100
+      ]
+    ],
+    "gear_forward_xy_s_percent": [
+      [
+        0,
+        100
+      ],
+      [
+        1,
+        100
+      ],
+      [
+        1,
+        -100
+      ],
+      [
+        4,
+        -100
+      ]
+    ],
+    "gear_backward_elapsed_s_percent": [
+      [
+        0,
+        -100
+      ],
+      [
+        1,
+        -100
+      ],
+      [
+        1,
+        100
+      ],
+      [
+        4,
+        100
+      ]
+    ],
+    "warning": "This simulation accepted a +125% limit and warned when requesting another 1% increment. No was selected and +100% restored. Hardware behavior unverified."
+  }
+}

@@ -1,0 +1,599 @@
+{
+  "title": "Gyro Switches: Call Outs by Tilting you Radio - FrSky EthOS Instructional Series",
+  "video": "https://www.youtube.com/watch?v=2aEkfZLoqUI",
+  "chapters": [
+    [
+      0,
+      "Introduction",
+      5
+    ],
+    [
+      31,
+      "Demonstration",
+      9
+    ],
+    [
+      98,
+      "The Build",
+      86
+    ],
+    [
+      744,
+      "Thanks and Goodbye",
+      2
+    ]
+  ],
+  "frames": {
+    "260": "Prior review, empty Special functions and plus",
+    "472": "LS1 delays both 0.2 s, confirmations off, Min duration 0.6 s, Max unset"
+  },
+  "player_end": "12:41 displayed, catalog duration 762 s",
+  "manuals": {
+    "https://ethos-doc.frsky-rc.com/model-setup/special-functions/": {
+      "modified": "Tue, 29 Dec 2026 10:17:13 GMT",
+      "sha256": "9c1944b817e0067896c563ea3b983081a3a27956caf950060c9e5f1c910a704a"
+    },
+    "https://ethos-doc.frsky-rc.com/system-setup/hardware/": {
+      "modified": "Tue, 29 Dec 2026 10:17:13 GMT",
+      "sha256": "0f3efccff3573b90ac0c597aa2e3183f0d8ef2ecdf5814680888041b2c0261ba"
+    },
+    "https://ethos-doc.frsky-rc.com/configure-screens/standard-widgets/": {
+      "modified": "Tue, 29 Dec 2026 10:17:30 GMT",
+      "sha256": "81b9bb39d1059bbeb0868a4310a1c08754a3f9726b1bf431b6e02713b2a00afc"
+    },
+    "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/": {
+      "modified": "Tue, 29 Dec 2026 10:17:33 GMT",
+      "sha256": "a937c0792b411578e7a3fe0f8fcf67454a363196c313065538babc3110cfe77b"
+    }
+  },
+  "simulator": "X20RS EU 26.2.2, isolated in-memory practice model. No physical verification.",
+  "pages": [
+    {
+      "page": 1,
+      "chapter": "Introduction",
+      "chapter_start": 0,
+      "topic": "Tilt for a voice callout",
+      "start": 0,
+      "end_exclusive": 31,
+      "additional_video_points": [],
+      "video": "https://www.youtube.com/watch?v=2aEkfZLoqUI&t=0s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#play-value",
+        "https://ethos-doc.frsky-rc.com/system-setup/hardware/#gyro-calibration"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-01A.png",
+          "sha256": "9648feb94e0dfe10222ae46bfde4654f503bf4c3ac86a1cdc8a93940d8dee78f",
+          "observation": "Four directions are available as switches."
+        },
+        {
+          "file": "assets/x20rs-01B.png",
+          "sha256": "baf9c301a241d257df9f07d9016602c040125d7d7aa64e7d2983a58ffb6b427a",
+          "observation": "The two practice actions read different sources."
+        }
+      ],
+      "scope": "Unverified - The screenshots show an isolated X20RS EU simulator. Physical gestures, speech and the video firmware version remain unverified.",
+      "lesson": [
+        "Ask ETHOS to read a value without taking your fingers off the sticks. Tilt up for the right slider or left for the left slider.",
+        "Separate the gesture from the reading",
+        "The radio’s internal gyro supplies the trigger. A Play value line supplies the number. Once the two routes work, you can replace a slider with a telemetry source such as receiver voltage.",
+        "Use a blank practice model with no equipment connected. Keep these gestures confined to audio. Never assign them to control surfaces or propulsion."
+      ]
+    },
+    {
+      "page": 2,
+      "chapter": "Demonstration",
+      "chapter_start": 31,
+      "topic": "Make the readings easy to tell apart",
+      "start": 31,
+      "end_exclusive": 98,
+      "additional_video_points": [],
+      "video": "https://www.youtube.com/watch?v=2aEkfZLoqUI&t=31s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#play-value"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-02A.png",
+          "sha256": "99827a19433e4f0e47a0271ac7c865627f20bde92b818ac78a92840bc0ecf17c",
+          "observation": "Slider left supplies the left callout."
+        },
+        {
+          "file": "assets/x20rs-02B.png",
+          "sha256": "c11ff873173c45528803e5c47bb4fe9a32c43acfdf12b005792f5f6d3c5be1ff",
+          "observation": "Slider right supplies the upward callout."
+        }
+      ],
+      "scope": "The percentages belong to the demonstration. A telemetry reading will have its own unit.",
+      "lesson": [
+        "The opening demonstration uses roughly 29% on the left and 79% on the right. Pick two values that sound different.",
+        "Predict the number first",
+        "With the radio in its normal resting position, note both readings. An upward tilt requests the higher reading in this example. Return to level before trying the left tilt.",
+        "These screens preview the two sequence lines you will build. In this guide SF1 is left and SF2 is up. The presenter builds up first. Follow the direction and source names even if your numbers differ."
+      ]
+    },
+    {
+      "page": 3,
+      "chapter": "The Build",
+      "chapter_start": 98,
+      "topic": "Prepare a blank model",
+      "start": 98,
+      "end_exclusive": 172,
+      "additional_video_points": [
+        124,
+        153
+      ],
+      "video": "https://www.youtube.com/watch?v=2aEkfZLoqUI&t=98s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/configure-screens/standard-widgets/#value",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#play-value"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-03A.png",
+          "sha256": "9bd6131be2333d06709976a7ee45771ca26126d049abcb89ea984bd7a1c51693",
+          "observation": "Open Model select to check the practice model."
+        },
+        {
+          "file": "assets/x20rs-03B.png",
+          "sha256": "880ce0c959fc0a2da35740c054208f0294444228d2c2160182b54d1b2f2ce0da",
+          "observation": "Both slider names appear near the end of Analogs in the audio picker."
+        }
+      ],
+      "scope": "Unverified - Widget placement follows the video at 02:04–02:44. The picker shown here belongs to Play value.",
+      "lesson": [
+        "Give yourself a visible reference for each slider before testing speech. The presenter uses two display areas on the home screen.",
+        "Optional reference widgets",
+        "On the home screen, open a widget’s menu and choose Configure widget. Use a Value widget with Slider left as its source. Repeat in a second area for Slider right. The video replaces a timer display in the lower area.",
+        "Move one slider at a time and check which number changes. If both displays change together, check for a repeated source before editing audio."
+      ]
+    },
+    {
+      "page": 4,
+      "chapter": "The Build",
+      "chapter_start": 98,
+      "topic": "Set your normal holding angle",
+      "start": 172,
+      "end_exclusive": 190,
+      "additional_video_points": [],
+      "video": "https://www.youtube.com/watch?v=2aEkfZLoqUI&t=172s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/system-setup/hardware/#gyro-calibration"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-04A.png",
+          "sha256": "6c6b73b17ef1392ec95b5f59f72c1e0067657c491befa199913150b1ae1c3818",
+          "observation": "Hardware is in the second row."
+        },
+        {
+          "file": "assets/x20rs-04B.png",
+          "sha256": "72d40febabe430dc13bf6fcf3b2c133300d4cdc4539893122f3733b9309176f0",
+          "observation": "Gyro calibration sits beside Analogs calibration."
+        }
+      ],
+      "scope": "Unverified - The simulator displays the wizard. It cannot establish the correct physical reference for your radio.",
+      "lesson": [
+        "Open System, then Hardware. Use the posture you normally adopt with the transmitter in your hands.",
+        "Choose a repeatable reference",
+        "If you normally use a neck strap, fit it and let the radio settle at a comfortable angle. Open Gyro calibration. The ETHOS manual defines level by this normal holding position.",
+        "Keep the same grip while you follow the prompts. A different resting angle can make an ordinary movement look like a deliberate request."
+      ]
+    },
+    {
+      "page": 5,
+      "chapter": "The Build",
+      "chapter_start": 98,
+      "topic": "Follow the tilt prompts",
+      "start": 190,
+      "end_exclusive": 226,
+      "additional_video_points": [
+        213
+      ],
+      "video": "https://www.youtube.com/watch?v=2aEkfZLoqUI&t=190s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/system-setup/hardware/#gyro-calibration"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-05A.png",
+          "sha256": "1932211180904fd4acaba4f56ffc2d36c5252055fb5d81005b4c8faddb281a92",
+          "observation": "The first prompt asks for LEVEL."
+        },
+        {
+          "file": "assets/x20rs-05B.png",
+          "sha256": "a8c37d403f3159da187b7cda30527137c2ef2bb483e807f6e086f9ab8b913254",
+          "observation": "LEFT is the first side position."
+        }
+      ],
+      "scope": "Unverified - The presenter’s angle is an example. No physical switching threshold was measured.",
+      "lesson": [
+        "Hold the radio steady at each position before choosing Next. Start at your everyday holding angle.",
+        "Work through both sides",
+        "Select Next at level. Tilt left as illustrated, advance, then tilt right. The presenter suggests full 90° side tilts. Follow the prompts on your own radio.",
+        "The angle used during calibration describes the reference movement. It does not specify how far you must tilt for a voice request."
+      ]
+    },
+    {
+      "page": 6,
+      "chapter": "The Build",
+      "chapter_start": 98,
+      "topic": "Finish the calibration sequence",
+      "start": 226,
+      "end_exclusive": 242,
+      "additional_video_points": [
+        235
+      ],
+      "video": "https://www.youtube.com/watch?v=2aEkfZLoqUI&t=226s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/system-setup/hardware/#gyro-calibration"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-06A.png",
+          "sha256": "ba2d13b8ff2d0a399e185cde449d5aceb81522a17da0a516f08041261d131be6",
+          "observation": "NOSE UP follows RIGHT."
+        },
+        {
+          "file": "assets/x20rs-06B.png",
+          "sha256": "786dea11fffcd071c67df7a356da05ee66a56c577fb9db9b831699a003432d4f",
+          "observation": "NOSE DOWN is the last orientation."
+        }
+      ],
+      "scope": "Unverified - Only the prompts were inspected. No physical calibration was saved or tested.",
+      "lesson": [
+        "After the right tilt, follow the two nose prompts. Keep the sides of the case aligned with the picture.",
+        "Return to level",
+        "Advance after each orientation. At 03:55 the presenter confirms completion. Return to the normal holding position and make sure you can repeat each motion comfortably.",
+        "If the radio responds while resting, revisit the level reference before adding timing filters. A delay can hide a brief movement but cannot fix a persistent offset."
+      ]
+    },
+    {
+      "page": 7,
+      "chapter": "The Build",
+      "chapter_start": 98,
+      "topic": "Create a Play audio action",
+      "start": 242,
+      "end_exclusive": 265,
+      "additional_video_points": [
+        260
+      ],
+      "video": "https://www.youtube.com/watch?v=2aEkfZLoqUI&t=242s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#special-functions",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#action-play-audio"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-07A.png",
+          "sha256": "4618480d03eb60facf51d374487b473bc94b4ea9fbedba11c58e9b336506aeb8",
+          "observation": "Special functions is next to Logic switches."
+        },
+        {
+          "file": "assets/x20rs-07B.png",
+          "sha256": "6434e8e4c10fb6b68a20d3b753f816fbfecdad678e56527e3590e903f956b1af",
+          "observation": "Play audio appears in the New function list."
+        }
+      ],
+      "scope": "Keep Global off for this practice model. Repeat Once is sufficient for a single request.",
+      "lesson": [
+        "Open Model, swipe to the page with Special functions and tap the plus sign. Choose Play audio.",
+        "Start with the simple route",
+        "At 04:20 the video shows an empty list with a plus sign. If you already have entries, look for the smaller plus above the list. Leave State disabled while editing the practice action.",
+        "The presenter enables the action early. Here we wait until the trigger and the sequence are both assigned so that Always on cannot request a reading during setup."
+      ]
+    },
+    {
+      "page": 8,
+      "chapter": "The Build",
+      "chapter_start": 98,
+      "topic": "Choose the direction",
+      "start": 265,
+      "end_exclusive": 286,
+      "additional_video_points": [],
+      "video": "https://www.youtube.com/watch?v=2aEkfZLoqUI&t=265s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#action-play-audio",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#sequence"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-08A.png",
+          "sha256": "1b3d718b9ef7575413e5e3216d456606891af3d9cfdddea260e6420f4abbd3ea",
+          "observation": "The default condition is Always on."
+        },
+        {
+          "file": "assets/x20rs-08B.png",
+          "sha256": "c3cf890767f3c3c5b5839dee8dc13c5f8e0348b1aee0cee66d11a6bcf1bf18c5",
+          "observation": "SF2 now uses Gyro Up directly."
+        }
+      ],
+      "scope": "A direct gyro condition responds without the extra switch or timing checks.",
+      "lesson": [
+        "Open Active condition, select Gyro switches and choose Gyro Up for the presenter’s first example.",
+        "Review what starts playback",
+        "Check that the direction appears in Active condition. Leave Repeat at Once. The sensor value belongs in the sequence, which is farther down the same page.",
+        "This direct route is useful for checking the mapping. Later you will replace Gyro Up with a logic switch that also checks a second condition."
+      ]
+    },
+    {
+      "page": 9,
+      "chapter": "The Build",
+      "chapter_start": 98,
+      "topic": "Add the spoken value",
+      "start": 286,
+      "end_exclusive": 318,
+      "additional_video_points": [
+        295,
+        306
+      ],
+      "video": "https://www.youtube.com/watch?v=2aEkfZLoqUI&t=286s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#sequence",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#play-value"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-09A.png",
+          "sha256": "8585e0c780c8a9faf4cf0695ef0d29414856111d64f89eb531be3fbb7c8aea75",
+          "observation": "The add button is below Reset."
+        },
+        {
+          "file": "assets/x20rs-09B.png",
+          "sha256": "dc552a5aad47040ec6c9a6657062d6436e225898afba719ad760b958ba0de66b",
+          "observation": "Play value is the second choice."
+        }
+      ],
+      "scope": "Unverified - The simulator confirmed the source selection. The example readings are from the captions.",
+      "lesson": [
+        "Scroll to Sequence, choose Add a new line in sequence, then change Type from Play file to Play value.",
+        "Select the right slider",
+        "Open Source and choose Analogs. Scroll the member list to Slider right. Leave Unit on. Back out one level and confirm the line reads Play value and Slider right.",
+        "For an isolated bench check, enable only the completed action. The video describes 0% at the detent and then 47% after moving the slider. Disable it again before editing."
+      ]
+    },
+    {
+      "page": 10,
+      "chapter": "The Build",
+      "chapter_start": 98,
+      "topic": "Require a second condition",
+      "start": 318,
+      "end_exclusive": 421,
+      "additional_video_points": [
+        340,
+        358,
+        381
+      ],
+      "video": "https://www.youtube.com/watch?v=2aEkfZLoqUI&t=318s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#and",
+        "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#adding-logic-switches"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-10A.png",
+          "sha256": "4f421a16f607b4beb42386516f8de43a4e712e31099b223a3a99b9806f6250fb",
+          "observation": "Scroll the Function list to AND."
+        },
+        {
+          "file": "assets/x20rs-10B.png",
+          "sha256": "87781ef0b46debe01305fc04bd921efb99b2c2d3203e8718f44d0f407aeff805",
+          "observation": "The practice Up rule combines Gyro Up with SA down."
+        }
+      ],
+      "scope": "A switch position represents a command. It cannot confirm where a mechanism actually is.",
+      "lesson": [
+        "A swinging neck strap can trigger a direct callout. Open Model, Logic switches and add a switch. Give it a direction-specific name such as Gyro Up.",
+        "Choose both inputs",
+        "Set Function to AND. Choose Gyro switches → Gyro Up for Value1 and a switch position for Value2. Both must be true. The presenter uses his gear-up position, identified later as SC down.",
+        "In this isolated model SA down is a spare permission switch. Nothing drives a gear channel. Check your assignments before choosing a position. Keep the rule’s own Active condition at Always on."
+      ]
+    },
+    {
+      "page": 11,
+      "chapter": "The Build",
+      "chapter_start": 98,
+      "topic": "Filter brief movements",
+      "start": 421,
+      "end_exclusive": 478,
+      "additional_video_points": [
+        472
+      ],
+      "video": "https://www.youtube.com/watch?v=2aEkfZLoqUI&t=421s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#delay-before-active",
+        "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#delay-before-inactive",
+        "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#min-duration"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-11A.png",
+          "sha256": "2561d8f86fdf8a6e83723b626db2bb5536caf7ba134ea66e5d08a0efaccb7d14",
+          "observation": "The left rule uses 0.2 s in both delay fields."
+        },
+        {
+          "file": "assets/x20rs-11B.png",
+          "sha256": "1cc87f6df84dfc77abb8f9bc3fd28455388fbe663a8b5915e63690e1980a54cb",
+          "observation": "Min duration is 0.6 s. Max duration remains unset."
+        }
+      ],
+      "scope": "Unverified - These settings were entered in the simulator. Their effectiveness against physical motion was not measured.",
+      "lesson": [
+        "The video screen at 07:52 resolves the caption decimals. Set both delays to 0.2 s and Min duration to 0.6 s to reproduce the example.",
+        "Three fields serve different purposes",
+        "Delay before active requires a continuous true input. Delay before inactive requires a continuous false input before release. Min duration keeps an activated rule true for at least the specified period.",
+        "Use a 0.1 s editing step. Check the decimals on screen. Leave both confirmations off as shown. The minimum applies to the logic output and does not set the length of the spoken message."
+      ]
+    },
+    {
+      "page": 12,
+      "chapter": "The Build",
+      "chapter_start": 98,
+      "topic": "Route the action through the rule",
+      "start": 478,
+      "end_exclusive": 546,
+      "additional_video_points": [
+        487,
+        524
+      ],
+      "video": "https://www.youtube.com/watch?v=2aEkfZLoqUI&t=478s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#and",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#play-value"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-12A.png",
+          "sha256": "f7bfa9211878a77ec14e18a9ca77b8346fd227f576960b8792b197b295feee7b",
+          "observation": "Logic switches lists the two practice rules."
+        },
+        {
+          "file": "assets/x20rs-12B.png",
+          "sha256": "e166053e39fb29cb15b14734040026dd3ac6cb9964a5fdf7d92de6d72101e3c0",
+          "observation": "LS2 replaces the direct Gyro Up condition."
+        }
+      ],
+      "scope": "Unverified - No live sensor was connected. A displayed value alone cannot establish a current telemetry link.",
+      "lesson": [
+        "Return to Special functions. Select the right-slider entry, choose Edit and reopen Active condition.",
+        "Keep the source unchanged",
+        "Choose Logic switches and select the Up rule. In this example that is LS2. Leave Slider right in the sequence. Make sure a separate direct action is not still enabled for the same gesture.",
+        "The presenter tries brief movements around the trigger point. For telemetry, change only the Play value source to a valid item such as receiver voltage, RSSI or airspeed. Check its unit and freshness."
+      ]
+    },
+    {
+      "page": 13,
+      "chapter": "The Build",
+      "chapter_start": 98,
+      "topic": "Add the left callout",
+      "start": 546,
+      "end_exclusive": 633,
+      "additional_video_points": [
+        579,
+        616
+      ],
+      "video": "https://www.youtube.com/watch?v=2aEkfZLoqUI&t=546s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#sequence",
+        "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#and"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-13A.png",
+          "sha256": "92853ef290097beac4732b54d9f8e52445c87569451f123fbad5a83bf27df80e",
+          "observation": "The left sequence contains a single reading."
+        },
+        {
+          "file": "assets/x20rs-13B.png",
+          "sha256": "a0a12e2d34ed32db4eef6b286d48d5fa84d834899b66f251ff282f3cbe204c9d",
+          "observation": "Clone is available in the logic switch menu."
+        }
+      ],
+      "scope": "Two rules with identical directions would both request readings on the same gesture.",
+      "lesson": [
+        "Create another Play audio action. Keep it disabled while you add a Play value line for Slider left.",
+        "Build a separate left rule",
+        "At 09:39 the presenter mentions cloning and then builds the new rule manually. To follow him, add a logic switch named Gyro Left, select AND and set Value1 to Gyro Left.",
+        "Alternatively, clone the existing rule and edit the copy. The practice session started with Left and cloned it for Up. Recheck the name and Value1 after cloning."
+      ]
+    },
+    {
+      "page": 14,
+      "chapter": "The Build",
+      "chapter_start": 98,
+      "topic": "Check the pair side by side",
+      "start": 633,
+      "end_exclusive": 685,
+      "additional_video_points": [
+        650,
+        679
+      ],
+      "video": "https://www.youtube.com/watch?v=2aEkfZLoqUI&t=633s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#and",
+        "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#min-duration",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#action-play-audio"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-14A.png",
+          "sha256": "7a9bcdde1e020082e0d0a8048c06a49e75a979e46524fc387c021c10a21166eb",
+          "observation": "LS1 and LS2 share SA down but use different directions."
+        },
+        {
+          "file": "assets/x20rs-14B.png",
+          "sha256": "d492a1b8ee89107964c6fe71a21fadb973c01f253dab3b799839d3edf213427e",
+          "observation": "SF1 reads Slider left when LS1 is active."
+        }
+      ],
+      "scope": "The video uses SC down for its own gear-up condition. The practice model uses SA down for both audio rules.",
+      "lesson": [
+        "Use the same permission position and timing for both rules. Confirm the left rule has its own direction before assigning it.",
+        "Connect the second action",
+        "Set Value2 to your chosen position. Repeat the two 0.2 s delays and 0.6 s minimum. In Special functions, edit the left entry and select the Left logic switch under Active condition.",
+        "Read both summaries. The left action should point to the left rule and the right action to the up rule. Reopen each sequence if the two spoken sources appear reversed."
+      ]
+    },
+    {
+      "page": 15,
+      "chapter": "The Build",
+      "chapter_start": 98,
+      "topic": "Run a two-direction check",
+      "start": 685,
+      "end_exclusive": 744,
+      "additional_video_points": [
+        709,
+        719,
+        726
+      ],
+      "video": "https://www.youtube.com/watch?v=2aEkfZLoqUI&t=685s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#and",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#play-value"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-15A.png",
+          "sha256": "ed9c9361fb4cef2436b2845b993b1961954dc9dfb340bff9d15759a263180817",
+          "observation": "Check the permission input and timing summary."
+        },
+        {
+          "file": "assets/x20rs-15B.png",
+          "sha256": "aa60947a98d47f17ede0dfe104738088c0508943a6a1e35898bab071fd91a41d",
+          "observation": "The right action points to LS2. Both actions are disabled in the capture."
+        }
+      ],
+      "scope": "Unverified - These are expected results from the demonstration. Physical sensing, voice output and repeat behavior require a radio check.",
+      "lesson": [
+        "Use the final demonstration values of 16% left and 70% right. Keep all equipment disconnected during this practice check.",
+        "Compare expected and actual readings",
+        "On a suitable radio, enable the two completed actions. Start level with permission off and try each tilt. Expect silence. Return to level, allow the callouts, tilt left and expect 16%. Settle at level until the rule clears, then tilt up and expect 70%.",
+        "If both play, check for a duplicate direct trigger. If neither plays, inspect State, permission, the selected logic rule and voice settings. Disable the practice actions when finished."
+      ]
+    },
+    {
+      "page": 16,
+      "chapter": "Thanks and Goodbye",
+      "chapter_start": 744,
+      "topic": "Video and manual index",
+      "start": 744,
+      "end_exclusive": 762,
+      "additional_video_points": [],
+      "video": "https://www.youtube.com/watch?v=2aEkfZLoqUI&t=744s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/system-setup/hardware/#gyro-calibration",
+        "https://ethos-doc.frsky-rc.com/model-setup/special-functions/#play-value",
+        "https://ethos-doc.frsky-rc.com/model-setup/logic-switches/#and"
+      ],
+      "displays": [],
+      "scope": "Unverified - No continuous frame review, independent audio check or physical test. Video firmware and other radio layouts may differ.",
+      "lesson": [
+        "FrSky RC closes with an invitation for questions. Use the chapter links to revisit the original demonstration and build.",
+        "How to read the evidence",
+        "All 102 English caption entries were reviewed. The 07:52 screen confirms the timing values. The 04:20 observation comes from the earlier video review. The illustrations are native X20RS simulator displays.",
+        "The simulator uses left first and a spare permission switch. Both actions remain disabled. The offline bundle includes a page checklist and source details. Video and manual links require internet access."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,660 @@
+{
+  "title": "Tips, Tricks and Shortcuts - FrSky EthOS Instructional Series",
+  "video": "https://www.youtube.com/watch?v=2eTg3psrOKE",
+  "guide_sections": [
+    [
+      0,
+      "Introduction",
+      2
+    ],
+    [
+      13,
+      "USB mode",
+      12
+    ],
+    [
+      102,
+      "Button shortcuts",
+      10
+    ],
+    [
+      190,
+      "Home keymap",
+      7
+    ],
+    [
+      243,
+      "Paging",
+      3
+    ],
+    [
+      268,
+      "Keyboard mode",
+      6
+    ],
+    [
+      324,
+      "Correcting text",
+      7
+    ],
+    [
+      378,
+      "Middle detection",
+      12
+    ],
+    [
+      448,
+      "Mixes",
+      3
+    ],
+    [
+      474,
+      "View per channel",
+      7
+    ],
+    [
+      533,
+      "Timer reset",
+      9
+    ],
+    [
+      603,
+      "Edge",
+      7
+    ],
+    [
+      656,
+      "Hardware check",
+      9
+    ],
+    [
+      729,
+      "Field options",
+      5
+    ],
+    [
+      776,
+      "Convert to value",
+      4
+    ],
+    [
+      812,
+      "Closing",
+      2
+    ]
+  ],
+  "frames": {
+    "86": "General USB mode preselection Not set",
+    "218": "Home keymap Model Mixes picker",
+    "416": "Switch middle detect delay 0 ms before change",
+    "493": "CH1 expanded with three submixes, middle row dimmed",
+    "623": "Reset SD down, Edge highlighted",
+    "769": "Expo Maximum Minimum Use a source"
+  },
+  "video_chapter_starts": [
+    13,
+    102,
+    268,
+    378,
+    448,
+    533,
+    656,
+    729,
+    812
+  ],
+  "manuals": {
+    "https://ethos-doc.frsky-rc.com/user-interface-and-navigation/": {
+      "modified": "Tue, 29 Dec 2026 10:17:33 GMT",
+      "sha256": "39582940d8ec86cc0b7c276d5b342d9b2fbd3c75b95f5a89e381e0128bb8290b"
+    },
+    "https://ethos-doc.frsky-rc.com/system-setup/hardware/": {
+      "modified": "Tue, 29 Dec 2026 10:17:13 GMT",
+      "sha256": "0f3efccff3573b90ac0c597aa2e3183f0d8ef2ecdf5814680888041b2c0261ba"
+    },
+    "https://ethos-doc.frsky-rc.com/system-setup/general/": {
+      "modified": "Tue, 29 Dec 2026 10:17:13 GMT",
+      "sha256": "c42ece7b724bd904d7f0516c103a29a4a8798aa030ee651007aaf8ec425aae1d"
+    },
+    "https://ethos-doc.frsky-rc.com/user-interface-and-navigation/editing-controls/": {
+      "modified": "Tue, 29 Dec 2026 10:17:13 GMT",
+      "sha256": "46d6b142f71c2ee31cf940552e774703af1ba6690f4a27a520d8967063749946"
+    },
+    "https://ethos-doc.frsky-rc.com/model-setup/mixes/": {
+      "modified": "Tue, 29 Dec 2026 10:17:29 GMT",
+      "sha256": "1b7c8fdee61776122c94a401bd3f380247c09da4b17dfdba40ff24974f570745"
+    },
+    "https://ethos-doc.frsky-rc.com/model-setup/timers/": {
+      "modified": "Tue, 29 Dec 2026 10:17:29 GMT",
+      "sha256": "a4d7e941afd79ccc8024bea97ed072e26efa3a54e8304599443f25b80018afc1"
+    }
+  },
+  "simulator": "X20RS EU 26.2.2, isolated in-memory practice model. No physical verification.",
+  "pages": [
+    {
+      "page": 1,
+      "chapter": "Introduction",
+      "chapter_start": 0,
+      "topic": "Tips, tricks and shortcuts",
+      "start": 0,
+      "end_exclusive": 13,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=2eTg3psrOKE&t=0s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/user-interface-and-navigation/#user-interface-and-navigation",
+        "https://ethos-doc.frsky-rc.com/system-setup/hardware/#hardware"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-01A.png",
+          "sha256": "125257fc56d68789fa4b10cd033edb751d3bec4ca6e23f47aeefd4018c609b14",
+          "observation": "The bottom bar is the starting point."
+        },
+        {
+          "file": "assets/x20rs-01B.png",
+          "sha256": "b6f626fd9e4eaa87e512ab8ee6406d9dbe1f1afd5d98befa22baf2c5da62b0c0",
+          "observation": "The gear opens System. Find General and Hardware here."
+        }
+      ],
+      "scope": "Unverified — The review used English captions and selected frames. Physical charging, key feel, announcements and independent speech verification are outside the test.",
+      "lesson": [
+        "Eight everyday ETHOS tasks, from keeping the menus accessible over USB to finding the extra options behind a field. Follow along in a disposable simulator model.",
+        "Choose a starting point",
+        "For navigation, start with the four keys on page 3. For a timer that seems stuck, go straight to page 11. For unexpected channel readings compare the input check on page 13 with the mix breakdown on page 10.",
+        "The screenshots show the X20RS simulator running ETHOS 26.2.2. Its labels sometimes differ from the radio in the FrSky RC video. Each page identifies the source of the example. Keep the practice model disconnected from equipment."
+      ]
+    },
+    {
+      "page": 2,
+      "chapter": "USB mode",
+      "chapter_start": 13,
+      "topic": "Keep menus available over USB",
+      "start": 13,
+      "end_exclusive": 102,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=2eTg3psrOKE&t=13s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/system-setup/general/#usb-mode-preselection",
+        "https://ethos-doc.frsky-rc.com/system-setup/general/#not-set",
+        "https://ethos-doc.frsky-rc.com/system-setup/general/#ethos-suite"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-02A.png",
+          "sha256": "cb510dbc418682d57436403d8b22ca0498354f1224e0e62be87611315a8e88ce",
+          "observation": "System › General shows USB mode preselection."
+        },
+        {
+          "file": "assets/x20rs-02B.png",
+          "sha256": "c37e7e799c337d7aaacc0fc0e01144acc237f9428661a3a850cb6871ee31c180",
+          "observation": "Not set leaves the choice open at connection time."
+        }
+      ],
+      "scope": "Unverified — No charger was connected. Use your model’s approved charging instructions. Menu access and a USB icon alone cannot establish charging status.",
+      "lesson": [
+        "At 00:29 the presenter connects a wall adapter during a long setup session. The USB mode dialog determines whether the radio enters a data mode.",
+        "If a USB symbol replaces the menus",
+        "In the demonstration, selecting ETHOS Suite puts the transmitter in drive mode. At 00:57 the presenter instead taps outside the selection box to dismiss it and continues using the menus. Avoid interrupting an active transfer or update.",
+        "If the choice never appears, inspect System › General near the bottom. At 01:26 the video shows Not set. The simulator calls the suite option FrSky Suite. Select Not set if you want the prompt on future connections."
+      ]
+    },
+    {
+      "page": 3,
+      "chapter": "Button shortcuts",
+      "chapter_start": 102,
+      "topic": "Match the keys to the icons",
+      "start": 102,
+      "end_exclusive": 190,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=2eTg3psrOKE&t=102s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/system-setup/hardware/#home-keymap",
+        "https://ethos-doc.frsky-rc.com/system-setup/hardware/#disp-key",
+        "https://ethos-doc.frsky-rc.com/system-setup/hardware/#sys-and-mdl-keys"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-03A.png",
+          "sha256": "30fe51ba408c85a2ea7dc7c2f8561188421388f015339393c20cf9eee7630c41",
+          "observation": "Model contains Mixes and Timers."
+        },
+        {
+          "file": "assets/x20rs-03B.png",
+          "sha256": "e5c92dc5e29894b34a59fe07d07dc3a21132455824ee9a4649e7500dac32963c",
+          "observation": "Under Hardware, expand Home keymap to check DISP."
+        }
+      ],
+      "scope": "Unverified — These are Home shortcuts. The screens confirm assignments, not physical key operation or universal factory defaults.",
+      "lesson": [
+        "From Home, press MDL for Model or SYS for System. The airplane and gear icons lead to those same sections. Return backs out of the current screen.",
+        "Compare a tap with a hold",
+        "At 02:22 the presenter taps DISP for Configure screens. At 02:36 holding MDL opens Model select. Holding DISP opens Outputs on the video radio. Our simulator shows Channels for the long press.",
+        "At 02:52 the presenter holds SYS for Device config. This is a personal assignment. If your radio takes you somewhere else, inspect Home keymap before changing anything."
+      ]
+    },
+    {
+      "page": 4,
+      "chapter": "Home keymap",
+      "chapter_start": 190,
+      "topic": "Check a shortcut before changing it",
+      "start": 190,
+      "end_exclusive": 243,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=2eTg3psrOKE&t=190s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/system-setup/hardware/#home-keymap",
+        "https://ethos-doc.frsky-rc.com/system-setup/hardware/#disp-key",
+        "https://ethos-doc.frsky-rc.com/system-setup/hardware/#sys-and-mdl-keys"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-04A.png",
+          "sha256": "7e5b250c9c5dc88380bf58dbee4fb8caee2e731f6b6fbbc1d6c95c788d0abc6e",
+          "observation": "DISP has two entries. MDL and SYS have one long entry each."
+        },
+        {
+          "file": "assets/x20rs-04B.png",
+          "sha256": "24ad6f43a22897fa88c432cfea0ea51c15b6ca71380f42d1414d236285834084",
+          "observation": "Select the destination category first."
+        }
+      ],
+      "scope": "The picker was inspected without saving a reassignment. Check which row is selected before choosing a destination.",
+      "lesson": [
+        "Open System › Hardware › Home keymap. Write down the current destinations. The short and long entries are independent.",
+        "Try the Mixes example",
+        "Select DISP short, choose Model and then Mixes. At 03:38 the video shows Mixes highlighted. This temporarily replaces the usual screen configuration shortcut. To undo it, return to DISP short and choose Configure screens again.",
+        "The manual allows reassignment of both DISP gestures and the long presses of MDL and SYS. Their short presses retain Model and System. A blank SYS long entry in the simulator explains why the presenter’s custom shortcut may be absent."
+      ]
+    },
+    {
+      "page": 5,
+      "chapter": "Paging",
+      "chapter_start": 243,
+      "topic": "Move through a multipage menu",
+      "start": 243,
+      "end_exclusive": 268,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=2eTg3psrOKE&t=243s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/user-interface-and-navigation/#user-interface-and-navigation",
+        "https://ethos-doc.frsky-rc.com/user-interface-and-navigation/editing-controls/#editing-controls"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-05A.png",
+          "sha256": "89f0df6fa8f9470e674e7513d309ded033b68fdd957c8a1a6d61d1a0d612088e",
+          "observation": "The first Model page has Mixes selected."
+        },
+        {
+          "file": "assets/x20rs-05B.png",
+          "sha256": "8b05a738fd6e1776690665e5965a3214ef418f93bd4c7a1a98e9e82c1362daa3",
+          "observation": "A two-column destination picker is a different kind of screen."
+        }
+      ],
+      "scope": "Unverified — The presenter demonstrates the physical button sequence. The simulator images show menu contexts only.",
+      "lesson": [
+        "Look for the dots near the top of a menu. In the video the presenter swipes sideways in Model, then demonstrates the physical Page control.",
+        "Know where the focus is",
+        "At 04:19 a short press of the center Page control advances through menu pages. Holding it goes back a page in the example. If a picker is open, finish or dismiss that selection before trying page navigation.",
+        "Touch users can swipe left or right across the menu. Check the page indicator rather than assuming a missing tile means a feature is unavailable. The same buttons take different roles once a text editor opens."
+      ]
+    },
+    {
+      "page": 6,
+      "chapter": "Keyboard mode",
+      "chapter_start": 268,
+      "topic": "Open the keyboard in a name field",
+      "start": 268,
+      "end_exclusive": 324,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=2eTg3psrOKE&t=268s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#name",
+        "https://ethos-doc.frsky-rc.com/user-interface-and-navigation/editing-controls/#virtual-keyboard"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-06A.png",
+          "sha256": "1f4ee0a64edc3548937113caa23d9841295c973232d4466fd338aae9ca4f6806",
+          "observation": "The name field has a keyboard icon."
+        },
+        {
+          "file": "assets/x20rs-06B.png",
+          "sha256": "5cc1d15b7bfcb44c6692f30db2efdaa4d44bea80f49dd28b776f64f1a63e9cbe",
+          "observation": "The cursor appears in the text and the keyboard opens below."
+        }
+      ],
+      "scope": "Unverified — The on-screen keyboard opened in the simulator. The physical Enter shortcut for Clear comes from the video.",
+      "lesson": [
+        "From Model › Mixes select Ailerons, open Edit and tap Name. Use a copy so an accidental rename is harmless.",
+        "Replace a whole name",
+        "The video uses a mix name to demonstrate editing. At 04:56 the presenter holds the center Enter control and chooses Clear. This removes the entire field. Use it only when replacing the whole name.",
+        "Type the replacement and inspect the spelling before accepting it. For a single wrong letter, leave the text intact and move the cursor instead. The next page shows the distinction between Delete and Backspace."
+      ]
+    },
+    {
+      "page": 7,
+      "chapter": "Correcting text",
+      "chapter_start": 324,
+      "topic": "Correct one letter at a time",
+      "start": 324,
+      "end_exclusive": 378,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=2eTg3psrOKE&t=324s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/user-interface-and-navigation/editing-controls/#virtual-keyboard",
+        "https://ethos-doc.frsky-rc.com/system-setup/general/#general"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-07A.png",
+          "sha256": "7b4eabffe451f9a9fd0dbca76bf5410f7ae858382ffdaf1bc7ccc7ecca4913c4",
+          "observation": "Shift changes the case of the on-screen letters."
+        },
+        {
+          "file": "assets/x20rs-07B.png",
+          "sha256": "dbd917a8b706234f120a436e11af12076b403a0eef2f5a55d00988cca421b2ae",
+          "observation": "The numeric layout includes symbols and an abc key."
+        }
+      ],
+      "scope": "Unverified — The virtual layouts were reproduced. The MDL case shortcut and physical cursor keys were not independently exercised.",
+      "lesson": [
+        "Tap the text to position the cursor, or use SYS to move left and DISP to move right. Check which side of the cursor contains the error.",
+        "Delete in the intended direction",
+        "The manual says the on-screen Backspace removes the character to the left. Page deletes to the right until the cursor reaches the end, where it begins deleting to the left. Insert the corrected letter and inspect the whole name.",
+        "At 05:58 the presenter also uses MDL to change letter case while moving through text. On the touchscreen, use Shift for case and ?123 for digits and symbols. Tap abc to return. These practice images use the Rudders name field."
+      ]
+    },
+    {
+      "page": 8,
+      "chapter": "Middle detection",
+      "chapter_start": 378,
+      "topic": "Avoid an unwanted middle callout",
+      "start": 378,
+      "end_exclusive": 448,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=2eTg3psrOKE&t=378s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/system-setup/hardware/#switches-settings",
+        "https://ethos-doc.frsky-rc.com/system-setup/hardware/#switch-middle-detect-delay"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-08A.png",
+          "sha256": "e14576d46f7253deda21dba5adbffed60f6d94aa74083f23c1728c09c6aa42f4",
+          "observation": "Hardware › Switches settings contains the delay field."
+        },
+        {
+          "file": "assets/x20rs-08B.png",
+          "sha256": "7fe23a1ec26ffca76737693847efce61eeb46d533e9000f70254f816413d7cbf",
+          "observation": "The example value is 50 ms."
+        }
+      ],
+      "scope": "Unverified — We entered 50 ms in isolation. No physical transition or voice response was measured. The example is not a universal recommendation.",
+      "lesson": [
+        "A three-position switch passes through the center even when you want the opposite endpoint. A very short visit can produce an extra announcement.",
+        "Distinguish a quick pass from a stop",
+        "Open System › Hardware › Switches settings. Note the original Switch middle detect delay. At 06:56 the video shows 0 ms before adjustment. The presenter tries 50 ms. The manual describes a 0 ms default, while our initial field displayed dashes.",
+        "Try a quick end-to-end change and then pause deliberately in the middle. A slow pass may still register. The delay changes detection itself, so check all affected uses before adopting it and restore the original value if needed."
+      ]
+    },
+    {
+      "page": 9,
+      "chapter": "Mixes",
+      "chapter_start": 448,
+      "topic": "Start with the Mixes table",
+      "start": 448,
+      "end_exclusive": 474,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=2eTg3psrOKE&t=448s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#mixes",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#view-per-channel-option-mixes-grouping"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-09A.png",
+          "sha256": "0978b78d95b562b6f19fe69543c381be9d1b52f742516b7773ac237e745c4b0c",
+          "observation": "Ailerons lists channels 1 and 5 in the practice model."
+        },
+        {
+          "file": "assets/x20rs-09B.png",
+          "sha256": "e936594329aa5efd2c49e39f7080e333e03008aedc5eb588a0d825351e8a5a04",
+          "observation": "Select the row again to find View per channel."
+        }
+      ],
+      "scope": "Our model has fewer mixes than the presenter’s model. Read the channel numbers in your own table.",
+      "lesson": [
+        "Open Model › Mixes. The normal table is organized by mix. Read across a row to identify its channels and source.",
+        "Follow a channel through the list",
+        "At 07:41 the presenter identifies two aileron channels. Further down the example list another mix also uses those channels. The table is useful for finding the destinations of one mix, but following every contribution to one destination takes more work.",
+        "Choose View per channel from the highlighted row’s menu. This is the touchscreen route confirmed by the manual. The video also demonstrates the Page button. Changing the view leaves the mix definitions alone."
+      ]
+    },
+    {
+      "page": 10,
+      "chapter": "View per channel",
+      "chapter_start": 474,
+      "topic": "Read the contributors to a channel",
+      "start": 474,
+      "end_exclusive": 533,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=2eTg3psrOKE&t=474s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#view-per-channel-option-mixes-grouping",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#a-moving-between-channels-in-view-per-channel",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#b-switching-back-to-table-view"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-10A.png",
+          "sha256": "7a414edf26e1513f4dc8bcd2b7fc652bcd9fd114606bc1accbef54a20f813229",
+          "observation": "CH1 is expanded. Ailerons is the single listed contributor."
+        },
+        {
+          "file": "assets/x20rs-10B.png",
+          "sha256": "e3766282b7924dae80495d850272e646a31ebf723353f0d1f2416bf2cd50590c",
+          "observation": "Open a submix to find Table view and return."
+        }
+      ],
+      "scope": "The simulator confirms the grouped display and return menu. A displayed percentage describes the calculation, not measured physical movement.",
+      "lesson": [
+        "Expand the arrow beside a channel. Read the channel total first, then inspect the indented rows for each contribution.",
+        "Separate an inactive row from a zero value",
+        "At 08:13 the video shows three contributors under CH1. The middle entry is dim. At 08:24 the presenter explains that this mix is inactive. In A the active Ailerons row has a green marker even though its current value is zero.",
+        "If a channel changes unexpectedly, compare the active indicators, operation and value on each row. Repeat on the next channel or a flap channel. To leave the grouped display, select a submix and choose Table view."
+      ]
+    },
+    {
+      "page": 11,
+      "chapter": "Timer reset",
+      "chapter_start": 533,
+      "topic": "Why a timer looks stuck",
+      "start": 533,
+      "end_exclusive": 603,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=2eTg3psrOKE&t=533s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/timers/#reset",
+        "https://ethos-doc.frsky-rc.com/model-setup/timers/#reset_1",
+        "https://ethos-doc.frsky-rc.com/model-setup/timers/#start-condition",
+        "https://ethos-doc.frsky-rc.com/model-setup/timers/#stop-condition"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-11A.png",
+          "sha256": "ba6624c0da07c2ba9325ed0ee5bda4bd83c4707fb927819bc4d11a9c3fd56350",
+          "observation": "Choose Edit, below the immediate Reset command."
+        },
+        {
+          "file": "assets/x20rs-11B.png",
+          "sha256": "d11c7a01fdcca7982ff3ed1842dd96c74821a789c239b968a4b4a324aa168d27",
+          "observation": "In the editor, Reset is assigned directly to SD down."
+        }
+      ],
+      "scope": "Our practice timer counts up. The six-minute countdown belongs to the video. The manual confirms that a valid reset condition holds the timer in reset.",
+      "lesson": [
+        "A maintained switch can keep Reset true. The timer then appears frozen at its starting value even when its start condition is satisfied.",
+        "Check the reset condition first",
+        "Open Model › Timers, select Timer 1 and choose Edit. Scroll to Reset. The list command resets once, while this field specifies the ongoing condition. At 09:38 the video uses a six-minute timer with a separate start condition.",
+        "At 09:54 moving SD away allows the example timer to count. If yours still does not move, check Start condition, Stop condition and the selected timer mode. Keep the practice test on the simulator."
+      ]
+    },
+    {
+      "page": 12,
+      "chapter": "Edge",
+      "chapter_start": 603,
+      "topic": "Turn SD down into a single reset",
+      "start": 603,
+      "end_exclusive": 656,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=2eTg3psrOKE&t=603s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/user-interface-and-navigation/editing-controls/#edge",
+        "https://ethos-doc.frsky-rc.com/model-setup/timers/#reset",
+        "https://ethos-doc.frsky-rc.com/model-setup/timers/#reset_1"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-12A.png",
+          "sha256": "3cec6cadf3eda17e8b82361eb6aa05854f8a2b44fd649106a1ed5497f6018be1",
+          "observation": "The checkmark confirms Edge is selected."
+        },
+        {
+          "file": "assets/x20rs-12B.png",
+          "sha256": "8f664294f1aab17593c15e392daaa716c1ff75e6efe350efb1b21f2f76d37880",
+          "observation": "The dagger before SD↓ remains after closing the menu."
+        }
+      ],
+      "scope": "Unverified — The checked option and †SD↓ prefix were reproduced. We did not time a running countdown or exercise a physical switch.",
+      "lesson": [
+        "Keep SD down as the selected position. Long-press the Reset field, then choose Edge. A highlighted row alone does not establish that the option is enabled.",
+        "Verify the prefix and retest",
+        "At 10:23 the original screen shows Invert and Edge. Choose Edge for a one-time event. Invert changes which condition is true. It does not make a sustained position momentary.",
+        "With a valid independent start condition, move into the reset position and leave the switch there. The example resets once and resumes counting. Move away and back for another request. The lesson mentions assigning different timer roles to different positions."
+      ]
+    },
+    {
+      "page": 13,
+      "chapter": "Hardware check",
+      "chapter_start": 656,
+      "topic": "Check the input before the mix",
+      "start": 656,
+      "end_exclusive": 729,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=2eTg3psrOKE&t=656s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/system-setup/hardware/#hardware-check",
+        "https://ethos-doc.frsky-rc.com/system-setup/hardware/#analogs-calibration"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-13A.png",
+          "sha256": "72d40febabe430dc13bf6fcf3b2c133300d4cdc4539893122f3733b9309176f0",
+          "observation": "Hardware check is the first button at the top."
+        },
+        {
+          "file": "assets/x20rs-13B.png",
+          "sha256": "16ae8e3946f31fbbd599270257b6f7be7a88bebdc512841c489f013d36efe9ab",
+          "observation": "The input display shows stick positions and control indicators."
+        }
+      ],
+      "scope": "Unverified — The display was opened without recalibration. This test alone cannot distinguish calibration error from hardware damage.",
+      "lesson": [
+        "If a switch, knob or stick appears unresponsive, start with System › Hardware › Hardware check. Observe one control at a time.",
+        "Look for travel, return and consistency",
+        "At 11:15 the presenter checks full stick travel and return to center on self-centering controls. Check both ends of a non-centering axis separately. Then inspect sliders, knobs, switches, buttons, trims and the rotary encoder where available.",
+        "At 11:33 the lesson describes an incomplete calibration that leaves an axis reaching only part of its range. If a reading stops early, review the calibration instructions. If it looks correct here, inspect the mix and its conditions next."
+      ]
+    },
+    {
+      "page": 14,
+      "chapter": "Field options",
+      "chapter_start": 729,
+      "topic": "Find a field’s extra options",
+      "start": 729,
+      "end_exclusive": 776,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=2eTg3psrOKE&t=729s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/user-interface-and-navigation/editing-controls/#options-feature",
+        "https://ethos-doc.frsky-rc.com/user-interface-and-navigation/editing-controls/#number-value-controls",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#curve"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-14A.png",
+          "sha256": "343ed10835886441c457ef2b6c97cfdc09cb8e3de108e9f50514ff5bfd531cf3",
+          "observation": "The three marks sit beside the Expo percentage."
+        },
+        {
+          "file": "assets/x20rs-14B.png",
+          "sha256": "406d9baeb066228a364102cbe757446d84bf9109822e2d5a4a11304df5ce6bd3",
+          "observation": "The Expo menu includes Maximum, Minimum and Use a source."
+        }
+      ],
+      "scope": "Both extremes were inspected only in the disposable simulator model. No hardware was connected.",
+      "lesson": [
+        "Look for three small horizontal marks at the upper left of a field. Long-press the field or hold Enter to open its own options.",
+        "Record the original value first",
+        "At 12:17 the presenter opens Ailerons and uses its Expo value. Our isolated example uses Rudders. At 12:49 the video shows the field menu. Maximum and Minimum take this example to +100% and −100%. They are editing shortcuts, not suggested settings.",
+        "The numeric keypad’s three-dot menu can show a different list. If Use a source is missing, close the keypad and long-press the marked value field itself. Verify the dialog title before selecting anything."
+      ]
+    },
+    {
+      "page": 15,
+      "chapter": "Convert to value",
+      "chapter_start": 776,
+      "topic": "Switch between a number and a source",
+      "start": 776,
+      "end_exclusive": 812,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=2eTg3psrOKE&t=776s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/user-interface-and-navigation/editing-controls/#value-options",
+        "https://ethos-doc.frsky-rc.com/user-interface-and-navigation/editing-controls/#source-options",
+        "https://ethos-doc.frsky-rc.com/model-setup/mixes/#curve"
+      ],
+      "displays": [
+        {
+          "file": "assets/x20rs-15A.png",
+          "sha256": "4db5ade6d3f530e12e7a6a5cba57bd9de2aa502483600766b0ca888b9d4524f2",
+          "observation": "S1 has replaced the numeric percentage."
+        },
+        {
+          "file": "assets/x20rs-15B.png",
+          "sha256": "337cacee12ca68e69e3534b27e964cc2bda9a2fbeba7a45f63f8457185ff0719",
+          "observation": "Long-press again to find Convert to value."
+        }
+      ],
+      "scope": "Unverified — The S1 selection and conversion were reproduced. Physical knob movement and the effect on a model were not tested.",
+      "lesson": [
+        "Choose Use a source. Tap the new selector and choose an analog knob. In this practice model the chosen source is S1.",
+        "Restore the intended number",
+        "At 13:04 the presenter illustrates a knob as the source for Expo. A source can vary. To return to a fixed setting, select Convert to value. ETHOS takes the current source reading. It does not remember the number you started with.",
+        "The simulator converted S1 to 0% at its current position. At 13:22 the presenter restores 50% manually. Restore your own recorded value and confirm the field displays a number again before leaving the editor."
+      ]
+    },
+    {
+      "page": 16,
+      "chapter": "Closing",
+      "chapter_start": 812,
+      "topic": "Video index and evidence",
+      "start": 812,
+      "end_exclusive": 826,
+      "internal_chapters": [],
+      "video": "https://www.youtube.com/watch?v=2eTg3psrOKE&t=812s",
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/user-interface-and-navigation/editing-controls/#editing-controls",
+        "https://ethos-doc.frsky-rc.com/system-setup/hardware/#hardware"
+      ],
+      "displays": [],
+      "scope": "Unverified — No continuous visual review, independent audio check, live charging test or physical transmitter verification.",
+      "lesson": [
+        "FrSky RC · Tips, Tricks and Shortcuts - FrSky EthOS Instructional Series · 2eTg3psrOKE. Select a time to open the original video.",
+        "How to read the evidence",
+        "The opening and nine published markers span 105 English cue starts through 13:42. The closing remarks begin at 13:32. The coverage table divides the lesson into 16 reading sections.",
+        "The 30 illustrations are native simulator captures. Six separate video observations are listed in sources.json. Links to the manual and video need internet access."
+      ]
+    }
+  ]
+}
