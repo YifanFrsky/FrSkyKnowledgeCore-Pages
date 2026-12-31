@@ -63,7 +63,7 @@
     1039,
     1317
   ],
-  "limits": "The player showed 22:15 and the catalog uses 22:16. Five official chapters and nine editorial intervals. The 171 caption entries include repetitions, exclusions and unresolved items. Video checks were visual samples only. No independent audio, third-party installation, module configuration, receiver interaction or hardware validation.",
+  "limits": "The player showed 22:15 and the catalog uses 22:16. The original five chapters cover nine editorial intervals. The 171 caption entries include repeats, exclusions and unresolved material. Two simulator pages add no video intervals or captions. Video sampling did not verify narration. No module configuration, receiver interaction, firmware installation or physical testing. The illustrated introduction is a documentation summary. It adds no video samples or simulator observations.",
   "manuals": {
     "https://ethos-doc.frsky-rc.com/system-setup/file-manager/": {
       "modified": "Tue, 29 Dec 2026 10:17:29 GMT",
@@ -94,10 +94,52 @@
       "sha256": "1b7c8fdee61776122c94a401bd3f380247c09da4b17dfdba40ff24974f570745"
     }
   },
-  "simulator": "X20RS EU 26.2.2, isolated in-memory practice model. No physical verification.",
+  "simulator": "X20RS EU 26.2.2. Sixteen earlier simulator screenshots. Two separate starts in a synthetic profile checked Lua file loading and compilation only.",
   "pages": [
     {
       "page": 1,
+      "chapter": "MPM primer",
+      "chapter_start": null,
+      "topic": "What is an MPM?",
+      "start": null,
+      "end_exclusive": null,
+      "internal_chapters": [],
+      "video": null,
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/model-setup/rf-system/#multimodule",
+        "https://ethos-doc.frsky-rc.com/system-setup/file-manager/#scripts-for-external-modules"
+      ],
+      "displays": [],
+      "scope": "Concept diagram based on the MULTI project and ETHOS documentation. No receiver combination was tested.",
+      "lesson": [
+        "MPM stands for Multi-Protocol Module . It is a piece of transmitter hardware that can speak several radio protocols. The iRangeX IRX4 Lite is one example of an external MPM.",
+        "Reads the controls and passes channel values to the module.",
+        "Sends those values using a radio protocol it supports.",
+        "Can interpret the signal only if it understands the same protocol and variant.",
+        "Why use one module for two models?",
+        "Imagine you own two models whose receivers use different protocols. An MPM that supports both protocols can let you use one radio for both models, one at a time.",
+        "Two devices can both use the 2.4 GHz band and still speak different languages. A protocol defines how a message is formatted and understood. The frequency alone cannot tell you whether a receiver will work.",
+        "What runs where?",
+        "Module firmware",
+        "Runs inside the IRX4 Lite. The MULTI project provides firmware that implements radio protocols. Support depends on the module hardware and firmware build.",
+        "MULTI Lua script",
+        "Runs in ETHOS on the radio. The FrSky script registers protocol names and options with ETHOS. Copying the file adds no radio hardware.",
+        "DSM Tools",
+        "A separate application with its own menu entry. Its icon identifies DSM Tools alone. Look for the MULTI script by name in the simulator log to check for a load attempt.",
+        "What does “4-in-1” count? It refers to four radio chips in a common MULTI design. A chip can support more than one protocol. The chip count tells you little about receiver compatibility.",
+        "Concept diagram based on the MULTI project and ETHOS documentation. No receiver combination was tested."
+      ],
+      "additional_video_points": [],
+      "project_references": [
+        "https://www.multi-module.org/",
+        "https://www.multi-module.org/basics/module-hardware",
+        "https://www.multi-module.org/basics/supported-protocols",
+        "https://github.com/FrSkyRC/ETHOS-Feedback-Community/blob/26.2.2/lua/modules/multi/main.lua",
+        "https://github.com/frankiearzu/DSMTools"
+      ]
+    },
+    {
+      "page": 2,
       "chapter": "Overview",
       "chapter_start": 0,
       "topic": "IRX4 Lite in ETHOS",
@@ -126,7 +168,7 @@
         "A missing menu item can refer to three different components. First identify where you expected to see it.",
         "Who supports what?",
         "FrSky RC’s October 2025 video uses third-party products. The ETHOS manual explains the radio menus. The MULTI project documents the module software. The DSM Tools maintainer describes the separate application.",
-        "The pictures in this guide come from an isolated X20RS simulator. The linked video shows the presenter’s own radio and computer."
+        "The 16 simulator screenshots illustrate the menus. For the separate MPM script check in FrSky Suite, see installation on page 11 and startup logs on page 12."
       ],
       "comparison": {
         "headings": [
@@ -158,7 +200,7 @@
       ]
     },
     {
-      "page": 2,
+      "page": 3,
       "chapter": "Script folder",
       "chapter_start": 79,
       "topic": "Read the Lua filename",
@@ -182,7 +224,7 @@
           "observation": "The simulator shows the generic scripts folder name before confirmation."
         }
       ],
-      "scope": "Unverified — The name and size identify the file in this video only. The review did not download, run or install a module script.",
+      "scope": "Unverified — The video shows a desktop copy. We tested a separately sourced file in the simulator on pages 11–12. The exact file revision in the video remains unknown.",
       "lesson": [
         "At 02:16 the presenter visits the ETHOS community repository. The manual lists scripts/multi as the MULTI interface folder.",
         "Read the folder and the file separately",
@@ -200,7 +242,7 @@
       "project_references": []
     },
     {
-      "page": 3,
+      "page": 4,
       "chapter": "Storage",
       "chapter_start": 229,
       "topic": "Identify the right storage volume",
@@ -243,7 +285,7 @@
       "project_references": []
     },
     {
-      "page": 4,
+      "page": 5,
       "chapter": "File check",
       "chapter_start": 356,
       "topic": "Finish file access safely",
@@ -280,7 +322,7 @@
       "project_references": []
     },
     {
-      "page": 5,
+      "page": 6,
       "chapter": "Menu evidence",
       "chapter_start": 440,
       "topic": "Model menu or System Info?",
@@ -319,7 +361,7 @@
       "project_references": []
     },
     {
-      "page": 6,
+      "page": 7,
       "chapter": "Channel labels",
       "chapter_start": 605,
       "topic": "Distinguish two channel lists",
@@ -356,7 +398,7 @@
       "project_references": []
     },
     {
-      "page": 7,
+      "page": 8,
       "chapter": "Firmware",
       "chapter_start": 698,
       "topic": "Firmware and scripts in one list",
@@ -381,7 +423,7 @@
           "observation": "The sort menu offers file name and last modification date. Neither proves compatibility."
         }
       ],
-      "scope": "Unverified — The website’s version label is historical. No binary was selected, downloaded or flashed. The installed version and update outcome remain unknown.",
+      "scope": "Unverified — The website’s version label is historical. We did not download or flash module firmware. The installed module version and update outcome remain unknown.",
       "lesson": [
         "The presenter treats an update as optional. A missing menu entry alone cannot establish that the module needs new firmware.",
         "Which version does the number describe?",
@@ -417,7 +459,7 @@
       ]
     },
     {
-      "page": 8,
+      "page": 9,
       "chapter": "DSM Tools",
       "chapter_start": 1039,
       "topic": "Where DSM Tools appears",
@@ -487,7 +529,7 @@
       ]
     },
     {
-      "page": 9,
+      "page": 10,
       "chapter": "Sources",
       "chapter_start": 1317,
       "topic": "Video index and evidence",
@@ -500,13 +542,13 @@
         "https://ethos-doc.frsky-rc.com/system-setup/info/#external-module"
       ],
       "displays": [],
-      "scope": "Unverified — Playback was sampled. Narration, third-party installations, RF operation and physical hardware behavior were not independently verified.",
+      "scope": "Unverified — Playback was sampled. Narration, DSM Tools installation, radio communication and physical hardware behavior remain unverified.",
       "lesson": [
-        "The five chapter times below follow FrSky RC’s original video. The nine guide pages group related topics for reading.",
+        "Page 1 introduces MPM. Pages 2–10 cover the five FrSky RC chapters. Pages 11–12 show a separate simulator check.",
         "How to use the sources",
         "The video description links to the MULTI and DSM Tools projects. Use the project links below for their own documentation. The ETHOS manual explains the radio interface.",
         "The review classified 171 caption entries, including repeated, excluded and unclear material. The player showed 22:15. The original catalog ends at 22:16. The closing chapter contains acknowledgments.",
-        "The source record preserves earlier notes and 13 later muted frame checks. Some times overlap. The full view at 03:39 clarifies the filename. The 19:32 sample shows the open archive. All 16 illustrations are earlier X20RS simulator captures."
+        "The source record preserves earlier notes and 13 later muted frame checks. Some times overlap. The full view at 03:39 clarifies the filename. The 19:32 sample shows the open archive. The 16 screenshots come from earlier sessions. The new check uses a folder map and transcribed log lines."
       ],
       "additional_video_points": [
         219,
@@ -518,6 +560,70 @@
         "https://www.multi-module.org/",
         "https://github.com/frankiearzu/DSMTools"
       ]
+    },
+    {
+      "page": 11,
+      "chapter": "Simulator supplement",
+      "chapter_start": null,
+      "topic": "Install the MPM script in the simulator",
+      "start": null,
+      "end_exclusive": null,
+      "internal_chapters": [],
+      "video": null,
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/system-setup/file-manager/#scripts-for-external-modules",
+        "https://ethos-doc.frsky-rc.com/frsky-suite/operation/#ethos-simulator"
+      ],
+      "displays": [],
+      "scope": "Unverified — The video does not identify the exact script revision. The verified file belongs to the separate X20RS simulator check.",
+      "lesson": [
+        "MPM stands for multi-protocol module. This check uses the MULTI Lua interface in a practice profile. No physical radio or IRX4 Lite is needed.",
+        "1. Check the version labels",
+        "We used FrSky Suite 2.0.2 Stable with the X20RS EU simulator. In FrSkyRC’s repository, the 26.2.2 tag contains a Lua file labeled 26.1.1 internally. The first number identifies the repository snapshot. The second belongs to the script. Neither gives the firmware version of an IRX4 Lite.",
+        "2. Locate the simulated radio",
+        "With the simulator stopped, open ETHOS simulator in Suite. Note the original Current local simulator directory and radio selection. Choose a separate copy of an initialized X20RS practice profile. Start from the directory displayed by Suite after the change.",
+        "3. Copy the source and start the simulator",
+        "Open the linked FrSkyRC source and save the raw main.lua file in scripts/multi . Create the two folders if missing. Avoid an extra nested folder or a hidden .txt extension. Copy only the Lua source. ETHOS generated the .luac file during our check.",
+        "Select X20RS, release 26.2.2 and EU in Suite. Start the simulator and open Console from the toolbar. Look for the three lines on page 12 . You can check them while the startup checklist is still open.",
+        "Stop the simulator, then start the same profile again to check that the file persists. When finished, stop the session and restore the original directory and radio selection."
+      ],
+      "additional_video_points": [],
+      "project_references": [
+        "https://github.com/FrSkyRC/ETHOS-Feedback-Community/blob/26.2.2/lua/modules/multi/main.lua"
+      ],
+      "observation": "The separate X20RS directory contained the unchanged Lua source and the generated main.luac file."
+    },
+    {
+      "page": 12,
+      "chapter": "Simulator supplement",
+      "chapter_start": null,
+      "topic": "Read the two startup logs",
+      "start": null,
+      "end_exclusive": null,
+      "internal_chapters": [],
+      "video": null,
+      "manual": [
+        "https://ethos-doc.frsky-rc.com/frsky-suite/operation/#simulator-task-bar"
+      ],
+      "displays": [],
+      "scope": "Unverified — The logs do not confirm protocol menu entries, IRX4 Lite compatibility or receiver operation. No hardware was connected. No module settings were changed.",
+      "lesson": [
+        "Both starts reached the Lua compiler. The second start used the same practice profile with the script left in place.",
+        "What appeared in the Suite console",
+        "Transcribed from Suite. The first two columns are the original log counters. The video uses its own timeline.",
+        "Read the three events in order",
+        "Lua::load names the requested script. loadFile shows the file ETHOS opened. Lua::compile reports compilation. After the test, main.luac was present beside main.lua. Neither startup log showed a Lua error.",
+        "After compilation, the simulator read the practice model and opened its checklist. The separate Throttle is not idle warning was left in place. It concerns the simulated controls and does not report a script failure.",
+        "What if the log is missing?",
+        "Look for setUserScriptsDirectory in Console. In this test, SCRIPTS:/ pointed to /persist/X20RS/scripts . Check the selected profile and folder depth before drawing conclusions from a missing entry.",
+        "Should a new tool icon appear?",
+        "The source code asks ETHOS to register protocol definitions. It does not request a standalone tool tile. The DSM Tools tile on page 9 belongs to a different application. Its presence or absence cannot tell you whether MULTI loaded."
+      ],
+      "additional_video_points": [],
+      "project_references": [
+        "https://github.com/FrSkyRC/ETHOS-Feedback-Community/blob/26.2.2/lua/modules/multi/main.lua"
+      ],
+      "observation": "Two starts recorded Lua::load, loadFile and Lua::compile. No Lua error was visible."
     }
   ],
   "caption_review": {
@@ -573,20 +679,20 @@
       }
     },
     "reader_pages": {
-      "3": {
+      "4": {
         "page_id": "p3",
         "review_links": [
           "https://www.youtube.com/watch?v=XGm9crINDfk&t=302s"
         ]
       },
-      "8": {
+      "9": {
         "page_id": "p8",
         "review_links": [
           "https://www.youtube.com/watch?v=XGm9crINDfk&t=1275s",
           "https://www.youtube.com/watch?v=XGm9crINDfk&t=1285s"
         ]
       },
-      "9": {
+      "10": {
         "page_id": "sources",
         "review_links": [
           "https://www.youtube.com/watch?v=XGm9crINDfk&t=1155s",
@@ -681,7 +787,7 @@
     },
     "reader_changes": [
       {
-        "page": 1,
+        "page": 2,
         "subject": "Who supports what?",
         "times": [],
         "references": [
@@ -690,7 +796,7 @@
         ]
       },
       {
-        "page": 2,
+        "page": 3,
         "subject": "Read the file and the folder separately",
         "times": [
           211,
@@ -702,7 +808,7 @@
         ]
       },
       {
-        "page": 3,
+        "page": 4,
         "subject": "What did the computer actually show?",
         "times": [
           302,
@@ -714,7 +820,7 @@
         ]
       },
       {
-        "page": 5,
+        "page": 6,
         "subject": "Two menus answer different questions",
         "times": [],
         "references": [
@@ -723,7 +829,7 @@
         ]
       },
       {
-        "page": 7,
+        "page": 8,
         "subject": "Read the date on the firmware example",
         "times": [
           813,
@@ -735,7 +841,7 @@
         ]
       },
       {
-        "page": 8,
+        "page": 9,
         "subject": "The project, the archive and the menu",
         "times": [
           1123,
@@ -748,7 +854,7 @@
         ]
       },
       {
-        "page": 8,
+        "page": 9,
         "subject": "Correct the evidence at 20:19",
         "times": [
           1219,
@@ -760,7 +866,7 @@
         ]
       },
       {
-        "page": 9,
+        "page": 10,
         "subject": "Where to find the references",
         "times": [],
         "references": [
@@ -768,6 +874,50 @@
           "https://github.com/frankiearzu/DSMTools"
         ]
       }
+    ]
+  },
+  "mpm_check": {
+    "pages": [
+      11,
+      12
+    ],
+    "platform": "FrSky Suite 2.0.2 Stable / X20RS EU 26.2.2 @ 32a2f65d",
+    "date_utc": "2026-12-31",
+    "source": {
+      "url": "https://github.com/FrSkyRC/ETHOS-Feedback-Community/blob/26.2.2/lua/modules/multi/main.lua",
+      "tag": "26.2.2",
+      "script_version": "26.1.1",
+      "sha256": "320e0e53a188e6adebcd9d46b6c895888a6db1d512312ef697d060e1f9597d86",
+      "bytes": 9152
+    },
+    "evidence": "Selected lines transcribed from the Suite console. Prefixes are log counters. No video or audio was added.",
+    "starts": [
+      [
+        "000001 setUserScriptsDirectory(\"/persist/X20RS/scripts\")",
+        "005058 X20RS Ethos 26.2.2 @ 32a2f65d started!",
+        "006065 Lua::load('SCRIPTS:/multi/main.lua')",
+        "006065 loadFile('SCRIPTS:/multi/main.lua')",
+        "006066 Lua::compile('main.luac', strip=0)"
+      ],
+      [
+        "000002 setUserScriptsDirectory(\"/persist/X20RS/scripts\")",
+        "000050 X20RS Ethos 26.2.2 @ 32a2f65d started!",
+        "001078 Lua::load('SCRIPTS:/multi/main.lua')",
+        "001078 loadFile('SCRIPTS:/multi/main.lua')",
+        "001079 Lua::compile('main.luac', strip=0)"
+      ]
+    ],
+    "compiled_file": {
+      "name": "main.luac",
+      "bytes": 9010,
+      "sha256": "5aeacca5504ca4619e7a2a8a6a117adcb3975ae4d9bd94e143540c0a2b117571"
+    },
+    "observed": "Both starts logged file loading and compilation. No Lua error appeared. The startup checklist warning was left in place. No module settings were changed.",
+    "source_review": "The file declares a Lua initialization function with 88 protocol registration calls. The count describes source code only.",
+    "unverified": [
+      "Completion of individual protocol registrations or menu visibility",
+      "IRX4 Lite hardware, firmware, compatibility, communication and RF operation",
+      "Identity with the file shown in the 2025 video"
     ]
   }
 }
